@@ -453,8 +453,13 @@ def grade_rows(sides: pd.DataFrame) -> pd.DataFrame:
     need = sorted(set(sides["date"].astype(str)))
     live_shots, live_finished = {}, {}
     today = ymd(date.today())
+    # 2026-11-28: NHL.com corrects boxscores after game night, so re-pull the
+    # live box for the last REFRESH_DAYS days (all days with MAJ_REFRESH_ALL=1)
+    # and let it override local/game-night values.
+    from datetime import timedelta
+    cutoff = ymd(date.today() - timedelta(days=REFRESH_DAYS))
     for d in need:
-        if d < today and d in local_dates:
+        if d < today and d in local_dates and not (REFRESH_ALL or d >= cutoff):
             # Still need finished flags? Historical days with a graded CSV or
             # a game log through that date are complete. Skip the live pull.
             continue
@@ -543,6 +548,10 @@ def grade_rows(sides: pd.DataFrame) -> pd.DataFrame:
 
 # ---- idempotent write -----------------------------------------------------
 
+REFRESH_DAYS = int(os.environ.get("MAJ_REFRESH_DAYS", "7"))
+REFRESH_ALL = os.environ.get("MAJ_REFRESH_ALL") == "1"
+
+
 def merge_existing(new: pd.DataFrame, path: str) -> pd.DataFrame:
     if new.empty:
         if os.path.exists(path):
@@ -559,6 +568,13 @@ def merge_existing(new: pd.DataFrame, path: str) -> pd.DataFrame:
     # Keep a previously settled row (W/L/void) as-is. Refresh pending rows
     # (and any side not yet in the file) from this run.
     settled = old[old.result.isin(["W", "L", "void"])].copy()
+    # 2026-11-28: a settled row inside the refresh window is replaced by this
+    # run's grade when this run settled it too (picks up NHL.com corrections).
+    from datetime import timedelta
+    cutoff = ymd(date.today() - timedelta(days=REFRESH_DAYS))
+    new_settled = new[new.result.isin(["W", "L", "void"])]
+    refresh_keys = set(new_settled.loc[new_settled["date"].astype(str).map(lambda d: REFRESH_ALL or d >= cutoff), "_k"])
+    settled = settled[~settled["_k"].isin(refresh_keys)]
     keep_keys = set(settled["_k"])
     add = new[~new["_k"].isin(keep_keys)].copy()
     # Preserve appeared_on / prices from the new collect for unsettled rows

@@ -43,7 +43,7 @@ if os.path.exists(f):
         lines.append(summ(gC[gC.edge_pts>=8],'Challenger A edge>=8')); lines.append(summ(gC[gC.side==gC.frozen_side],'Challenger A agrees with frozen side'))
         lines.append(summ(gC[gC.side!=gC.frozen_side],'Challenger A disagrees with frozen side'))
 f=f'{H}/lineup_changed_sides.csv'
-if os.path.exists(f):
+if os.path.exists(f) and {'nhl_id','line','in_band','frozen_price'}<=set(pd.read_csv(f).columns):
     L=pd.read_csv(f).drop_duplicates(['gameId','nhl_id','line'],keep='first'); L=L[L.in_band==True]
     gL=grade(L,'frozen_side','frozen_price'); gL.to_csv(f'{H}/graded_lineup_changed.csv',index=False)
     lines.append(summ(gL,'Lineup-changed frozen sides (in band)'))

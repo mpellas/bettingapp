@@ -109,3 +109,17 @@ No remaining file in the export exceeds GitHub's 100MB hard limit. These were gz
 ## Other
 
 - `manual_pull.py` and `shot.sh` were copied into `analysis/` because they sat at `/workspace/` alongside the betting trees. Reviewers should treat them as ad-hoc helpers, not as the main pipeline.
+
+## Added at the 2026-11-28 snapshot
+
+These were left out under the same rules as above (box originals were not modified):
+
+| Path | Why |
+|---|---|
+| `/workspace/tester1-review/xcheck_review_fixes_20261122/` (`nhlroot/`, `nhlroot2/`, `models_extra/`, `extra_markets/`) | ~425M of duplicate working copies used to rerun review fixes. A placeholder is at `reviews/tester1-review/xcheck_review_fixes_20261122/OMITTED_WORKING_COPIES.md`. |
+| `nhl-sog/models_extra/data/` (~120M of `.pkl` training caches) and `gamelines_dryrun_*.json` | Generated model-input caches; listed in that folder's `.gitignore.original`. Fitted models and shadow outputs were copied. |
+| `nhl-sog/data/s2026_truncated_20261119_1515.pkl` and `nhl-sog/shadow/s2026_live_truncated_20261119_1515.pkl` | Truncated backups of a bad fetch, not source-of-truth season files. |
+| `/workspace/nfl-props/.env` and `data/secrets/odds_api_key` | Live Odds API key. Placeholders in the export are unchanged. |
+| `nhl-sog/user_bets/20261103_cb_crosby_johnston.jpg` | Still omitted; the still shows an account balance. |
+
+NFL snapshot day directories from 2026-11-12 and 2026-11-15 through 2026-11-28 were packed as `nfl-props/data/snapshots/YYYY-MM-DD.tar.gz` like the earlier days (no file over GitHub's 100MB limit).

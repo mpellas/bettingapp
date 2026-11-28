@@ -3,6 +3,12 @@
 Writes only under models_extra/data/. Does not touch data/s20xx.pkl, fetch.py,
 or challenger/team_games.pkl. Same public api.nhle.com stats API already used
 by fetch.py / challenger/fetch_team.py (paged, 10-day chunks).
+
+Fixed 2026-11-22 (review): team rows were de-duplicated by gameId alone, which kept ONE team per game.
+Team rows are now keyed (gameId, teamId) (the 2026 API leaves teamAbbrev blank), every season is fetched
+from the API (no dependency on challenger/team_games.pkl, so results are reproducible from this repo),
+and the script refuses to write a team file where any game lacks exactly two team rows.
+EXTRA_END=YYYY-MM-DD overrides the 2026 end date (default: yesterday); used by grade_shadow.py.
 """
 import os, sys, time, datetime as dt
 import requests, pandas as pd
@@ -13,7 +19,7 @@ OUT = os.path.join(HERE, 'data')
 os.makedirs(OUT, exist_ok=True)
 os.chdir(ROOT)
 
-YDAY = (dt.date.today() - dt.timedelta(1)).isoformat()
+YDAY = os.environ.get('EXTRA_END') or (dt.date.today() - dt.timedelta(1)).isoformat()
 SEAS = {
     2021: ('2021-10-01', '2022-05-01'),
     2022: ('2022-10-01', '2023-04-20'),
@@ -63,7 +69,7 @@ def get(kind, rep, season, a, b):
                         'start': start, 'limit': 100,
                         'sort': '[{"property":"gameId","direction":"ASC"},{"property":"playerId","direction":"ASC"}]'
                                 if kind != 'team' else
-                                '[{"property":"gameId","direction":"ASC"}]',
+                                '[{"property":"gameId","direction":"ASC"},{"property":"teamId","direction":"ASC"}]',
                         'cayenneExp': exp,
                     },
                     timeout=60,
@@ -91,6 +97,23 @@ def pick(rows, cols):
     return out
 
 
+def dedupe_key(kind, df):
+    """One row per player-game for skaters/goalies; one row per TEAM-game for teams (two per game)."""
+    if kind == 'team':
+        for c in ('teamId', 'teamFullName', 'teamAbbrev'):
+            if c in df.columns and df[c].notna().all():
+                return ['gameId', c]
+        raise SystemExit('team rows have no complete team key (teamId/teamFullName/teamAbbrev); refusing to dedupe')
+    return ['playerId', 'gameId']
+
+
+def check_two_per_game(team, label):
+    n = team.groupby('gameId').size()
+    bad = n[n != 2]
+    if len(bad):
+        raise SystemExit(f'{label}: {len(bad)} of {len(n)} games do not have exactly 2 team rows; refusing to write')
+
+
 def fetch_season(kind, rep, cols, season, a, b, label):
     d0 = dt.date.fromisoformat(a)
     end = dt.date.fromisoformat(b) + dt.timedelta(1)
@@ -103,9 +126,42 @@ def fetch_season(kind, rep, cols, season, a, b, label):
         d0 = d1
     df = pd.DataFrame(parts)
     if len(df):
-        df = df.drop_duplicates([c for c in ['playerId', 'gameId'] if c in df.columns] or ['gameId', 'teamAbbrev'])
+        df = df.drop_duplicates(dedupe_key(kind, df))
     df['season'] = season
     return df
+
+
+def fill_team_abbrev(team):
+    # 2026+ API omits teamAbbrev; fill from teamFullName and, if needed, the other row's opponentTeamAbbrev.
+    NAME = {
+        'Anaheim Ducks':'ANA','Boston Bruins':'BOS','Buffalo Sabres':'BUF','Calgary Flames':'CGY',
+        'Carolina Hurricanes':'CAR','Chicago Blackhawks':'CHI','Colorado Avalanche':'COL',
+        'Columbus Blue Jackets':'CBJ','Dallas Stars':'DAL','Detroit Red Wings':'DET',
+        'Edmonton Oilers':'EDM','Florida Panthers':'FLA','Los Angeles Kings':'LAK',
+        'Minnesota Wild':'MIN','Montreal Canadiens':'MTL','Montréal Canadiens':'MTL',
+        'Nashville Predators':'NSH','New Jersey Devils':'NJD','New York Islanders':'NYI',
+        'New York Rangers':'NYR','Ottawa Senators':'OTT','Philadelphia Flyers':'PHI',
+        'Pittsburgh Penguins':'PIT','San Jose Sharks':'SJS','Seattle Kraken':'SEA',
+        'St. Louis Blues':'STL','Tampa Bay Lightning':'TBL','Toronto Maple Leafs':'TOR',
+        'Utah Mammoth':'UTA','Utah Hockey Club':'UTA','Vancouver Canucks':'VAN',
+        'Vegas Golden Knights':'VGK','Washington Capitals':'WSH','Winnipeg Jets':'WPG',
+    }
+    if 'teamFullName' in team.columns:
+        miss = team.teamAbbrev.isna() if 'teamAbbrev' in team.columns else slice(None)
+        team.loc[miss, 'teamAbbrev'] = team.loc[miss, 'teamFullName'].map(NAME)
+    if team.teamAbbrev.isna().any():
+        filled = []
+        for gid, g in team.groupby('gameId'):
+            g = g.copy()
+            if len(g) == 2 and g.teamAbbrev.isna().any():
+                idx = g.index.tolist()
+                if pd.isna(g.loc[idx[0], 'teamAbbrev']):
+                    g.loc[idx[0], 'teamAbbrev'] = g.loc[idx[1], 'opponentTeamAbbrev']
+                if pd.isna(g.loc[idx[1], 'teamAbbrev']):
+                    g.loc[idx[1], 'teamAbbrev'] = g.loc[idx[0], 'opponentTeamAbbrev']
+            filled.append(g)
+        team = pd.concat(filled, ignore_index=True)
+    return team
 
 
 def main():
@@ -141,57 +197,25 @@ def main():
     g.to_pickle(os.path.join(OUT, 'goalie_saves.pkl'))
     print('goalie_saves total', len(g), flush=True)
 
-    # Team games: start from a copy of challenger/team_games.pkl if present, refresh 2026
-    team_src = os.path.join(ROOT, 'challenger', 'team_games.pkl')
+    # Team games: every season from the API (cached per season except 2026), keyed (gameId, teamId).
     frames = []
-    if os.path.exists(team_src):
-        t0 = pd.read_pickle(team_src)
-        # keep 2021-2025 fully; 2026 will be refetched
-        frames.append(t0[t0.season != 2026] if 'season' in t0.columns else t0)
-        print(f'copied prior team games {len(frames[0])} from challenger (non-2026)', flush=True)
-    s, (a, b) = 2026, SEAS[2026]
-    df = fetch_season('team', 'summary', TEAM_COLS, s, a, b, 'team')
-    df.to_pickle(os.path.join(OUT, 'team_games_2026.pkl'))
-    frames.append(df)
-    # if no prior copy, also fetch 2021-2025
-    have_prior = os.path.exists(team_src)
-    if not have_prior:
-        for s, (a, b) in SEAS.items():
-            if s == 2026:
-                continue
-            frames.append(fetch_season('team', 'summary', TEAM_COLS, s, a, b, 'team'))
+    for s, (a, b) in SEAS.items():
+        fp = os.path.join(OUT, f'team_games_{s}.pkl')
+        if os.path.exists(fp) and s != 2026:
+            df = pd.read_pickle(fp)
+            check_two_per_game(df, fp)
+            print(f'skip existing {fp}', flush=True)
+        else:
+            df = fetch_season('team', 'summary', TEAM_COLS, s, a, b, 'team')
+            check_two_per_game(df, f'team {s}')
+            df.to_pickle(fp)
+            print(f'wrote {fp} {len(df)}', flush=True)
+        frames.append(df)
     team = pd.concat(frames, ignore_index=True)
-    # 2026+ API omits teamAbbrev; fill from teamFullName and, if needed, the other row's opponentTeamAbbrev.
-    NAME = {
-        'Anaheim Ducks':'ANA','Boston Bruins':'BOS','Buffalo Sabres':'BUF','Calgary Flames':'CGY',
-        'Carolina Hurricanes':'CAR','Chicago Blackhawks':'CHI','Colorado Avalanche':'COL',
-        'Columbus Blue Jackets':'CBJ','Dallas Stars':'DAL','Detroit Red Wings':'DET',
-        'Edmonton Oilers':'EDM','Florida Panthers':'FLA','Los Angeles Kings':'LAK',
-        'Minnesota Wild':'MIN','Montreal Canadiens':'MTL','Montréal Canadiens':'MTL',
-        'Nashville Predators':'NSH','New Jersey Devils':'NJD','New York Islanders':'NYI',
-        'New York Rangers':'NYR','Ottawa Senators':'OTT','Philadelphia Flyers':'PHI',
-        'Pittsburgh Penguins':'PIT','San Jose Sharks':'SJS','Seattle Kraken':'SEA',
-        'St. Louis Blues':'STL','Tampa Bay Lightning':'TBL','Toronto Maple Leafs':'TOR',
-        'Utah Mammoth':'UTA','Utah Hockey Club':'UTA','Vancouver Canucks':'VAN',
-        'Vegas Golden Knights':'VGK','Washington Capitals':'WSH','Winnipeg Jets':'WPG',
-    }
-    if 'teamFullName' in team.columns:
-        miss = team.teamAbbrev.isna() if 'teamAbbrev' in team.columns else slice(None)
-        team.loc[miss, 'teamAbbrev'] = team.loc[miss, 'teamFullName'].map(NAME)
-    if team.teamAbbrev.isna().any():
-        filled = []
-        for gid, g in team.groupby('gameId'):
-            g = g.copy()
-            if len(g) == 2 and g.teamAbbrev.isna().any():
-                idx = g.index.tolist()
-                if pd.isna(g.loc[idx[0], 'teamAbbrev']):
-                    g.loc[idx[0], 'teamAbbrev'] = g.loc[idx[1], 'opponentTeamAbbrev']
-                if pd.isna(g.loc[idx[1], 'teamAbbrev']):
-                    g.loc[idx[1], 'teamAbbrev'] = g.loc[idx[0], 'opponentTeamAbbrev']
-            filled.append(g)
-        team = pd.concat(filled, ignore_index=True)
+    team = fill_team_abbrev(team)
     if len(team):
         team = team[team.teamAbbrev.notna()].drop_duplicates(['gameId', 'teamAbbrev'])
+    check_two_per_game(team, 'team_games')
     team.to_pickle(os.path.join(OUT, 'team_games.pkl'))
     print('team_games total', len(team), 'dates', team.gameDate.min() if len(team) else None, team.gameDate.max() if len(team) else None, flush=True)
 

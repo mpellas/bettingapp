@@ -27,6 +27,11 @@ P_REG = dict(objective='regression', learning_rate=0.03, num_leaves=15,
              bagging_freq=1, verbose=-1, metric='l2')
 
 
+def file_md5(p):
+    import hashlib
+    return hashlib.md5(open(p, 'rb').read()).hexdigest()
+
+
 def nb_p(mu, k):
     return k / (k + mu)
 
@@ -102,8 +107,8 @@ def opp_team_roll(df, val_col, out_col, group_key, windows=20):
 # ---------------------------------------------------------------------------
 # POINTS
 # ---------------------------------------------------------------------------
-def load_points():
-    p = os.path.join(DATA, 'skater_points.pkl')
+def load_points(p=None):
+    p = p or os.path.join(DATA, 'skater_points.pkl')
     if not os.path.exists(p):
         raise SystemExit(f'missing {p}; run fetch_extra_stats.py first')
     df = pd.read_pickle(p)
@@ -123,9 +128,14 @@ def load_points():
     if sog:
         s = pd.concat(sog, ignore_index=True).drop_duplicates(['playerId', 'gameId'])
         df = df.merge(s, on=['playerId', 'gameId'], how='left', suffixes=('', '_sog'))
+        # PP TOI is not in the stats-API skater summary; it comes from the SOG season files. A row with no SOG
+        # match used to become 0 silently (that alone drops mean predictions ~0.46 -> ~0.37). Flag it instead:
+        # training refuses flagged rows, and grade_shadow.py holds picks whose features depend on them.
+        df['pp_missing'] = pd.to_numeric(df.get('ppTimeOnIce'), errors='coerce').isna()
         df['pptoi'] = pd.to_numeric(df.get('ppTimeOnIce'), errors='coerce').fillna(0) / 60.0
         df['att'] = pd.to_numeric(df.get('totalShotAttempts'), errors='coerce')
     else:
+        df['pp_missing'] = True
         df['pptoi'] = 0.0
         df['att'] = np.nan
     df['D'] = (df.positionCode == 'D').astype(int)
@@ -173,7 +183,13 @@ def leakage_points(df, F):
     print('points leakage test passed')
 
 
-def load_graded_ou(market):
+# Everything priced here is the SELECTION period (seen before saves was chosen for tracking on 2026-11-22).
+# Forward shadow sides (games from 2026-11-23 on) are scored nightly by grade_shadow.py, not here.
+SELECTION_END = '2026-11-22'
+DATA_END = None  # filled in main() from the data on disk
+
+
+def load_graded_ou(market, start=None, end=None):
     p = os.path.join(ROOT, 'extra_markets', 'graded', f'nhl_{market}.csv')
     if not os.path.exists(p):
         return pd.DataFrame()
@@ -183,7 +199,11 @@ def load_graded_ou(market):
     g['espn_id'] = g.espn_id.astype(str)
     g['playerId'] = g.espn_id.map(idm)
     g['game_date'] = g.start_utc.map(eastern_date)
-    return g
+    end = end or SELECTION_END
+    g = g[g.game_date <= end]
+    if start:
+        g = g[g.game_date >= start]
+    return g.copy()
 
 
 def attach_prices_and_pick(pred, graded, pcol='p_over'):
@@ -198,9 +218,11 @@ def attach_prices_and_pick(pred, graded, pcol='p_over'):
     pr['game_date'] = pr.date.dt.strftime('%Y-%m-%d') if str(pr.date.dtype).startswith('datetime') else pr.game_date
     cols = ['playerId', 'game_date', 'mu', 'k'] + (['points'] if 'points' in pr.columns else [])
     m = g.merge(pr[cols], on=['playerId', 'game_date'], how='left', suffixes=('', '_pred'))
-    # Fill remaining id matches at date+/-1 (UTC folder vs NHL/ET gameDate).
+    # No date+/-1 fallback (removed 2026-11-22 late): game_date is already the ET game date (eastern_date), so a
+    # +/-1 match can only find the player's OTHER game (a back-to-back) and attach that game's prediction.
+    # It did this for 19 points picks on 22 Nov lines whose own game was past the data cutoff.
     miss_idx = m.index[m['mu'].isna() & m.playerId.notna()]
-    for delta in (1, -1):
+    for delta in ():
         if not len(miss_idx):
             break
         alt = pr[cols].copy()
@@ -277,16 +299,14 @@ def run_points():
     use = df[df.n_prior >= 5].copy()
     tr, te = use[use.season <= 2025], use[use.season == 2026]
     print('train', len(tr), 'oos_2026', len(te))
-    # walk-forward quality on 2023-2025 (no prices). SKIP_WF=1 reuses numbers from a prior run.
+    pp_miss = {int(k): int(v) for k, v in df.groupby('season').pp_missing.sum().items()}
+    print('rows without PP TOI (from data/s20xx.pkl) by season:', pp_miss)
+    if any(v for k, v in pp_miss.items()):
+        raise SystemExit('points: PP TOI missing for some rows (data/s20xx.pkl absent or behind); refusing to train on '
+                         'zero-filled PP features. Run fetch.py for the SOG season files first.')
+    # walk-forward quality on 2023-2025 (no prices). Always computed here; nothing is reused or hard-coded.
     wf = []
-    if os.environ.get('SKIP_WF') == '1':
-        wf = [
-            dict(season=2023, n=46706, k=200.0, nll=0.8372, mae=0.5309, mean_mu=0.471, mean_y=0.462),
-            dict(season=2024, n=46700, k=200.0, nll=0.8246, mae=0.5167, mean_mu=0.448, mean_y=0.451),
-            dict(season=2025, n=46669, k=200.0, nll=0.8368, mae=0.5247, mean_mu=0.464, mean_y=0.463),
-        ]
-        print('walk-forward skipped (SKIP_WF=1); using prior points WF numbers')
-    for s in [] if os.environ.get('SKIP_WF') == '1' else [2023, 2024, 2025]:
+    for s in [2023, 2024, 2025]:
         trs, tes = use[use.season < s], use[use.season == s]
         if tes.empty or trs.empty:
             continue
@@ -319,6 +339,9 @@ def run_points():
     te[['playerId', 'gameId', 'gameDate', 'date', 'skaterFullName', 'teamAbbrev',
         'opponentTeamAbbrev', 'points', 'mu', 'k', 'n_prior']].to_pickle(os.path.join(MOD, 'points_oos_pred.pkl'))
     return {'model': 'points', 'walk_forward': wf, 'k': k, 'oos_n': int(len(te)),
+            'oos_mae': round(float(np.mean(np.abs(mu - te.points.values))), 4),
+            'pp_missing_rows': pp_miss, 'model_md5': file_md5(os.path.join(MOD, 'points.txt')),
+            'oos_mean_mu': round(float(np.mean(mu)), 3), 'oos_mean_y': round(float(te.points.mean()), 3),
             'backtest': rows, 'joined_lines': int(len(pair)),
             'features': F, 'train_n': int(len(tr))}
 
@@ -326,8 +349,8 @@ def run_points():
 # ---------------------------------------------------------------------------
 # SAVES
 # ---------------------------------------------------------------------------
-def load_saves():
-    p = os.path.join(DATA, 'goalie_saves.pkl')
+def load_saves(p=None, tp=None):
+    p = p or os.path.join(DATA, 'goalie_saves.pkl')
     if not os.path.exists(p):
         raise SystemExit(f'missing {p}')
     df = pd.read_pickle(p).drop_duplicates(['playerId', 'gameId'])
@@ -343,7 +366,7 @@ def load_saves():
     df = add_rest_home(df)
     df = rolling_asof(df, ['saves', 'sa', 'toi_min', 'starter'])
     # opponent shots for (from team games) if available
-    tp = os.path.join(DATA, 'team_games.pkl')
+    tp = tp or os.path.join(DATA, 'team_games.pkl')
     if os.path.exists(tp):
         tg = pd.read_pickle(tp).copy()
         tg['date'] = pd.to_datetime(tg.gameDate)
@@ -423,11 +446,64 @@ def run_saves():
         print(r)
     if len(taken):
         taken.to_csv(os.path.join(SHADOW, 'saves_oos_picks.csv'), index=False)
+    diag = saves_diagnostics(te, taken, 'saves')
+    # Bias-corrected variant (separate shadow row): mu + mean(actual - mu) over 2026 games strictly before the
+    # game date (min 50 goalie-games, else 0). No same-day or future information.
+    te_bc = te.copy()
+    te_bc['mu'] = te_bc.mu + prior_bias(te_bc, te_bc)
+    pair_bc = attach_prices_and_pick(te_bc.rename(columns={'saves': 'points'}), graded)
+    rows_bc, taken_bc = report_picks(pair_bc, 'saves_bc') if len(pair_bc) else ([], pd.DataFrame())
+    for r in rows_bc:
+        print(r)
+    if len(taken_bc):
+        taken_bc.to_csv(os.path.join(SHADOW, 'saves_bc_oos_picks.csv'), index=False)
+    diag_bc = saves_diagnostics(te_bc, taken_bc, 'saves_bc')
     te[['playerId', 'gameId', 'gameDate', 'date', 'goalieFullName', 'teamAbbrev',
         'opponentTeamAbbrev', 'saves', 'mu', 'k', 'n_prior', 'starter']].to_pickle(os.path.join(MOD, 'saves_oos_pred.pkl'))
     return {'model': 'saves', 'walk_forward': wf, 'k': k, 'oos_n': int(len(te)),
-            'backtest': rows, 'joined_lines': int(len(pair)),
+            'oos_mean_mu': round(float(np.mean(mu)), 3), 'oos_mean_y': round(float(te.saves.mean()), 3),
+            'backtest': rows, 'joined_lines': int(len(pair)), 'diagnostics': diag,
+            'model_md5': file_md5(os.path.join(MOD, 'saves.txt')),
+            'bias_corrected': {'backtest': rows_bc, 'diagnostics': diag_bc,
+                               'rule': 'mu + mean(saves - mu) over 2026 goalie-games strictly before the game date (min 50)'},
+            'period': f'selection/in-sample (games through {SELECTION_END}); not counted toward the 100-side bar',
             'features': F, 'train_n': int(len(tr))}
+
+
+def prior_bias(rows, hist, min_n=50):
+    """Per row of `rows`: mean(saves - mu) over `hist` goalie-games dated strictly before the row's date."""
+    h = hist[['date', 'saves', 'mu']].dropna()
+    by_day = h.assign(r=h.saves - h.mu).groupby('date').r.agg(['sum', 'count']).sort_index()
+    days = by_day.index.values
+    csum, ccnt = by_day['sum'].cumsum().values, by_day['count'].cumsum().values
+    out = []
+    for d in pd.to_datetime(rows.date).values:
+        i = int(np.searchsorted(days, d, side='left')) - 1   # last day strictly before d
+        out.append(float(csum[i] / ccnt[i]) if i >= 0 and ccnt[i] >= min_n else 0.0)
+    return np.array(out)
+
+
+def saves_diagnostics(te, taken, label):
+    """Under/over split, 2026 mean bias, record by edge bucket (in band)."""
+    d = {'label': label, 'oos_mean_pred': round(float(te.mu.mean()), 3),
+         'oos_mean_actual': round(float(te.saves.mean()), 3),
+         'oos_mean_bias_actual_minus_pred': round(float((te.saves - te.mu).mean()), 3)}
+    if not len(taken):
+        return d
+    t = taken.copy()
+    t['in_band'] = t.pick_price.map(in_band)
+    d['picks_by_side'] = {k: int(v) for k, v in t.pick.value_counts().items()}
+    d['record_by_side'] = [summarize_bets(g.rename(columns={'pick_price': 'price_D', 'pick_result': 'result'}),
+                                          label=f'{label} {side}') for side, g in t.groupby('pick')]
+    bins = [0, 0.03, 0.06, 0.10, 1.0]
+    t['edge_bucket'] = pd.cut(t.pick_edge, bins=bins, labels=['0-3%', '3-6%', '6-10%', '10%+'])
+    d['record_by_edge'] = [summarize_bets(g.rename(columns={'pick_price': 'price_D', 'pick_result': 'result'}),
+                                          label=f'{label} edge {b}') for b, g in t.groupby('edge_bucket', observed=True)]
+    gr = t[t.pick_result.isin(['win', 'loss'])]
+    if len(gr):
+        n = len(gr); w = int((gr.pick_result == 'win').sum()); be = float(gr.pick_price.map(am2p).mean())
+        d['hit_vs_breakeven_z'] = round((w / n - be) / math.sqrt(be * (1 - be) / n), 2)
+    return d
 
 
 # ---------------------------------------------------------------------------
@@ -626,14 +702,13 @@ def run_puckline():
 
 
 def main():
+    global DATA_END
     t0 = time.time()
     out = {}
-    if os.environ.get('SKIP_POINTS') == '1':
-        prev = os.path.join(HERE, 'backtest_results.json')
-        print('SKIP_POINTS=1: reusing points results if present; running saves + puckline')
-        out['points'] = {'model': 'points', 'note': 'reused from prior run this session; see shadow/points_oos_picks.csv'}
-    else:
-        out['points'] = run_points()
+    DATA_END = pd.to_datetime(pd.read_pickle(os.path.join(DATA, 'goalie_saves.pkl')).gameDate).max().date()
+    out['data_cutoff_2026'] = str(DATA_END)
+    out['selection_period_end'] = SELECTION_END
+    out['points'] = run_points()
     out['saves'] = run_saves()
     out['puckline'] = run_puckline()
     out['elapsed_s'] = round(time.time() - t0, 1)

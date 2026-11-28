@@ -27,3 +27,56 @@
 2026 10151
 2026 10259
 2026 10259
+2026 10511
+2026 10511
+2026 10727
+2026 11699
+2026 11699
+2026 11879
+2026 11879
+2026 11951
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 22, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 12, in get
+    assert len(d)<10000,(rep,a)
+               ^
+UnboundLocalError: cannot access local variable 'd' where it is not associated with a value
+2026 12347
+2026 12455
+2026 12887
+2026 12887
+2026 12887
+2026 12887
+2026 12887
+2026 12887
+2026 12887
+2026 12887
+2026 12887
+2026 12887
+2026 12887
+2026 12887
+2026 12887
+2026 12887
+2026 13391
+2026 13391
+2026 13571
+2026 13571
+2026 13823
+2026 13823
+2026 13859
+2026 14363
+2026 14363
+2026 14363
+2026 14363
+2026 14363
+2026 14363
+2026 14363
+2026 14363
+2026 14363
+2026 14363
+2026 14363
+2026 14363
+2026 14363
+2026 14903

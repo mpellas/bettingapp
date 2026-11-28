@@ -323,3 +323,409 @@ START window pass 2026-11-10T16:36:48-08:00
 2026-11-10 19:01:37 PST close-safety-net END (6:50-late slot, fired ~7:00): 7 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-09); supervisor pid 7731 + loop pid 587931 alive; CLOSE OK COL@TOR 4:00 PM PT (401892683, last in-window 2.5m, n_in_window=7), MIN@MTL 4:00 PM PT (401892684, 2.5m, 7), WSH@OTT 4:00 PM PT (401892685, 2.5m, 7), NJ@WPG 4:00 PM PT (401892688, 2.5m, 7), FLA@CBJ 4:30 PM PT (401892686, 3.7m, 7), DET@STL 5:00 PM PT (401892687, 3.2m, 6), and NSH@LA 7:00 PM PT (401892689, last in-window 2.3m, n_in_window=7); nothing missing, nothing sent, 0 Fliff credits
 Wed Nov 11 07:03:42 PST 2026 START daily window pass 7:03
 Wed Nov 11 07:03:49 PST 2026 END daily window pass 7:03 - no games in 150-210 window (first puck 4:00 PM PT), nothing posted
+Wed Nov 11 07:35:01 PST 2026 START daily window pass 7:35 fire
+Wed Nov 11 07:35:05 PST 2026 END daily window pass 7:35 - no games in 150-210 window (first puck 4:00 PM PT), nothing posted
+Wed Nov 11 08:08:54 PST 2026 START daily window pass 8:06
+Wed Nov 11 08:08:54 PST 2026 END daily window pass 8:06 - no games in 150-210 window (first puck 4:00 PM PT), nothing posted
+Wed Nov 11 08:40:12 PST 2026 START daily window pass 8:38
+Wed Nov 11 08:40:12 PST 2026 END daily window pass 8:38 - no games in 150-210 window (first puck 4:00 PM PT), nothing posted
+Wed Nov 11 12:00:52 PST 2026 START daily window pass 12:00
+Wed Nov 11 12:01:07 PST 2026 END daily window pass 12:00 no window games
+Wed Nov 11 12:35:41 PST 2026 START daily window pass 12:32
+Wed Nov 11 12:36:53 PST 2026 END daily window pass 12:32 list 1236
+Wed Nov 11 13:02:25 PST 2026 START daily window pass 13:01
+Wed Nov 11 13:02:32 PST 2026 END 13:01 no window games
+Wed Nov 11 13:39:03 PST 2026 START daily window pass 13:38
+Wed Nov 11 13:39:43 PST 2026 END 13:38 list 1339
+Wed Nov 11 14:10:05 PST 2026 START daily window pass 14:09
+Wed Nov 11 14:10:09 PST 2026 END 14:09 no window
+Wed Nov 11 14:37:23 PST 2026 START daily window pass 14:37
+Wed Nov 11 14:38:01 PST 2026 END 14:37 list 1438
+Wed Nov 11 15:01:48 PST 2026 START daily window pass 15:01
+Wed Nov 11 15:01:53 PST 2026 END 15:01 no window
+Wed Nov 11 15:32:54 PST 2026 START daily window pass 15:32
+Wed Nov 11 15:33:36 PST 2026 END 15:32 list 1533
+2026-11-11T16:04:49-08:00 START daily window pass 4:04PM
+2026-11-11T16:04:59-08:00 END daily window pass: no window games
+2026-11-11T16:32:11-08:00 START daily window pass 4:32PM
+2026-11-11T16:32:13-08:00 END no window games
+2026-11-11 18:24:24 PST close-safety-net START (6:15 slot, fired 2026-11-12T02:24:05Z)
+2026-11-11 18:25:29 PST close-safety-net END (6:15 slot, fired late 6:24): 6 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-10); supervisor pid 7731 + loop pid 979471 alive; CLOSE OK TB@BUF 4:00 PM PT (401892690, last in-window 2.5m, n_in_window=7), NYR@CGY 4:30 PM PT (401892691, 2.5m, 7), PHI@EDM 6:00 PM PT (401892692, 3.5m, 6), and UTA@VGK 6:30 PM PT (401892693, ~5 min out, last in-window 5.8m, n_in_window=6); NSH@ANA 7:00 PM PT (401892694) and PIT@SJ 7:00 PM PT (401892695) ~35 min out, D OK, C window opens 6:30 PM, not yet due; nothing missing, nothing sent, 0 Fliff credits
+2026-11-11 18:48:59 PST close-safety-net START (6:50 slot, fired 2026-11-12T02:48:45Z)
+2026-11-11 18:49:55 PST close-safety-net END (6:50 slot): 6 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-10); supervisor pid 7731 + loop pid 979471 alive; CLOSE OK TB@BUF 4:00 PM PT (401892690, last in-window 2.5m, n_in_window=7), NYR@CGY 4:30 PM PT (401892691, 2.5m, 7), PHI@EDM 6:00 PM PT (401892692, 3.5m, 6), UTA@VGK 6:30 PM PT (401892693, 1.7m, 7), NSH@ANA 7:00 PM PT (401892694, ~10 min out, last in-window 11.3m, n_in_window=5), and PIT@SJ 7:00 PM PT (401892695, ~10 min out, last in-window 11.3m, n_in_window=5); nothing missing, nothing sent, 0 Fliff credits
+2026-11-11 18:54:34 PST close-safety-net START (6:50-late/repeat fire, fired 2026-11-12T02:54:05Z)
+2026-11-11 18:55:29 PST close-safety-net END (6:50-late/repeat fire, fired 6:54 after 6:48 6:50-slot already completed): 6 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-10); supervisor pid 7731 + loop pid 979471 alive; CLOSE OK TB@BUF 4:00 PM PT (401892690, last in-window 2.5m, n_in_window=7), NYR@CGY 4:30 PM PT (401892691, 2.5m, 7), PHI@EDM 6:00 PM PT (401892692, 3.5m, 6), UTA@VGK 6:30 PM PT (401892693, 1.7m, 7), NSH@ANA 7:00 PM PT (401892694, ~5 min out, last in-window 7.2m, n_in_window=6), and PIT@SJ 7:00 PM PT (401892695, ~5 min out, last in-window 7.2m, n_in_window=6); nothing missing, nothing sent, 0 Fliff credits
+2026-11-12T12:08:59-08:00 START daily window pass 12:08
+2026-11-12T12:09:08-08:00 END daily window pass NO_WINDOW_GAMES
+2026-11-12T12:39:54-08:00 START 12:39
+2026-11-12T12:41:02-08:00 END 12:39 pass list 1239
+2026-11-12T13:06:35-08:00 START 1:06
+2026-11-12T13:07:11-08:00 END 1:06 list 1306
+2026-11-12T13:35:49-08:00 START 1:35
+2026-11-12T13:37:13-08:00 END 1:35 list 1335
+2026-11-12T14:05:54-08:00 START 2:05
+2026-11-12T14:05:58-08:00 END 2:05 NO_WINDOW_GAMES
+2026-11-12T14:32:27-08:00 START 2:32
+2026-11-12T14:32:31-08:00 END 2:32 NO_WINDOW_GAMES
+Sun Nov 15 16:05:32 PST 2026 START window pass 4:05PM
+2026-11-15T16:05:48-08:00 END 4:05 MISSED_GAMES_LOGGED
+2026-11-15T16:38:00-08:00 START/END 4:37 NO_WINDOW_GAMES (5 missed already logged)
+2026-11-15 18:23:08 PST close-safety-net START (6:15 slot, fired 2026-11-16T02:22:40.886Z)
+2026-11-15 18:24:50 PST close-safety-net END (6:15 slot, fired late 6:22): 5 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-14); supervisor pid 7731 + loop pid 1374149 alive (supervisor restarted loop at 18:22:58 after stale 698s); CLOSE OK EDM@PHI 4:30 PM PT (401892721, last in-window 3.3m, n_in_window=7), FLA@DAL 5:00 PM PT (401892722, 3.6m, 7), CGY@ANA 5:00 PM PT (401892723, 3.6m, 7), VAN@VGK 6:00 PM PT (401892724, 0.3m, 5), and NSH@SJ 6:00 PM PT (401892725, 0.3m, 5); no other games tonight (next MTL@NYR / VAN@UTA are Nov 16 PT); Nov 14 slate 14 games remain CLOSE-missing in close_alerts (0 new alerts, windows long closed, do not backfill); nothing missing tonight, nothing sent, 0 Fliff credits
+2026-11-15 18:48:56 PST close-safety-net START (6:50 slot, fired 2026-11-16T02:48:26.191Z)
+2026-11-15 18:50:20 PST close-safety-net END (6:50 slot, fired 6:48): 5 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-14); supervisor pid 7731 + loop pid 1374149 alive; CLOSE OK EDM@PHI 4:30 PM PT (401892721, last in-window 3.3m, n_in_window=7), FLA@DAL 5:00 PM PT (401892722, 3.6m, 7), CGY@ANA 5:00 PM PT (401892723, 3.6m, 7), VAN@VGK 6:00 PM PT (401892724, 0.3m, 5), and NSH@SJ 6:00 PM PT (401892725, 0.3m, 5); no other games tonight (next MTL@NYR / VAN@UTA are Nov 16 PT); Nov 14 slate 14 games remain CLOSE-missing in close_alerts (0 new alerts, windows long closed, do not backfill); nothing missing tonight, nothing sent, 0 Fliff credits
+2026-11-15 18:55:56 PST close-safety-net START (6:50-late/repeat fire, fired 2026-11-16T02:55:32.951Z)
+2026-11-15 18:57:49 PST close-safety-net END (6:50-late/repeat fire, fired 6:55 after 6:48 6:50-slot already completed): 5 NHL games tonight; ensure_capture OK (first gap check failed then fetch.py + recheck OK, 99/99 boxscore, logs thru 11-14); supervisor pid 7731 + loop pid 1374149 alive; CLOSE OK EDM@PHI 4:30 PM PT (401892721, last in-window 3.3m, n_in_window=7), FLA@DAL 5:00 PM PT (401892722, 3.6m, 7), CGY@ANA 5:00 PM PT (401892723, 3.6m, 7), VAN@VGK 6:00 PM PT (401892724, 0.3m, 5), and NSH@SJ 6:00 PM PT (401892725, 0.3m, 5); no other games tonight (next MTL@NYR / VAN@UTA are Nov 16 PT); Nov 14 slate 14 games remain CLOSE-missing in close_alerts (0 new alerts, windows long closed, do not backfill); nothing missing tonight, nothing sent, 0 Fliff credits
+2026-11-16T12:09:09-08:00 START window pass
+2026-11-16T12:09:18-08:00 END window pass: no window games (next MTL@NYR 4:30 PM PT, VAN@UTA later), no missed games; nothing sent
+2026-11-16T12:32:37-08:00 START/END window pass: no window games (MTL@NYR 4:30 PM PT window opens 1:00 PM), no missed; nothing sent
+2026-11-16T13:00:45-08:00 START window pass 1:00
+2026-11-16T13:05:00-08:00 END window pass 1:04: MTL@NYR scored, list 20261116_1304, NO BETS, majority 9 sides, fliff 1 credit (1/10); room post written; nothing sent
+2026-11-16T13:40:10-08:00 START window pass 1:40
+2026-11-16T13:40:15-08:00 END window pass: no unscored D snapshots (MTL@NYR scored by 1304; VAN@UTA not in window yet); no missed; nothing sent
+2026-11-16T14:09:23-08:00 START window pass 2:09
+2026-11-16T14:09:26-08:00 END window pass: no unscored D snapshots; no missed; nothing sent
+2026-11-16T14:33:27-08:00 START window pass 2:33
+2026-11-16T14:33:29-08:00 END window pass: no unscored D snapshots; nothing sent
+2026-11-16T15:07:57-08:00 START window pass 3:07
+2026-11-16T15:09:35-08:00 END window pass 3:08: list 20261116_1508 VAN@UTA, NO BETS, majority 14, Fliff 2/10; room post picks/20261116_1508_room.txt
+2026-11-16T15:33:33-08:00 START window pass 3:33
+2026-11-16T15:33:36-08:00 END window pass: both games (MTL@NYR, VAN@UTA) already scored; no missed; nothing sent
+2026-11-16T16:01:18-08:00 START/END window pass 4:01: all 2 games scored; nothing new; nothing sent
+Mon Nov 16 16:32:27 PST 2026 START daily window pass
+2026-11-16T16:32:30-08:00 END window pass 4:32: both games scored; nothing new; nothing sent
+2026-11-16 18:21:02 PST close-safety-net START (6:15 slot, fired 2026-11-17T02:20:37.279Z)
+2026-11-16 18:21:57 PST close-safety-net END (6:15 slot, fired 6:20): 2 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-15); supervisor pid 7731 + loop pid 1523704 alive; CLOSE OK MTL@NYR 4:30 PM PT (401892726, last in-window 2.0m, n_in_window=6) and VAN@UTA 6:30 PM PT (401892727, last in-window 9.1m still ~8m to drop, n_in_window=4); no other games tonight (next slate is Nov 17 PT); nothing missing tonight, nothing sent, 0 Fliff credits
+2026-11-16 18:49:37 PST close-safety-net START (6:50 slot, fired 2026-11-17T02:48:20.802Z)
+2026-11-16 18:50:43 PST close-safety-net END (6:50 slot, fired 6:48): 2 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-15); supervisor pid 7731 + loop pid 1523704 alive; CLOSE OK MTL@NYR 4:30 PM PT (401892726, last in-window 2.0m, n_in_window=6) and VAN@UTA 6:30 PM PT (401892727, last in-window 1.0m, n_in_window=6); no other games tonight (next slate is Nov 17 PT); nothing missing tonight, nothing sent, 0 Fliff credits
+2026-11-16 18:58:21 PST close-safety-net START (6:50-late/repeat fire, fired 2026-11-17T02:57:09.426Z)
+2026-11-16 18:59:16 PST close-safety-net END (6:50-late/repeat fire, fired 6:57 after 6:48 6:50-slot already completed): 2 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-15); supervisor pid 7731 + loop pid 1523704 alive; CLOSE OK MTL@NYR 4:30 PM PT (401892726, last in-window 2.0m, n_in_window=6) and VAN@UTA 6:30 PM PT (401892727, last in-window 1.0m, n_in_window=6); no other games tonight (next slate is Nov 17 PT); nothing missing tonight, nothing sent, 0 Fliff credits
+2026-11-17 12:06:42 START window pass
+2026-11-17 12:06:46 END window pass: earliest drop 4:00 PM PT (234 min), no window games, nothing sent
+2026-11-17 12:39:36 START window pass (12:39 slot, tag 1239)
+2026-11-17 12:41:23 END window pass: list 20261117_1239, 5 games scored, NO BETS, 3 Fliff credits (3/10), nothing sent
+2026-11-17 13:10:20 START window pass (13:10 slot, tag 1310)
+2026-11-17 13:11:38 END window pass: list 20261117_1310, 2 games scored, NO BETS, 1 Fliff credit (4/10), nothing sent
+2026-11-17 13:39:06 START window pass (13:39 slot, tag 1339)
+2026-11-17 13:40:42 END window pass: list 20261117_1339, 2 games scored, NO BETS, 1 Fliff credit (5/10), nothing sent
+2026-11-17 14:02:43 START/END window pass: next games DAL@VGK, CGY@SJ 7:00 PM PT (~298 min), none in window, nothing sent
+2026-11-17 14:33:57 START/END window pass: DAL@VGK, CGY@SJ 7:00 PM PT (~266 min), none in window, nothing sent
+2026-11-17 15:08:10 START/END window pass: DAL@VGK, CGY@SJ 7:00 PM PT (~231 min), none in window, nothing sent
+2026-11-17 15:38:02 START window pass (15:38 slot, tag 1538)
+2026-11-17 15:39:02 END window pass: list 20261117_1538, 2 games scored, NO BETS, 2 Fliff credits (7/10), nothing sent
+2026-11-17 16:05:21 START/END window pass: all of tonight's 11 games already scored by 12:39/1:10/1:39/3:38 passes, nothing sent
+start 2026-11-17T16:39:29-08:00 daily window pass
+2026-11-17 16:39:32 START/END window pass: all 11 games already scored, no new/missed games, nothing sent
+2026-11-17 18:20:51 PST close-safety-net START (6:15 slot, fired 2026-11-18T02:20:35.799Z)
+2026-11-17 18:22:27 PST close-safety-net END (6:15 slot, fired 6:20): 11 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-16); supervisor pid 7731 + loop pid 1760312 alive; CLOSE OK for all 9 started games: LAK@BOS / EDM@FLA / CBJ@NYI / BUF@PHI / OTT@WPG 4:00 PM PT (401892728/730/731/732/736, last in-window 3.0m, n_in_window=7 each), WSH@TB / TOR@CHI 4:30 PM PT (401892729/733, last in-window 1.3m, n_in_window=4 each), ANA@STL / NSH@MIN 5:00 PM PT (401892734/735, last in-window 4.3m, n_in_window=6 each); DAL@VGK / CGY@SJ 7:00 PM PT (401892737/738) still ~38m out so C window not open yet (D already on file); nothing missing, nothing sent, 0 Fliff credits
+2026-11-17 18:39:50 PST close-safety-net START (6:35 slot, fired 2026-11-18T02:39:15.793Z)
+2026-11-17 18:41:24 PST close-safety-net END (6:35 slot, fired 6:39): 11 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-16); supervisor pid 7731 + loop pid 1760312 alive; CLOSE OK for all 11 due games (9 started + 2 within 30m): LAK@BOS / EDM@FLA / CBJ@NYI / BUF@PHI / OTT@WPG 4:00 PM PT (401892728/730/731/732/736, last in-window 3.0m, n_in_window=7 each), WSH@TB / TOR@CHI 4:30 PM PT (401892729/733, last in-window 1.3m, n_in_window=4 each), ANA@STL / NSH@MIN 5:00 PM PT (401892734/735, last in-window 4.3m, n_in_window=6 each), DAL@VGK / CGY@SJ 7:00 PM PT (401892737/738, ~20 min out, last in-window 19.5m at 6:40 PM PT, n_in_window=3 each, loop still capturing NEXT_SLEEP 240); nothing missing, nothing sent, 0 Fliff credits
+2026-11-17 18:58:02 PST close-safety-net START (6:50 slot, fired 2026-11-18T02:57:06.224Z)
+2026-11-17 19:03:55 PST close-safety-net END (6:50 slot, fired 6:57): 11 NHL games tonight; ensure_capture completed (supervisor pid 7731 + loop pid 1760312 alive; s2026.pkl intact, logs thru 11-16); live gap check + recheck both hit api.nhle.com ReadTimeout (not a confirmed data gap; last successful gap check earlier tonight OK: 97/97 games 2026-11-03..2026-11-17 excl.); CLOSE OK for all 11 due games: LAK@BOS / EDM@FLA / CBJ@NYI / BUF@PHI / OTT@WPG 4:00 PM PT (401892728/730/731/732/736, last in-window 3.0m, n_in_window=7 each), WSH@TB / TOR@CHI 4:30 PM PT (401892729/733, last in-window 1.3m, n_in_window=4 each), ANA@STL / NSH@MIN 5:00 PM PT (401892734/735, last in-window 4.3m, n_in_window=6 each), DAL@VGK / CGY@SJ 7:00 PM PT (401892737/738, last in-window 2.4m at 6:57 PM PT, n_in_window=6 each, archive mins 27.8/23.8/19.5/15.5/7.1/2.4); close_alerts 0 for tonight; nothing missing, nothing sent, 0 Fliff credits
+2026-11-18 12:04:59 window pass start
+2026-11-18 12:05:04 window pass END (12:00 slot): NO_WINDOW_GAMES; first drop 4:30 PM PT ~265 min out; none missed; nothing sent, 0 Fliff credits
+2026-11-18 12:34:26 window pass start (12:30 slot)
+2026-11-18 12:34:29 window pass END (12:30 slot): NO_WINDOW_GAMES; first drop 4:30 PM PT ~236 min out; none missed; nothing sent
+2026-11-18 13:04:02 window pass start (1:00 slot)
+2026-11-18 13:05:30 window pass END (1:04 slot): list 20261118_1304, NO BETS; BOS@DET + MTL@NJ scored; 19 majority sides (13 in band, 6 outside); Fliff 1 credit (1/10); DET DFO lineup ~28h stale; room post handed to parent
+2026-11-18 13:40:27 window pass start+END (1:30 slot): NO_WINDOW_GAMES; BOS@DET/MTL@NJ already scored in 1304; COL@UTA 7:00 PM PT ~320 min out; none missed; nothing sent
+2026-11-18 14:10:42 window pass start+END (2:00 slot): NO_WINDOW_GAMES; COL@UTA 7:00 PM PT ~290 min out; none missed; nothing sent
+2026-11-18 14:34:00 window pass start+END (2:30 slot): NO_WINDOW_GAMES; COL@UTA 7:00 PM PT ~265 min out; none missed; nothing sent
+2026-11-18 15:09:06 window pass start (3:00 slot)
+2026-11-18 15:09:11 window pass END (3:00 slot): NO_WINDOW_GAMES; COL@UTA 7:00 PM PT ~230 min out, no D snapshot; none missed; nothing sent
+2026-11-18 15:32:01 window pass start (3:30 slot)
+2026-11-18 15:32:09 window pass END (3:30 slot): NO_WINDOW_GAMES; COL@UTA 7:00 PM PT ~208 min out but no D snapshot yet; none missed (still >150 min); nothing sent
+Wed Nov 18 16:10:13 PST 2026 START daily window pass
+Wed Nov 18 16:10:17 PST 2026 window pass END (4:10 slot): NO_WINDOW_GAMES; all 3 noon+ games scored (1304, 1518); none missed; nothing sent
+Wed Nov 18 16:40:04 PST 2026 START daily window pass (4:30 slot)
+Wed Nov 18 16:40:07 PST 2026 window pass END (4:30 slot): NO_WINDOW_GAMES; all scored; none missed; nothing sent
+2026-11-18 18:20:06 PST close-safety-net START (6:15 slot, fired 2026-11-19T02:19:24.941Z)
+2026-11-18 18:21:47 PST close-safety-net END (6:15 slot, fired 6:19): 3 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-17); supervisor pid 6405 + loop pid 6412 alive; CLOSE OK for both started games: BOS@DET / MTL@NJ 4:30 PM PT (401892739/740, last in-window 1.5m, n_in_window=6 each); COL@UTA 7:00 PM PT (401892741) still ~38m out so C window not open yet (D already on file, archive D at 200.9 min / 3:39 PM PT through 151.5 min / 4:28 PM PT); close_alerts 0 new for tonight; nothing missing, nothing sent, 0 Fliff credits
+2026-11-18 18:41:35 PST close-safety-net START (6:35 slot, fired 2026-11-19T02:41:05.852Z)
+2026-11-18 18:42:41 PST close-safety-net END (6:35 slot, fired 6:41): 3 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-17); supervisor pid 6405 + loop pid 6412 alive; CLOSE OK for all 3 due games (2 started + 1 within 30m): BOS@DET / MTL@NJ 4:30 PM PT (401892739/740, last in-window 1.5m, n_in_window=6 each), COL@UTA 7:00 PM PT (401892741, ~19 min out, last in-window 19.7m at 6:40 PM PT, n_in_window=3, loop still capturing NEXT_SLEEP 240); close_alerts 0 new for tonight; nothing missing, nothing sent, 0 Fliff credits
+2026-11-18 18:57:36 PST close-safety-net START (6:50 slot, fired 2026-11-19T02:57:12.312Z)
+2026-11-18 18:58:52 PST close-safety-net END (6:50 slot, fired 6:57): 3 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-17); supervisor pid 6405 + loop pid 6412 alive; CLOSE OK for all 3 due games (2 started + 1 within 30m): BOS@DET / MTL@NJ 4:30 PM PT (401892739/740, last in-window 1.5m, n_in_window=6 each), COL@UTA 7:00 PM PT (401892741, ~2 min out, last in-window 5.0m at 6:54 PM PT, n_in_window=6, archive mins 27.9/23.8/19.7/15.5/11.4/5.0, loop still capturing NEXT_SLEEP 240; capture.py exit 124 at 6:48 PM PT then retry OK at 6:54); close_alerts 0 new for tonight; nothing missing, nothing sent, 0 Fliff credits
+START Thu Nov 19 12:04:05 PST 2026 daily window pass
+END Thu Nov 19 12:04:12 PST 2026 daily window pass: NO_WINDOW_GAMES (earliest drop 4:00 PM, ~236 min). Nothing posted.
+START Thu Nov 19 12:36:28 PST 2026 daily window pass 2
+END Thu Nov 19 12:37:44 PST 2026 window pass 2: list 20261119_1236 posted-file written
+START Thu Nov 19 13:05:46 PST 2026 daily window pass 3
+END Thu Nov 19 13:06:27 PST 2026 window pass 3 list 20261119_1305
+START Thu Nov 19 13:34:21 PST 2026 daily window pass 4
+END Thu Nov 19 13:35:03 PST 2026 window pass 4 list 20261119_1336
+START Thu Nov 19 14:08:00 PST 2026 daily window pass 5
+END Thu Nov 19 14:08:04 PST 2026 window pass 5: NO_WINDOW_GAMES (9 games scored; ANA@COL 6:00 PM ~232 min). Nothing posted.
+START Thu Nov 19 14:33:23 PST 2026 daily window pass 6
+END Thu Nov 19 14:33:53 PST 2026 window pass 6 list 20261119_1434
+START Thu Nov 19 15:08:50 PST 2026 daily window pass 7
+END Thu Nov 19 15:08:54 PST 2026 window pass 7: NO_WINDOW_GAMES (10 games scored; VAN@SEA 6:40 PM ~211 min, DAL@VGK 7:00 PM ~231 min). Nothing posted.
+START Thu Nov 19 15:38:25 PST 2026 daily window pass 8
+END Thu Nov 19 15:38:58 PST 2026 window pass 8 list 20261119_1539
+START Thu Nov 19 16:01:01 PST 2026 daily window pass 9
+END Thu Nov 19 16:01:03 PST 2026 window pass 9: NO_WINDOW_GAMES (all 12 games scored). Nothing posted.
+Thu Nov 19 16:36:20 PST 2026 window pass start 4:36
+END Thu Nov 19 16:36:24 PST 2026 window pass 10: NO_WINDOW_GAMES (all 12 games scored per 4:00 pass; none missed). Nothing posted.
+2026-11-19 18:21:39 PST close-safety-net START (6:15 slot, fired 2026-11-20T02:20:53.877Z)
+2026-11-19 18:23:06 PST close-safety-net END (6:15 slot, fired 6:20): 12 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-18); supervisor pid 6405 + loop pid 98526 alive; CLOSE OK for all 11 due games (10 started + 1 within 30m): LA@TOR / PHI@OTT / STL@PIT / BUF@WSH / MTL@CAR / NYI@WPG 4:00 PM PT (401892742/743/745/746/747/749, last in-window 2.9m, n_in_window=7 each), EDM@TB 4:30 PM PT (401892744, last in-window 3.8m, n_in_window=5), CBJ@CHI / MIN@CGY 5:00 PM PT (401892748/750, last in-window 2.4m, n_in_window=7 each), ANA@COL 6:00 PM PT (401892751, last in-window 3.4m, n_in_window=7), VAN@SEA 6:40 PM PT (401892752, ~18 min out, last in-window 18.9m at 6:21 PM PT, n_in_window=3, loop still capturing NEXT_SLEEP 240); DAL@VGK 7:00 PM PT (401892753) still ~37m out so C window not open yet (D already on file, C at 38.9 min); close_alerts 0 new for tonight; nothing missing, nothing sent, 0 Fliff credits
+2026-11-19 18:45:14 PST close-safety-net START (6:50 slot, fired 2026-11-20T02:44:37.205Z)
+2026-11-19 18:46:19 PST close-safety-net END (6:50 slot, fired 6:44): 12 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-18); supervisor pid 6405 + loop pid 98526 alive; CLOSE OK for all 12 due games (11 started + 1 within 30m): LA@TOR / PHI@OTT / STL@PIT / BUF@WSH / MTL@CAR / NYI@WPG 4:00 PM PT (401892742/743/745/746/747/749, last in-window 2.9m, n_in_window=7 each), EDM@TB 4:30 PM PT (401892744, last in-window 3.8m, n_in_window=5), CBJ@CHI / MIN@CGY 5:00 PM PT (401892748/750, last in-window 2.4m, n_in_window=7 each), ANA@COL 6:00 PM PT (401892751, last in-window 3.4m, n_in_window=7), VAN@SEA 6:40 PM PT (401892752, last in-window 0.4m at 6:39 PM PT, n_in_window=7), DAL@VGK 7:00 PM PT (401892753, ~15 min out, last in-window 15.2m at 6:44 PM PT, n_in_window=4, loop still capturing NEXT_SLEEP 240); close_alerts 0 new for tonight; nothing missing, nothing sent, 0 Fliff credits
+2026-11-19 19:01:33 PST close-safety-net START (6:50 slot, fired 2026-11-20T02:59:43.955Z)
+2026-11-19 19:02:49 PST close-safety-net END (6:50 slot, fired 6:59): 12 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-18); supervisor pid 6405 + loop pid 98526 alive; CLOSE OK for all 12 due games (all started): LA@TOR / PHI@OTT / STL@PIT / BUF@WSH / MTL@CAR / NYI@WPG 4:00 PM PT (401892742/743/745/746/747/749, last in-window 2.9m, n_in_window=7 each), EDM@TB 4:30 PM PT (401892744, last in-window 3.8m, n_in_window=5), CBJ@CHI / MIN@CGY 5:00 PM PT (401892748/750, last in-window 2.4m, n_in_window=7 each), ANA@COL 6:00 PM PT (401892751, last in-window 3.4m, n_in_window=7), VAN@SEA 6:40 PM PT (401892752, last in-window 0.4m at 6:39 PM PT, n_in_window=7), DAL@VGK 7:00 PM PT (401892753, last in-window 0.0m at 7:00 PM PT, n_in_window=6, archive mins 30.0/26.0/20.4/15.2/11.1/0.0); close_alerts 0 new for tonight; nothing missing, nothing sent, 0 Fliff credits
+Fri Nov 20 12:07:36 PST 2026 START window pass
+2026-11-20 12:07:48 PST window pass END: NO_WINDOW_GAMES, no missed games, 0 Fliff credits
+2026-11-20 12:31:29 PST START window pass
+2026-11-20 12:31:34 PST END: NO_WINDOW_GAMES, 0 credits
+2026-11-20 13:03:26 PST START window pass
+2026-11-20 13:03:31 PST END: NO_WINDOW_GAMES, 0 credits
+2026-11-20 13:40:02 PST START window pass
+2026-11-20 13:40:07 PST END: NO_WINDOW_GAMES, 0 credits
+2026-11-20 14:05:07 PST START window pass
+2026-11-20 14:05:14 PST END: NO_WINDOW_GAMES, 0 credits
+2026-11-20 14:39:52 PST START window pass
+2026-11-20 14:39:57 PST END: NO_WINDOW_GAMES, 0 credits
+2026-11-20 15:01:50 PST START window pass
+2026-11-20 15:01:54 PST END: NO_WINDOW_GAMES, 0 credits
+2026-11-20 15:39:45 PST START window pass
+2026-11-20 15:39:49 PST END: NO_WINDOW_GAMES, 0 credits
+2026-11-20 16:05:27 PST START window pass
+2026-11-20 16:05:32 PST END: NO_WINDOW_GAMES, 0 credits
+Fri Nov 20 16:31:02 PST 2026 START daily window pass
+2026-11-20 16:31:14 PST END: NO_WINDOW_GAMES, 0 credits
+2026-11-20 18:20:13 PST close-safety-net START (6:15 slot, fired 2026-11-21T02:19:45.008Z)
+2026-11-20 18:20:26 PST close-safety-net END (6:15 slot, fired 6:19): no NHL games tonight (NHL API 2026-11-20: 0 games; next is 14 games Sat Nov 21, first EDM@CAR 10:00 AM PT); stopped quietly, nothing sent, 0 Fliff credits
+2026-11-20 18:45:46 PST close-safety-net START (6:50 slot, fired 2026-11-21T02:45:29.216Z)
+2026-11-20 18:46:20 PST close-safety-net END (6:50 slot, fired 6:45): no NHL games tonight (NHL API 2026-11-20: 0 games; next is 14 games Sat Nov 21, first EDM@CAR 10:00 AM PT); stopped quietly, nothing sent, 0 Fliff credits
+2026-11-20 18:55:47 PST close-safety-net START (6:50 slot, fired 2026-11-21T02:55:05.211Z)
+2026-11-20 18:55:47 PST close-safety-net END (6:50 slot, fired 6:55): no NHL games tonight (NHL API 2026-11-20: 0 games; next is 14 games Sat Nov 21, first EDM@CAR 10:00 AM PT); stopped quietly, nothing sent, 0 Fliff credits
+2026-11-21T07:09:19-08:00 START window pass
+2026-11-21T07:11:19-08:00 END window pass 0709 EDM@CAR scored, 0 bets
+2026-11-21T07:40:38-08:00 START window pass 0740
+2026-11-21T07:40:44-08:00 END 0740 NO_WINDOW_GAMES
+2026-11-21T08:05:15-08:00 START 0805
+2026-11-21T08:05:17-08:00 END 0805
+2026-11-21T08:36:10-08:00 START 0836
+2026-11-21T08:36:12-08:00 END 0836
+2026-11-21T09:12:18-08:00 START 0912
+2026-11-21T09:13:52-08:00 END 0912
+2026-11-21T09:43:16-08:00 START 0943
+2026-11-21T09:43:17-08:00 END 0943
+2026-11-21T10:10:32-08:00 START 1010
+2026-11-21T10:10:33-08:00 END 1010
+2026-11-21T10:43:13-08:00 START 1042
+2026-11-21T10:43:14-08:00 END 1042
+2026-11-21T11:07:00-08:00 START 1106
+2026-11-21T11:07:03-08:00 END 1106
+2026-11-21T11:35:32-08:00 START window pass 11:35
+2026-11-21T11:35:45-08:00 END window pass 11:35
+2026-11-21T12:07:18-08:00 START window pass 12:07
+2026-11-21T12:07:20-08:00 END window pass 12:07
+2026-11-21T12:40:00-08:00 START window pass 12:39
+2026-11-21T12:40:07-08:00 END window pass 12:39
+2026-11-21T13:07:25-08:00 START window pass 13:07
+2026-11-21T13:07:27-08:00 END window pass 13:07
+2026-11-21T13:37:09-08:00 START window pass 13:37
+2026-11-21T13:37:10-08:00 END window pass 13:37
+2026-11-21T14:05:40-08:00 START window pass 14:05
+2026-11-21T14:05:41-08:00 END window pass 14:05
+2026-11-21T14:36:17-08:00 START window pass 14:36
+2026-11-21T14:36:22-08:00 END window pass 14:36
+2026-11-21T15:08:08-08:00 START window pass 15:08
+2026-11-21T15:08:10-08:00 END window pass 15:08
+2026-11-21T15:35:26-08:00 START window pass 15:35
+2026-11-21T15:35:31-08:00 END window pass 15:35
+Sat Nov 21 16:09:31 PST 2026 start window pass 4:09PM
+Sat Nov 21 16:09:36 PST 2026 end: no new window games
+Sat Nov 21 16:38:48 PST 2026 window pass 4:38PM: no new window games
+2026-11-21 18:24:51 PST close-safety-net START (6:15 slot, fired 2026-11-22T02:24:06.949Z)
+2026-11-21 18:27:14 PST close-safety-net END (6:15 slot, fired 6:24): 14 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-19; Nov 20 had no games; venv rebuilt and supervisor restarted this run); supervisor pid 9134 + loop pid 9141 alive; CLOSE OK for all 12 due games (all started): EDM@CAR 10:00 AM PT (401892754, last in-window 10.0m, n_in_window=3), CHI@CGY 12:30 PM PT (401892755, last in-window 8.5m, n_in_window=5), BUF@FLA / PIT@NSH 3:00 PM PT (401892756/757, last in-window 8.0m, n_in_window=5 each), WSH@BOS / CBJ@TOR / PHI@MTL / LA@OTT / NYI@DET / NJ@STL / VGK@WPG 4:00 PM PT (401892758-764, last in-window 1.4m, n_in_window=6 each), ANA@UTA 6:00 PM PT (401892765, last in-window 3.5m at 5:56 PM PT, n_in_window=8); MIN@VAN / SEA@SJ 7:00 PM PT (401892766/767) still ~33m out so C window not open yet (D already on file, pre-window C at 35 min); close_alerts 0 new for tonight; nothing missing, nothing sent, 0 Fliff credits
+2026-11-21 18:43:29 PST close-safety-net START (6:50 slot, fired 2026-11-22T02:43:07.934Z)
+2026-11-21 18:45:42 PST close-safety-net END (6:50 slot, fired 6:43): 14 NHL games tonight; ensure_capture OK (gap OK, logs thru 11-19; Nov 20 had no games); supervisor pid 9134 + loop pid 9141 alive; CLOSE OK for all 14 due games: EDM@CAR 10:00 AM PT (401892754, last in-window 10.0m, n_in_window=3), CHI@CGY 12:30 PM PT (401892755, last in-window 8.5m, n_in_window=5), BUF@FLA / PIT@NSH 3:00 PM PT (401892756/757, last in-window 8.0m, n_in_window=5 each), WSH@BOS / CBJ@TOR / PHI@MTL / LA@OTT / NYI@DET / NJ@STL / VGK@WPG 4:00 PM PT (401892758-764, last in-window 1.4m, n_in_window=6 each), ANA@UTA 6:00 PM PT (401892765, last in-window 3.5m, n_in_window=8), MIN@VAN / SEA@SJ 7:00 PM PT (401892766/767, last in-window 16.6m at 6:43 PM PT with ~15m still to drop, n_in_window=4 each); close_watch 12 started 0 missing 0 new alerts; nothing missing, nothing sent, 0 Fliff credits
+2026-11-21 18:55:44 PST close-safety-net START (6:50 slot, fired 2026-11-22T02:55:08.686Z)
+2026-11-21 18:58:25 PST close-safety-net END (6:50 slot, fired 6:55): 14 NHL games tonight; ensure_capture OK (logs were stale, fetch.py OK, still thru 11-19; Nov 20 had no games; gap OK); supervisor pid 9134 + loop pid 9141 alive; CLOSE OK for all 14 due games: EDM@CAR 10:00 AM PT (401892754, last in-window 10.0m, n_in_window=3), CHI@CGY 12:30 PM PT (401892755, last in-window 8.5m, n_in_window=5), BUF@FLA / PIT@NSH 3:00 PM PT (401892756/757, last in-window 8.0m, n_in_window=5 each), WSH@BOS / CBJ@TOR / PHI@MTL / LA@OTT / NYI@DET / NJ@STL / VGK@WPG 4:00 PM PT (401892758-764, last in-window 1.4m, n_in_window=6 each), ANA@UTA 6:00 PM PT (401892765, last in-window 3.5m, n_in_window=8), MIN@VAN / SEA@SJ 7:00 PM PT (401892766/767, last in-window 4.4m at 6:55 PM PT with ~2m still to drop, n_in_window=6 each); close_watch 12 started 0 missing 0 new alerts; nothing missing, nothing sent, 0 Fliff credits
+Sun Nov 22 07:09:07 PST 2026 START window pass 7:09
+2026-11-22 07:09:20 PST END window pass (fired 7:09): NO_WINDOW_GAMES; CAR@NYR 9:30 AM PT pre-noon (excluded by rule), next BUF@TBL 2:00 PM PT ~410 min out; nothing posted, 0 Fliff credits
+2026-11-22 07:34:54 PST START window pass (fired 7:34)
+2026-11-22 07:34:56 PST END window pass (fired 7:34): NO_WINDOW_GAMES; nothing posted, 0 Fliff credits
+2026-11-22 08:13:09 PST START window pass (fired 8:13)
+2026-11-22 08:13:13 PST END window pass (fired 8:13): NO_WINDOW_GAMES; nothing posted, 0 Fliff credits
+2026-11-22 08:39:07 PST START window pass (fired 8:38)
+2026-11-22 08:39:11 PST END window pass (fired 8:38): NO_WINDOW_GAMES; nothing posted, 0 Fliff credits
+2026-11-22 09:12:00 PST START window pass (fired 9:11)
+2026-11-22 09:12:03 PST END window pass (fired 9:11): NO_WINDOW_GAMES; nothing posted, 0 Fliff credits
+Sun Nov 22 16:05:27 PST 2026 START window pass 1fff
+2026-11-22 16:05:48 PST END window pass 1fff: NO_WINDOW_GAMES; missed BUF@TBL, EDM@STL, PIT@DAL logged; 0 Fliff credits
+2026-11-22 16:36:21 PST START window pass (fired 16:36)
+2026-11-22 16:36:24 PST END window pass (fired 16:36): NO_WINDOW_GAMES; missed games already logged; 0 Fliff credits
+2026-11-22 18:24:00 PST close-safety-net START (6:15 slot, fired 2026-11-23T02:23:50.363Z)
+2026-11-22 18:25:45 PST close-safety-net END (6:15 slot, fired 6:23): 5 NHL games tonight (all started); ensure_capture OK (gap OK, logs thru 11-21); supervisor pid 9134 + loop pid 65293 alive; CLOSE OK CAR@NYR 9:30 AM PT (401892768, last in-window 8.8m, n_in_window=7) and CHI@VAN 5:00 PM PT (401892772, last in-window 4.9m, n_in_window=7); CLOSE MISSING after restart for 3 started games: BUF@TBL 2:00 PM PT (401892769, NO_IN_WINDOW_SNAPSHOT, 4 snapshots, nearest 30.1m, CLOSE stub n_in_window=0), EDM@STL 4:00 PM PT (401892770, D only, nearest 150.1m, no C/CLOSE), PIT@DAL 4:00 PM PT (401892771, D only, nearest 150.1m, no C/CLOSE); capture loop gap 9:21 AM–1:29 PM PT then 1:29–4:04 PM PT missed BUF C window (1:30–2:00) and EDM/PIT C windows (3:30–4:00); close_watch 5 started 3 missing 0 new alerts (alerts first logged 4:05 PM PT); messaged user; 0 Fliff credits, no backfill
+2026-11-22 18:40:34 PST close-safety-net START (6:35 slot, fired 2026-11-23T02:40:21.174Z)
+2026-11-22 18:42:19 PST close-safety-net END (6:35 slot, fired 6:40): 5 NHL games tonight (all started); ensure_capture OK (gap OK, logs thru 11-21); supervisor pid 9134 + loop pid 65293 alive; CLOSE OK CAR@NYR 9:30 AM PT (401892768, last in-window 8.8m, n_in_window=7) and CHI@VAN 5:00 PM PT (401892772, last in-window 4.9m, n_in_window=7); CLOSE still MISSING for 3 started games already reported at 4:34 PM PT hourly wake (Betting App) and reviewed at the 6:15 slot: BUF@TBL 2:00 PM PT (401892769, NO_IN_WINDOW_SNAPSHOT, 4 snapshots, nearest 30.1m, CLOSE stub n_in_window=0), EDM@STL 4:00 PM PT (401892770, D only, nearest 150.1m, no C/CLOSE), PIT@DAL 4:00 PM PT (401892771, D only, nearest 150.1m, no C/CLOSE); no change since 6:15; close_watch 5 started 3 missing 0 new alerts; nothing sent, 0 Fliff credits, no backfill
+2026-11-22 18:55:43 PST close-safety-net START (6:50 slot, fired 2026-11-23T02:55:27.286Z)
+2026-11-22 18:57:03 PST close-safety-net END (6:50 slot, fired 6:55): 5 NHL games tonight (all started); ensure_capture OK (gap OK, logs thru 11-21); supervisor pid 9134 + loop pid 65293 alive; CLOSE OK CAR@NYR 9:30 AM PT (401892768, last in-window 8.8m, n_in_window=7) and CHI@VAN 5:00 PM PT (401892772, last in-window 4.9m, n_in_window=7); CLOSE still MISSING for 3 started games already reported at 4:34 PM PT hourly wake (Betting App) and reviewed at the 6:15 and 6:35 slots: BUF@TBL 2:00 PM PT (401892769, NO_IN_WINDOW_SNAPSHOT, 4 snapshots, nearest 30.1m, CLOSE stub n_in_window=0), EDM@STL 4:00 PM PT (401892770, D only, nearest 150.1m, no C/CLOSE), PIT@DAL 4:00 PM PT (401892771, D only, nearest 150.1m, no C/CLOSE); no change since 6:15; close_watch 5 started 3 missing 0 new alerts; nothing sent, 0 Fliff credits, no backfill
+Mon Nov 23 12:08:08 PST 2026 start window pass 12:08
+Mon Nov 23 12:08:13 PST 2026 end window pass 12:08 NO_WINDOW_GAMES
+Mon Nov 23 12:39:21 PST 2026 start window pass 12:39
+Mon Nov 23 12:40:41 PST 2026 end window pass 12:39 list 20261123_1239
+Mon Nov 23 13:04:49 PST 2026 start window pass 1304
+Mon Nov 23 13:05:48 PST 2026 end window pass 1304
+Mon Nov 23 13:35:27 PST 2026 window pass 13:35 NO_WINDOW_GAMES (ANA@SEA 6:40, MIN@SJ 7:00 PM still >210 min)
+Mon Nov 23 14:09:55 PST 2026 window pass 14:09 NO_WINDOW_GAMES (ANA@SEA 6:40 PM ~271 min, MIN@SJ 7:00 PM ~291 min)
+Mon Nov 23 14:39:28 PST 2026 start window pass 1439
+Mon Nov 23 14:39:32 PST 2026 end window pass NO_WINDOW_GAMES
+Mon Nov 23 15:01:15 PST 2026 start window pass 1501
+Mon Nov 23 15:01:18 PST 2026 end window pass NO_WINDOW_GAMES
+Mon Nov 23 15:34:58 PST 2026 start window pass 1534
+Mon Nov 23 15:35:25 PST 2026 end window pass 1534
+Mon Nov 23 16:01:10 PST 2026 start window pass 1601
+Mon Nov 23 16:01:11 PST 2026 end window pass NO_WINDOW_GAMES
+Mon Nov 23 16:34:14 PST 2026 START window pass
+Mon Nov 23 16:34:19 PST 2026 end window pass NO_WINDOW_GAMES
+2026-11-23 18:28:58 PST close-safety-net START (6:15 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-23 18:29:18 PST close-safety-net END (6:15 slot, fired 6:23): 7 NHL games tonight (5 started); ensure_capture OK (gap check OK, logs thru 11-22); supervisor pid 9134 + loop pid 339061 alive; CLOSE OK CBJ@NJD 4:00 PM PT (401892773, last in-window 3.2m, n_in_window=7); LAK@MTL 4:30 PM PT (401892774, last in-window 8.7m, n_in_window=5); CGY@OTT 4:30 PM PT (401892775, last in-window 8.7m, n_in_window=5); TOR@NYI 4:30 PM PT (401892776, last in-window 8.7m, n_in_window=5); UTA@WPG 4:30 PM PT (401892777, last in-window 8.7m, n_in_window=5); ANA@SEA 6:40 PM PT (401892778, last in-window 11.4m, n_in_window=5); not yet due (starts >30m): MIN@SJS 7:00 PM PT (401892779, NO_IN_WINDOW_SNAPSHOT, 15 snapshots, nearest 31.4m, CLOSE NO_IN_WINDOW_SNAPSHOT, n_in_window=0); nothing missing, nothing sent, 0 Fliff credits
+2026-11-23 18:44:26 PST close-safety-net START (6:35 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-23 18:44:46 PST close-safety-net END (6:35 slot, fired 6:23): 7 NHL games tonight (6 started); ensure_capture OK (gap check OK, logs thru 11-22); supervisor pid 9134 + loop pid 339061 alive; CLOSE OK CBJ@NJD 4:00 PM PT (401892773, last in-window 3.2m, n_in_window=7); LAK@MTL 4:30 PM PT (401892774, last in-window 8.7m, n_in_window=5); CGY@OTT 4:30 PM PT (401892775, last in-window 8.7m, n_in_window=5); TOR@NYI 4:30 PM PT (401892776, last in-window 8.7m, n_in_window=5); UTA@WPG 4:30 PM PT (401892777, last in-window 8.7m, n_in_window=5); ANA@SEA 6:40 PM PT (401892778, last in-window 3.3m, n_in_window=7); MIN@SJS 7:00 PM PT (401892779, last in-window 19.2m, n_in_window=3); nothing missing, nothing sent, 0 Fliff credits
+2026-11-23 19:04:05 PST close-safety-net START (6:50 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-23 19:04:35 PST close-safety-net END (6:50 slot, fired 6:23): 7 NHL games tonight (all started); ensure_capture OK (gap check OK, logs thru 11-22); supervisor pid 9134 + loop pid 339061 alive; CLOSE OK CBJ@NJD 4:00 PM PT (401892773, last in-window 3.2m, n_in_window=7); LAK@MTL 4:30 PM PT (401892774, last in-window 8.7m, n_in_window=5); CGY@OTT 4:30 PM PT (401892775, last in-window 8.7m, n_in_window=5); TOR@NYI 4:30 PM PT (401892776, last in-window 8.7m, n_in_window=5); UTA@WPG 4:30 PM PT (401892777, last in-window 8.7m, n_in_window=5); ANA@SEA 6:40 PM PT (401892778, last in-window 3.3m, n_in_window=7); MIN@SJS 7:00 PM PT (401892779, last in-window 2.9m, n_in_window=7); nothing missing, nothing sent, 0 Fliff credits
+START Tue Nov 24 12:00:47 PST 2026 window pass
+2026-11-24 12:01:01 PST window pass END (12:00 slot): NO_WINDOW_GAMES; only game 5:00 PM PT (~300 min out); nothing posted, 0 Fliff credits
+2026-11-24 12:36:58 PST window pass START (script)
+2026-11-24 12:37:01 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-24 13:05:26 PST window pass START (script)
+2026-11-24 13:05:28 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-24 13:39:19 PST window pass START (script)
+2026-11-24 14:07:37 PST window pass START (script)
+2026-11-24 14:07:38 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-24 14:37:20 PST window pass START (script)
+2026-11-24 14:37:22 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-24 15:07:50 PST window pass START (script)
+2026-11-24 15:07:52 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-24 15:32:35 PST window pass START (script)
+2026-11-24 15:32:36 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-24 16:09:29 PST window pass START (script)
+2026-11-24 16:09:30 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-24 16:38:18 PST window pass START (script)
+2026-11-24 16:38:20 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-24 18:28:46 PST close-safety-net START (6:15 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-24 18:29:14 PST close-safety-net END (6:15 slot, fired 6:23): 1 NHL games tonight (all started); ensure_capture OK (gap check OK, logs thru 11-23); supervisor pid 9134 + loop pid 614892 alive; CLOSE OK VGK@EDM 5:00 PM PT (401892780, last in-window 4.0m, n_in_window=4); nothing missing, nothing sent, 0 Fliff credits
+2026-11-24 18:49:16 PST close-safety-net START (6:50 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-24 18:49:35 PST close-safety-net END (6:50 slot, fired 6:23): 1 NHL games tonight (all started); ensure_capture OK (gap check OK, logs thru 11-23); supervisor pid 9134 + loop pid 614892 alive; CLOSE OK VGK@EDM 5:00 PM PT (401892780, last in-window 4.0m, n_in_window=4); nothing missing, nothing sent, 0 Fliff credits
+2026-11-24 18:59:48 PST close-safety-net START (6:50 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-24 19:00:04 PST close-safety-net END (6:50 slot, fired 6:23): 1 NHL games tonight (all started); ensure_capture OK (gap check OK, logs thru 11-23); supervisor pid 9134 + loop pid 614892 alive; CLOSE OK VGK@EDM 5:00 PM PT (401892780, last in-window 4.0m, n_in_window=4); nothing missing, nothing sent, 0 Fliff credits
+2026-11-25 12:09:40 PST window pass START (script)
+2026-11-25 12:09:43 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-25 12:39:42 PST window pass START (script)
+2026-11-25 13:05:06 PST window pass START (script)
+2026-11-25 13:31:07 PST window pass START (script)
+2026-11-25 13:31:11 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-25 14:06:59 PST window pass START (script)
+2026-11-25 14:30:42 PST window pass START (script)
+2026-11-25 14:30:45 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-25 15:06:55 PST window pass START (script)
+2026-11-25 15:06:59 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-25 15:38:43 PST window pass START (script)
+2026-11-25 16:00:52 PST window pass START (script)
+2026-11-25 16:00:54 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-25 16:32:39 PST window pass START (script)
+2026-11-25 16:32:41 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-25 18:19:52 PST close-safety-net START (6:15 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-25 18:20:15 PST close-safety-net END (6:15 slot, fired 6:23): 14 NHL games tonight (11 started); ensure_capture OK (gap check OK, logs thru 11-24); supervisor pid 9134 + loop pid 630424 alive; CLOSE OK WPG@BOS 4:00 PM PT (401892781, last in-window 2.7m, n_in_window=7); NYR@BUF 4:00 PM PT (401892782, last in-window 2.7m, n_in_window=7); CAR@TBL 4:00 PM PT (401892783, last in-window 2.7m, n_in_window=7); OTT@FLA 4:00 PM PT (401892784, last in-window 2.7m, n_in_window=7); STL@NYI 4:00 PM PT (401892785, last in-window 2.7m, n_in_window=7); CGY@PIT 4:00 PM PT (401892786, last in-window 2.7m, n_in_window=7); PHI@WSH 4:00 PM PT (401892787, last in-window 2.7m, n_in_window=7); NJD@CBJ 4:00 PM PT (401892788, last in-window 2.7m, n_in_window=7); VAN@DET 4:30 PM PT (401892789, last in-window 1.2m, n_in_window=5); NSH@DAL 5:00 PM PT (401892790, last in-window 6.7m, n_in_window=3); UTA@MIN 5:00 PM PT (401892791, last in-window 6.7m, n_in_window=3); MTL@COL 6:30 PM PT (401892792, last in-window 10.3m, n_in_window=5); CHI@SEA 6:40 PM PT (401892794, last in-window 20.3m, n_in_window=3); not yet due (starts >30m): SJS@ANA 7:00 PM PT (401892793, NO_IN_WINDOW_SNAPSHOT, 12 snapshots, nearest 151.2m, no CLOSE file); nothing missing, nothing sent, 0 Fliff credits
+2026-11-25 18:45:27 PST close-safety-net START (6:50 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-25 18:45:46 PST close-safety-net END (6:50 slot, fired 6:23): 14 NHL games tonight (13 started); ensure_capture OK (gap check OK, logs thru 11-24); supervisor pid 9134 + loop pid 630424 alive; CLOSE OK WPG@BOS 4:00 PM PT (401892781, last in-window 2.7m, n_in_window=7); NYR@BUF 4:00 PM PT (401892782, last in-window 2.7m, n_in_window=7); CAR@TBL 4:00 PM PT (401892783, last in-window 2.7m, n_in_window=7); OTT@FLA 4:00 PM PT (401892784, last in-window 2.7m, n_in_window=7); STL@NYI 4:00 PM PT (401892785, last in-window 2.7m, n_in_window=7); CGY@PIT 4:00 PM PT (401892786, last in-window 2.7m, n_in_window=7); PHI@WSH 4:00 PM PT (401892787, last in-window 2.7m, n_in_window=7); NJD@CBJ 4:00 PM PT (401892788, last in-window 2.7m, n_in_window=7); VAN@DET 4:30 PM PT (401892789, last in-window 1.2m, n_in_window=5); NSH@DAL 5:00 PM PT (401892790, last in-window 6.7m, n_in_window=3); UTA@MIN 5:00 PM PT (401892791, last in-window 6.7m, n_in_window=3); MTL@COL 6:30 PM PT (401892792, last in-window 4.6m, n_in_window=6); CHI@SEA 6:40 PM PT (401892794, last in-window 4.8m, n_in_window=6); SJS@ANA 7:00 PM PT (401892793, last in-window 14.5m, n_in_window=3); nothing missing, nothing sent, 0 Fliff credits
+2026-11-25 18:56:26 PST close-safety-net START (6:50 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-25 18:57:04 PST close-safety-net END (6:50 slot, fired 6:23): 14 NHL games tonight (13 started); ensure_capture OK (gap check OK, logs thru 11-24); supervisor pid 9134 + loop pid 630424 alive; CLOSE OK WPG@BOS 4:00 PM PT (401892781, last in-window 2.7m, n_in_window=7); NYR@BUF 4:00 PM PT (401892782, last in-window 2.7m, n_in_window=7); CAR@TBL 4:00 PM PT (401892783, last in-window 2.7m, n_in_window=7); OTT@FLA 4:00 PM PT (401892784, last in-window 2.7m, n_in_window=7); STL@NYI 4:00 PM PT (401892785, last in-window 2.7m, n_in_window=7); CGY@PIT 4:00 PM PT (401892786, last in-window 2.7m, n_in_window=7); PHI@WSH 4:00 PM PT (401892787, last in-window 2.7m, n_in_window=7); NJD@CBJ 4:00 PM PT (401892788, last in-window 2.7m, n_in_window=7); VAN@DET 4:30 PM PT (401892789, last in-window 1.2m, n_in_window=5); NSH@DAL 5:00 PM PT (401892790, last in-window 6.7m, n_in_window=3); UTA@MIN 5:00 PM PT (401892791, last in-window 6.7m, n_in_window=3); MTL@COL 6:30 PM PT (401892792, last in-window 4.6m, n_in_window=6); CHI@SEA 6:40 PM PT (401892794, last in-window 4.8m, n_in_window=6); SJS@ANA 7:00 PM PT (401892793, last in-window 4.6m, n_in_window=4); nothing missing, nothing sent, 0 Fliff credits
+2026-11-26 12:06:38 PST window pass START (script)
+2026-11-26 12:06:41 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-26 12:35:24 PST window pass START (script)
+2026-11-26 12:35:26 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-26 13:09:49 PST window pass START (script)
+2026-11-26 13:09:51 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-26 13:39:08 PST window pass START (script)
+2026-11-26 13:39:11 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-26 14:07:48 PST window pass START (script)
+2026-11-26 14:07:50 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-26 14:38:09 PST window pass START (script)
+2026-11-26 14:38:11 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-26 15:09:38 PST window pass START (script)
+2026-11-26 15:09:40 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-26 15:33:18 PST window pass START (script)
+2026-11-26 15:33:19 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-26 16:00:50 PST window pass START (script)
+2026-11-26 16:00:53 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-26 16:38:53 PST window pass START (script)
+2026-11-26 16:38:56 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-26 18:19:19 PST close-safety-net START (6:15 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-26 18:19:19 PST close-safety-net END (6:15 slot, fired 6:23): no NHL games tonight; nothing sent, 0 Fliff credits
+2026-11-26 18:42:08 PST close-safety-net START (6:35 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-26 18:42:08 PST close-safety-net END (6:35 slot, fired 6:23): no NHL games tonight; nothing sent, 0 Fliff credits
+2026-11-26 18:59:41 PST close-safety-net START (6:50 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-26 18:59:41 PST close-safety-net END (6:50 slot, fired 6:23): no NHL games tonight; nothing sent, 0 Fliff credits
+START Fri Nov 27 07:07:14 PST 2026 black friday 7:07 fire
+2026-11-27 07:10:14 PST window pass END (Black Friday 0707): 3 games scored, NO BETS, room post picks/20261127_0707_room.txt
+START Fri Nov 27 07:37:36 PST 2026 black friday 7:37 fire
+Fri Nov 27 07:39:36 PST 2026 END 0737 pass done
+START Fri Nov 27 08:05:01 PST 2026 8:04 fire
+END Fri Nov 27 08:05:18 PST 2026
+END retry Fri Nov 27 08:05:23 PST 2026
+START Fri Nov 27 08:35:05 PST 2026 8:35 fire
+Fri Nov 27 08:37:26 PST 2026 END 0835 pass done
+START Fri Nov 27 09:04:59 PST 2026 9:04 fire
+END Fri Nov 27 09:05:02 PST 2026 NO_WINDOW_GAMES
+2026-11-27 09:21:00 PST line-capture 9:12 pass (run 9:15 AM PT): Thanksgiving 20261126 had no games (no D file to grade); reports refreshed; gap check OK; game logs through 2026-11-25; no new D games to score (8 early games already posted by 0707/0737/0835); 7 later games not yet in D window; both official lists empty; no sheet/Fliff; 0 credits this pass (3/10 today); room post picks/20261127_0915_room.txt
+START Fri Nov 27 09:33:43 PST 2026 9:33 fire
+Fri Nov 27 09:35:41 PST 2026 END 0933 pass done
+START Fri Nov 27 10:07:47 PST 2026 10:07 fire
+END Fri Nov 27 10:07:49 PST 2026
+START Fri Nov 27 10:36:48 PST 2026 10:36 fire
+END Fri Nov 27 10:36:50 PST 2026
+START Fri Nov 27 11:08:06 PST 2026 Black Friday window pass
+END Fri Nov 27 11:10:43 PST 2026 Black Friday window pass NYR@CHI 1108
+START Fri Nov 27 11:31:40 PST 2026 11:30 fire: no window games (NYR@CHI scored 1108; WPG@NYI 4:30PM ~299min)
+END Fri Nov 27 11:31:40 PST 2026
+2026-11-27 12:03:08 PST window pass START (script)
+2026-11-27 12:03:12 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-27 12:31:56 PST window pass START (script)
+2026-11-27 12:31:58 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-27 13:01:57 PST window pass START (script)
+2026-11-27 13:01:59 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-27 13:39:28 PST window pass START (script)
+2026-11-27 14:01:08 PST window pass START (script)
+2026-11-27 14:40:13 PST window pass START (script)
+2026-11-27 14:40:16 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-27 15:09:47 PST window pass START (script)
+2026-11-27 15:09:49 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-27 15:32:57 PST window pass START (script)
+2026-11-27 15:32:59 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-27 16:06:45 PST window pass START (script)
+2026-11-27 16:06:46 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-27 16:35:24 PST window pass START (script)
+2026-11-27 16:35:25 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-27 18:23:57 PST close-safety-net START (6:15 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-27 18:25:30 PST close-safety-net END (6:15 slot, fired 6:23): 15 NHL games tonight (all started); ensure_capture OK (gap check OK, logs thru 11-25); supervisor pid 11954 + loop pid 426800 alive; CLOSE OK TOR@BOS 10:00 AM PT (401892795, last in-window 19.0m, n_in_window=3); CGY@NJD 10:00 AM PT (401892796, last in-window 19.0m, n_in_window=3); UTA@NSH 10:00 AM PT (401892797, last in-window 19.0m, n_in_window=3); DAL@STL 11:00 AM PT (401892798, last in-window 4.5m, n_in_window=4); OTT@TBL 12:00 PM PT (401892799, last in-window 2.9m, n_in_window=7); VAN@PHI 12:00 PM PT (401892800, last in-window 2.9m, n_in_window=7); FLA@WSH 12:00 PM PT (401892801, last in-window 2.9m, n_in_window=7); DET@CBJ 12:00 PM PT (401892802, last in-window 2.9m, n_in_window=7); COL@MIN 1:00 PM PT (401892803, last in-window 9.4m, n_in_window=4); LAK@ANA 1:00 PM PT (401892804, last in-window 9.4m, n_in_window=4); VGK@SJS 1:00 PM PT (401892805, last in-window 9.4m, n_in_window=4); NYR@CHI 2:30 PM PT (401892806, last in-window 7.1m, n_in_window=3); WPG@NYI 4:30 PM PT (401892807, last in-window 3.5m, n_in_window=7); PIT@BUF 5:00 PM PT (401892808, last in-window 0.8m, n_in_window=8); SEA@EDM 5:00 PM PT (401892809, last in-window 0.8m, n_in_window=8); nothing missing, nothing sent, 0 Fliff credits
+2026-11-27 18:45:27 PST close-safety-net START (6:50 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-27 18:46:43 PST close-safety-net END (6:50 slot, fired 6:23): 15 NHL games tonight (all started); ensure_capture OK (gap check OK, logs thru 11-25); supervisor pid 11954 + loop pid 426800 alive; CLOSE OK TOR@BOS 10:00 AM PT (401892795, last in-window 19.0m, n_in_window=3); CGY@NJD 10:00 AM PT (401892796, last in-window 19.0m, n_in_window=3); UTA@NSH 10:00 AM PT (401892797, last in-window 19.0m, n_in_window=3); DAL@STL 11:00 AM PT (401892798, last in-window 4.5m, n_in_window=4); OTT@TBL 12:00 PM PT (401892799, last in-window 2.9m, n_in_window=7); VAN@PHI 12:00 PM PT (401892800, last in-window 2.9m, n_in_window=7); FLA@WSH 12:00 PM PT (401892801, last in-window 2.9m, n_in_window=7); DET@CBJ 12:00 PM PT (401892802, last in-window 2.9m, n_in_window=7); COL@MIN 1:00 PM PT (401892803, last in-window 9.4m, n_in_window=4); LAK@ANA 1:00 PM PT (401892804, last in-window 9.4m, n_in_window=4); VGK@SJS 1:00 PM PT (401892805, last in-window 9.4m, n_in_window=4); NYR@CHI 2:30 PM PT (401892806, last in-window 7.1m, n_in_window=3); WPG@NYI 4:30 PM PT (401892807, last in-window 3.5m, n_in_window=7); PIT@BUF 5:00 PM PT (401892808, last in-window 0.8m, n_in_window=8); SEA@EDM 5:00 PM PT (401892809, last in-window 0.8m, n_in_window=8); nothing missing, nothing sent, 0 Fliff credits
+2026-11-27 19:00:51 PST close-safety-net START (6:50 slot, fired 2026-11-24T02:23:47.261Z)
+2026-11-27 19:01:59 PST close-safety-net END (6:50 slot, fired 6:23): 15 NHL games tonight (all started); ensure_capture OK (gap check OK, logs thru 11-25); supervisor pid 11954 + loop pid 426800 alive; CLOSE OK TOR@BOS 10:00 AM PT (401892795, last in-window 19.0m, n_in_window=3); CGY@NJD 10:00 AM PT (401892796, last in-window 19.0m, n_in_window=3); UTA@NSH 10:00 AM PT (401892797, last in-window 19.0m, n_in_window=3); DAL@STL 11:00 AM PT (401892798, last in-window 4.5m, n_in_window=4); OTT@TBL 12:00 PM PT (401892799, last in-window 2.9m, n_in_window=7); VAN@PHI 12:00 PM PT (401892800, last in-window 2.9m, n_in_window=7); FLA@WSH 12:00 PM PT (401892801, last in-window 2.9m, n_in_window=7); DET@CBJ 12:00 PM PT (401892802, last in-window 2.9m, n_in_window=7); COL@MIN 1:00 PM PT (401892803, last in-window 9.4m, n_in_window=4); LAK@ANA 1:00 PM PT (401892804, last in-window 9.4m, n_in_window=4); VGK@SJS 1:00 PM PT (401892805, last in-window 9.4m, n_in_window=4); NYR@CHI 2:30 PM PT (401892806, last in-window 7.1m, n_in_window=3); WPG@NYI 4:30 PM PT (401892807, last in-window 3.5m, n_in_window=7); PIT@BUF 5:00 PM PT (401892808, last in-window 0.8m, n_in_window=8); SEA@EDM 5:00 PM PT (401892809, last in-window 0.8m, n_in_window=8); nothing missing, nothing sent, 0 Fliff credits
+2026-11-28 07:08:42 PST window pass START (script)
+2026-11-28 07:08:45 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-28 07:39:25 PST window pass START (script)
+2026-11-28 07:39:30 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-28 08:08:40 PST window pass START (script)
+2026-11-28 08:08:44 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-28 08:36:01 PST window pass START (script)
+2026-11-28 08:36:03 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-28 09:13:14 PST window pass START (script)
+2026-11-28 09:13:15 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-28 09:41:02 PST window pass START (script)
+2026-11-28 10:11:25 PST window pass START (script)
+2026-11-28 10:11:27 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-28 10:43:31 PST window pass START (script)
+2026-11-28 10:43:33 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-28 11:12:04 PST window pass START (script)
+2026-11-28 11:12:06 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-28 11:40:08 PST window pass START (script)
+2026-11-28 11:40:10 PST window pass END (script): NO_WINDOW_GAMES
+2026-11-28 12:00:04 PST window pass START (script)
+2026-11-28 12:39:38 PST window pass START (script)
+2026-11-28 13:03:15 PST window pass START (script)
+2026-11-28 13:32:47 PST window pass START (script)
+2026-11-28 14:06:47 PST window pass START (script)

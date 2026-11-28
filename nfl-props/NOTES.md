@@ -63,3 +63,37 @@ Today (no model/track edits, no --rescore, no Odds API or Fliff credits, no retr
 - Clarification (Tester1, 2026-11-22): nfl_spread.csv grades BOTH sides of every game, so cover/loss are always
   symmetric and the units total is just the juice. It is raw ATS data, not a model result, and needs a side-picking
   spread model before the record means anything. See sidecars/extra_markets/NOTES.md.
+
+## 2026-11-23 7:45 PM PT: weeks 9-11 scored on the frozen track (Yinzer; user asked in room to score tonight's lines)
+- Backup first: /workspace/review_backups_20261123_track (data/track + extra graded). Ran existing scripts/track_week.sh for weeks 9, 10, 11
+  (no model/track edits, no --rescore, nflverse cache from 1:59 PM PT today). Log: logs/track_wk9-11_20261123.log.
+- wk9: 22 scored / 224 void (223 no pregame file before kickoff, the Nov 9 outage). wk10: 42 scored / 197 void (185 no closing C).
+  wk11: 64 scored / 184 void (155 no closing C from the Nov 22 missed passes, 22 JAX@NYG kickoff_moved) / 23 pending (MNF CIN@WAS).
+- In-scope hit_main: wk9 5/12, wk10 9/27, wk11 22/41 so far; pooled wk5-11 398/744 = 53.5%.
+- One-off routine nfl-settle-mnf-cin-wsh-on-the-frozen-track-nov-2 (Tue Nov 24 ~9 AM PT) refreshes nflverse and reruns week 11 to settle MNF.
+- 7:47 PM PT cross-check (Tester1, rebuilt from raw D/C + pred files + nflverse; tester1-review/xcheck_track_wk9_11_20261123/): all 756 wk9-11 lines match.
+  JAX@NYG wk11: kickoff never moved (ESPN final + nflverse = 1:25 PM PT; D file kickoff_at_capture says 10:00 AM PT). The 22 lines' true reason is
+  "no closing snapshot C" (last capture 12:39 PM PT, 46 min out), not kickoff_moved. Counts unchanged; label left as-is (track.py is pinned).
+
+## 2026-11-24 NFL spread paper sidecar (Yinzer; scoped then approved)
+
+- New sidecar `sidecars/spread_model/`, frozen as `nfl_spread_power_rating_v1` in
+  `prereg_2026_spread_PUBLISHED_20261124.yaml`. Config sha1
+  `a40512f3393f8dc7de4f91d7314a5529a388d3a9`. Paper only. Off the real card until
+  ~100 forward in-band decided sides. Official paper starts 2026 week 12.
+- Model: leak-free Massey power rating (prior weeks only; leakage test passed),
+  5-pt edge floor, band only at −150, ATS at the captured DK D price, push = 0u,
+  stale D skipped unless it falls in [kickoff-12h, kickoff-3h]. No Odds API, no
+  invented prices, no edits to track.py / predict.py / the yards prereg / SOG.
+- Walk-forward at nflverse closes (units only where both odds exist):
+  2010-2022 860-826-36, +5.94u, 51.01% vs 50.84% BE; 2023-2025 OOS 218-237-9,
+  −36.52u, 47.91% vs 52.13% BE; 2010-2025 1078-1063-45, −30.59u. Research 2026
+  weeks 4-11 at captured DK D (not card picks): official (stale skipped) 9-27-1,
+  −18.55u on 37. The holdout does not show a durable edge; stays off the card.
+- Hook: trailing step on `scripts/track_week.sh` (backup
+  `scripts/track_week.sh.bak_spread_model_20261124`). `timeout` + `|| true` so a
+  sidecar failure cannot break the yards track. Picks themselves are decided at
+  D (kickoff-3h), not at Tuesday grading. Week 12 D is not locked yet (first
+  lock is Wed Nov 25, 2:00 PM PT for GB at LA, 5:00 PM PT kickoff). A one-line
+  `--picks-only` call should be added to an existing pregame capture pass after
+  D locks; no new routine was created. See `sidecars/spread_model/README.md`.

@@ -1,0 +1,14 @@
+{
+  "name": "nhl_sog_calibration_shrinkage_v2",
+  "base_model_hash": "c3ab760178",
+  "base_negbin_k": 21.864496795480857,
+  "mode": "paper_only_sidecar",
+  "min_warmup_ok_rows": 500,
+  "l2_reg": 0.002,
+  "bounds_w": [0.0, 1.0],
+  "bounds_c": [-0.3, 0.3],
+  "fixed_reference_w": [0.35, 0.50],
+  "bootstrap_seed": 42,
+  "bootstrap_iters": 2000,
+  "created_pt": "2026-11-26"
+}

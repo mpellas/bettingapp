@@ -112,8 +112,10 @@ def box(ev):
             for a in s.get('athletes',[]):
                 v=dict(zip(ks,a.get('stats',[]))); r=S.setdefault(str(a['athlete']['id']),{'name':a['athlete'].get('displayName'),'team':t['team'].get('abbreviation')})
                 def n(k):
-                    try: return float(str(v[k]).split('/')[0].split('-')[0])
-                    except Exception: return None
+                    # Keep negatives (kneel-downs, negative longest rush). Old parser split on '-' and turned "-3" into blank
+                    # (fixed 2026-11-22). Reads the leading signed number of the first '/'-part ("2/3" -> 2, "-3" -> -3).
+                    m=re.match(r'\s*(-?\d+(?:\.\d+)?)',str(v.get(k,'')).split('/')[0])
+                    return float(m.group(1)) if m else None
                 def n2(k):
                     try: return float(str(v[k]).split('/')[1])
                     except Exception: return None

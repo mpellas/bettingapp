@@ -1,0 +1,295 @@
+{
+ "season": 2026,
+ "week": 10,
+ "scored_at": "2026-11-23T19:41:18-08:00",
+ "universe": "every line in the decision snapshot D (>=3h before kickoff)",
+ "n_lines_D": 239,
+ "n_scored": 42,
+ "n_void": 197,
+ "n_pending": 0,
+ "voids_by_reason": {
+  "no closing snapshot C": 185,
+  "no player row: no prior NFL game data for this player": 4,
+  "no pregame prediction file created before kickoff": 3,
+  "no player row: player's last team (LV) is not in this game": 2,
+  "no player row: player's last team (ARI) is not in this game": 2,
+  "no player row: player's last team (IND) is not in this game": 1
+ },
+ "voids_by_market": {
+  "rec_yds": 111,
+  "rush_yds": 61,
+  "pass_yds": 25
+ },
+ "lines_by_market": {
+  "rec_yds": 138,
+  "rush_yds": 74,
+  "pass_yds": 27
+ },
+ "n_with_C": 44,
+ "share_started_no_C_capture_failure": 0.7740585774058577,
+ "n_pulled_before_close": 0,
+ "n_pulled_before_close_by_model_side": {
+  "over": 0,
+  "under": 0,
+  "no_prediction": 0
+ },
+ "share_started_pulled_before_close": 0.0,
+ "n_out_of_model_scope": 15,
+ "out_of_scope_by_market": {
+  "rec_yds": 11,
+  "rush_yds": 4
+ },
+ "corr_logit_p_model_vs_move": 0.03789971836751706,
+ "z_clv": {
+  "voids_excluded": {
+   "n": 27,
+   "mean": -0.0014654212977315442,
+   "ci95_game_clustered": [
+    -0.014551477647795148,
+    0.01756884248417915
+   ]
+  },
+  "voids_as_zero": {
+   "n": 224,
+   "mean": -0.00017663560285157014,
+   "ci95_game_clustered": [
+    -0.0030769644365381808,
+    0.002542858780604878
+   ]
+  }
+ },
+ "break_even_with_prices": {
+  "eligible": false,
+  "share_lines_with_real_prices_D_and_C": 0.0,
+  "flat_prices": true,
+  "reason": "prices absent, flat, or < 80% coverage: the provisional without-prices bar applies"
+ },
+ "ll_gain_vs_ln2_at_C": {
+  "n": 27,
+  "mean": -0.05027230504791006,
+  "ci95_game_clustered": [
+   -0.1341190400347515,
+   0.007372325255543412
+  ]
+ },
+ "z_clv_incl_out_of_scope": {
+  "voids_excluded": {
+   "n": 42,
+   "mean": 0.00023094380416909937,
+   "ci95_game_clustered": [
+    -0.01250365250485162,
+    0.01180784953964248
+   ]
+  },
+  "voids_as_zero": {
+   "n": 239,
+   "mean": 4.05842668414316e-05,
+   "ci95_game_clustered": [
+    -0.003074984972669061,
+    0.0029887034446647955
+   ]
+  }
+ },
+ "decision_this_week_only": {
+  "label": "INTERIM (weekly number only; prereg verdict is weeks 5-18 pooled via track final)",
+  "main_passes": false,
+  "adverse_passes": false,
+  "failure_rule_triggered": true,
+  "signal_z_clv_main": {
+   "n": 27,
+   "n_games": 2,
+   "mean": -0.0014654212977315442,
+   "ci95_game_clustered": [
+    -0.014551477647795148,
+    0.01756884248417915
+   ],
+   "p_one_sided_gt0": 0.75625
+  },
+  "signal_z_clv_adverse": {
+   "n": 27,
+   "n_games": 2,
+   "mean": -0.0014654212977315442,
+   "ci95_game_clustered": [
+    -0.014551477647795148,
+    0.01756884248417915
+   ],
+   "p_one_sided_gt0": 0.75625
+  },
+  "ll_gain_vs_ln2_at_C": {
+   "n": 27,
+   "n_games": 2,
+   "mean": -0.05027230504791006,
+   "ci95_game_clustered": [
+    -0.1341190400347515,
+    0.007372325255543412
+   ],
+   "p_one_sided_gt0": 0.75525
+  },
+  "ll_criterion_ok": true,
+  "break_even_main": {
+   "rule": "without prices: top-20% |lean| hit rate at line_D",
+   "n": 6,
+   "hit_rate": 0.16666666666666666,
+   "ci95_game_clustered": [
+    0.0,
+    0.3333333333333333
+   ],
+   "bar": 0.535,
+   "pass": false,
+   "side_counts": {
+    "n": 6,
+    "n_over": 5,
+    "n_under": 1,
+    "share_over": 0.8333333333333334,
+    "share_under": 0.16666666666666666
+   },
+   "n_strong_lean": 6,
+   "matched_control": {
+    "n_strong": 6,
+    "n_board": 27,
+    "strong_lean_hit_rate": 0.16666666666666666,
+    "matched_control_hit_rate": 0.24074074074074078,
+    "diff": -0.07407407407407413,
+    "ci95_game_clustered": [
+     -0.24074074074074078,
+     0.09259259259259256
+    ],
+    "pass": false,
+    "market_side_rates": {
+     "pass_yds|under": 0.5,
+     "rush_yds|under": 0.8888888888888888,
+     "rec_yds|under": 0.5,
+     "pass_yds|over": 0.5,
+     "rush_yds|over": 0.11111111111111116,
+     "rec_yds|over": 0.5
+    },
+    "side_counts": {
+     "n": 6,
+     "n_over": 5,
+     "n_under": 1,
+     "share_over": 0.8333333333333334,
+     "share_under": 0.16666666666666666
+    }
+   },
+   "hit_rate_pass": false,
+   "matched_control_pass": false
+  },
+  "break_even_adverse": {
+   "rule": "without prices: top-20% |lean| hit rate at line_D (adverse)",
+   "n": 6,
+   "hit_rate": 0.16666666666666666,
+   "ci95_game_clustered": [
+    0.0,
+    0.3333333333333333
+   ],
+   "bar": 0.535,
+   "pass": false,
+   "side_counts": {
+    "n": 6,
+    "n_over": 5,
+    "n_under": 1,
+    "share_over": 0.8333333333333334,
+    "share_under": 0.16666666666666666
+   },
+   "n_strong_lean": 6,
+   "matched_control": {
+    "n_strong": 6,
+    "n_board": 27,
+    "strong_lean_hit_rate": 0.16666666666666666,
+    "matched_control_hit_rate": 0.24074074074074078,
+    "diff": -0.07407407407407413,
+    "ci95_game_clustered": [
+     -0.24074074074074078,
+     0.09259259259259256
+    ],
+    "pass": false,
+    "market_side_rates": {
+     "pass_yds|under": 0.5,
+     "rush_yds|under": 0.8888888888888888,
+     "rec_yds|under": 0.5,
+     "pass_yds|over": 0.5,
+     "rush_yds|over": 0.11111111111111116,
+     "rec_yds|over": 0.5
+    },
+    "side_counts": {
+     "n": 6,
+     "n_over": 5,
+     "n_under": 1,
+     "share_over": 0.8333333333333334,
+     "share_under": 0.16666666666666666
+    }
+   },
+   "hit_rate_pass": false,
+   "matched_control_pass": false
+  },
+  "blanket_unders": {
+   "rule": "blanket unders (always under at line_D, full board; reported only, does not void PASS)",
+   "n": 27,
+   "hit_rate": 0.6296296296296297,
+   "ci95_game_clustered": [
+    0.625,
+    0.6363636363636364
+   ],
+   "bar": 0.535,
+   "pass": true
+  },
+  "hit_rate_full_board_diagnostic": {
+   "rule": "DIAGNOSTIC only: full-board model-side hit rate",
+   "n": 27,
+   "hit_rate": 0.3333333333333333,
+   "ci95_game_clustered": [
+    0.2727272727272727,
+    0.375
+   ],
+   "bar": 0.535,
+   "pass": false
+  },
+  "pulled_in_scope": {
+   "over": 0,
+   "under": 0
+  },
+  "label_raw_week_only": "FAIL",
+  "label_note": "Single-week label set by scripts/label_interim.py: a single week is not a prereg verdict. Numbers unchanged."
+ },
+ "bet_track": {
+  "n_bets_decided": 0,
+  "n_pending_bets": 0,
+  "n_settled_on_void_line_dk_rules": 0,
+  "n_refunded": 0,
+  "voids_excluded": {
+   "n": 0,
+   "flat_roi": null,
+   "note": "DraftKings settlement; refunds excluded"
+  },
+  "voids_as_zero": {
+   "n": 0,
+   "flat_roi": null,
+   "note": "refunds counted as 0 profit"
+  },
+  "paper_non_void_lines_only": {
+   "n": 0,
+   "flat_roi": null
+  }
+ },
+ "prices_assumed": true,
+ "stacker": {
+  "t": 202610.0,
+  "n": 3460.0,
+  "b": 0.9819522019888287,
+  "c0": 0.018516420412780673,
+  "se_c0": 0.061340889235917254,
+  "a_pass_yds": 0.0017286887564212513,
+  "c_pass_yds": 0.010006158198759956,
+  "se_c_pass_yds": 0.07684719338366118,
+  "a_rec_yds": -0.022430898617974707,
+  "c_rec_yds": 0.04126174833647677,
+  "se_c_rec_yds": 0.06677412844335563,
+  "a_rush_yds": -0.01758036167585609,
+  "c_rush_yds": 0.008925864464296364,
+  "se_c_rush_yds": 0.06739374636430084
+ },
+ "file": "data/track/2026_wk10.parquet",
+ "void_report": "data/track/2026_wk10_voids.csv",
+ "sha256": "727689db4a7a15072512b75a55f9099e7bcdf376d8647fdeaecf1eb640922886",
+ "sha256_voids": "4b37ad45881eec7bd4b1766249ac2b6f6127be7c6deef3cf5d76d4b488d3ddf2"
+}

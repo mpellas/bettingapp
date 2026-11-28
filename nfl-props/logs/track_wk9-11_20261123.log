@@ -1,0 +1,85 @@
+== wk9
+  "se_c0": 0.061502053327902345,
+  "a_pass_yds": 0.0017212814237925846,
+  "c_pass_yds": 0.013555689709782326,
+  "se_c_pass_yds": 0.07696912504899833,
+  "a_rec_yds": -0.02143632599711286,
+  "c_rec_yds": 0.04350794424291081,
+  "se_c_rec_yds": 0.06703144474205493,
+  "a_rush_yds": -0.016825209984877784,
+  "c_rush_yds": 0.014059996667086318,
+  "se_c_rush_yds": 0.06755146819213467
+ },
+ "file": "data/track/2026_wk09.parquet",
+ "void_report": "data/track/2026_wk09_voids.csv",
+ "sha256": "8f658ed5e5913df7300957db72567291fd336ff608bc426b6013c3507487324d",
+ "sha256_voids": "67526a56f0155284394d92e52d11257ee545a852af3271bdd042dab10059a63b"
+}
+INTERIM label: data/track/2026_wk09.summary.json
+data/track/2026_wk09_scope.csv 246
+scope_reason
+void (out of scope)                 224
+in scope                             12
+public projection < 20 yds            7
+QB rushing (always out of scope)      2
+QB not projected starter              1
+extra NFL (week 9): 749 prop rows, 723 graded, 0 pending, 25 void; spread 30 rows; files hold 7222 prop + 200 spread; 24.8s
+rc=0
+== wk10
+  "se_c0": 0.061340889235917254,
+  "a_pass_yds": 0.0017286887564212513,
+  "c_pass_yds": 0.010006158198759956,
+  "se_c_pass_yds": 0.07684719338366118,
+  "a_rec_yds": -0.022430898617974707,
+  "c_rec_yds": 0.04126174833647677,
+  "se_c_rec_yds": 0.06677412844335563,
+  "a_rush_yds": -0.01758036167585609,
+  "c_rush_yds": 0.008925864464296364,
+  "se_c_rush_yds": 0.06739374636430084
+ },
+ "file": "data/track/2026_wk10.parquet",
+ "void_report": "data/track/2026_wk10_voids.csv",
+ "sha256": "727689db4a7a15072512b75a55f9099e7bcdf376d8647fdeaecf1eb640922886",
+ "sha256_voids": "4b37ad45881eec7bd4b1766249ac2b6f6127be7c6deef3cf5d76d4b488d3ddf2"
+}
+INTERIM label: data/track/2026_wk10.summary.json
+data/track/2026_wk10_scope.csv 239
+scope_reason
+void (in scope)                     128
+void (out of scope)                  69
+in scope                             27
+public projection < 20 yds           12
+QB rushing (always out of scope)      3
+extra NFL (week 10): 723 prop rows, 689 graded, 0 pending, 33 void; spread 28 rows; files hold 7222 prop + 200 spread; 22.6s
+rc=0
+== wk11
+  "se_c0": 0.06103893388571591,
+  "a_pass_yds": 0.001741847447574282,
+  "c_pass_yds": 0.002696496045572475,
+  "se_c_pass_yds": 0.07660700607249708,
+  "a_rec_yds": -0.022320581264970243,
+  "c_rec_yds": 0.034177935866391035,
+  "se_c_rec_yds": 0.06641754940229111,
+  "a_rush_yds": -0.01892220768896278,
+  "c_rush_yds": -0.001787898347006741,
+  "se_c_rush_yds": 0.06698350169338722
+ },
+ "file": "data/track/2026_wk11.parquet",
+ "void_report": "data/track/2026_wk11_voids.csv",
+ "sha256": "1dfa370935679fd3175190852f30d7a7d6c3192feba4e3318504b415a1cbd30f",
+ "sha256_voids": "b7665ca97db8c94ab48b50a5fe597db366b875f3c63eb8fd1bb056d672b7ab60"
+}
+INTERIM label: data/track/2026_wk11.summary.json
+data/track/2026_wk11_scope.csv 271
+scope_reason
+void (in scope)                     120
+void (out of scope)                  64
+in scope                             58
+public projection < 20 yds           22
+QB rushing (always out of scope)      7
+extra NFL (week 11): 1066 prop rows, 959 graded, 86 pending, 20 void; spread 26 rows; files hold 7308 prop + 202 spread; 47.9s
+rc=0
+
+real	1m50.924s
+user	1m2.400s
+sys	0m8.883s

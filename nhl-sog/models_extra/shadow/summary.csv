@@ -1,3 +1,7 @@
-market,label,n,wins,losses,pushes,hit_rate,units,roi,avg_breakeven,in_band_n,band_label,band_n,band_wins,band_losses,band_pushes,band_hit_rate,band_units,band_roi,band_avg_breakeven
-points,points shadow all,330,141,189,0,0.4273,-56.38,-0.1709,0.5205,243,points shadow in-band,243,103,140,0,0.4239,-26.58,-0.1094,0.4696
-saves,saves shadow all,64,39,25,0,0.6094,8.22,0.1285,0.5374,64,saves shadow in-band,64,39,25,0,0.6094,8.22,0.1285,0.5374
+market,period,label,n,wins,losses,pushes,hit_rate,units,roi,avg_breakeven,in_band_n,band_label,band_n,band_wins,band_losses,band_pushes,band_hit_rate,band_units,band_roi,band_avg_breakeven
+points,forward,points forward all,274,144,130,0,0.5255,2.29,0.0084,0.5275,199.0,points forward in-band,199.0,96.0,103.0,0.0,0.4824,4.83,0.0243,0.4765
+saves,forward,saves forward all,30,20,10,0,0.6667,7.41,0.2471,0.5341,30.0,saves forward in-band,30.0,20.0,10.0,0.0,0.6667,7.41,0.2471,0.5341
+saves_bc,forward,saves_bc forward all,25,19,6,0,0.76,10.39,0.4154,0.5358,25.0,saves_bc forward in-band,25.0,19.0,6.0,0.0,0.76,10.39,0.4154,0.5358
+points,selection,"points selection-period in-band (in-sample, not counted)",240,103,137,0,0.4292,-23.58,-0.0983,0.469,,,,,,,,,,
+saves,selection,"saves selection-period in-band (in-sample, not counted)",55,34,21,0,0.6182,8.05,0.1464,0.5355,,,,,,,,,,
+saves_bc,selection,"saves_bc selection-period in-band (in-sample, not counted)",50,29,21,0,0.58,4.2,0.084,0.5329,,,,,,,,,,

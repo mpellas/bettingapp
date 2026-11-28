@@ -51,6 +51,8 @@ nhl-sog/                 NHL SOG model, captures, window-pass outputs, graders
   shadow/, challenger/   Shadow trackers and challenger model
   extra_markets/         Data-only grader for non-SOG player props + puckline/total/ML
   models_extra/          Paper shadow models for points, puckline, and saves
+  challenger_v2/         Frozen NHL SOG challenger sidecar (FROZEN.sha1)
+  research/              team_to_player_shots research (paper only)
   capture_gamelines.py   DraftKings game-line hook used by capture.py
   fliff_prices/, fliff_credits_*.csv
   NOTES.md               Run log and process changes
@@ -62,6 +64,9 @@ nfl-props/               NFL yards research pipeline (v3) and 2026 paper track
   data/predictions/, data/track/, data/cache/, data/lines/
   scripts/, ops/         snapshot_loop / supervisor, close-window capture; track_week.sh also runs the extra-markets grader
   sidecars/extra_markets/ Data-only NFL extras + spread ATS (both sides; see NOTES.md there)
+  sidecars/spread_model/  Frozen spread sidecar (frozen_config.json)
+  sidecars/yards_v2/      Frozen yards-v2 sidecar (FROZEN.sha1)
+  sidecars/totals_model/  Totals sidecar (for-review; frozen_config.json)
   reports/, experiments/, configs/
 props-finder/            Market-consensus shopper + user_bets/bets.csv
 prop-finder/             Older / larger research tree (backtests, CFBD, caches)

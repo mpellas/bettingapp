@@ -10,4 +10,8 @@ _rc=$?  # keep the original exit status
 # EXTRA MARKETS (added 2026-11-15, data-only; spread ATS added 2026-11-22): raw O/U-at-line grading of other free DK-via-ESPN props (receptions, carries,
 # QB/defense/kicker totals) plus game point spread ATS (both sides, line and price, plus close) into sidecars/extra_markets/graded/nfl_*.csv. Separate files; never affects the outputs above.
 timeout 600 .venv/bin/python sidecars/extra_markets/grade_extra_nfl.py --season "$S" --week "$W" 2>&1 | tail -n 1 || true
+# SPREAD MODEL (added 2026-11-24, paper sidecar; official forward from week 12): append-only D-snapshot picks
+# and ATS grades into sidecars/spread_model/shadow/forward_picks.csv. Timeout + || true so a sidecar
+# failure cannot change the yards-track exit status stored in $_rc. Does not touch track.py or the prereg.
+timeout 600 .venv/bin/python sidecars/spread_model/grade_shadow.py --season "$S" --week "$W" 2>&1 | tail -n 1 || true
 exit $_rc

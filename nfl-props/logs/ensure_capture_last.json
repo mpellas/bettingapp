@@ -1,128 +1,151 @@
 {
- "captured_at_utc": "2026-11-10T01:13:48+00:00",
- "captured_at_pt": "2026-11-09T17:13:48-08:00",
- "dir": "data/snapshots/2026-11-09",
- "events": [],
+ "captured_at_utc": "2026-11-27T19:56:41+00:00",
+ "captured_at_pt": "2026-11-27T11:56:41-08:00",
+ "dir": "data/snapshots/2026-11-27",
+ "events": [
+  {
+   "event_id": "401873083",
+   "name": "DEN @ PIT",
+   "week": 12,
+   "kickoff_pt": "2026-11-27T12:00-08:00",
+   "providers": {
+    "100": {
+     "status": "ok",
+     "n_items": 1876,
+     "lines_by_market": {
+      "pass_yds": 2,
+      "rush_yds": 7,
+      "rec_yds": 17
+     },
+     "n_with_prices": 0
+    }
+   }
+  }
+ ],
  "skipped": [
   {
-   "event_id": "401873051",
-   "reason": "captured < 1 min ago"
-  },
-  {
-   "event_id": "401873037",
+   "event_id": "401873079",
    "reason": "state=post, kickoff passed"
   },
   {
-   "event_id": "401873038",
+   "event_id": "401873081",
    "reason": "state=post, kickoff passed"
   },
   {
-   "event_id": "401873040",
+   "event_id": "401873080",
    "reason": "state=post, kickoff passed"
   },
   {
-   "event_id": "401873045",
+   "event_id": "401873082",
    "reason": "state=post, kickoff passed"
   },
   {
-   "event_id": "401873042",
-   "reason": "state=post, kickoff passed"
-  },
-  {
-   "event_id": "401873039",
-   "reason": "state=post, kickoff passed"
-  },
-  {
-   "event_id": "401873044",
-   "reason": "state=post, kickoff passed"
-  },
-  {
-   "event_id": "401873043",
-   "reason": "state=post, kickoff passed"
-  },
-  {
-   "event_id": "401873041",
-   "reason": "state=post, kickoff passed"
-  },
-  {
-   "event_id": "401873046",
-   "reason": "state=post, kickoff passed"
-  },
-  {
-   "event_id": "401873049",
-   "reason": "state=post, kickoff passed"
-  },
-  {
-   "event_id": "401873047",
-   "reason": "state=post, kickoff passed"
-  },
-  {
-   "event_id": "401873048",
-   "reason": "state=post, kickoff passed"
-  },
-  {
-   "event_id": "401873050",
-   "reason": "state=post, kickoff passed"
-  },
-  {
-   "event_id": "401873052",
+   "event_id": "401873087",
    "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873053",
+   "event_id": "401873088",
    "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873058",
+   "event_id": "401873089",
    "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873056",
+   "event_id": "401873084",
    "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873060",
+   "event_id": "401873090",
    "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873057",
+   "event_id": "401873085",
    "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873059",
+   "event_id": "401873093",
    "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873055",
+   "event_id": "401873092",
    "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873054",
+   "event_id": "401873091",
    "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873062",
+   "event_id": "401873086",
    "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873061",
+   "event_id": "401873094",
    "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873063",
+   "event_id": "401873096",
    "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873064",
+   "event_id": "401873098",
    "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873065",
+   "event_id": "401873100",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873097",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873102",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873099",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873095",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873101",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873103",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873104",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873106",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873105",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873107",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873108",
    "reason": "captured < 9 min ago"
   }
  ],
- "manifest_sha256": "1ca325cf123cae1021d941a9fd4ba69c1795a36094108a35c024b29bd3081d59",
- "total_lines_by_market": {},
+ "manifest_sha256": "99949c0837fb2c9d657777cd2c62a339b7a09f221d45e078de5f825659eebe73",
+ "total_lines_by_market": {
+  "pass_yds": 2,
+  "rush_yds": 7,
+  "rec_yds": 17
+ },
  "total_lines_with_prices": 0,
- "next_kickoff_min": 1.2
+ "next_kickoff_min": 3.3
 }

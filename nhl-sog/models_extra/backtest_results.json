@@ -1,4 +1,6 @@
 {
+  "data_cutoff_2026": "2026-11-21",
+  "selection_period_end": "2026-11-22",
   "points": {
     "model": "points",
     "walk_forward": [
@@ -30,49 +32,90 @@
         "mean_y": 0.463
       }
     ],
-    "k": 200.0,
+    "k": 199.99999053489856,
     "oos_n": 13166,
     "oos_mae": 0.5334,
+    "pp_missing_rows": {
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "model_md5": "8f97e98fa0516bc4692e50ea7b248b2f",
     "oos_mean_mu": 0.462,
     "oos_mean_y": 0.479,
-    "joined_lines": 912,
     "backtest": [
       {
         "label": "points all (edge>0 at D)",
-        "n": 330,
-        "wins": 141,
-        "losses": 189,
+        "n": 325,
+        "wins": 140,
+        "losses": 185,
         "pushes": 0,
-        "hit_rate": 0.4273,
-        "units": -56.38,
-        "roi": -0.1709,
-        "avg_breakeven": 0.5205
+        "hit_rate": 0.4308,
+        "units": -52.96,
+        "roi": -0.1629,
+        "avg_breakeven": 0.5198
       },
       {
         "label": "points in band (price >= -150)",
-        "n": 243,
+        "n": 240,
         "wins": 103,
-        "losses": 140,
+        "losses": 137,
         "pushes": 0,
-        "hit_rate": 0.4239,
-        "units": -26.58,
-        "roi": -0.1094,
-        "avg_breakeven": 0.4696
+        "hit_rate": 0.4292,
+        "units": -23.58,
+        "roi": -0.0983,
+        "avg_breakeven": 0.469
       },
       {
         "label": "points outside band (worse than -150)",
-        "n": 87,
-        "wins": 38,
-        "losses": 49,
+        "n": 85,
+        "wins": 37,
+        "losses": 48,
         "pushes": 0,
-        "hit_rate": 0.4368,
-        "units": -29.8,
-        "roi": -0.3425,
-        "avg_breakeven": 0.6625
+        "hit_rate": 0.4353,
+        "units": -29.37,
+        "roi": -0.3456,
+        "avg_breakeven": 0.6634
       }
     ],
-    "train_n": 229145,
-    "note": "LightGBM Poisson on 2021-2025 skater points + rolling TOI/PP/shots; 2026 OOS priced at captured DK D lines from Nov 15 on. Model shrinks toward the mean and faded market favorites; early priced results are negative."
+    "joined_lines": 872,
+    "features": [
+      "D",
+      "rest",
+      "b2b",
+      "home",
+      "points_r5",
+      "goals_r5",
+      "assists_r5",
+      "shots_r5",
+      "toi_r5",
+      "pptoi_r5",
+      "points_r10",
+      "goals_r10",
+      "assists_r10",
+      "shots_r10",
+      "toi_r10",
+      "pptoi_r10",
+      "points_r30",
+      "goals_r30",
+      "assists_r30",
+      "shots_r30",
+      "toi_r30",
+      "pptoi_r30",
+      "points_car",
+      "goals_car",
+      "assists_car",
+      "shots_car",
+      "toi_car",
+      "pptoi_car",
+      "n_prior",
+      "opp_pa_r20",
+      "team_pf_r20"
+    ],
+    "train_n": 229145
   },
   "saves": {
     "model": "saves",
@@ -107,28 +150,30 @@
     ],
     "k": 22.33564384769478,
     "oos_n": 753,
+    "oos_mean_mu": 23.169,
+    "oos_mean_y": 23.477,
     "backtest": [
       {
         "label": "saves all (edge>0 at D)",
-        "n": 64,
-        "wins": 39,
-        "losses": 25,
+        "n": 55,
+        "wins": 34,
+        "losses": 21,
         "pushes": 0,
-        "hit_rate": 0.6094,
-        "units": 8.22,
-        "roi": 0.1285,
-        "avg_breakeven": 0.5374
+        "hit_rate": 0.6182,
+        "units": 8.05,
+        "roi": 0.1464,
+        "avg_breakeven": 0.5355
       },
       {
         "label": "saves in band (price >= -150)",
-        "n": 64,
-        "wins": 39,
-        "losses": 25,
+        "n": 55,
+        "wins": 34,
+        "losses": 21,
         "pushes": 0,
-        "hit_rate": 0.6094,
-        "units": 8.22,
-        "roi": 0.1285,
-        "avg_breakeven": 0.5374
+        "hit_rate": 0.6182,
+        "units": 8.05,
+        "roi": 0.1464,
+        "avg_breakeven": 0.5355
       },
       {
         "label": "saves outside band (worse than -150)",
@@ -144,6 +189,209 @@
       }
     ],
     "joined_lines": 108,
+    "diagnostics": {
+      "label": "saves",
+      "oos_mean_pred": 23.169,
+      "oos_mean_actual": 23.477,
+      "oos_mean_bias_actual_minus_pred": 0.308,
+      "picks_by_side": {
+        "under": 48,
+        "over": 7
+      },
+      "record_by_side": [
+        {
+          "label": "saves over",
+          "n": 7,
+          "wins": 5,
+          "losses": 2,
+          "pushes": 0,
+          "hit_rate": 0.7143,
+          "units": 2.06,
+          "roi": 0.294,
+          "avg_breakeven": 0.5428
+        },
+        {
+          "label": "saves under",
+          "n": 48,
+          "wins": 29,
+          "losses": 19,
+          "pushes": 0,
+          "hit_rate": 0.6042,
+          "units": 6.0,
+          "roi": 0.1249,
+          "avg_breakeven": 0.5344
+        }
+      ],
+      "record_by_edge": [
+        {
+          "label": "saves edge 0-3%",
+          "n": 16,
+          "wins": 12,
+          "losses": 4,
+          "pushes": 0,
+          "hit_rate": 0.75,
+          "units": 5.95,
+          "roi": 0.3718,
+          "avg_breakeven": 0.5406
+        },
+        {
+          "label": "saves edge 3-6%",
+          "n": 23,
+          "wins": 14,
+          "losses": 9,
+          "pushes": 0,
+          "hit_rate": 0.6087,
+          "units": 3.24,
+          "roi": 0.1407,
+          "avg_breakeven": 0.5314
+        },
+        {
+          "label": "saves edge 6-10%",
+          "n": 11,
+          "wins": 5,
+          "losses": 6,
+          "pushes": 0,
+          "hit_rate": 0.4545,
+          "units": -1.6,
+          "roi": -0.1454,
+          "avg_breakeven": 0.5385
+        },
+        {
+          "label": "saves edge 10%+",
+          "n": 5,
+          "wins": 3,
+          "losses": 2,
+          "pushes": 0,
+          "hit_rate": 0.6,
+          "units": 0.47,
+          "roi": 0.0933,
+          "avg_breakeven": 0.5317
+        }
+      ],
+      "hit_vs_breakeven_z": 1.23
+    },
+    "model_md5": "60c79c06c81af7c7ad811b1ddf3d3495",
+    "bias_corrected": {
+      "backtest": [
+        {
+          "label": "saves_bc all (edge>0 at D)",
+          "n": 50,
+          "wins": 29,
+          "losses": 21,
+          "pushes": 0,
+          "hit_rate": 0.58,
+          "units": 4.2,
+          "roi": 0.084,
+          "avg_breakeven": 0.5329
+        },
+        {
+          "label": "saves_bc in band (price >= -150)",
+          "n": 50,
+          "wins": 29,
+          "losses": 21,
+          "pushes": 0,
+          "hit_rate": 0.58,
+          "units": 4.2,
+          "roi": 0.084,
+          "avg_breakeven": 0.5329
+        },
+        {
+          "label": "saves_bc outside band (worse than -150)",
+          "n": 0,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "hit_rate": null,
+          "units": null,
+          "roi": null,
+          "avg_breakeven": null,
+          "note": "no priced graded sides"
+        }
+      ],
+      "diagnostics": {
+        "label": "saves_bc",
+        "oos_mean_pred": 23.45,
+        "oos_mean_actual": 23.477,
+        "oos_mean_bias_actual_minus_pred": 0.027,
+        "picks_by_side": {
+          "under": 39,
+          "over": 11
+        },
+        "record_by_side": [
+          {
+            "label": "saves_bc over",
+            "n": 11,
+            "wins": 8,
+            "losses": 3,
+            "pushes": 0,
+            "hit_rate": 0.7273,
+            "units": 3.88,
+            "roi": 0.3524,
+            "avg_breakeven": 0.5327
+          },
+          {
+            "label": "saves_bc under",
+            "n": 39,
+            "wins": 21,
+            "losses": 18,
+            "pushes": 0,
+            "hit_rate": 0.5385,
+            "units": 0.32,
+            "roi": 0.0083,
+            "avg_breakeven": 0.533
+          }
+        ],
+        "record_by_edge": [
+          {
+            "label": "saves_bc edge 0-3%",
+            "n": 24,
+            "wins": 14,
+            "losses": 10,
+            "pushes": 0,
+            "hit_rate": 0.5833,
+            "units": 2.47,
+            "roi": 0.1027,
+            "avg_breakeven": 0.5291
+          },
+          {
+            "label": "saves_bc edge 3-6%",
+            "n": 13,
+            "wins": 9,
+            "losses": 4,
+            "pushes": 0,
+            "hit_rate": 0.6923,
+            "units": 3.79,
+            "roi": 0.2913,
+            "avg_breakeven": 0.5321
+          },
+          {
+            "label": "saves_bc edge 6-10%",
+            "n": 11,
+            "wins": 6,
+            "losses": 5,
+            "pushes": 0,
+            "hit_rate": 0.5455,
+            "units": -0.05,
+            "roi": -0.0049,
+            "avg_breakeven": 0.547
+          },
+          {
+            "label": "saves_bc edge 10%+",
+            "n": 2,
+            "wins": 0,
+            "losses": 2,
+            "pushes": 0,
+            "hit_rate": 0.0,
+            "units": -2.0,
+            "roi": -1.0,
+            "avg_breakeven": 0.5061
+          }
+        ],
+        "hit_vs_breakeven_z": 0.67
+      },
+      "rule": "mu + mean(saves - mu) over 2026 goalie-games strictly before the game date (min 50)"
+    },
+    "period": "selection/in-sample (games through 2026-11-22); not counted toward the 100-side bar",
     "features": [
       "rest",
       "b2b",
@@ -249,5 +497,5 @@
     ],
     "train_n": 6469
   },
-  "elapsed_s": 3.5
+  "elapsed_s": 26.6
 }

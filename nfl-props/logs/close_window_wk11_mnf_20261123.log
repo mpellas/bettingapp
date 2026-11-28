@@ -1,0 +1,50 @@
+---
+pid: 383529
+cwd: "/workspace/nfl-props"
+command: "ops/close_window_capture.sh --week 11 --kickoff 2026-11-23T17:15-08:00"
+title: "Start week 11 MNF close-window capture in background"
+status: succeeded
+started_at: 2026-11-24T00:49:41.902Z
+running_for_ms: 1485262  
+---
+2026-11-23T16:49:47-08:00 kickoff=2026-11-23T17:15-08:00 window_start=2026-11-23T16:47:00-08:00 dry_run=0
+2026-11-23T16:49:49-08:00 one-shot capture exit 0
+2026-11-23T16:49:51-08:00 snaplines 2026 wk11 exit 0
+2026-11-23T16:49:51-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-11-23T16:49:05-08:00 (46s ago) last_capture=2026-11-23T16:49:05-08:00 (46s ago) recent_failed_passes=0 next_kickoff_min=25.9
+2026-11-23T16:49:52-08:00 STATUS OK
+2026-11-23T16:52:54-08:00 one-shot capture exit 0
+2026-11-23T16:52:56-08:00 snaplines 2026 wk11 exit 0
+2026-11-23T16:52:56-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-11-23T16:52:12-08:00 (44s ago) last_capture=2026-11-23T16:52:12-08:00 (44s ago) recent_failed_passes=0 next_kickoff_min=22.8
+2026-11-23T16:52:57-08:00 STATUS OK
+2026-11-23T16:55:59-08:00 one-shot capture exit 0
+2026-11-23T16:56:01-08:00 snaplines 2026 wk11 exit 0
+2026-11-23T16:56:01-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-11-23T16:55:14-08:00 (47s ago) last_capture=2026-11-23T16:55:15-08:00 (46s ago) recent_failed_passes=0 next_kickoff_min=19.7
+2026-11-23T16:56:02-08:00 STATUS OK
+2026-11-23T16:59:04-08:00 one-shot capture exit 0
+2026-11-23T16:59:06-08:00 snaplines 2026 wk11 exit 0
+2026-11-23T16:59:06-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-11-23T16:58:17-08:00 (49s ago) last_capture=2026-11-23T16:58:17-08:00 (49s ago) recent_failed_passes=0 next_kickoff_min=16.7
+2026-11-23T16:59:07-08:00 STATUS OK
+2026-11-23T17:02:09-08:00 one-shot capture exit 0
+2026-11-23T17:02:10-08:00 snaplines 2026 wk11 exit 0
+2026-11-23T17:02:11-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-11-23T17:01:24-08:00 (47s ago) last_capture=2026-11-23T17:01:24-08:00 (47s ago) recent_failed_passes=0 next_kickoff_min=13.6
+2026-11-23T17:02:12-08:00 STATUS OK
+2026-11-23T17:05:14-08:00 one-shot capture exit 0
+2026-11-23T17:05:15-08:00 snaplines 2026 wk11 exit 0
+2026-11-23T17:05:15-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-11-23T17:04:26-08:00 (49s ago) last_capture=2026-11-23T17:04:26-08:00 (49s ago) recent_failed_passes=0 next_kickoff_min=10.6
+2026-11-23T17:05:16-08:00 STATUS OK
+2026-11-23T17:08:19-08:00 one-shot capture exit 0
+2026-11-23T17:08:20-08:00 snaplines 2026 wk11 exit 0
+2026-11-23T17:08:20-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-11-23T17:07:28-08:00 (52s ago) last_capture=2026-11-23T17:07:28-08:00 (52s ago) recent_failed_passes=0 next_kickoff_min=7.5
+2026-11-23T17:08:21-08:00 STATUS OK
+2026-11-23T17:11:24-08:00 one-shot capture exit 0
+2026-11-23T17:11:25-08:00 snaplines 2026 wk11 exit 0
+2026-11-23T17:11:25-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-11-23T17:10:36-08:00 (49s ago) last_capture=2026-11-23T17:10:36-08:00 (49s ago) recent_failed_passes=0 next_kickoff_min=4.4
+2026-11-23T17:11:26-08:00 STATUS OK
+2026-11-23T17:14:26-08:00 done: 8 captures in close window
+C rows by event: {401873066: 22, 401873074: 23, 401873077: 22, 401873078: 24}
+
+---
+exit_code: 0
+elapsed_ms: 1485261
+ended_at: 2026-11-24T01:14:27.163Z
+---
