@@ -20,3 +20,30 @@ gitleaks also flagged six ESPN boxscore `publishedkey` fields (public recap cont
 ## Scanners
 
 See the Secret scanning section of the top-level README for gitleaks and custom-scan results.
+
+
+## Ticket IDs, account balances, and copied bets files (added 2026-11-29)
+
+The public export must not contain sportsbook ticket IDs or account balances, and it must not include copied user bets files that carry those values. This is a forward-only rule: history is not rewritten, so older commits may still contain the pre-redaction text.
+
+| Export path | Kind | What was done |
+|---|---|---|
+| `nhl-sog/NOTES.md` | DraftKings ticket IDs, Fliff pick/ticket IDs, DK/Fliff account balances | Each ID and balance amount replaced with `[redacted]`. Bet descriptions (player, line, result, stake) were left intact. |
+| `props-finder/user_bets/NOTES.md` | Same | Same replacement. |
+| `reviews/tester1-review/check_item7_clv/NOTES.md`, `reviews/tester1-review/papertest_audit_20261102/live_copy/NOTES.md`, `reviews/tester1-review/xcheck_fixes_20261109/nhl_NOTES.md` | Copies of the same NOTES block | Same replacement. |
+| `reviews/tester2-review/20261103_stale_lineup.diff` | Diff hunk containing ticket IDs | Ticket IDs replaced with `[redacted]`. |
+| `EXCLUDED.md` | Account balance amounts cited as the reason a slip or video was omitted | Dollar amounts next to "account balance" replaced with `[redacted]`. The omission reason itself was kept. |
+| `nhl-sog/user_bets.csv`, `reviews/tester1-review/nhl_check_20261126/in/user_bets.csv`, `reviews/tester1-review/xcheck_majority_20261109/src/nhl-sog_user_bets.csv` | Copied bets files that included a DraftKings ticket ID and a Fliff pick ID | **Removed** from the export. |
+| `reviews/tester1-review/xcheck_majority_20261109/src/user_bets/bets.csv`, `reviews/tester1-review/check_item7_clv/bets.csv` | Review copies of the user bets log | **Removed** from the export. |
+| `props-finder/user_bets/bets.csv` (and dated backups) | Official real-bets log | **Kept.** These files have no ticket-ID or balance columns. Bet-slip stills under `nhl-sog/user_bets/` that already passed the no-balance screen were also kept. |
+
+### Rules for future syncs
+
+There is no checked-in sync script that copies live box paths into this repo. If one is added, or when a sync is done by hand:
+
+- Do **not** edit the live working file `/workspace/nhl-sog/NOTES.md` on the box. That file may keep ticket IDs and balances for internal use.
+- If `nhl-sog/NOTES.md` (or any other notes copy) is copied into the export, run `.export-meta/redact_on_export.py` on the export copy after the copy, so ticket IDs and account balances are replaced with `[redacted]` in the export only.
+- Do not copy `user_bets.csv` files that contain ticket IDs or balances (including review-tree copies). `props-finder/user_bets/bets.csv` may be included only if it still has no ticket-ID or balance fields.
+- Do not rewrite git history or force-push to remove older copies. Tell reviewers that pre-redaction values remain in older commits.
+
+A helper at `.export-meta/redact_on_export.py` (gitignored export scaffolding, not part of this repo) applies the same replacements. It writes only to paths under the export checkout and refuses to edit the live working `/workspace/nhl-sog/NOTES.md`.

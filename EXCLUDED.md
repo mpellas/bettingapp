@@ -68,7 +68,7 @@ Included only when the image is a bet slip with no account balance, username, or
 
 | Path | Size | Why |
 |---|---|---|
-| `/workspace/nhl-sog/user_bets/20261103_cb_crosby_johnston.jpg` | 276K | Chalkboard slip also shows a $36.08 account balance in the header |
+| `/workspace/nhl-sog/user_bets/20261103_cb_crosby_johnston.jpg` | 276K | Chalkboard slip also shows a $[redacted] account balance in the header |
 | `/workspace/chalkboard/f_01.png` … `f_06.png` | ~330K each | Chalkboard lobby/promo screens, not bet slips, with a personal notification name in the status bar |
 | `/workspace/chalkboard/cb_20261102.mp4` | 1.3M | Same lobby, plus account promo state |
 | `/workspace/bets_oct15.mp4` | 966K | DraftKings My Activity recording (bet IDs / history UI) |
@@ -78,7 +78,7 @@ Included only when the image is a bet slip with no account balance, username, or
 | `/workspace/vids/room_0947.mp4` | 3.2M | Byte-identical to `slips_1025.mp4` |
 | `/workspace/uploads/bets_oct18.mp4` | 2.5M | Sportsbook bet-history recording |
 | `/workspace/uploads/bets_oct19.mp4` | 1.9M | Sportsbook bet-history recording |
-| `/workspace/videos/bets_20261109.mp4` | 4.8M | Chalkboard entries; sampled frames show a $42.58 account balance |
+| `/workspace/videos/bets_20261109.mp4` | 4.8M | Chalkboard entries; sampled frames show a $[redacted] account balance |
 | `/workspace/videos/bets_scroll_20261018.mp4` | 3.8M | Sportsbook bet-history scroll |
 | `/workspace/videos/dk_bets_20261109.mp4` | 2.6M | DraftKings My Activity; sampled frames show $1.39 cash and $13.83 bonus |
 | `/workspace/videos/fliff_bets_20261109.mp4` | 3.1M | Fliff My Picks; sampled frames show 6.25 Fliff Cash |
