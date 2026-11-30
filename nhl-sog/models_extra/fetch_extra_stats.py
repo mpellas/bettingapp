@@ -83,7 +83,9 @@ def get(kind, rep, season, a, b):
         data = j.get('data') or []
         rows += data
         start += 100
-        if not data or start >= j.get('total', 0):
+        # 2026-11-29 Tester1: a missing 'total' used to stop after one page (silent truncation).
+        # Now: stop on an empty or short page, or when a reported total is reached.
+        if not data or len(data) < 100 or ('total' in j and start >= j['total']):
             break
     return rows
 

@@ -45,7 +45,11 @@ KINDS = {  # name: (api kind, cols attr, seed file in data/, dedupe key)
     'team':   ('team', 'TEAM_COLS', 'team_games_2026.pkl', ['gameId', 'teamId']),
 }
 LEDGER_COLS = ['model', 'period', 'game_date', 'date', 'event', 'game', 'espn_id', 'playerId', 'player', 'line',
-               'pick', 'pick_price', 'pick_edge', 'p_over', 'mu', 'pick_result', 'first_scored_utc', 'updated_utc']
+               'pick', 'pick_price', 'pick_edge', 'p_over', 'mu', 'pick_result', 'first_scored_utc', 'updated_utc',
+               'start_utc', 'written_before_start']
+# start_utc / written_before_start (added Nov 29, 2026, Tester2, audit item 2): every pick carries the game's start
+# time and whether first_scored_utc (the moment the pick was first written) came before it. Picks written after the
+# start stay in the ledger but are labeled, so the forward record can be reported pregame-only.
 
 
 def refresh_forward(today):
@@ -147,13 +151,21 @@ def score_forward():
         t = pair[pair.pick.notna()].copy()
         if not len(t):
             continue
-        g = graded.drop_duplicates(['event', 'espn_id', 'line'])[['event', 'espn_id', 'line', 'game_date']]
+        gcols = ['event', 'espn_id', 'line', 'game_date'] + ([] if 'start_utc' in t.columns else ['start_utc'])
+        g = graded.drop_duplicates(['event', 'espn_id', 'line'])[gcols]
         t = t.merge(g, on=['event', 'espn_id', 'line'], how='left')
         t['mu'] = np.nan
         t['model'] = model
         t['period'] = 'forward'
         rows.append(t)
     return (pd.concat(rows, ignore_index=True) if rows else pd.DataFrame()), held
+
+
+def _before_start(written, start):
+    if start is None:
+        return pd.Series(np.nan, index=written.index, dtype=object)
+    w = pd.to_datetime(written, utc=True, errors='coerce'); st = pd.to_datetime(start, utc=True, errors='coerce')
+    return (w < st).where(st.notna() & w.notna())
 
 
 def update_ledger(new):
@@ -164,11 +176,15 @@ def update_ledger(new):
     new = new.copy()
     new['event'] = new.event.astype(str); new['espn_id'] = new.espn_id.astype(str)
     new['first_scored_utc'] = now; new['updated_utc'] = now
+    new['written_before_start'] = _before_start(new['first_scored_utc'], new.get('start_utc'))
     for c in LEDGER_COLS:
         if c not in new.columns:
             new[c] = np.nan
     new = new[LEDGER_COLS]
     key = ['model', 'event', 'espn_id', 'line']
+    for c in LEDGER_COLS:
+        if c not in old.columns:
+            old[c] = np.nan
     if len(old):
         old = old.set_index(key)
         upd = new.set_index(key)
@@ -240,7 +256,7 @@ def run():
         s = _summ(d, f'{model} selection-period in-band (in-sample, not counted)')
         lines.append(_fmt(s))
         cumulative.append({'market': model, 'period': 'selection', **s})
-    lines.append('puckline: outcome-only (no graded captured puckline prices yet)')
+    lines.append(_puckline_note())  # 2026-11-29 Tester1: was a hard-coded "no graded prices" line
     if cumulative:
         pd.DataFrame(cumulative).to_csv(os.path.join(SHADOW, 'summary.csv'), index=False)
     head = (f'shadow models (forward from {FORWARD_START}; stats through {data_through}; +{n_new} new sides'
@@ -249,6 +265,22 @@ def run():
     msg = head + ' | '.join(lines)
     print(msg)
     open(os.path.join(SHADOW, 'last_run.txt'), 'w').write(msg + '\n')
+
+
+def _puckline_note():
+    """Report what extra_markets/graded/nhl_puckline.csv actually holds (market rows, not model picks)."""
+    p = os.path.join(ROOT, 'extra_markets', 'graded', 'nhl_puckline.csv')
+    if not os.path.exists(p):
+        return 'puckline: no graded puckline file'
+    try:
+        d = pd.read_csv(p)
+    except Exception as x:
+        return f'puckline: graded file unreadable ({x})'
+    g = d[d.get('result', pd.Series(dtype=str)).isin(['win', 'loss', 'push'])] if 'result' in d else d.iloc[0:0]
+    n_d = int(g['price_D'].notna().sum()) if 'price_D' in g else 0
+    n_c = int(g['price_close'].notna().sum()) if 'price_close' in g else 0
+    return (f'puckline: {len(g)} graded market rows ({n_d} with D price, {n_c} with close price); '
+            f'shadow puckline model is still scored on outcome only, not as priced picks')
 
 
 if __name__ == '__main__':

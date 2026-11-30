@@ -13,8 +13,8 @@ from datetime import datetime, timedelta
 import pandas as pd
 
 NHL = "/workspace/nhl-sog"
-ENH = "/workspace/tester1-review/enh1_promo_under"
-CH = "/workspace/tester1-review/item4_overbias/challenger"
+ENH = os.environ.get("SHADOW_ENH_DIR", "/workspace/tester1-review/enh1_promo_under")  # 2026-11-29: override for a GitHub checkout
+CH = os.environ.get("SHADOW_CH_DIR", "/workspace/tester1-review/item4_overbias/challenger")  # 2026-11-29: override for a GitHub checkout
 E8 = "/workspace/nhl-sog/shadow/edge8_band"
 V2 = "/workspace/nhl-sog/challenger_v2"
 sys.path.insert(0, E8)

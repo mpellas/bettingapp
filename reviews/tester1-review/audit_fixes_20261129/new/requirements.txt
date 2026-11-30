@@ -1,0 +1,12 @@
+# nhl-sog live pipeline (window pass, capture, grading, shadow trackers). Python 3.13.
+# Pinned to the versions installed on the box as of 2026-11-29 (the ones the live card ran on).
+pandas==3.0.6
+numpy==2.5.5
+scipy==1.18.1
+requests==2.34.2
+openpyxl==3.1.5
+lightgbm==4.7.0
+pyyaml==6.0.3
+# Research only (research/team_to_player_shots/), not needed for the live pipeline and not installed on the box:
+# matplotlib
+# statsmodels

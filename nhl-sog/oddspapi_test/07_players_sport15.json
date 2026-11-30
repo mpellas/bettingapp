@@ -1,0 +1,5106 @@
+{
+  "saved_at": "2026-11-30T00:33:43.176859+00:00",
+  "endpoint": "/v4/players",
+  "params": {
+    "sportId": "15"
+  },
+  "safe_url": "https://api.oddspapi.io/v4/players?sportId=15&apiKey=REDACTED",
+  "status_code": 200,
+  "elapsed_s": 0.373,
+  "response_headers": {
+    "Date": "Mon, 30 Nov 2026 00:33:43 GMT",
+    "Content-Type": "application/json; charset=utf-8"
+  },
+  "body": {
+    "participants": {
+      "3689": {
+        "players": [
+          {
+            "playerId": 30194,
+            "playerName": "Foligno, Nick"
+          },
+          {
+            "playerId": 43021,
+            "playerName": "Bogosian, Zach"
+          },
+          {
+            "playerId": 133684,
+            "playerName": "Brodin, Jonas"
+          },
+          {
+            "playerId": 146331,
+            "playerName": "Spurgeon, Jared"
+          },
+          {
+            "playerId": 225138,
+            "playerName": "Foligno, Marcus"
+          },
+          {
+            "playerId": 351834,
+            "playerName": "McCarron, Mike"
+          },
+          {
+            "playerId": 353322,
+            "playerName": "Hartman, Ryan"
+          },
+          {
+            "playerId": 612400,
+            "playerName": "Kaprizov, Kirill"
+          },
+          {
+            "playerId": 780026,
+            "playerName": "Eriksson Ek, Joel"
+          },
+          {
+            "playerId": 854482,
+            "playerName": "Coleman, Blake"
+          },
+          {
+            "playerId": 904540,
+            "playerName": "Trenin, Yakov"
+          },
+          {
+            "playerId": 983747,
+            "playerName": "Gustavsson, Filip"
+          },
+          {
+            "playerId": 984901,
+            "playerName": "Kiersted, Matt"
+          },
+          {
+            "playerId": 1213236,
+            "playerName": "Sturm, Nico"
+          },
+          {
+            "playerId": 1650155,
+            "playerName": "Boldy, Matt"
+          },
+          {
+            "playerId": 1650625,
+            "playerName": "Brink, Bobby"
+          },
+          {
+            "playerId": 1722688,
+            "playerName": "Wallstedt, Jesper"
+          },
+          {
+            "playerId": 2070599,
+            "playerName": "Danila, Yurov"
+          },
+          {
+            "playerId": 2102984,
+            "playerName": "Faber, Brock"
+          },
+          {
+            "playerId": 2208718,
+            "playerName": "Shabanov, Max"
+          },
+          {
+            "playerId": 2240565,
+            "playerName": "Spacek, David"
+          },
+          {
+            "playerId": 2241235,
+            "playerName": "Gustafsson Nyberg, Viking"
+          }
+        ]
+      },
+      "3678": {
+        "players": [
+          {
+            "playerId": 228873,
+            "playerName": "Zucker, Jason"
+          },
+          {
+            "playerId": 608376,
+            "playerName": "Carrick, Sam"
+          },
+          {
+            "playerId": 834029,
+            "playerName": "Lyon, Alex"
+          },
+          {
+            "playerId": 983661,
+            "playerName": "Thompson, Tage"
+          },
+          {
+            "playerId": 984109,
+            "playerName": "Malenstyn, Beck"
+          },
+          {
+            "playerId": 1048481,
+            "playerName": "Luukkonen, Ukko-Pekka"
+          },
+          {
+            "playerId": 1071146,
+            "playerName": "Dahlin, Rasmus"
+          },
+          {
+            "playerId": 1117323,
+            "playerName": "Timmins, Conor"
+          },
+          {
+            "playerId": 1117811,
+            "playerName": "Norris, Josh"
+          },
+          {
+            "playerId": 1401469,
+            "playerName": "McLeod, Ryan"
+          },
+          {
+            "playerId": 1401477,
+            "playerName": "Samuelsson, Mattias"
+          },
+          {
+            "playerId": 1487496,
+            "playerName": "Metsa, Zach"
+          },
+          {
+            "playerId": 1650185,
+            "playerName": "Krebs, Peyton"
+          },
+          {
+            "playerId": 1650597,
+            "playerName": "Ellis, Colten"
+          },
+          {
+            "playerId": 1884606,
+            "playerName": "Crevier, Louis"
+          },
+          {
+            "playerId": 2064985,
+            "playerName": "Power, Owen"
+          },
+          {
+            "playerId": 2066981,
+            "playerName": "Quinn, Jack"
+          },
+          {
+            "playerId": 2126870,
+            "playerName": "Kulich, Jiri"
+          },
+          {
+            "playerId": 2174732,
+            "playerName": "Zellweger, Olen"
+          },
+          {
+            "playerId": 2181484,
+            "playerName": "Doan, Josh"
+          },
+          {
+            "playerId": 2191524,
+            "playerName": "Kozak, Tyson"
+          },
+          {
+            "playerId": 2241345,
+            "playerName": "Ostlund, Noah"
+          },
+          {
+            "playerId": 2565227,
+            "playerName": "Benson, Zach"
+          }
+        ]
+      },
+      "3699": {
+        "players": [
+          {
+            "playerId": 179401,
+            "playerName": "Ristolainen, Rasmus"
+          },
+          {
+            "playerId": 180841,
+            "playerName": "Couturier, Sean"
+          },
+          {
+            "playerId": 852944,
+            "playerName": "Konecny, Travis"
+          },
+          {
+            "playerId": 895794,
+            "playerName": "Acciari, Noel"
+          },
+          {
+            "playerId": 899388,
+            "playerName": "Sanheim, Travis"
+          },
+          {
+            "playerId": 905212,
+            "playerName": "Bunting, Michael"
+          },
+          {
+            "playerId": 905428,
+            "playerName": "Dvorak, Christian"
+          },
+          {
+            "playerId": 978493,
+            "playerName": "Seeler, Nick"
+          },
+          {
+            "playerId": 984121,
+            "playerName": "Woll, Joseph"
+          },
+          {
+            "playerId": 986559,
+            "playerName": "Vladar, Dan"
+          },
+          {
+            "playerId": 1117349,
+            "playerName": "Tippett, Owen"
+          },
+          {
+            "playerId": 1144946,
+            "playerName": "Cates, Noah"
+          },
+          {
+            "playerId": 1596706,
+            "playerName": "Benoit, Simon"
+          },
+          {
+            "playerId": 1650163,
+            "playerName": "York, Cam"
+          },
+          {
+            "playerId": 1650171,
+            "playerName": "Zegras, Trevor"
+          },
+          {
+            "playerId": 1980389,
+            "playerName": "Drysdale, Jamie"
+          },
+          {
+            "playerId": 2005009,
+            "playerName": "Jiricek, David"
+          },
+          {
+            "playerId": 2072747,
+            "playerName": "Foerster, Tyson"
+          },
+          {
+            "playerId": 2212668,
+            "playerName": "Michkov, Matvei"
+          },
+          {
+            "playerId": 2378901,
+            "playerName": "Knuble, Cole"
+          },
+          {
+            "playerId": 2385663,
+            "playerName": "Bonk, Oliver"
+          },
+          {
+            "playerId": 2468577,
+            "playerName": "Barkey, Denver"
+          },
+          {
+            "playerId": 2921395,
+            "playerName": "Martone, Porter"
+          }
+        ]
+      },
+      "3697": {
+        "players": [
+          {
+            "playerId": 31007,
+            "playerName": "Crosby, Sidney"
+          },
+          {
+            "playerId": 31010,
+            "playerName": "Malkin, Evgeni"
+          },
+          {
+            "playerId": 31892,
+            "playerName": "Letang, Kris"
+          },
+          {
+            "playerId": 34592,
+            "playerName": "Karlsson, Erik"
+          },
+          {
+            "playerId": 308098,
+            "playerName": "Rakell, Rickard"
+          },
+          {
+            "playerId": 754086,
+            "playerName": "Van Riemsdyk, Trevor"
+          },
+          {
+            "playerId": 772491,
+            "playerName": "Kuzmenko, Andrei"
+          },
+          {
+            "playerId": 852974,
+            "playerName": "Novak, Tommy"
+          },
+          {
+            "playerId": 983613,
+            "playerName": "Girard, Samuel"
+          },
+          {
+            "playerId": 1052929,
+            "playerName": "Brazeau, Justin"
+          },
+          {
+            "playerId": 1503009,
+            "playerName": "Dewar, Connor"
+          },
+          {
+            "playerId": 1503069,
+            "playerName": "Stastney, Spencer"
+          },
+          {
+            "playerId": 1574784,
+            "playerName": "Silovs, Arturs"
+          },
+          {
+            "playerId": 1650193,
+            "playerName": "Korczak, Kaedan"
+          },
+          {
+            "playerId": 1651953,
+            "playerName": "Chinakhov, Yegor"
+          },
+          {
+            "playerId": 1726708,
+            "playerName": "Lizotte, Blake"
+          },
+          {
+            "playerId": 1837062,
+            "playerName": "Carlile, Declan"
+          },
+          {
+            "playerId": 2067021,
+            "playerName": "Lapierre, Hendrix"
+          },
+          {
+            "playerId": 2175192,
+            "playerName": "Koivunen, Ville"
+          },
+          {
+            "playerId": 2189786,
+            "playerName": "Hayes, Avery"
+          },
+          {
+            "playerId": 2248247,
+            "playerName": "Murashov, Sergei"
+          },
+          {
+            "playerId": 2322759,
+            "playerName": "McGroarty, Rutger"
+          },
+          {
+            "playerId": 2988647,
+            "playerName": "Kindel, Benjamin"
+          }
+        ]
+      },
+      "5731": {
+        "players": [
+          {
+            "playerId": 28797,
+            "playerName": "Sateri, Harri"
+          },
+          {
+            "playerId": 42610,
+            "playerName": "Sallinen, Jere"
+          },
+          {
+            "playerId": 42650,
+            "playerName": "Rajala, Toni"
+          },
+          {
+            "playerId": 88378,
+            "playerName": "Vatanen, Sami"
+          },
+          {
+            "playerId": 133950,
+            "playerName": "Rissanen, Rasmus"
+          },
+          {
+            "playerId": 179359,
+            "playerName": "Jarvinen, Jan-Mikael"
+          },
+          {
+            "playerId": 179399,
+            "playerName": "Lehtonen, Mikko"
+          },
+          {
+            "playerId": 276363,
+            "playerName": "Riikola, Juuso"
+          },
+          {
+            "playerId": 350716,
+            "playerName": "Seppala, Mikael"
+          },
+          {
+            "playerId": 350764,
+            "playerName": "Manninen, Sakari"
+          },
+          {
+            "playerId": 350766,
+            "playerName": "Maenalanen, Saku"
+          },
+          {
+            "playerId": 599778,
+            "playerName": "Niku, Sami"
+          },
+          {
+            "playerId": 599784,
+            "playerName": "Nattinen, Julius"
+          },
+          {
+            "playerId": 599980,
+            "playerName": "Bjorninen, Hannes"
+          },
+          {
+            "playerId": 895064,
+            "playerName": "Salo, Robin"
+          },
+          {
+            "playerId": 895856,
+            "playerName": "Saarijarvi, Vili"
+          },
+          {
+            "playerId": 904106,
+            "playerName": "Honka, Julius"
+          },
+          {
+            "playerId": 933394,
+            "playerName": "Ruotsalainen, Arttu"
+          },
+          {
+            "playerId": 972103,
+            "playerName": "Kuokkanen, Janne"
+          },
+          {
+            "playerId": 984085,
+            "playerName": "Borgstrom, Henrik"
+          },
+          {
+            "playerId": 988191,
+            "playerName": "Larmi, Emil"
+          },
+          {
+            "playerId": 1004609,
+            "playerName": "Nurmi, Markus"
+          },
+          {
+            "playerId": 1052851,
+            "playerName": "Oksanen, Ahti"
+          },
+          {
+            "playerId": 1088324,
+            "playerName": "Mattila, Jesper"
+          },
+          {
+            "playerId": 1144904,
+            "playerName": "Laaksonen, Oskari"
+          },
+          {
+            "playerId": 1266878,
+            "playerName": "Honka, Anttoni"
+          },
+          {
+            "playerId": 1267860,
+            "playerName": "Pajuniemi, Lauri"
+          },
+          {
+            "playerId": 1387625,
+            "playerName": "Ignatjew, Waltteri"
+          },
+          {
+            "playerId": 1403235,
+            "playerName": "Kivenmaki, Otto"
+          },
+          {
+            "playerId": 1422425,
+            "playerName": "Pakkila, Eetu"
+          },
+          {
+            "playerId": 1503115,
+            "playerName": "Kinnunen, Santtu"
+          },
+          {
+            "playerId": 1575952,
+            "playerName": "Hatakka, Santeri"
+          },
+          {
+            "playerId": 1578822,
+            "playerName": "Puistola, Patrik"
+          },
+          {
+            "playerId": 1596834,
+            "playerName": "Nikkanen, Henri"
+          },
+          {
+            "playerId": 1646004,
+            "playerName": "Merela, Waltteri"
+          },
+          {
+            "playerId": 1709355,
+            "playerName": "Erholtz, Eemil"
+          },
+          {
+            "playerId": 1880086,
+            "playerName": "Korhonen, Benjamin"
+          },
+          {
+            "playerId": 1938430,
+            "playerName": "Ojantakanen, Valtteri"
+          },
+          {
+            "playerId": 1958439,
+            "playerName": "Viro, Eemil"
+          },
+          {
+            "playerId": 2010897,
+            "playerName": "Tukiainen, Leevi"
+          },
+          {
+            "playerId": 2034561,
+            "playerName": "Maenpaa, Juuso"
+          },
+          {
+            "playerId": 2038245,
+            "playerName": "Puhakka, Petteri"
+          },
+          {
+            "playerId": 2067987,
+            "playerName": "Maatta, Rami"
+          },
+          {
+            "playerId": 2208830,
+            "playerName": "Paivarinta, Sami"
+          }
+        ]
+      },
+      "3675": {
+        "players": [
+          {
+            "playerId": 88366,
+            "playerName": "Granlund, Mikael"
+          },
+          {
+            "playerId": 264567,
+            "playerName": "Husso, Ville"
+          },
+          {
+            "playerId": 311622,
+            "playerName": "Killorn, Alex"
+          },
+          {
+            "playerId": 824144,
+            "playerName": "Brossoit, Laurent"
+          },
+          {
+            "playerId": 865064,
+            "playerName": "Vatrano, Frank"
+          },
+          {
+            "playerId": 1088190,
+            "playerName": "Terry, Troy"
+          },
+          {
+            "playerId": 1216160,
+            "playerName": "Malott, Jeff"
+          },
+          {
+            "playerId": 1267174,
+            "playerName": "Dostal, Lukas"
+          },
+          {
+            "playerId": 1650617,
+            "playerName": "Caulfield, Judd"
+          },
+          {
+            "playerId": 1770268,
+            "playerName": "LaCombe, Jackson"
+          },
+          {
+            "playerId": 1770350,
+            "playerName": "Nesterenko, Nikita"
+          },
+          {
+            "playerId": 2072741,
+            "playerName": "Colangelo, Sam"
+          },
+          {
+            "playerId": 2079243,
+            "playerName": "Moore, Ian"
+          },
+          {
+            "playerId": 2102988,
+            "playerName": "Helleson, Drew"
+          },
+          {
+            "playerId": 2181520,
+            "playerName": "Hinds, Tyson"
+          },
+          {
+            "playerId": 2230938,
+            "playerName": "Carlsson, Leo"
+          },
+          {
+            "playerId": 2243915,
+            "playerName": "Gauthier, Cutter"
+          },
+          {
+            "playerId": 2322783,
+            "playerName": "Luneau, Tristan"
+          },
+          {
+            "playerId": 2322809,
+            "playerName": "Mintyukov, Pavel"
+          },
+          {
+            "playerId": 2385683,
+            "playerName": "Myatovic, Nico"
+          },
+          {
+            "playerId": 2743971,
+            "playerName": "Solberg, Stian"
+          },
+          {
+            "playerId": 2971774,
+            "playerName": "Washe, Tim"
+          },
+          {
+            "playerId": 2985595,
+            "playerName": "McQueen, Roger"
+          }
+        ]
+      },
+      "3685": {
+        "players": [
+          {
+            "playerId": 182283,
+            "playerName": "Faulk, Justin"
+          },
+          {
+            "playerId": 266577,
+            "playerName": "Arvidsson, Viktor"
+          },
+          {
+            "playerId": 326123,
+            "playerName": "Gibson, John"
+          },
+          {
+            "playerId": 382576,
+            "playerName": "Englund, Andreas"
+          },
+          {
+            "playerId": 781560,
+            "playerName": "Chiarot, Ben"
+          },
+          {
+            "playerId": 821600,
+            "playerName": "Copp, Andrew"
+          },
+          {
+            "playerId": 908618,
+            "playerName": "Kolesar, Keegan"
+          },
+          {
+            "playerId": 983761,
+            "playerName": "DeBrincat, Alex"
+          },
+          {
+            "playerId": 986557,
+            "playerName": "Compher, J.T."
+          },
+          {
+            "playerId": 1117317,
+            "playerName": "Rasmussen, Michael"
+          },
+          {
+            "playerId": 1124161,
+            "playerName": "Tarasov, Danil"
+          },
+          {
+            "playerId": 1213024,
+            "playerName": "Appleton, Mason"
+          },
+          {
+            "playerId": 1402339,
+            "playerName": "Bernard-Docker, Jacob"
+          },
+          {
+            "playerId": 1590860,
+            "playerName": "Raymond, Lucas"
+          },
+          {
+            "playerId": 1598328,
+            "playerName": "Seider, Moritz"
+          },
+          {
+            "playerId": 1632708,
+            "playerName": "Johansson, Albert"
+          },
+          {
+            "playerId": 1650133,
+            "playerName": "Dach, Kirby"
+          },
+          {
+            "playerId": 1990411,
+            "playerName": "Wallinder, William"
+          },
+          {
+            "playerId": 2102534,
+            "playerName": "Kasper, Marco"
+          },
+          {
+            "playerId": 2191322,
+            "playerName": "Mazur, Carter"
+          },
+          {
+            "playerId": 2250519,
+            "playerName": "Johansson, Anton"
+          },
+          {
+            "playerId": 2491651,
+            "playerName": "Brandsegg-Nygard, Michael"
+          },
+          {
+            "playerId": 2520555,
+            "playerName": "Finnie, Emmitt"
+          },
+          {
+            "playerId": 2776633,
+            "playerName": "Hage, Michael"
+          }
+        ]
+      },
+      "3682": {
+        "players": [
+          {
+            "playerId": 30888,
+            "playerName": "Burns, Brent"
+          },
+          {
+            "playerId": 137295,
+            "playerName": "Kadri, Nazem"
+          },
+          {
+            "playerId": 181523,
+            "playerName": "Landeskog, Gabriel"
+          },
+          {
+            "playerId": 220107,
+            "playerName": "Lehkonen, Artturi"
+          },
+          {
+            "playerId": 226630,
+            "playerName": "Schwartz, Jaden"
+          },
+          {
+            "playerId": 353300,
+            "playerName": "Nelson, Brock"
+          },
+          {
+            "playerId": 353770,
+            "playerName": "MacKinnon, Nathan"
+          },
+          {
+            "playerId": 824520,
+            "playerName": "Kulak, Brett"
+          },
+          {
+            "playerId": 852946,
+            "playerName": "Juulsen, Noah"
+          },
+          {
+            "playerId": 895810,
+            "playerName": "Wedgewood, Scott"
+          },
+          {
+            "playerId": 904706,
+            "playerName": "Roy, Nicolas"
+          },
+          {
+            "playerId": 945910,
+            "playerName": "Blackwood, Mackenzie"
+          },
+          {
+            "playerId": 984023,
+            "playerName": "Toews, Devon"
+          },
+          {
+            "playerId": 1040189,
+            "playerName": "Necas, Martin"
+          },
+          {
+            "playerId": 1099102,
+            "playerName": "Reilly, Mike"
+          },
+          {
+            "playerId": 1117319,
+            "playerName": "Makar, Cale"
+          },
+          {
+            "playerId": 1300874,
+            "playerName": "Kelly, Parker"
+          },
+          {
+            "playerId": 1546011,
+            "playerName": "O'Connor, Logan"
+          },
+          {
+            "playerId": 1653189,
+            "playerName": "Beckman, Adam"
+          },
+          {
+            "playerId": 1837214,
+            "playerName": "Malinski, Sam"
+          },
+          {
+            "playerId": 2174356,
+            "playerName": "Svechkov, Fedor"
+          },
+          {
+            "playerId": 2386909,
+            "playerName": "Brindley, Gavin"
+          },
+          {
+            "playerId": 3258654,
+            "playerName": "Hughes, T.J."
+          }
+        ]
+      },
+      "5917": {
+        "players": [
+          {
+            "playerId": 132745,
+            "playerName": "Jensen Aabo, Jesper B."
+          },
+          {
+            "playerId": 179719,
+            "playerName": "Poulsen, Morten H."
+          },
+          {
+            "playerId": 180925,
+            "playerName": "Jensen, Nicklas"
+          },
+          {
+            "playerId": 232242,
+            "playerName": "Storm, Frederik"
+          },
+          {
+            "playerId": 322033,
+            "playerName": "Lauridsen, Oliver"
+          },
+          {
+            "playerId": 326219,
+            "playerName": "Lauridsen, Markus"
+          },
+          {
+            "playerId": 350780,
+            "playerName": "Bau, Mathias"
+          },
+          {
+            "playerId": 556288,
+            "playerName": "Bruggisser, Phillip"
+          },
+          {
+            "playerId": 601726,
+            "playerName": "Maegaard-Scheel, Felix"
+          },
+          {
+            "playerId": 833865,
+            "playerName": "Jensen, Nicholas B"
+          },
+          {
+            "playerId": 894930,
+            "playerName": "Lassen, Matias"
+          },
+          {
+            "playerId": 953200,
+            "playerName": "From, Mathias"
+          },
+          {
+            "playerId": 953678,
+            "playerName": "Olesen, Nick"
+          },
+          {
+            "playerId": 984959,
+            "playerName": "Schmidt-Svejstrup, Jacob"
+          },
+          {
+            "playerId": 990317,
+            "playerName": "Aagaard, Mikkel"
+          },
+          {
+            "playerId": 991791,
+            "playerName": "Russell, Patrick"
+          },
+          {
+            "playerId": 1004635,
+            "playerName": "Blichfeld, Joachim"
+          },
+          {
+            "playerId": 1023247,
+            "playerName": "Wejse, Christian"
+          },
+          {
+            "playerId": 1023249,
+            "playerName": "Koch, Anders"
+          },
+          {
+            "playerId": 1023295,
+            "playerName": "Henriksen, Nicolaj"
+          },
+          {
+            "playerId": 1122725,
+            "playerName": "Setkov, Malte"
+          },
+          {
+            "playerId": 1304604,
+            "playerName": "True, Alexander"
+          },
+          {
+            "playerId": 1325588,
+            "playerName": "Madsen, David Sogaard"
+          },
+          {
+            "playerId": 1343580,
+            "playerName": "Baastrup, Daniel"
+          },
+          {
+            "playerId": 1382691,
+            "playerName": "Schultz, Phillip"
+          },
+          {
+            "playerId": 1654027,
+            "playerName": "Kjaer, Oliver"
+          },
+          {
+            "playerId": 1770320,
+            "playerName": "Dichow, Frederik"
+          },
+          {
+            "playerId": 1884800,
+            "playerName": "Jensen, Morten"
+          },
+          {
+            "playerId": 2607363,
+            "playerName": "Larsen, Kasper Bunch"
+          }
+        ]
+      },
+      "3688": {
+        "players": [
+          {
+            "playerId": 29524,
+            "playerName": "Perry, Corey"
+          },
+          {
+            "playerId": 36507,
+            "playerName": "Zuccarello, Mats"
+          },
+          {
+            "playerId": 42413,
+            "playerName": "Doughty, Drew"
+          },
+          {
+            "playerId": 104807,
+            "playerName": "Panarin, Artemi"
+          },
+          {
+            "playerId": 133654,
+            "playerName": "Forsberg, Anton"
+          },
+          {
+            "playerId": 137131,
+            "playerName": "Armia, Joel"
+          },
+          {
+            "playerId": 308014,
+            "playerName": "Laughton, Scott"
+          },
+          {
+            "playerId": 351832,
+            "playerName": "Dumoulin, Brian"
+          },
+          {
+            "playerId": 353320,
+            "playerName": "Haula, Erik"
+          },
+          {
+            "playerId": 354182,
+            "playerName": "Ceci, Cody"
+          },
+          {
+            "playerId": 361870,
+            "playerName": "Kempe, Adrian"
+          },
+          {
+            "playerId": 376846,
+            "playerName": "Fiala, Kevin"
+          },
+          {
+            "playerId": 754096,
+            "playerName": "Kuemper, Darcy"
+          },
+          {
+            "playerId": 901282,
+            "playerName": "Edmundson, Joel"
+          },
+          {
+            "playerId": 1051357,
+            "playerName": "Moore, Trevor"
+          },
+          {
+            "playerId": 1117735,
+            "playerName": "Anderson, Mikey"
+          },
+          {
+            "playerId": 1650183,
+            "playerName": "Turcotte, Alex"
+          },
+          {
+            "playerId": 1770504,
+            "playerName": "Lee, Andre"
+          },
+          {
+            "playerId": 1980393,
+            "playerName": "Byfield, Quinton"
+          },
+          {
+            "playerId": 2037811,
+            "playerName": "Helenius, Samuel"
+          },
+          {
+            "playerId": 2056465,
+            "playerName": "Laferriere, Alex"
+          },
+          {
+            "playerId": 2072667,
+            "playerName": "Kirsanov, Kirill"
+          },
+          {
+            "playerId": 2113752,
+            "playerName": "Clarke, Brandt"
+          }
+        ]
+      },
+      "3683": {
+        "players": [
+          {
+            "playerId": 180711,
+            "playerName": "Gudbranson, Erik"
+          },
+          {
+            "playerId": 294335,
+            "playerName": "Nichushkin, Valeri"
+          },
+          {
+            "playerId": 313162,
+            "playerName": "Coyle, Charlie"
+          },
+          {
+            "playerId": 352204,
+            "playerName": "Monahan, Sean"
+          },
+          {
+            "playerId": 606874,
+            "playerName": "Talbot, Cam"
+          },
+          {
+            "playerId": 753218,
+            "playerName": "Severson, Damon"
+          },
+          {
+            "playerId": 852966,
+            "playerName": "Werenski, Zach"
+          },
+          {
+            "playerId": 852988,
+            "playerName": "Provorov, Ivan"
+          },
+          {
+            "playerId": 983705,
+            "playerName": "Fabbro, Dante"
+          },
+          {
+            "playerId": 1022823,
+            "playerName": "Lundestrom, Isac"
+          },
+          {
+            "playerId": 1052865,
+            "playerName": "Lomberg, Ryan"
+          },
+          {
+            "playerId": 1121507,
+            "playerName": "Christiansen, Jake"
+          },
+          {
+            "playerId": 1705467,
+            "playerName": "Voronkov, Dmitri"
+          },
+          {
+            "playerId": 1879936,
+            "playerName": "Pyyhtia, Mikael"
+          },
+          {
+            "playerId": 2064969,
+            "playerName": "Johnson, Kent"
+          },
+          {
+            "playerId": 2173242,
+            "playerName": "Sillinger, Cole"
+          },
+          {
+            "playerId": 2191302,
+            "playerName": "Knies, Matthew"
+          },
+          {
+            "playerId": 2229328,
+            "playerName": "Greaves, Jet"
+          },
+          {
+            "playerId": 2259289,
+            "playerName": "Mateychuk, Denton"
+          },
+          {
+            "playerId": 2285577,
+            "playerName": "Del Bel Belluz, Luca"
+          },
+          {
+            "playerId": 2426813,
+            "playerName": "Fantilli, Adam"
+          },
+          {
+            "playerId": 2821211,
+            "playerName": "Williams, Jack"
+          }
+        ]
+      },
+      "344158": {
+        "players": [
+          {
+            "playerId": 143229,
+            "playerName": "Karlsson, William"
+          },
+          {
+            "playerId": 179667,
+            "playerName": "Hertl, Tomas"
+          },
+          {
+            "playerId": 214738,
+            "playerName": "McNabb, Brayden"
+          },
+          {
+            "playerId": 231062,
+            "playerName": "Stone, Mark"
+          },
+          {
+            "playerId": 290417,
+            "playerName": "Andersson, Rasmus"
+          },
+          {
+            "playerId": 352072,
+            "playerName": "Theodore, Shea"
+          },
+          {
+            "playerId": 600938,
+            "playerName": "Olofsson, Victor"
+          },
+          {
+            "playerId": 606890,
+            "playerName": "Dowd, Nic"
+          },
+          {
+            "playerId": 834041,
+            "playerName": "Eichel, Jack"
+          },
+          {
+            "playerId": 852982,
+            "playerName": "Marner, Mitchell"
+          },
+          {
+            "playerId": 901226,
+            "playerName": "Barbashev, Ivan"
+          },
+          {
+            "playerId": 905372,
+            "playerName": "Hill, Adin"
+          },
+          {
+            "playerId": 905382,
+            "playerName": "Lauzon, Jeremy"
+          },
+          {
+            "playerId": 977865,
+            "playerName": "Wotherspoon, Parker"
+          },
+          {
+            "playerId": 983671,
+            "playerName": "Hart, Carter"
+          },
+          {
+            "playerId": 983727,
+            "playerName": "Howden, Brett"
+          },
+          {
+            "playerId": 984131,
+            "playerName": "Coghlan, Dylan"
+          },
+          {
+            "playerId": 1591552,
+            "playerName": "Gatcomb, Marc"
+          },
+          {
+            "playerId": 1650151,
+            "playerName": "Lavoie, Raphael"
+          },
+          {
+            "playerId": 2265979,
+            "playerName": "Bowman, Braeden"
+          },
+          {
+            "playerId": 2776607,
+            "playerName": "Connelly, Trevor"
+          }
+        ]
+      },
+      "5732": {
+        "players": [
+          {
+            "playerId": 50467,
+            "playerName": "Muller, Moritz"
+          },
+          {
+            "playerId": 129352,
+            "playerName": "Niederberger, Mathias"
+          },
+          {
+            "playerId": 269023,
+            "playerName": "Krammer, Nicolas"
+          },
+          {
+            "playerId": 279633,
+            "playerName": "Weber, Marcus"
+          },
+          {
+            "playerId": 365962,
+            "playerName": "Fischbuch, Daniel"
+          },
+          {
+            "playerId": 556702,
+            "playerName": "Kahun, Dominik"
+          },
+          {
+            "playerId": 556704,
+            "playerName": "Rieder, Tobias"
+          },
+          {
+            "playerId": 601280,
+            "playerName": "Wagner, Fabio"
+          },
+          {
+            "playerId": 601810,
+            "playerName": "Loibl, Stefan"
+          },
+          {
+            "playerId": 601814,
+            "playerName": "Wiederer, Manuel"
+          },
+          {
+            "playerId": 601890,
+            "playerName": "Muller, Jonas"
+          },
+          {
+            "playerId": 601898,
+            "playerName": "Wissmann, Kai"
+          },
+          {
+            "playerId": 894702,
+            "playerName": "Franzreb, Maximilian"
+          },
+          {
+            "playerId": 895224,
+            "playerName": "Kastner, Maximilian"
+          },
+          {
+            "playerId": 895226,
+            "playerName": "Eder, Andreas"
+          },
+          {
+            "playerId": 962927,
+            "playerName": "Dove-McFalls, Samuel"
+          },
+          {
+            "playerId": 1129391,
+            "playerName": "Tiffels, Frederik"
+          },
+          {
+            "playerId": 1144918,
+            "playerName": "Gawanke, Leon"
+          },
+          {
+            "playerId": 1214366,
+            "playerName": "Kalble, Lukas"
+          },
+          {
+            "playerId": 1215384,
+            "playerName": "Michaelis, Marc"
+          },
+          {
+            "playerId": 1215560,
+            "playerName": "Tuomie, Parker"
+          },
+          {
+            "playerId": 1340792,
+            "playerName": "Bokk, Dominik"
+          },
+          {
+            "playerId": 1503113,
+            "playerName": "Schutz, Justin"
+          },
+          {
+            "playerId": 1881088,
+            "playerName": "Ehl, Alexander"
+          },
+          {
+            "playerId": 1881222,
+            "playerName": "Mik, Eric"
+          },
+          {
+            "playerId": 1976129,
+            "playerName": "Stettmer, Jonas"
+          },
+          {
+            "playerId": 1982671,
+            "playerName": "Huttl, Leon"
+          },
+          {
+            "playerId": 2207146,
+            "playerName": "Geibel, Korbinian"
+          },
+          {
+            "playerId": 2274647,
+            "playerName": "Sinn, Phillip"
+          }
+        ]
+      },
+      "3680": {
+        "players": [
+          {
+            "playerId": 31015,
+            "playerName": "Staal, Jordan"
+          },
+          {
+            "playerId": 134989,
+            "playerName": "Hall, Taylor"
+          },
+          {
+            "playerId": 305218,
+            "playerName": "Ehlers, Nikolaj"
+          },
+          {
+            "playerId": 536788,
+            "playerName": "Aho, Sebastian"
+          },
+          {
+            "playerId": 548614,
+            "playerName": "Deslauriers, Nicolas"
+          },
+          {
+            "playerId": 606988,
+            "playerName": "Martinook, Jordan"
+          },
+          {
+            "playerId": 608900,
+            "playerName": "Gostisbehere, Shayne"
+          },
+          {
+            "playerId": 854488,
+            "playerName": "Slavin, Jaccob"
+          },
+          {
+            "playerId": 904054,
+            "playerName": "Carrier, William"
+          },
+          {
+            "playerId": 904544,
+            "playerName": "Robinson, Eric"
+          },
+          {
+            "playerId": 904676,
+            "playerName": "Chatfield, Jalen"
+          },
+          {
+            "playerId": 979743,
+            "playerName": "Jankowski, Mark"
+          },
+          {
+            "playerId": 1088322,
+            "playerName": "Valimaki, Juuso"
+          },
+          {
+            "playerId": 1213672,
+            "playerName": "Walker, Sean"
+          },
+          {
+            "playerId": 1283448,
+            "playerName": "Kotkaniemi, Jesperi"
+          },
+          {
+            "playerId": 1383323,
+            "playerName": "Svechnikov, Andrei"
+          },
+          {
+            "playerId": 1402283,
+            "playerName": "Miller, K'Andre"
+          },
+          {
+            "playerId": 1606552,
+            "playerName": "Kochetkov, Pyotr"
+          },
+          {
+            "playerId": 1873594,
+            "playerName": "Nikishin, Alexander"
+          },
+          {
+            "playerId": 1873912,
+            "playerName": "Bussi, Brandon"
+          },
+          {
+            "playerId": 2067019,
+            "playerName": "Jarvis, Seth"
+          },
+          {
+            "playerId": 2174348,
+            "playerName": "Stankoven, Logan"
+          },
+          {
+            "playerId": 2181518,
+            "playerName": "Blake, Jackson"
+          }
+        ]
+      },
+      "5720": {
+        "players": [
+          {
+            "playerId": 90763,
+            "playerName": "Raffl, Thomas"
+          },
+          {
+            "playerId": 264239,
+            "playerName": "Tolvanen, Atte"
+          },
+          {
+            "playerId": 384784,
+            "playerName": "Lebler, Brian"
+          },
+          {
+            "playerId": 833719,
+            "playerName": "Kickert, David"
+          },
+          {
+            "playerId": 833723,
+            "playerName": "Heinrich, Dominique"
+          },
+          {
+            "playerId": 907294,
+            "playerName": "Hackl, Dominic"
+          },
+          {
+            "playerId": 907346,
+            "playerName": "Nissner, Benjamin"
+          },
+          {
+            "playerId": 933636,
+            "playerName": "Achermann, Oliver"
+          },
+          {
+            "playerId": 933706,
+            "playerName": "Unterweger, Clemens"
+          },
+          {
+            "playerId": 951982,
+            "playerName": "Kraus, Nikolaus"
+          },
+          {
+            "playerId": 1045293,
+            "playerName": "Huber, Mario"
+          },
+          {
+            "playerId": 1079756,
+            "playerName": "Haudum, Lukas"
+          },
+          {
+            "playerId": 1081456,
+            "playerName": "Kainz, Lukas"
+          },
+          {
+            "playerId": 1266808,
+            "playerName": "Wolf, Bernd"
+          },
+          {
+            "playerId": 1267470,
+            "playerName": "Schnetzer, Ramon"
+          },
+          {
+            "playerId": 1285452,
+            "playerName": "Zwerger, Dominic"
+          },
+          {
+            "playerId": 1326958,
+            "playerName": "Neubauer, Henrik"
+          },
+          {
+            "playerId": 1350748,
+            "playerName": "Schneider, Peter"
+          },
+          {
+            "playerId": 1593776,
+            "playerName": "Schwinger, Simeon"
+          },
+          {
+            "playerId": 1709591,
+            "playerName": "Baumgartner, Benjamin"
+          },
+          {
+            "playerId": 1869940,
+            "playerName": "Vorauer, Florian"
+          },
+          {
+            "playerId": 1990413,
+            "playerName": "Huber, Paul"
+          },
+          {
+            "playerId": 1996599,
+            "playerName": "Rebernig, Maximilian"
+          },
+          {
+            "playerId": 2058329,
+            "playerName": "Maier, David"
+          },
+          {
+            "playerId": 2065973,
+            "playerName": "Stapelfeldt, Paul"
+          },
+          {
+            "playerId": 2073517,
+            "playerName": "Nickl, Thimo"
+          },
+          {
+            "playerId": 2102474,
+            "playerName": "Lindner, Luis"
+          },
+          {
+            "playerId": 2102502,
+            "playerName": "Wimmer, Philipp"
+          },
+          {
+            "playerId": 2102512,
+            "playerName": "Harnisch, Tim"
+          },
+          {
+            "playerId": 2102554,
+            "playerName": "Thaler, Lucas"
+          },
+          {
+            "playerId": 2102558,
+            "playerName": "Wallner, Leon"
+          },
+          {
+            "playerId": 2385509,
+            "playerName": "Scherzer, Ian"
+          },
+          {
+            "playerId": 2792165,
+            "playerName": "Biber, Gregor"
+          },
+          {
+            "playerId": 2935765,
+            "playerName": "Kolarik, Leon"
+          }
+        ]
+      },
+      "3692": {
+        "players": [
+          {
+            "playerId": 43012,
+            "playerName": "Schenn, Luke"
+          },
+          {
+            "playerId": 312224,
+            "playerName": "Oleksiak, Jamie"
+          },
+          {
+            "playerId": 350690,
+            "playerName": "Lankinen, Kevin"
+          },
+          {
+            "playerId": 852960,
+            "playerName": "DeBrusk, Jake"
+          },
+          {
+            "playerId": 852978,
+            "playerName": "Boeser, Brock"
+          },
+          {
+            "playerId": 932824,
+            "playerName": "Pettersson, Elias Fredrik"
+          },
+          {
+            "playerId": 940388,
+            "playerName": "Hronek, Filip"
+          },
+          {
+            "playerId": 1069434,
+            "playerName": "Chytil, Filip"
+          },
+          {
+            "playerId": 1120079,
+            "playerName": "Crotty, Cameron"
+          },
+          {
+            "playerId": 1348066,
+            "playerName": "Karlsson, Linus"
+          },
+          {
+            "playerId": 1402387,
+            "playerName": "Cotter, Paul"
+          },
+          {
+            "playerId": 1487476,
+            "playerName": "O'Connor, Drew"
+          },
+          {
+            "playerId": 1987631,
+            "playerName": "Merilainen, Leevi"
+          },
+          {
+            "playerId": 2066191,
+            "playerName": "Rossi, Marco"
+          },
+          {
+            "playerId": 2080343,
+            "playerName": "Reinhardt, Cole"
+          },
+          {
+            "playerId": 2230874,
+            "playerName": "Ohgren, Liam"
+          },
+          {
+            "playerId": 2241347,
+            "playerName": "Lekkerimaki, Jonathan"
+          },
+          {
+            "playerId": 2243989,
+            "playerName": "Mueller, Ty"
+          },
+          {
+            "playerId": 2259249,
+            "playerName": "Pettersson, Elias Nils"
+          },
+          {
+            "playerId": 2259305,
+            "playerName": "Quillan, Jacob"
+          },
+          {
+            "playerId": 2452869,
+            "playerName": "Bains, Arshdeep"
+          },
+          {
+            "playerId": 2452949,
+            "playerName": "Willander, Tom"
+          },
+          {
+            "playerId": 2744945,
+            "playerName": "Buium, Zeev"
+          }
+        ]
+      },
+      "3684": {
+        "players": [
+          {
+            "playerId": 30257,
+            "playerName": "Perron, David"
+          },
+          {
+            "playerId": 94457,
+            "playerName": "Benn, Jamie"
+          },
+          {
+            "playerId": 95255,
+            "playerName": "Myers, Tyler"
+          },
+          {
+            "playerId": 132172,
+            "playerName": "Seguin, Tyler"
+          },
+          {
+            "playerId": 265569,
+            "playerName": "Lindell, Esa"
+          },
+          {
+            "playerId": 266155,
+            "playerName": "Rantanen, Mikko"
+          },
+          {
+            "playerId": 350640,
+            "playerName": "Hintz, Roope"
+          },
+          {
+            "playerId": 600106,
+            "playerName": "Kiviranta, Joel"
+          },
+          {
+            "playerId": 903996,
+            "playerName": "Faksa, Radek"
+          },
+          {
+            "playerId": 906494,
+            "playerName": "Burroughs, Kyle"
+          },
+          {
+            "playerId": 983677,
+            "playerName": "Steel, Sam"
+          },
+          {
+            "playerId": 1049985,
+            "playerName": "Heiskanen, Miro"
+          },
+          {
+            "playerId": 1051403,
+            "playerName": "Blackwell, Colin"
+          },
+          {
+            "playerId": 1054635,
+            "playerName": "DeSmith, Casey"
+          },
+          {
+            "playerId": 1088178,
+            "playerName": "Oettinger, Jake"
+          },
+          {
+            "playerId": 1117321,
+            "playerName": "Robertson, Jason"
+          },
+          {
+            "playerId": 1343232,
+            "playerName": "Lundkvist, Nils"
+          },
+          {
+            "playerId": 1650181,
+            "playerName": "Harley, Thomas"
+          },
+          {
+            "playerId": 2092571,
+            "playerName": "Hyry, Arttu"
+          },
+          {
+            "playerId": 2174712,
+            "playerName": "Johnston, Wyatt"
+          },
+          {
+            "playerId": 2862047,
+            "playerName": "Hryckowian, Justin"
+          },
+          {
+            "playerId": 3046381,
+            "playerName": "Taylor, Trey"
+          }
+        ]
+      },
+      "5738": {
+        "players": [
+          {
+            "playerId": 2988657,
+            "playerName": "Lee, Ryker"
+          }
+        ]
+      },
+      "5914": {
+        "players": [
+          {
+            "playerId": 90768,
+            "playerName": "Gregorc, Blaz"
+          },
+          {
+            "playerId": 151356,
+            "playerName": "Ticar, Rok"
+          },
+          {
+            "playerId": 151357,
+            "playerName": "Sabolic, Robert"
+          },
+          {
+            "playerId": 151358,
+            "playerName": "Pintaric, Matija"
+          },
+          {
+            "playerId": 385068,
+            "playerName": "Podlipnik, Matic"
+          },
+          {
+            "playerId": 385072,
+            "playerName": "Kuralt, Anze"
+          },
+          {
+            "playerId": 603318,
+            "playerName": "Horak, Lukas"
+          },
+          {
+            "playerId": 833881,
+            "playerName": "Ograjensek, Ken"
+          },
+          {
+            "playerId": 982539,
+            "playerName": "Stebih, Miha"
+          },
+          {
+            "playerId": 1113889,
+            "playerName": "Macuh, Rok"
+          },
+          {
+            "playerId": 1144924,
+            "playerName": "Drozg, Jan"
+          },
+          {
+            "playerId": 1280534,
+            "playerName": "Simsic, Nik"
+          },
+          {
+            "playerId": 1369694,
+            "playerName": "Maver, Luka"
+          },
+          {
+            "playerId": 1435805,
+            "playerName": "Magovac, Aleksandar"
+          },
+          {
+            "playerId": 1435823,
+            "playerName": "Jezovsek, Zan"
+          },
+          {
+            "playerId": 1435939,
+            "playerName": "Sodja, Jaka"
+          },
+          {
+            "playerId": 2131938,
+            "playerName": "Kolin, Luka"
+          },
+          {
+            "playerId": 2213138,
+            "playerName": "Masic, Bine"
+          },
+          {
+            "playerId": 2218002,
+            "playerName": "Us, Zan"
+          },
+          {
+            "playerId": 2231400,
+            "playerName": "Torok, Matic"
+          },
+          {
+            "playerId": 2236452,
+            "playerName": "Kapel, Rok"
+          },
+          {
+            "playerId": 2276713,
+            "playerName": "Cosic, Jan"
+          },
+          {
+            "playerId": 2276955,
+            "playerName": "Bericic, Miha"
+          },
+          {
+            "playerId": 2279579,
+            "playerName": "Crnovic, Aljosa"
+          },
+          {
+            "playerId": 2338649,
+            "playerName": "Bohinc, Rozle"
+          },
+          {
+            "playerId": 2339729,
+            "playerName": "Mahkovec, Marcel"
+          },
+          {
+            "playerId": 2387517,
+            "playerName": "Langus, Nace"
+          },
+          {
+            "playerId": 2419127,
+            "playerName": "Podrekar, Urban"
+          },
+          {
+            "playerId": 2468359,
+            "playerName": "Zezelj, Anze"
+          },
+          {
+            "playerId": 2476149,
+            "playerName": "Sitar, Filip"
+          },
+          {
+            "playerId": 2641557,
+            "playerName": "Percic, Maks"
+          }
+        ]
+      },
+      "3696": {
+        "players": [
+          {
+            "playerId": 88036,
+            "playerName": "Orlov, Dmitry"
+          },
+          {
+            "playerId": 181243,
+            "playerName": "Toffoli, Tyler"
+          },
+          {
+            "playerId": 263755,
+            "playerName": "Wennberg, Alex"
+          },
+          {
+            "playerId": 326125,
+            "playerName": "Trouba, Jake"
+          },
+          {
+            "playerId": 351540,
+            "playerName": "Nurse, Darnell"
+          },
+          {
+            "playerId": 606982,
+            "playerName": "Goodrow, Barclay"
+          },
+          {
+            "playerId": 782610,
+            "playerName": "Hajek, Libor"
+          },
+          {
+            "playerId": 1050129,
+            "playerName": "Nedeljkovic, Alex"
+          },
+          {
+            "playerId": 1052837,
+            "playerName": "Marchment, Mason"
+          },
+          {
+            "playerId": 1213022,
+            "playerName": "Gaudette, Adam"
+          },
+          {
+            "playerId": 1402327,
+            "playerName": "Kesselring, Michael"
+          },
+          {
+            "playerId": 1402351,
+            "playerName": "Dellandrea, Ty"
+          },
+          {
+            "playerId": 1582626,
+            "playerName": "Askarov, Yaroslav"
+          },
+          {
+            "playerId": 1650615,
+            "playerName": "Leason, Brett"
+          },
+          {
+            "playerId": 2181526,
+            "playerName": "Allan, Nolan"
+          },
+          {
+            "playerId": 2185356,
+            "playerName": "Ostapchuk, Zack"
+          },
+          {
+            "playerId": 2341489,
+            "playerName": "Graf, Collin"
+          },
+          {
+            "playerId": 2385223,
+            "playerName": "Smith, Will"
+          },
+          {
+            "playerId": 2635515,
+            "playerName": "Pohlkamp, Eric"
+          },
+          {
+            "playerId": 2740199,
+            "playerName": "Celebrini, Macklin"
+          },
+          {
+            "playerId": 2776613,
+            "playerName": "Dickinson, Sam"
+          },
+          {
+            "playerId": 2876381,
+            "playerName": "Stenberg, Ivar"
+          },
+          {
+            "playerId": 2985575,
+            "playerName": "Misa, Michael"
+          }
+        ]
+      },
+      "7053": {
+        "players": [
+          {
+            "playerId": 50851,
+            "playerName": "Sofron, Istvan"
+          },
+          {
+            "playerId": 132244,
+            "playerName": "Nilsson, Henrik"
+          },
+          {
+            "playerId": 136000,
+            "playerName": "Bartalis, Istvan"
+          },
+          {
+            "playerId": 189621,
+            "playerName": "Hari, Janos"
+          },
+          {
+            "playerId": 350768,
+            "playerName": "Sebok, Balazs"
+          },
+          {
+            "playerId": 893694,
+            "playerName": "Szathmary, Simon"
+          },
+          {
+            "playerId": 907708,
+            "playerName": "Gallo, Vilmos"
+          },
+          {
+            "playerId": 933994,
+            "playerName": "Vincze, Peter"
+          },
+          {
+            "playerId": 987189,
+            "playerName": "Balizs, Bence"
+          },
+          {
+            "playerId": 987239,
+            "playerName": "Garat, Zsombor"
+          },
+          {
+            "playerId": 987247,
+            "playerName": "Stipsicz, Bence"
+          },
+          {
+            "playerId": 987257,
+            "playerName": "Erdely, Csanad"
+          },
+          {
+            "playerId": 987263,
+            "playerName": "Nagy, Krisztian"
+          },
+          {
+            "playerId": 987267,
+            "playerName": "Terbocs, Istvan"
+          },
+          {
+            "playerId": 990453,
+            "playerName": "Vay, Adam"
+          },
+          {
+            "playerId": 1318388,
+            "playerName": "Sarpatki, Tamas"
+          },
+          {
+            "playerId": 1594566,
+            "playerName": "Szabo, Bence"
+          },
+          {
+            "playerId": 1649635,
+            "playerName": "Csollak, Marko"
+          },
+          {
+            "playerId": 1652137,
+            "playerName": "Papp, Kristof"
+          },
+          {
+            "playerId": 1975509,
+            "playerName": "Mihaly, Akos"
+          },
+          {
+            "playerId": 1988601,
+            "playerName": "Kiss, Roland"
+          },
+          {
+            "playerId": 2114194,
+            "playerName": "Horvath, Milan"
+          },
+          {
+            "playerId": 2117416,
+            "playerName": "Hadobas, Zeteny"
+          },
+          {
+            "playerId": 2220452,
+            "playerName": "Horvath, Dominik"
+          },
+          {
+            "playerId": 2220460,
+            "playerName": "Ambrus, Gergo"
+          },
+          {
+            "playerId": 2220462,
+            "playerName": "Nemeth, Kristof"
+          },
+          {
+            "playerId": 2240741,
+            "playerName": "Nemes, Richard"
+          },
+          {
+            "playerId": 2268883,
+            "playerName": "Mihalik, Andras"
+          },
+          {
+            "playerId": 2275499,
+            "playerName": "Hegedus, Levente"
+          },
+          {
+            "playerId": 2468967,
+            "playerName": "Ravasz, Csanad"
+          },
+          {
+            "playerId": 2795497,
+            "playerName": "Ortenszky, Tamas"
+          },
+          {
+            "playerId": 2884287,
+            "playerName": "Horvath, Bence"
+          },
+          {
+            "playerId": 2984815,
+            "playerName": "Tornyai, Gabor"
+          },
+          {
+            "playerId": 2984817,
+            "playerName": "Laskawy, Ferenc"
+          },
+          {
+            "playerId": 2984819,
+            "playerName": "Szongoth, Doman"
+          }
+        ]
+      },
+      "3704": {
+        "players": [
+          {
+            "playerId": 308022,
+            "playerName": "Hamilton, Dougie"
+          },
+          {
+            "playerId": 308052,
+            "playerName": "Dillon, Brenden"
+          },
+          {
+            "playerId": 352086,
+            "playerName": "Noesen, Stefan"
+          },
+          {
+            "playerId": 556426,
+            "playerName": "Hellebuyck, Connor"
+          },
+          {
+            "playerId": 601678,
+            "playerName": "Siegenthaler, Jonas"
+          },
+          {
+            "playerId": 753974,
+            "playerName": "Allen, Jake"
+          },
+          {
+            "playerId": 772361,
+            "playerName": "Brown, Connor"
+          },
+          {
+            "playerId": 820502,
+            "playerName": "Bratt, Jesper"
+          },
+          {
+            "playerId": 852986,
+            "playerName": "Meier, Timo"
+          },
+          {
+            "playerId": 895832,
+            "playerName": "Rodrigues, Evan"
+          },
+          {
+            "playerId": 914036,
+            "playerName": "Pesce, Brett"
+          },
+          {
+            "playerId": 955588,
+            "playerName": "Boqvist, Jesper"
+          },
+          {
+            "playerId": 1117331,
+            "playerName": "Hischier, Nico"
+          },
+          {
+            "playerId": 1117333,
+            "playerName": "Glass, Cody"
+          },
+          {
+            "playerId": 1402271,
+            "playerName": "Chisholm, Declan"
+          },
+          {
+            "playerId": 1650129,
+            "playerName": "Hughes, Jack"
+          },
+          {
+            "playerId": 1651071,
+            "playerName": "Kolyachonok, Vladislav"
+          },
+          {
+            "playerId": 1770314,
+            "playerName": "Gritsyuk, Arseny"
+          },
+          {
+            "playerId": 2073385,
+            "playerName": "Evangelista, Luke"
+          },
+          {
+            "playerId": 2173230,
+            "playerName": "Hughes, Luke"
+          },
+          {
+            "playerId": 2409813,
+            "playerName": "Lombardi, Amadeus"
+          },
+          {
+            "playerId": 2415195,
+            "playerName": "Hameenaho, Lenni"
+          }
+        ]
+      },
+      "7118": {
+        "players": [
+          {
+            "playerId": 264047,
+            "playerName": "Dowd, Robert"
+          },
+          {
+            "playerId": 904542,
+            "playerName": "Brown, Travis"
+          },
+          {
+            "playerId": 1022057,
+            "playerName": "Phillips, David"
+          },
+          {
+            "playerId": 1022059,
+            "playerName": "Kirk, Liam"
+          },
+          {
+            "playerId": 1022115,
+            "playerName": "Shudra, Cole"
+          },
+          {
+            "playerId": 1022127,
+            "playerName": "O'Connor, Ben"
+          },
+          {
+            "playerId": 1045559,
+            "playerName": "Mosey, Evan"
+          },
+          {
+            "playerId": 1052893,
+            "playerName": "Ruopp, Sam"
+          },
+          {
+            "playerId": 1215390,
+            "playerName": "Curran, Johnny"
+          },
+          {
+            "playerId": 1267338,
+            "playerName": "Hazeldine, Joseph"
+          },
+          {
+            "playerId": 1267340,
+            "playerName": "Tetlow, Joshua"
+          },
+          {
+            "playerId": 1267352,
+            "playerName": "Lachowicz, Robert"
+          },
+          {
+            "playerId": 1267356,
+            "playerName": "Perlini, Brett"
+          },
+          {
+            "playerId": 1267406,
+            "playerName": "Betteridge, Ollie"
+          },
+          {
+            "playerId": 1267430,
+            "playerName": "Bowns, Ben"
+          },
+          {
+            "playerId": 1267438,
+            "playerName": "Richardson, Mark"
+          },
+          {
+            "playerId": 1267460,
+            "playerName": "Batch, Josh"
+          },
+          {
+            "playerId": 1270636,
+            "playerName": "Robson, Mat"
+          },
+          {
+            "playerId": 1435431,
+            "playerName": "Whistle, Jackson"
+          },
+          {
+            "playerId": 1435433,
+            "playerName": "Clements, David"
+          },
+          {
+            "playerId": 1435455,
+            "playerName": "Davies, Ben"
+          },
+          {
+            "playerId": 1435457,
+            "playerName": "Duggan, Sam"
+          },
+          {
+            "playerId": 1737289,
+            "playerName": "Lake, Ben"
+          },
+          {
+            "playerId": 2159360,
+            "playerName": "Jones, Sam"
+          },
+          {
+            "playerId": 2207768,
+            "playerName": "Waller, Joshua"
+          },
+          {
+            "playerId": 2236458,
+            "playerName": "Harewood, Bayley"
+          },
+          {
+            "playerId": 2239104,
+            "playerName": "Halbert, Nathanael"
+          },
+          {
+            "playerId": 2243535,
+            "playerName": "Brine, Lucas"
+          },
+          {
+            "playerId": 2349039,
+            "playerName": "Neilson, Cade"
+          },
+          {
+            "playerId": 2424489,
+            "playerName": "Norris, Sean"
+          },
+          {
+            "playerId": 2445795,
+            "playerName": "Neilson, Logan"
+          },
+          {
+            "playerId": 2793127,
+            "playerName": "Critchlow, Cameron"
+          },
+          {
+            "playerId": 3195516,
+            "playerName": "Hopkins, Jack"
+          },
+          {
+            "playerId": 3195544,
+            "playerName": "Jenion, Bradley"
+          },
+          {
+            "playerId": 3195546,
+            "playerName": "Steele, Liam"
+          },
+          {
+            "playerId": 3195834,
+            "playerName": "Inglis, Kris"
+          },
+          {
+            "playerId": 3195846,
+            "playerName": "Lyne, Samuel"
+          }
+        ]
+      },
+      "1148725": {
+        "players": [
+          {
+            "playerId": 321853,
+            "playerName": "Lee, Anders"
+          },
+          {
+            "playerId": 352050,
+            "playerName": "Trocheck, Vincent"
+          },
+          {
+            "playerId": 352064,
+            "playerName": "Weegar, MacKenzie"
+          },
+          {
+            "playerId": 604134,
+            "playerName": "Vejmelka, Karel"
+          },
+          {
+            "playerId": 609254,
+            "playerName": "O'Brien, Liam"
+          },
+          {
+            "playerId": 811468,
+            "playerName": "Stenlund, Kevin"
+          },
+          {
+            "playerId": 852968,
+            "playerName": "Crouse, Lawson"
+          },
+          {
+            "playerId": 983615,
+            "playerName": "Peeke, Andrew"
+          },
+          {
+            "playerId": 983673,
+            "playerName": "Keller, Clayton"
+          },
+          {
+            "playerId": 983675,
+            "playerName": "Sergachev, Mikhail"
+          },
+          {
+            "playerId": 1049575,
+            "playerName": "Carcone, Michael"
+          },
+          {
+            "playerId": 1117351,
+            "playerName": "Yamamoto, Kailer"
+          },
+          {
+            "playerId": 1304602,
+            "playerName": "DeSimone, Nick"
+          },
+          {
+            "playerId": 1401455,
+            "playerName": "Hayton, Barrett"
+          },
+          {
+            "playerId": 1401491,
+            "playerName": "McBain, Jack"
+          },
+          {
+            "playerId": 1770272,
+            "playerName": "Jones, Zac"
+          },
+          {
+            "playerId": 1883912,
+            "playerName": "McCartney, Ben"
+          },
+          {
+            "playerId": 2173236,
+            "playerName": "Guenther, Dylan"
+          },
+          {
+            "playerId": 2173248,
+            "playerName": "Cossa, Sebastian"
+          },
+          {
+            "playerId": 2269093,
+            "playerName": "Cooley, Logan"
+          },
+          {
+            "playerId": 2413089,
+            "playerName": "Simashev, Dmitri"
+          },
+          {
+            "playerId": 2464789,
+            "playerName": "But, Daniil"
+          },
+          {
+            "playerId": 2792165,
+            "playerName": "Biber, Gregor"
+          }
+        ]
+      },
+      "3694": {
+        "players": [
+          {
+            "playerId": 29951,
+            "playerName": "Hedman, Victor"
+          },
+          {
+            "playerId": 106073,
+            "playerName": "Carlson, John"
+          },
+          {
+            "playerId": 146103,
+            "playerName": "McDonagh, Ryan"
+          },
+          {
+            "playerId": 147503,
+            "playerName": "Kucherov, Nikita"
+          },
+          {
+            "playerId": 305754,
+            "playerName": "Vasilevskiy, Andrei"
+          },
+          {
+            "playerId": 326215,
+            "playerName": "Girgensons, Zemgus"
+          },
+          {
+            "playerId": 546368,
+            "playerName": "Mikheyev, Ilya"
+          },
+          {
+            "playerId": 837177,
+            "playerName": "Gourde, Yanni"
+          },
+          {
+            "playerId": 895816,
+            "playerName": "Cernak, Erik"
+          },
+          {
+            "playerId": 901216,
+            "playerName": "Point, Brayden"
+          },
+          {
+            "playerId": 904016,
+            "playerName": "Cirelli, Anthony"
+          },
+          {
+            "playerId": 916976,
+            "playerName": "Sabourin, Scott"
+          },
+          {
+            "playerId": 976717,
+            "playerName": "Guentzel, Jake"
+          },
+          {
+            "playerId": 983991,
+            "playerName": "Viel, Jeffrey"
+          },
+          {
+            "playerId": 984043,
+            "playerName": "Hagel, Brandon"
+          },
+          {
+            "playerId": 1379887,
+            "playerName": "Holmberg, Pontus"
+          },
+          {
+            "playerId": 1403307,
+            "playerName": "Moser, J.J."
+          },
+          {
+            "playerId": 1770518,
+            "playerName": "Crozier, Max"
+          },
+          {
+            "playerId": 1884040,
+            "playerName": "D'Astous, Charle-Edouard"
+          },
+          {
+            "playerId": 2079241,
+            "playerName": "Goncalves, Gage"
+          },
+          {
+            "playerId": 2136314,
+            "playerName": "Lilleberg, Emil"
+          },
+          {
+            "playerId": 2293299,
+            "playerName": "Hildeby, Dennis"
+          },
+          {
+            "playerId": 2784329,
+            "playerName": "O'Reilly, Sam"
+          }
+        ]
+      },
+      "3693": {
+        "players": [
+          {
+            "playerId": 47945,
+            "playerName": "Ekman-Larsson, Oliver"
+          },
+          {
+            "playerId": 88027,
+            "playerName": "Bobrovsky, Sergei"
+          },
+          {
+            "playerId": 93797,
+            "playerName": "Tavares, John"
+          },
+          {
+            "playerId": 146301,
+            "playerName": "Tanev, Chris"
+          },
+          {
+            "playerId": 312300,
+            "playerName": "Nylander, William"
+          },
+          {
+            "playerId": 353318,
+            "playerName": "Rielly, Morgan"
+          },
+          {
+            "playerId": 551388,
+            "playerName": "McCabe, Jake"
+          },
+          {
+            "playerId": 800790,
+            "playerName": "Stolarz, Anthony"
+          },
+          {
+            "playerId": 834227,
+            "playerName": "Matthews, Auston"
+          },
+          {
+            "playerId": 852992,
+            "playerName": "Roslovic, Jack"
+          },
+          {
+            "playerId": 905332,
+            "playerName": "Mermis, Dakota"
+          },
+          {
+            "playerId": 956112,
+            "playerName": "Paul, Nick"
+          },
+          {
+            "playerId": 976719,
+            "playerName": "Blueger, Teddy"
+          },
+          {
+            "playerId": 983447,
+            "playerName": "Stecher, Troy"
+          },
+          {
+            "playerId": 1004631,
+            "playerName": "Duhaime, Brandon"
+          },
+          {
+            "playerId": 1051411,
+            "playerName": "Raddysh, Darren"
+          },
+          {
+            "playerId": 1051417,
+            "playerName": "MacEwen, Zack"
+          },
+          {
+            "playerId": 1214596,
+            "playerName": "Joshua, Dakota"
+          },
+          {
+            "playerId": 1870814,
+            "playerName": "Raty, Aatu"
+          },
+          {
+            "playerId": 2009825,
+            "playerName": "Akhtyamov, Artur"
+          },
+          {
+            "playerId": 2341951,
+            "playerName": "Haymes, Luke"
+          },
+          {
+            "playerId": 2415805,
+            "playerName": "Cowan, Easton"
+          },
+          {
+            "playerId": 2921397,
+            "playerName": "McKenna, Gavin"
+          }
+        ]
+      },
+      "3677": {
+        "players": [
+          {
+            "playerId": 215040,
+            "playerName": "Lindholm, Hampus"
+          },
+          {
+            "playerId": 266745,
+            "playerName": "Lindholm, Elias"
+          },
+          {
+            "playerId": 307642,
+            "playerName": "Pastrnak, David"
+          },
+          {
+            "playerId": 350310,
+            "playerName": "Zacha, Pavel"
+          },
+          {
+            "playerId": 353840,
+            "playerName": "Zadorov, Nikita"
+          },
+          {
+            "playerId": 979961,
+            "playerName": "Kuraly, Sean"
+          },
+          {
+            "playerId": 983633,
+            "playerName": "McAvoy, Charlie"
+          },
+          {
+            "playerId": 1050935,
+            "playerName": "Jeannot, Tanner"
+          },
+          {
+            "playerId": 1117335,
+            "playerName": "Mittelstadt, Casey"
+          },
+          {
+            "playerId": 1117775,
+            "playerName": "Geekie, Morgan"
+          },
+          {
+            "playerId": 1120091,
+            "playerName": "DiPietro, Michael"
+          },
+          {
+            "playerId": 1125099,
+            "playerName": "Kastelic, Mark"
+          },
+          {
+            "playerId": 1144866,
+            "playerName": "Swayman, Jeremy"
+          },
+          {
+            "playerId": 1215232,
+            "playerName": "Borgen, Will"
+          },
+          {
+            "playerId": 1215352,
+            "playerName": "Eyssimont, Michael"
+          },
+          {
+            "playerId": 1304506,
+            "playerName": "Clifton, Connor"
+          },
+          {
+            "playerId": 1595758,
+            "playerName": "Aspirot, Jonathan"
+          },
+          {
+            "playerId": 2003159,
+            "playerName": "Minten, Fraser"
+          },
+          {
+            "playerId": 2067113,
+            "playerName": "Peterka, JJ"
+          },
+          {
+            "playerId": 2067135,
+            "playerName": "Khusnutdinov, Marat"
+          },
+          {
+            "playerId": 2079233,
+            "playerName": "Lohrei, Mason"
+          },
+          {
+            "playerId": 2322775,
+            "playerName": "Poitras, Matthew"
+          },
+          {
+            "playerId": 2338735,
+            "playerName": "Brunet, Frederic"
+          }
+        ]
+      },
+      "5739": {
+        "players": [
+          {
+            "playerId": 87760,
+            "playerName": "Bukarts, Roberts"
+          },
+          {
+            "playerId": 87763,
+            "playerName": "Cibulskis, Oskars"
+          },
+          {
+            "playerId": 108001,
+            "playerName": "Daugavins, Kaspars"
+          },
+          {
+            "playerId": 178517,
+            "playerName": "Gudlevskis, Kristers"
+          },
+          {
+            "playerId": 260221,
+            "playerName": "Bukarts, Rihards"
+          },
+          {
+            "playerId": 326211,
+            "playerName": "Freibergs, Ralfs"
+          },
+          {
+            "playerId": 556438,
+            "playerName": "Jaks, Janis"
+          },
+          {
+            "playerId": 904568,
+            "playerName": "Dzierkals, Martins"
+          },
+          {
+            "playerId": 907728,
+            "playerName": "Balcers, Rudolfs"
+          },
+          {
+            "playerId": 984893,
+            "playerName": "Rubins, Kristians"
+          },
+          {
+            "playerId": 1050909,
+            "playerName": "Zile, Kristaps"
+          },
+          {
+            "playerId": 1120601,
+            "playerName": "Mitens, Mareks"
+          },
+          {
+            "playerId": 1129889,
+            "playerName": "Bindulis, Kris"
+          },
+          {
+            "playerId": 1215086,
+            "playerName": "Buncis, Filips"
+          },
+          {
+            "playerId": 1215870,
+            "playerName": "Egle, Haralds"
+          },
+          {
+            "playerId": 1264522,
+            "playerName": "Batna, Oskars"
+          },
+          {
+            "playerId": 1430325,
+            "playerName": "Andersons, Toms"
+          },
+          {
+            "playerId": 1476532,
+            "playerName": "Krastenbergs, Renars"
+          },
+          {
+            "playerId": 1574840,
+            "playerName": "Mamcics, Roberts"
+          },
+          {
+            "playerId": 1599474,
+            "playerName": "Grigals, Gustavs Davis"
+          },
+          {
+            "playerId": 1872898,
+            "playerName": "Komuls, Markuss"
+          },
+          {
+            "playerId": 1873596,
+            "playerName": "Zabusovs, Patriks"
+          },
+          {
+            "playerId": 1881592,
+            "playerName": "Smirnovs, Deniss"
+          },
+          {
+            "playerId": 1981103,
+            "playerName": "Bergmanis, Arvils"
+          },
+          {
+            "playerId": 2077097,
+            "playerName": "Prohorenkovs, Glebs"
+          },
+          {
+            "playerId": 2077099,
+            "playerName": "Tumanovs, Miks"
+          },
+          {
+            "playerId": 2239232,
+            "playerName": "Skrastins, Kristaps"
+          },
+          {
+            "playerId": 2258725,
+            "playerName": "Veinberg, Klavs"
+          },
+          {
+            "playerId": 2272275,
+            "playerName": "Andzans, Arturs"
+          },
+          {
+            "playerId": 2317941,
+            "playerName": "Lapinskis, Oskars"
+          },
+          {
+            "playerId": 2921485,
+            "playerName": "Murnieks, Olivers"
+          },
+          {
+            "playerId": 2921499,
+            "playerName": "Fecers, Janis"
+          },
+          {
+            "playerId": 2945085,
+            "playerName": "Smits, Alberts"
+          }
+        ]
+      },
+      "794340": {
+        "players": [
+          {
+            "playerId": 89494,
+            "playerName": "Larsson, Adam"
+          },
+          {
+            "playerId": 115652,
+            "playerName": "Eberle, Jordan"
+          },
+          {
+            "playerId": 355146,
+            "playerName": "Grubauer, Philipp"
+          },
+          {
+            "playerId": 753332,
+            "playerName": "Stephenson, Chandler"
+          },
+          {
+            "playerId": 833309,
+            "playerName": "Montour, Brandon"
+          },
+          {
+            "playerId": 901252,
+            "playerName": "Dunn, Vince"
+          },
+          {
+            "playerId": 904500,
+            "playerName": "Gaudreau, Frederick"
+          },
+          {
+            "playerId": 983703,
+            "playerName": "Mahura, Josh"
+          },
+          {
+            "playerId": 983729,
+            "playerName": "Lindgren, Ryan"
+          },
+          {
+            "playerId": 1121495,
+            "playerName": "Fleury, Cale"
+          },
+          {
+            "playerId": 1213106,
+            "playerName": "McMann, Bobby"
+          },
+          {
+            "playerId": 1378815,
+            "playerName": "Kakko, Kaapo"
+          },
+          {
+            "playerId": 1402365,
+            "playerName": "Douglas, Curtis"
+          },
+          {
+            "playerId": 1491632,
+            "playerName": "Meyers, Ben"
+          },
+          {
+            "playerId": 1726520,
+            "playerName": "Daccord, Joey"
+          },
+          {
+            "playerId": 2056459,
+            "playerName": "Beniers, Matty"
+          },
+          {
+            "playerId": 2129634,
+            "playerName": "Ottavainen, Ville"
+          },
+          {
+            "playerId": 2173266,
+            "playerName": "Samoskevich, Mackie"
+          },
+          {
+            "playerId": 2174704,
+            "playerName": "Winterton, Ryan"
+          },
+          {
+            "playerId": 2181486,
+            "playerName": "Melanson, Jacob"
+          },
+          {
+            "playerId": 2191208,
+            "playerName": "Evans, Ryker"
+          },
+          {
+            "playerId": 2468401,
+            "playerName": "Wood, Matthew"
+          },
+          {
+            "playerId": 2776615,
+            "playerName": "Catton, Berkly"
+          }
+        ]
+      },
+      "3691": {
+        "players": [
+          {
+            "playerId": 31358,
+            "playerName": "Ovechkin, Alex"
+          },
+          {
+            "playerId": 180819,
+            "playerName": "Jenner, Boone"
+          },
+          {
+            "playerId": 352188,
+            "playerName": "Wilson, Tom"
+          },
+          {
+            "playerId": 852998,
+            "playerName": "Strome, Dylan"
+          },
+          {
+            "playerId": 853528,
+            "playerName": "Beauvillier, Anthony"
+          },
+          {
+            "playerId": 904480,
+            "playerName": "Holl, Justin"
+          },
+          {
+            "playerId": 938302,
+            "playerName": "Liljegren, Timothy"
+          },
+          {
+            "playerId": 979949,
+            "playerName": "Lindgren, Charlie"
+          },
+          {
+            "playerId": 983445,
+            "playerName": "Tuch, Alex"
+          },
+          {
+            "playerId": 983709,
+            "playerName": "Kyrou, Jordan"
+          },
+          {
+            "playerId": 983715,
+            "playerName": "Dubois, Pierre-Luc"
+          },
+          {
+            "playerId": 983719,
+            "playerName": "Chychrun, Jakob"
+          },
+          {
+            "playerId": 1088176,
+            "playerName": "Fehervary, Martin"
+          },
+          {
+            "playerId": 1299308,
+            "playerName": "Roy, Matt"
+          },
+          {
+            "playerId": 1591544,
+            "playerName": "St. Ivany, Jack"
+          },
+          {
+            "playerId": 1596840,
+            "playerName": "Thompson, Logan"
+          },
+          {
+            "playerId": 1770290,
+            "playerName": "Protas, Aliaksei"
+          },
+          {
+            "playerId": 2073103,
+            "playerName": "Sourdif, Justin"
+          },
+          {
+            "playerId": 2241295,
+            "playerName": "Miroshnichenko, Ivan"
+          },
+          {
+            "playerId": 2412807,
+            "playerName": "Leonard, Ryan"
+          },
+          {
+            "playerId": 2451633,
+            "playerName": "Frank, Ethen"
+          },
+          {
+            "playerId": 2787265,
+            "playerName": "Hutson, Cole"
+          },
+          {
+            "playerId": 2790995,
+            "playerName": "Protas, Ilya"
+          }
+        ]
+      },
+      "3701": {
+        "players": [
+          {
+            "playerId": 145201,
+            "playerName": "Zibanejad, Mika"
+          },
+          {
+            "playerId": 311278,
+            "playerName": "Miller, J.T."
+          },
+          {
+            "playerId": 350688,
+            "playerName": "Korpisalo, Joonas"
+          },
+          {
+            "playerId": 600682,
+            "playerName": "Pettersson, Marcus"
+          },
+          {
+            "playerId": 793408,
+            "playerName": "Gavrikov, Vladislav"
+          },
+          {
+            "playerId": 901238,
+            "playerName": "Gawdin, Glenn"
+          },
+          {
+            "playerId": 983679,
+            "playerName": "Raddysh, Taylor"
+          },
+          {
+            "playerId": 984105,
+            "playerName": "Fox, Adam"
+          },
+          {
+            "playerId": 1088330,
+            "playerName": "Tolvanen, Eeli"
+          },
+          {
+            "playerId": 1402285,
+            "playerName": "Durzi, Sean"
+          },
+          {
+            "playerId": 1650189,
+            "playerName": "Robertson, Matthew"
+          },
+          {
+            "playerId": 1654151,
+            "playerName": "Lafreniere, Alexis"
+          },
+          {
+            "playerId": 1980391,
+            "playerName": "Schneider, Braden"
+          },
+          {
+            "playerId": 2073101,
+            "playerName": "Cuylle, Will"
+          },
+          {
+            "playerId": 2079335,
+            "playerName": "Garand, Dylan"
+          },
+          {
+            "playerId": 2079559,
+            "playerName": "Rempe, Matt"
+          },
+          {
+            "playerId": 2174702,
+            "playerName": "Morrow, Scott"
+          },
+          {
+            "playerId": 2185342,
+            "playerName": "Chmelar, Jaroslav"
+          },
+          {
+            "playerId": 2226864,
+            "playerName": "Kartye, Tye"
+          },
+          {
+            "playerId": 2278057,
+            "playerName": "Laba, Noah"
+          },
+          {
+            "playerId": 2386075,
+            "playerName": "Perreault, Gabe"
+          },
+          {
+            "playerId": 2683525,
+            "playerName": "Sasson, Max"
+          }
+        ]
+      },
+      "5734": {
+        "players": [
+          {
+            "playerId": 45110,
+            "playerName": "Berra, Reto"
+          },
+          {
+            "playerId": 45158,
+            "playerName": "Genoni, Leonardo"
+          },
+          {
+            "playerId": 88190,
+            "playerName": "Loeffel, Romain"
+          },
+          {
+            "playerId": 94416,
+            "playerName": "Scherwey, Tristan"
+          },
+          {
+            "playerId": 105739,
+            "playerName": "Haas, Gaetan"
+          },
+          {
+            "playerId": 132025,
+            "playerName": "Hofmann, Gregory"
+          },
+          {
+            "playerId": 177695,
+            "playerName": "Simion, Dario"
+          },
+          {
+            "playerId": 181981,
+            "playerName": "Marti, Christian"
+          },
+          {
+            "playerId": 190795,
+            "playerName": "Bertschy, Christoph"
+          },
+          {
+            "playerId": 266633,
+            "playerName": "Kukan, Dean"
+          },
+          {
+            "playerId": 268019,
+            "playerName": "Herzog, Fabrice"
+          },
+          {
+            "playerId": 294211,
+            "playerName": "Frick, Lukas"
+          },
+          {
+            "playerId": 356358,
+            "playerName": "Senteler, Sven"
+          },
+          {
+            "playerId": 601922,
+            "playerName": "Heldner, Fabian"
+          },
+          {
+            "playerId": 601926,
+            "playerName": "Jung, Sven"
+          },
+          {
+            "playerId": 606964,
+            "playerName": "Andrighetto, Sven"
+          },
+          {
+            "playerId": 610308,
+            "playerName": "Malgin, Denis"
+          },
+          {
+            "playerId": 890234,
+            "playerName": "Fora, Michael"
+          },
+          {
+            "playerId": 896018,
+            "playerName": "Riat, Damien"
+          },
+          {
+            "playerId": 907208,
+            "playerName": "Kessler, Tino"
+          },
+          {
+            "playerId": 983923,
+            "playerName": "Glauser, Andrea"
+          },
+          {
+            "playerId": 1004709,
+            "playerName": "Thurkauf, Calvin"
+          },
+          {
+            "playerId": 1081830,
+            "playerName": "Geisser, Tobias"
+          },
+          {
+            "playerId": 1084220,
+            "playerName": "Egli, Dominik"
+          },
+          {
+            "playerId": 1125129,
+            "playerName": "Le Coultre, Simon"
+          },
+          {
+            "playerId": 1266848,
+            "playerName": "Aeschlimann, Sandro"
+          },
+          {
+            "playerId": 1285420,
+            "playerName": "Jager, Ken"
+          },
+          {
+            "playerId": 1302878,
+            "playerName": "Nussbaumer, Valentin"
+          },
+          {
+            "playerId": 1304536,
+            "playerName": "Moy, Tyler"
+          },
+          {
+            "playerId": 1382699,
+            "playerName": "Berni, Tim"
+          },
+          {
+            "playerId": 1382703,
+            "playerName": "Gross, Nico"
+          },
+          {
+            "playerId": 1382717,
+            "playerName": "Rohrbach, Dario"
+          },
+          {
+            "playerId": 1382719,
+            "playerName": "Sigrist, Justin"
+          },
+          {
+            "playerId": 1654069,
+            "playerName": "Schmid, Sandro"
+          },
+          {
+            "playerId": 1654153,
+            "playerName": "Aebischer, David"
+          },
+          {
+            "playerId": 1720550,
+            "playerName": "Riedi, Willy"
+          },
+          {
+            "playerId": 1881450,
+            "playerName": "Chanton, Giancarlo"
+          },
+          {
+            "playerId": 1881574,
+            "playerName": "Charlin, Stephane"
+          },
+          {
+            "playerId": 1982091,
+            "playerName": "Knak, Simon"
+          },
+          {
+            "playerId": 2101782,
+            "playerName": "Biasca, Attilio"
+          },
+          {
+            "playerId": 2101790,
+            "playerName": "Canonica, Lorenzo"
+          },
+          {
+            "playerId": 2280899,
+            "playerName": "Baechler, Nicolas"
+          },
+          {
+            "playerId": 2281639,
+            "playerName": "Taibel, Jonas"
+          },
+          {
+            "playerId": 2285593,
+            "playerName": "Rochette, Theo"
+          }
+        ]
+      },
+      "3700": {
+        "players": [
+          {
+            "playerId": 46786,
+            "playerName": "Giroux, Claude"
+          },
+          {
+            "playerId": 350972,
+            "playerName": "Ullmark, Linus"
+          },
+          {
+            "playerId": 351830,
+            "playerName": "Cousins, Nick"
+          },
+          {
+            "playerId": 793011,
+            "playerName": "Zub, Artem"
+          },
+          {
+            "playerId": 852952,
+            "playerName": "Chabot, Thomas"
+          },
+          {
+            "playerId": 901232,
+            "playerName": "Blais, Sammy"
+          },
+          {
+            "playerId": 905318,
+            "playerName": "Amadio, Mike"
+          },
+          {
+            "playerId": 1046719,
+            "playerName": "Zetterlund, Fabian"
+          },
+          {
+            "playerId": 1144858,
+            "playerName": "Batherson, Drake"
+          },
+          {
+            "playerId": 1343226,
+            "playerName": "Ersson, Samuel"
+          },
+          {
+            "playerId": 1598724,
+            "playerName": "Matinpalo, Nikolas"
+          },
+          {
+            "playerId": 1650131,
+            "playerName": "Cozens, Dylan"
+          },
+          {
+            "playerId": 1650581,
+            "playerName": "Pinto, Shane"
+          },
+          {
+            "playerId": 1651067,
+            "playerName": "Tomasino, Philip"
+          },
+          {
+            "playerId": 1770298,
+            "playerName": "Spence, Jordan"
+          },
+          {
+            "playerId": 1869842,
+            "playerName": "Stutzle, Tim"
+          },
+          {
+            "playerId": 2066983,
+            "playerName": "Sanderson, Jake"
+          },
+          {
+            "playerId": 2067111,
+            "playerName": "Greig, Ridly"
+          },
+          {
+            "playerId": 2072751,
+            "playerName": "Kleven, Tyler"
+          },
+          {
+            "playerId": 2174700,
+            "playerName": "Boucher, Tyler"
+          },
+          {
+            "playerId": 2409797,
+            "playerName": "Halliday, Stephen"
+          },
+          {
+            "playerId": 2692052,
+            "playerName": "Toure, Djibril"
+          }
+        ]
+      },
+      "3686": {
+        "players": [
+          {
+            "playerId": 48117,
+            "playerName": "Ekholm, Mattias"
+          },
+          {
+            "playerId": 181531,
+            "playerName": "Nugent-Hopkins, Ryan"
+          },
+          {
+            "playerId": 313916,
+            "playerName": "Kapanen, Kasperi"
+          },
+          {
+            "playerId": 364736,
+            "playerName": "Murphy, Connor"
+          },
+          {
+            "playerId": 556700,
+            "playerName": "Draisaitl, Leon"
+          },
+          {
+            "playerId": 606880,
+            "playerName": "Dickinson, Jason"
+          },
+          {
+            "playerId": 852994,
+            "playerName": "McDavid, Connor"
+          },
+          {
+            "playerId": 901290,
+            "playerName": "Hyman, Zach"
+          },
+          {
+            "playerId": 904050,
+            "playerName": "Jarry, Tristan"
+          },
+          {
+            "playerId": 904068,
+            "playerName": "Joseph, Mathieu"
+          },
+          {
+            "playerId": 983745,
+            "playerName": "Jones, Max"
+          },
+          {
+            "playerId": 984013,
+            "playerName": "Frederic, Trent"
+          },
+          {
+            "playerId": 1113427,
+            "playerName": "Hallander, Filip"
+          },
+          {
+            "playerId": 1117781,
+            "playerName": "Formenton, Alex"
+          },
+          {
+            "playerId": 1119299,
+            "playerName": "Walman, Jake"
+          },
+          {
+            "playerId": 1215668,
+            "playerName": "Shea, Ryan"
+          },
+          {
+            "playerId": 1401451,
+            "playerName": "Bouchard, Evan"
+          },
+          {
+            "playerId": 1402321,
+            "playerName": "Emberson, Ty"
+          },
+          {
+            "playerId": 1641688,
+            "playerName": "Podkolzin, Vasily"
+          },
+          {
+            "playerId": 1873806,
+            "playerName": "Mukhamadullin, Shakir"
+          },
+          {
+            "playerId": 2080397,
+            "playerName": "Levi, Devon"
+          },
+          {
+            "playerId": 2175184,
+            "playerName": "Dach, Colton"
+          },
+          {
+            "playerId": 2278093,
+            "playerName": "Roest, Austin"
+          },
+          {
+            "playerId": 3177528,
+            "playerName": "Michaels, Owen"
+          }
+        ]
+      },
+      "5913": {
+        "players": [
+          {
+            "playerId": 50767,
+            "playerName": "Martinsen, Andreas"
+          },
+          {
+            "playerId": 179703,
+            "playerName": "Berglund, Jacob"
+          },
+          {
+            "playerId": 894938,
+            "playerName": "Haukeland, Henrik"
+          },
+          {
+            "playerId": 907836,
+            "playerName": "Ronnild, Martin"
+          },
+          {
+            "playerId": 989973,
+            "playerName": "Salsten, Eirik"
+          },
+          {
+            "playerId": 1047057,
+            "playerName": "Arntzen, Jonas"
+          },
+          {
+            "playerId": 1267420,
+            "playerName": "Berg-Paulsen, Thomas"
+          },
+          {
+            "playerId": 1267424,
+            "playerName": "Vikingstad, Markus"
+          },
+          {
+            "playerId": 1294628,
+            "playerName": "Kasastul, Christian"
+          },
+          {
+            "playerId": 1297244,
+            "playerName": "Danielsen, Adrian Saxrud"
+          },
+          {
+            "playerId": 1405457,
+            "playerName": "Johannesen, Johannes"
+          },
+          {
+            "playerId": 1497827,
+            "playerName": "Pettersen, Mathias Emilio"
+          },
+          {
+            "playerId": 1572526,
+            "playerName": "Edvardsen, Simen Andre"
+          },
+          {
+            "playerId": 1578656,
+            "playerName": "Salsten, Havard"
+          },
+          {
+            "playerId": 1616170,
+            "playerName": "Vold Engebraten, Sander"
+          },
+          {
+            "playerId": 1869912,
+            "playerName": "Krogdahl, Max"
+          },
+          {
+            "playerId": 2160764,
+            "playerName": "Ostby, Kristian"
+          },
+          {
+            "playerId": 2218858,
+            "playerName": "Oby Olsen, Mikael"
+          },
+          {
+            "playerId": 2253493,
+            "playerName": "Schjerpen Arnkvaern, Mathias"
+          },
+          {
+            "playerId": 2271501,
+            "playerName": "Johnsen, Martin"
+          },
+          {
+            "playerId": 2317517,
+            "playerName": "Olsen, Eskild Bakke"
+          },
+          {
+            "playerId": 2330287,
+            "playerName": "Myhre, Jonas"
+          },
+          {
+            "playerId": 2379837,
+            "playerName": "Elvsveen, Patrick"
+          },
+          {
+            "playerId": 2384261,
+            "playerName": "Vesterheim, Petter"
+          },
+          {
+            "playerId": 2424737,
+            "playerName": "Dilling Hurrod, Sander"
+          },
+          {
+            "playerId": 2542167,
+            "playerName": "Hansen, Isak"
+          },
+          {
+            "playerId": 2601255,
+            "playerName": "Normann, Tobias"
+          },
+          {
+            "playerId": 2607683,
+            "playerName": "Olsen, Thomas"
+          },
+          {
+            "playerId": 2877863,
+            "playerName": "Eriksen, Mikkel"
+          },
+          {
+            "playerId": 2997279,
+            "playerName": "Koblar, Tinus Luc"
+          },
+          {
+            "playerId": 3139528,
+            "playerName": "Engebraten Kopperstad, Victor"
+          }
+        ]
+      },
+      "3690": {
+        "players": [
+          {
+            "playerId": 353682,
+            "playerName": "Danault, Phillip"
+          },
+          {
+            "playerId": 834045,
+            "playerName": "Larkin, Dylan"
+          },
+          {
+            "playerId": 904496,
+            "playerName": "Carrier, Alexandre"
+          },
+          {
+            "playerId": 1117347,
+            "playerName": "Suzuki, Nick"
+          },
+          {
+            "playerId": 1117739,
+            "playerName": "Texier, Alexandre"
+          },
+          {
+            "playerId": 1401457,
+            "playerName": "Dobson, Noah"
+          },
+          {
+            "playerId": 1571860,
+            "playerName": "Evans, Jake"
+          },
+          {
+            "playerId": 1650187,
+            "playerName": "Newhook, Alex"
+          },
+          {
+            "playerId": 1650199,
+            "playerName": "Caufield, Cole"
+          },
+          {
+            "playerId": 2067017,
+            "playerName": "Guhle, Kaiden"
+          },
+          {
+            "playerId": 2079477,
+            "playerName": "Berard, Brett"
+          },
+          {
+            "playerId": 2079487,
+            "playerName": "Dobes, Jakub"
+          },
+          {
+            "playerId": 2102978,
+            "playerName": "Slafkovsky, Juraj"
+          },
+          {
+            "playerId": 2132978,
+            "playerName": "Kapanen, Oliver"
+          },
+          {
+            "playerId": 2173256,
+            "playerName": "Bolduc, Zack"
+          },
+          {
+            "playerId": 2226794,
+            "playerName": "Xhekaj, Arber"
+          },
+          {
+            "playerId": 2240151,
+            "playerName": "Hutson, Lane"
+          },
+          {
+            "playerId": 2263277,
+            "playerName": "Engstrom, Adam"
+          },
+          {
+            "playerId": 2274531,
+            "playerName": "Reinbacher, David"
+          },
+          {
+            "playerId": 2322747,
+            "playerName": "Beck, Owen"
+          },
+          {
+            "playerId": 2397951,
+            "playerName": "Fowler, Jacob"
+          },
+          {
+            "playerId": 2432645,
+            "playerName": "Xhekaj, Florian"
+          }
+        ]
+      },
+      "5730": {
+        "players": [
+          {
+            "playerId": 50819,
+            "playerName": "Cervenka, Roman"
+          },
+          {
+            "playerId": 89497,
+            "playerName": "Kempny, Michal"
+          },
+          {
+            "playerId": 147915,
+            "playerName": "Krejcik, Jakub"
+          },
+          {
+            "playerId": 180823,
+            "playerName": "Sedlak, Lukas"
+          },
+          {
+            "playerId": 216686,
+            "playerName": "Kubalik, Dominik"
+          },
+          {
+            "playerId": 311142,
+            "playerName": "Kundratek, Tomas"
+          },
+          {
+            "playerId": 350252,
+            "playerName": "Kase, Ondrej"
+          },
+          {
+            "playerId": 350300,
+            "playerName": "Pyrochta, Filip"
+          },
+          {
+            "playerId": 350304,
+            "playerName": "Simek, Radim"
+          },
+          {
+            "playerId": 350342,
+            "playerName": "Spacek, Michael"
+          },
+          {
+            "playerId": 353788,
+            "playerName": "Flek, Jakub"
+          },
+          {
+            "playerId": 602984,
+            "playerName": "Cernoch, Jiri"
+          },
+          {
+            "playerId": 604140,
+            "playerName": "Scotka, Jan"
+          },
+          {
+            "playerId": 604152,
+            "playerName": "Vozenilek, Daniel"
+          },
+          {
+            "playerId": 782610,
+            "playerName": "Hajek, Libor"
+          },
+          {
+            "playerId": 808926,
+            "playerName": "Kovarcik, Ondrej"
+          },
+          {
+            "playerId": 852984,
+            "playerName": "Chlapik, Filip"
+          },
+          {
+            "playerId": 885468,
+            "playerName": "Kostalek, Jan"
+          },
+          {
+            "playerId": 894332,
+            "playerName": "Zohorna, Radim"
+          },
+          {
+            "playerId": 894338,
+            "playerName": "Beranek, Ondrej"
+          },
+          {
+            "playerId": 895000,
+            "playerName": "Adamek, Marian"
+          },
+          {
+            "playerId": 904096,
+            "playerName": "Stransky, Matej"
+          },
+          {
+            "playerId": 951992,
+            "playerName": "Reichel, Kristian"
+          },
+          {
+            "playerId": 1021901,
+            "playerName": "Kousal, Pavel"
+          },
+          {
+            "playerId": 1023883,
+            "playerName": "Kodytek, Petr"
+          },
+          {
+            "playerId": 1024087,
+            "playerName": "Kaut, Martin"
+          },
+          {
+            "playerId": 1040173,
+            "playerName": "Zabransky, Libor"
+          },
+          {
+            "playerId": 1043121,
+            "playerName": "Kovarcik, Michal"
+          },
+          {
+            "playerId": 1049993,
+            "playerName": "Kurovsky, Daniel"
+          },
+          {
+            "playerId": 1052891,
+            "playerName": "Mandat, Jan"
+          },
+          {
+            "playerId": 1137541,
+            "playerName": "Kvaca, Petr"
+          },
+          {
+            "playerId": 1267184,
+            "playerName": "Horky, Lubos"
+          },
+          {
+            "playerId": 1276262,
+            "playerName": "Korenar, Josef"
+          },
+          {
+            "playerId": 1276456,
+            "playerName": "Rousek, Lukas"
+          },
+          {
+            "playerId": 1277440,
+            "playerName": "Gazda, Daniel"
+          },
+          {
+            "playerId": 1372520,
+            "playerName": "Pavlat, Dominik"
+          },
+          {
+            "playerId": 1374209,
+            "playerName": "Kantner, Matyas"
+          },
+          {
+            "playerId": 1401493,
+            "playerName": "Kondelik, Jachym"
+          },
+          {
+            "playerId": 1571748,
+            "playerName": "Kucerik, Radek"
+          },
+          {
+            "playerId": 1572464,
+            "playerName": "Malik, Nick"
+          },
+          {
+            "playerId": 1974385,
+            "playerName": "Filip, Matyas"
+          },
+          {
+            "playerId": 2057811,
+            "playerName": "Tichacek, Jiri"
+          },
+          {
+            "playerId": 2314179,
+            "playerName": "Kavan, Jan"
+          },
+          {
+            "playerId": 2529385,
+            "playerName": "Galvas, Tomas"
+          },
+          {
+            "playerId": 2613705,
+            "playerName": "Cibulka, Tomas"
+          }
+        ]
+      },
+      "5736": {
+        "players": [
+          {
+            "playerId": 180881,
+            "playerName": "Marincin, Martin"
+          },
+          {
+            "playerId": 232298,
+            "playerName": "Hudacek, Libor"
+          },
+          {
+            "playerId": 260277,
+            "playerName": "Cingel, Lukas"
+          },
+          {
+            "playerId": 312402,
+            "playerName": "Cehlarik, Peter"
+          },
+          {
+            "playerId": 352062,
+            "playerName": "Hrivik, Marek"
+          },
+          {
+            "playerId": 556392,
+            "playerName": "Ceresnak, Peter"
+          },
+          {
+            "playerId": 895776,
+            "playerName": "Gernat, Martin"
+          },
+          {
+            "playerId": 949904,
+            "playerName": "Koch, Patrik"
+          },
+          {
+            "playerId": 1050371,
+            "playerName": "Rosandic, Mislav"
+          },
+          {
+            "playerId": 1120095,
+            "playerName": "Ruzicka, Adam"
+          },
+          {
+            "playerId": 1285074,
+            "playerName": "Sukel, Matus"
+          },
+          {
+            "playerId": 1285094,
+            "playerName": "Melisko, Jakub"
+          },
+          {
+            "playerId": 1285106,
+            "playerName": "Skorvanek, Stanislav"
+          },
+          {
+            "playerId": 1285144,
+            "playerName": "Kollar, Andrej"
+          },
+          {
+            "playerId": 1285210,
+            "playerName": "Ivan, Michal"
+          },
+          {
+            "playerId": 1285258,
+            "playerName": "Kelemen, Milos"
+          },
+          {
+            "playerId": 1302120,
+            "playerName": "Pospisil, Kristian"
+          },
+          {
+            "playerId": 1335350,
+            "playerName": "Okuliar, Oliver"
+          },
+          {
+            "playerId": 1382731,
+            "playerName": "Liska, Adam"
+          },
+          {
+            "playerId": 1426301,
+            "playerName": "Cederle, Sebastian"
+          },
+          {
+            "playerId": 1583864,
+            "playerName": "Takac, Samuel"
+          },
+          {
+            "playerId": 1628628,
+            "playerName": "Minarik, Jakub"
+          },
+          {
+            "playerId": 1983813,
+            "playerName": "Rabcan, Eugen"
+          },
+          {
+            "playerId": 1983817,
+            "playerName": "Knazko, Samuel"
+          },
+          {
+            "playerId": 1983839,
+            "playerName": "Fasko-Rudas, Martin"
+          },
+          {
+            "playerId": 2050665,
+            "playerName": "Naus, Aurel"
+          },
+          {
+            "playerId": 2065245,
+            "playerName": "Gajdos, Frantisek"
+          },
+          {
+            "playerId": 2238988,
+            "playerName": "Kmec, Viliam"
+          },
+          {
+            "playerId": 2249647,
+            "playerName": "Petrovsky, Servac"
+          },
+          {
+            "playerId": 2727544,
+            "playerName": "Radivojevic, Luka"
+          }
+        ]
+      },
+      "3676": {
+        "players": [
+          {
+            "playerId": 115750,
+            "playerName": "Niederreiter, Nino"
+          },
+          {
+            "playerId": 180859,
+            "playerName": "Scheifele, Mark"
+          },
+          {
+            "playerId": 351538,
+            "playerName": "Morrissey, Josh"
+          },
+          {
+            "playerId": 610322,
+            "playerName": "Lowry, Adam"
+          },
+          {
+            "playerId": 852954,
+            "playerName": "Connor, Kyle"
+          },
+          {
+            "playerId": 902254,
+            "playerName": "Fleury, Haydn"
+          },
+          {
+            "playerId": 1117339,
+            "playerName": "Vilardi, Gabriel"
+          },
+          {
+            "playerId": 1117727,
+            "playerName": "Samberg, Dylan"
+          },
+          {
+            "playerId": 1117743,
+            "playerName": "Ferraro, Mario"
+          },
+          {
+            "playerId": 1120099,
+            "playerName": "Skinner, Stuart"
+          },
+          {
+            "playerId": 1120109,
+            "playerName": "Barron, Morgan"
+          },
+          {
+            "playerId": 1214038,
+            "playerName": "Pionk, Neal"
+          },
+          {
+            "playerId": 1216084,
+            "playerName": "Iafallo, Alex"
+          },
+          {
+            "playerId": 1503083,
+            "playerName": "Koepke, Cole"
+          },
+          {
+            "playerId": 1651119,
+            "playerName": "Thrun, Henry"
+          },
+          {
+            "playerId": 1980383,
+            "playerName": "Daws, Nico"
+          },
+          {
+            "playerId": 1980395,
+            "playerName": "Mercer, Dawson"
+          },
+          {
+            "playerId": 1980397,
+            "playerName": "Perfetti, Cole"
+          },
+          {
+            "playerId": 2079557,
+            "playerName": "Bauer, Tyrel"
+          },
+          {
+            "playerId": 2108954,
+            "playerName": "Salomonsson, Elias"
+          },
+          {
+            "playerId": 2520521,
+            "playerName": "Yager, Brayden"
+          },
+          {
+            "playerId": 2945109,
+            "playerName": "Bjorck, Viggo"
+          },
+          {
+            "playerId": 3123750,
+            "playerName": "Command, Alexander"
+          }
+        ]
+      },
+      "3679": {
+        "players": [
+          {
+            "playerId": 106592,
+            "playerName": "Backlund, Mikael"
+          },
+          {
+            "playerId": 185265,
+            "playerName": "Strome, Ryan"
+          },
+          {
+            "playerId": 854496,
+            "playerName": "Hanley, Joel"
+          },
+          {
+            "playerId": 905282,
+            "playerName": "Middleton, Jake"
+          },
+          {
+            "playerId": 1117721,
+            "playerName": "Jones, Ben"
+          },
+          {
+            "playerId": 1117777,
+            "playerName": "Frost, Morgan"
+          },
+          {
+            "playerId": 1124127,
+            "playerName": "Pachal, Brayden"
+          },
+          {
+            "playerId": 1129575,
+            "playerName": "Sharangovich, Yegor"
+          },
+          {
+            "playerId": 1215578,
+            "playerName": "Whitecloud, Zach"
+          },
+          {
+            "playerId": 1266128,
+            "playerName": "Tsyplakov, Maxim"
+          },
+          {
+            "playerId": 1401453,
+            "playerName": "Farabee, Joel"
+          },
+          {
+            "playerId": 1403319,
+            "playerName": "Klapka, Adam"
+          },
+          {
+            "playerId": 1503031,
+            "playerName": "Pospisil, Martin"
+          },
+          {
+            "playerId": 1650621,
+            "playerName": "Wolf, Dustin"
+          },
+          {
+            "playerId": 1837158,
+            "playerName": "Kuznetsov, Yan"
+          },
+          {
+            "playerId": 1882384,
+            "playerName": "Nemec, Simon"
+          },
+          {
+            "playerId": 2173252,
+            "playerName": "Othmann, Brennan"
+          },
+          {
+            "playerId": 2173258,
+            "playerName": "Coronato, Matt"
+          },
+          {
+            "playerId": 2226842,
+            "playerName": "Cooley, Devin"
+          },
+          {
+            "playerId": 2414193,
+            "playerName": "Castagna, Jonathan"
+          },
+          {
+            "playerId": 2467121,
+            "playerName": "Suniev, Aydar"
+          },
+          {
+            "playerId": 2776617,
+            "playerName": "Parekh, Zayne"
+          },
+          {
+            "playerId": 2784309,
+            "playerName": "Gridin, Matvei"
+          }
+        ]
+      },
+      "5735": {
+        "players": [
+          {
+            "playerId": 29965,
+            "playerName": "Johansson, Lars"
+          },
+          {
+            "playerId": 47977,
+            "playerName": "Rasmussen, Dennis"
+          },
+          {
+            "playerId": 47990,
+            "playerName": "Silfverberg, Jakob"
+          },
+          {
+            "playerId": 89470,
+            "playerName": "Petersson, Andre"
+          },
+          {
+            "playerId": 103938,
+            "playerName": "Heed, Tim"
+          },
+          {
+            "playerId": 112199,
+            "playerName": "Hellberg, Magnus"
+          },
+          {
+            "playerId": 132471,
+            "playerName": "Lindholm, Par"
+          },
+          {
+            "playerId": 143152,
+            "playerName": "Sorensen, Marcus"
+          },
+          {
+            "playerId": 179145,
+            "playerName": "Friberg, Max"
+          },
+          {
+            "playerId": 217096,
+            "playerName": "De La Rose, Jacob"
+          },
+          {
+            "playerId": 264073,
+            "playerName": "Johansson, Linus"
+          },
+          {
+            "playerId": 265983,
+            "playerName": "Bengtsson, Lukas"
+          },
+          {
+            "playerId": 283645,
+            "playerName": "Bengtsson, Anton"
+          },
+          {
+            "playerId": 291535,
+            "playerName": "Froden, Jesper"
+          },
+          {
+            "playerId": 350538,
+            "playerName": "Hartmann, Sebastian"
+          },
+          {
+            "playerId": 600362,
+            "playerName": "Larsson, Jacob"
+          },
+          {
+            "playerId": 600386,
+            "playerName": "Ehn, Christoffer"
+          },
+          {
+            "playerId": 600622,
+            "playerName": "Johansson, Jacob"
+          },
+          {
+            "playerId": 807420,
+            "playerName": "Carlsson, Gabriel"
+          },
+          {
+            "playerId": 907618,
+            "playerName": "Wingerli, Andreas"
+          },
+          {
+            "playerId": 984439,
+            "playerName": "Persson, Joel"
+          },
+          {
+            "playerId": 1021989,
+            "playerName": "Andersson, Lias"
+          },
+          {
+            "playerId": 1047035,
+            "playerName": "Hugg, Rickard"
+          },
+          {
+            "playerId": 1069856,
+            "playerName": "Ryfors, Simon"
+          },
+          {
+            "playerId": 1144832,
+            "playerName": "Holm, Arvid"
+          },
+          {
+            "playerId": 1215038,
+            "playerName": "Olofsson, Fredrik"
+          },
+          {
+            "playerId": 1403221,
+            "playerName": "Andersson, Axel"
+          },
+          {
+            "playerId": 1416251,
+            "playerName": "Sylvegard, Marcus"
+          },
+          {
+            "playerId": 1619320,
+            "playerName": "Henriksson, Karl"
+          },
+          {
+            "playerId": 1882714,
+            "playerName": "Heens, Isac"
+          },
+          {
+            "playerId": 2079225,
+            "playerName": "Niederbach, Theodor"
+          },
+          {
+            "playerId": 2386917,
+            "playerName": "Hedqvist, Isac"
+          },
+          {
+            "playerId": 2476683,
+            "playerName": "Nilsson, Felix"
+          },
+          {
+            "playerId": 2706718,
+            "playerName": "Berglund, Jack"
+          },
+          {
+            "playerId": 2873835,
+            "playerName": "Harenstam, Love"
+          },
+          {
+            "playerId": 2876381,
+            "playerName": "Stenberg, Ivar"
+          },
+          {
+            "playerId": 2945109,
+            "playerName": "Bjorck, Viggo"
+          },
+          {
+            "playerId": 2988645,
+            "playerName": "Boumedienne, Sascha"
+          }
+        ]
+      },
+      "3681": {
+        "players": [
+          {
+            "playerId": 30587,
+            "playerName": "Kane, Patrick"
+          },
+          {
+            "playerId": 137306,
+            "playerName": "Cole, Ian"
+          },
+          {
+            "playerId": 190785,
+            "playerName": "Teravainen, Teuvo"
+          },
+          {
+            "playerId": 353306,
+            "playerName": "Glendening, Luke"
+          },
+          {
+            "playerId": 784317,
+            "playerName": "Bertuzzi, Tyler"
+          },
+          {
+            "playerId": 906484,
+            "playerName": "Mangiapane, Andrew"
+          },
+          {
+            "playerId": 1088184,
+            "playerName": "Greenway, Jordan"
+          },
+          {
+            "playerId": 1215358,
+            "playerName": "Donato, Ryan"
+          },
+          {
+            "playerId": 1304518,
+            "playerName": "Toninato, Dominic"
+          },
+          {
+            "playerId": 1650169,
+            "playerName": "Vlasic, Alex"
+          },
+          {
+            "playerId": 1650583,
+            "playerName": "Knight, Spencer"
+          },
+          {
+            "playerId": 2033397,
+            "playerName": "Smith, Cole"
+          },
+          {
+            "playerId": 2102980,
+            "playerName": "Commesso, Drew"
+          },
+          {
+            "playerId": 2181492,
+            "playerName": "Del Mastro, Ethan"
+          },
+          {
+            "playerId": 2240217,
+            "playerName": "Nazar, Frank"
+          },
+          {
+            "playerId": 2322721,
+            "playerName": "Korchinski, Kevin"
+          },
+          {
+            "playerId": 2322741,
+            "playerName": "Greene, Ryan"
+          },
+          {
+            "playerId": 2322799,
+            "playerName": "Rinzel, Sam"
+          },
+          {
+            "playerId": 2412295,
+            "playerName": "Kantserov, Roman"
+          },
+          {
+            "playerId": 2421439,
+            "playerName": "Moore, Oliver"
+          },
+          {
+            "playerId": 2708734,
+            "playerName": "Levshunov, Artyom"
+          },
+          {
+            "playerId": 2761523,
+            "playerName": "Frondell, Anton"
+          }
+        ]
+      },
+      "3705": {
+        "players": [
+          {
+            "playerId": 42457,
+            "playerName": "Stamkos, Steven"
+          },
+          {
+            "playerId": 45255,
+            "playerName": "Josi, Roman"
+          },
+          {
+            "playerId": 148293,
+            "playerName": "Forsberg, Filip"
+          },
+          {
+            "playerId": 350616,
+            "playerName": "Saros, Juuse"
+          },
+          {
+            "playerId": 368924,
+            "playerName": "Lyubushkin, Ilya"
+          },
+          {
+            "playerId": 606960,
+            "playerName": "Marchessault, Jonathan"
+          },
+          {
+            "playerId": 899408,
+            "playerName": "Skjei, Brady"
+          },
+          {
+            "playerId": 1004591,
+            "playerName": "Colton, Ross"
+          },
+          {
+            "playerId": 1083448,
+            "playerName": "Hoglander, Nils"
+          },
+          {
+            "playerId": 1117341,
+            "playerName": "Hague, Nicolas"
+          },
+          {
+            "playerId": 1144934,
+            "playerName": "Perbix, Nick"
+          },
+          {
+            "playerId": 1284156,
+            "playerName": "Annunen, Justus"
+          },
+          {
+            "playerId": 1304508,
+            "playerName": "Kerfoot, Alexander"
+          },
+          {
+            "playerId": 1402331,
+            "playerName": "Drury, Jack"
+          },
+          {
+            "playerId": 1497861,
+            "playerName": "O'Reilly, Ryan"
+          },
+          {
+            "playerId": 1596438,
+            "playerName": "Edstrom, Adam"
+          },
+          {
+            "playerId": 1644556,
+            "playerName": "Wilsby, Adam"
+          },
+          {
+            "playerId": 1652111,
+            "playerName": "Struble, Jayden"
+          },
+          {
+            "playerId": 2067065,
+            "playerName": "Bourque, Mavrik"
+          },
+          {
+            "playerId": 2073495,
+            "playerName": "Hunt, Daemon"
+          },
+          {
+            "playerId": 2101756,
+            "playerName": "Wright, Shane"
+          },
+          {
+            "playerId": 2266699,
+            "playerName": "Schaefer, Reid"
+          },
+          {
+            "playerId": 2453947,
+            "playerName": "Stefan, James"
+          },
+          {
+            "playerId": 3252730,
+            "playerName": "Pinchuk, Vitali"
+          }
+        ]
+      },
+      "3703": {
+        "players": [
+          {
+            "playerId": 36476,
+            "playerName": "Varlamov, Semyon"
+          },
+          {
+            "playerId": 138797,
+            "playerName": "Schenn, Brayden"
+          },
+          {
+            "playerId": 223504,
+            "playerName": "Cizikas, Casey"
+          },
+          {
+            "playerId": 315304,
+            "playerName": "Palat, Ondrej"
+          },
+          {
+            "playerId": 323191,
+            "playerName": "Pageau, Jean-Gabriel"
+          },
+          {
+            "playerId": 353964,
+            "playerName": "Horvat, Bo"
+          },
+          {
+            "playerId": 354912,
+            "playerName": "Mayfield, Scott"
+          },
+          {
+            "playerId": 354914,
+            "playerName": "Pulock, Ryan"
+          },
+          {
+            "playerId": 609252,
+            "playerName": "Duclair, Anthony"
+          },
+          {
+            "playerId": 837171,
+            "playerName": "DeAngelo, Tony"
+          },
+          {
+            "playerId": 852970,
+            "playerName": "Barzal, Mathew"
+          },
+          {
+            "playerId": 901240,
+            "playerName": "Hutton, Ben"
+          },
+          {
+            "playerId": 906500,
+            "playerName": "Pelech, Adam"
+          },
+          {
+            "playerId": 983609,
+            "playerName": "Stanley, Logan"
+          },
+          {
+            "playerId": 990435,
+            "playerName": "Sorokin, Ilya"
+          },
+          {
+            "playerId": 1296196,
+            "playerName": "Chaffee, Mitchell"
+          },
+          {
+            "playerId": 1379883,
+            "playerName": "Holmstrom, Simon"
+          },
+          {
+            "playerId": 1651897,
+            "playerName": "Maccelli, Matias"
+          },
+          {
+            "playerId": 1937280,
+            "playerName": "Kessel, Matthew"
+          },
+          {
+            "playerId": 1985615,
+            "playerName": "Heineman, Emil"
+          },
+          {
+            "playerId": 2384173,
+            "playerName": "Ritchie, Calum"
+          },
+          {
+            "playerId": 2757157,
+            "playerName": "Eklund, Victor"
+          },
+          {
+            "playerId": 2921399,
+            "playerName": "Schaefer, Matthew"
+          }
+        ]
+      },
+      "3695": {
+        "players": [
+          {
+            "playerId": 137878,
+            "playerName": "Fowler, Cam"
+          },
+          {
+            "playerId": 188013,
+            "playerName": "Walker, Nathan"
+          },
+          {
+            "playerId": 262435,
+            "playerName": "Buchnevich, Pavel"
+          },
+          {
+            "playerId": 308698,
+            "playerName": "Rosen, Calle"
+          },
+          {
+            "playerId": 779552,
+            "playerName": "Binnington, Jordan"
+          },
+          {
+            "playerId": 896922,
+            "playerName": "Suter, Pius"
+          },
+          {
+            "playerId": 901266,
+            "playerName": "Parayko, Colton"
+          },
+          {
+            "playerId": 983175,
+            "playerName": "Johnston, Ross"
+          },
+          {
+            "playerId": 1117803,
+            "playerName": "Thomas, Robert"
+          },
+          {
+            "playerId": 1144880,
+            "playerName": "Toropchenko, Alexey"
+          },
+          {
+            "playerId": 1357522,
+            "playerName": "Berggren, Jonatan"
+          },
+          {
+            "playerId": 1404135,
+            "playerName": "Hofer, Joel"
+          },
+          {
+            "playerId": 1607716,
+            "playerName": "Broberg, Philip"
+          },
+          {
+            "playerId": 1862754,
+            "playerName": "Holloway, Dylan"
+          },
+          {
+            "playerId": 2067063,
+            "playerName": "Barron, Justin"
+          },
+          {
+            "playerId": 2072743,
+            "playerName": "Neighbours, Jake"
+          },
+          {
+            "playerId": 2115466,
+            "playerName": "Dvorsky, Dalibor"
+          },
+          {
+            "playerId": 2173234,
+            "playerName": "McTavish, Mason"
+          },
+          {
+            "playerId": 2174716,
+            "playerName": "Mailloux, Logan"
+          },
+          {
+            "playerId": 2271491,
+            "playerName": "Kaskimaki, Aleksanteri"
+          },
+          {
+            "playerId": 2322779,
+            "playerName": "Snuggerud, Jimmy"
+          },
+          {
+            "playerId": 2432059,
+            "playerName": "Stenberg, Otto"
+          },
+          {
+            "playerId": 2535077,
+            "playerName": "Jiricek, Adam"
+          },
+          {
+            "playerId": 2776619,
+            "playerName": "Jecho, Adam"
+          }
+        ]
+      },
+      "3687": {
+        "players": [
+          {
+            "playerId": 36243,
+            "playerName": "Eller, Lars"
+          },
+          {
+            "playerId": 42478,
+            "playerName": "Markstrom, Jacob"
+          },
+          {
+            "playerId": 93072,
+            "playerName": "Kulikov, Dmitry"
+          },
+          {
+            "playerId": 97117,
+            "playerName": "Marchand, Brad"
+          },
+          {
+            "playerId": 184453,
+            "playerName": "Barkov, Aleksander"
+          },
+          {
+            "playerId": 318321,
+            "playerName": "Gudas, Radko"
+          },
+          {
+            "playerId": 355000,
+            "playerName": "Jones, Seth"
+          },
+          {
+            "playerId": 599818,
+            "playerName": "Mikkola, Niko"
+          },
+          {
+            "playerId": 600624,
+            "playerName": "Forsling, Gustav"
+          },
+          {
+            "playerId": 608904,
+            "playerName": "Bennett, Sam"
+          },
+          {
+            "playerId": 610972,
+            "playerName": "Reinhart, Sam"
+          },
+          {
+            "playerId": 753950,
+            "playerName": "Ekblad, Aaron"
+          },
+          {
+            "playerId": 904028,
+            "playerName": "Imama, Bokondji"
+          },
+          {
+            "playerId": 904656,
+            "playerName": "Verhaeghe, Carter"
+          },
+          {
+            "playerId": 906488,
+            "playerName": "Hathaway, Garnet"
+          },
+          {
+            "playerId": 983629,
+            "playerName": "Tkachuk, Matthew"
+          },
+          {
+            "playerId": 1083694,
+            "playerName": "Luostarinen, Eetu"
+          },
+          {
+            "playerId": 1087222,
+            "playerName": "Balinskis, Uvis"
+          },
+          {
+            "playerId": 1296300,
+            "playerName": "Tkachuk, Brady"
+          },
+          {
+            "playerId": 1382697,
+            "playerName": "Schmid, Akira"
+          },
+          {
+            "playerId": 1571752,
+            "playerName": "Lundell, Anton"
+          },
+          {
+            "playerId": 2265845,
+            "playerName": "Vilmanis, Sandis"
+          }
+        ]
+      },
+      "5733": {
+        "players": [
+          {
+            "playerId": 177693,
+            "playerName": "Kostner, Diego"
+          },
+          {
+            "playerId": 232278,
+            "playerName": "Larkin, Thomas"
+          },
+          {
+            "playerId": 266363,
+            "playerName": "Frycklund, Mikael"
+          },
+          {
+            "playerId": 351336,
+            "playerName": "Trivellato, Alex"
+          },
+          {
+            "playerId": 896846,
+            "playerName": "Morini, Giovanni"
+          },
+          {
+            "playerId": 904102,
+            "playerName": "DiGiacinto, Cristiano"
+          },
+          {
+            "playerId": 905352,
+            "playerName": "Gazley, Dustin"
+          },
+          {
+            "playerId": 906492,
+            "playerName": "Smith, Jacob"
+          },
+          {
+            "playerId": 977853,
+            "playerName": "Petan, Alex"
+          },
+          {
+            "playerId": 980375,
+            "playerName": "Saracino, Nicholas"
+          },
+          {
+            "playerId": 1046005,
+            "playerName": "Frigo, Luca"
+          },
+          {
+            "playerId": 1054957,
+            "playerName": "Glira, Daniel"
+          },
+          {
+            "playerId": 1125119,
+            "playerName": "Misley, Bryce"
+          },
+          {
+            "playerId": 1129403,
+            "playerName": "Mantinger, Matthias"
+          },
+          {
+            "playerId": 1129409,
+            "playerName": "Vallini, Gianluca"
+          },
+          {
+            "playerId": 1129411,
+            "playerName": "Zanatta, Luca"
+          },
+          {
+            "playerId": 1214474,
+            "playerName": "Buono, Carmine"
+          },
+          {
+            "playerId": 1215378,
+            "playerName": "Mantenuto, Daniel"
+          },
+          {
+            "playerId": 1435725,
+            "playerName": "Deluca, Ivan"
+          },
+          {
+            "playerId": 1595878,
+            "playerName": "Bradley, Matthew"
+          },
+          {
+            "playerId": 1672447,
+            "playerName": "Fadani, Davide"
+          },
+          {
+            "playerId": 2017873,
+            "playerName": "Gios, Gregorio"
+          },
+          {
+            "playerId": 2066847,
+            "playerName": "Di Perna, Dylan"
+          },
+          {
+            "playerId": 2159788,
+            "playerName": "Clara, Damian"
+          },
+          {
+            "playerId": 2159792,
+            "playerName": "Pietroniro, Phil"
+          },
+          {
+            "playerId": 2159794,
+            "playerName": "Spornberger, Peter"
+          },
+          {
+            "playerId": 2314563,
+            "playerName": "Zanetti, Marco"
+          },
+          {
+            "playerId": 2337445,
+            "playerName": "Mansueto, Niccolo"
+          },
+          {
+            "playerId": 2423427,
+            "playerName": "De Luca, Tommaso"
+          },
+          {
+            "playerId": 2862181,
+            "playerName": "Seed, Jason"
+          },
+          {
+            "playerId": 2862191,
+            "playerName": "Purdeller, Tommy"
+          },
+          {
+            "playerId": 2873959,
+            "playerName": "Segafredo, Alessandro"
+          },
+          {
+            "playerId": 2978359,
+            "playerName": "Di Tomaso, Gregory"
+          },
+          {
+            "playerId": 3054797,
+            "playerName": "Nitz, Gabriel"
+          },
+          {
+            "playerId": 3195768,
+            "playerName": "Furlong, Colin"
+          }
+        ]
+      }
+    }
+  }
+}

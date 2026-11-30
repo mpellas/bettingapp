@@ -1,0 +1,9 @@
+[2026-11-29 16:53:33 PT] window pass 20261129 tag 1700 (dry_run=1 fliff=1)
+[2026-11-29 16:53:33 PT] STEP verify_freeze: python3 verify_freeze.py
+[2026-11-29 16:53:33 PT] STEP predict: python3 predict.py 20261129 --window-only --hhmm 1700
+[2026-11-29 16:53:33 PT] STEP challenger: python3 challenger/predict_challenger.py 20261129 --window-only --picks picks/20261129_D_1700.csv
+[2026-11-29 16:53:33 PT] STEP shop_gate: python3 shop_gate.py 20261129 D_1700
+[2026-11-29 16:53:33 PT] STEP recent_form: python3 recent_form.py picks/20261129_D_1700.csv
+[2026-11-29 16:53:33 PT] STEP build_sheet: python3 build_sheet.py picks/20261129_D_1700.csv picks/20261129_D_1700_GATE.csv sheets/20261129_D_1700_picks.xlsx --post picks/20261129_1700_post.txt
+[2026-11-29 16:53:33 PT] STEP fliff_prices: python3 fliff_prices.py 20261129 picks/20261129_1700_post.txt
+[2026-11-29 16:53:33 PT] DONE: picks picks/20261129_D_1700.csv, gate picks/20261129_D_1700_GATE.csv, sheet sheets/20261129_D_1700_picks.xlsx, post picks/20261129_1700_post.txt

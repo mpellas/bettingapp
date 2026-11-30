@@ -97,3 +97,16 @@ Today (no model/track edits, no --rescore, no Odds API or Fliff credits, no retr
   lock is Wed Nov 25, 2:00 PM PT for GB at LA, 5:00 PM PT kickoff). A one-line
   `--picks-only` call should be added to an existing pregame capture pass after
   D locks; no new routine was created. See `sidecars/spread_model/README.md`.
+
+
+## Nov 29, 2026: NFL capture stop-rule decision (user-approved)
+
+The user approved continuing the NFL lists and nightly grading while capture is fixed. Weeks 9–11 are marked capture failures (missing closes or pregame files) and are excluded from any edge claims. Capture fixes are in progress (Tester2 adds a missing-pregame-file count to the capture check).
+
+Confirmed from `data/track/2026_wk09.summary.json`, `data/track/2026_wk10.summary.json`, and `data/track/2026_wk11.summary.json` (`n_lines_D`, `voids_by_reason`, and `share_started_no_C_capture_failure`). The published prereg YAML was not edited.
+
+- Week 9: 223 of 246 D lines (90.7%) voided for "no pregame prediction file created before kickoff" (224 voids total; 22 scored). The prereg kill rule counts only missing closes, so this week was never flagged even though 90.7% of lines were lost to the capture/pregame outage.
+- Week 10: 185 of 239 D lines (77.4%) voided for "no closing snapshot C" (`share_started_no_C_capture_failure` = 0.774; 197 voids total; 42 scored).
+- Week 11: 155 of 271 D lines (57.2%) voided for "no closing snapshot C" (`share_started_no_C_capture_failure` = 0.572; 184 voids total; 87 scored after MNF settled).
+
+Weeks 10 and 11 each exceed the prereg kill criterion of 20% of lines voided for missing closes. Two such weeks mean "stop and fix capture." This entry records the user's decision to keep publishing lists and nightly grades while that fix is underway, and to keep weeks 9–11 out of any edge claims.
