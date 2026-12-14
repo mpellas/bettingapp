@@ -123,3 +123,25 @@ These were left out under the same rules as above (box originals were not modifi
 | `nhl-sog/user_bets/20261103_cb_crosby_johnston.jpg` | Still omitted; the still shows an account balance. |
 
 NFL snapshot day directories from 2026-11-12 and 2026-11-15 through 2026-11-28 were packed as `nfl-props/data/snapshots/YYYY-MM-DD.tar.gz` like the earlier days (no file over GitHub's 100MB limit).
+
+## Added at the 2026-12-14 snapshot
+
+These were left out under the same rules as above (box originals were not modified):
+
+| Path | Why |
+|---|---|
+| `/workspace/tester1-review/audit_20261031/finalcard_check/nhl-sog/` | ~191M duplicate `nhl-sog` working copy (including its own `.git`) inside a review folder. The folder's own `mine.csv` and `rebuild.py` were already included. |
+| Duplicate working copies listed in the sections above (`enh3_*`, `xcheck_extra_20261109`, `item4_overbias/nhl-sog-copy`, `enh1_promo_under/nhl-sog_copy`, `audit_20261031/nfl_wk07*/repo`, `xcheck_review_fixes_20261122`) | Still omitted. |
+| `nhl-sog/models_extra/data/` (~127M of `.pkl` training caches) | Generated model-input caches; same rule as Nov 28. |
+| `nhl-sog/data/s2026_truncated_20261119_1515.pkl` and `nhl-sog/shadow/s2026_live_truncated_20261119_1515.pkl` | Still omitted; truncated backups of a bad fetch. |
+| `prop-finder/data/backtest/projections.pkl` and `tuned_ncaaf_308d826005.pkl` | Already stored gzipped as `.pkl.gz`. |
+| `/workspace/nfl-props/.env` and `data/secrets/odds_api_key` | Live Odds API key. Placeholders in the export are unchanged. |
+| `nhl-sog/user_bets.csv`, `reviews/tester1-review/nhl_check_20261126/in/user_bets.csv`, `reviews/tester1-review/xcheck_majority_20261109/src/nhl-sog_user_bets.csv`, `reviews/tester1-review/xcheck_majority_20261109/src/user_bets/bets.csv`, `reviews/tester1-review/check_item7_clv/bets.csv` | Copied bets files with ticket/pick IDs; removed on Nov 29 and still left out. |
+| `nhl-sog/user_bets/20261103_cb_crosby_johnston.jpg` | Still omitted; the still shows an account balance. |
+| Nested project `.gitignore` files | Already stored as `.gitignore.original`. |
+| `nfl-props/src/nflprops.egg-info/` | Python build metadata. |
+| `/workspace/review_backups_*/`, `/workspace/grader-snap-20261207/`, `/workspace/nfl-majority-work/`, `/workspace/nfl-grade-wk14/`, `/workspace/nhl-sog-morning-grade-fix/` | Backup and scratch folders that were not part of earlier snapshots; their source data is in the main trees. |
+
+NFL snapshot day directories for 2026-11-29 through 2026-12-14 were packed as `nfl-props/data/snapshots/YYYY-MM-DD.tar.gz`. The 2026-11-11 and 2026-11-28 archives were rebuilt because captures continued after those days were first packed (the rebuilt archives match the live directories). No file exceeds GitHub's 100MB limit.
+
+19 review output files that are no longer on the box (`reviews/tester1-review/shot_attempts_20261109/out/`, `reviews/tester1-review/xcheck_extra_20261109/out/`) were kept from the previous commit rather than deleted.

@@ -1,0 +1,9 @@
+[2026-12-13 14:35:15 PT] window pass 20261213 tag 1435 (dry_run=0 fliff=1)
+[2026-12-13 14:35:15 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-12-07T00:20:36+00:00)
+[2026-12-13 14:35:15 PT] STEP predict: python3 predict.py 20261213 --window-only --hhmm 1435
+kept unchanged (already scored by an earlier pass): Boston Bruins at Carolina Hurricanes
+window check at 14:35 PT
+  Tampa Bay Lightning at St. Louis Blues: 145 min to drop, outside 150-210 (or <=240)
+NO_WINDOW_GAMES
+[2026-12-13 14:35:17 PT] NO_WINDOW_GAMES (predict exit 3), stopping

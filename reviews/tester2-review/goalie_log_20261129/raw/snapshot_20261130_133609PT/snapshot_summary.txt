@@ -1,0 +1,24 @@
+Goalie snapshot at 2026-11-30 13:36:09 PT
+Dates: 2026-11-30, 2026-12-01
+Rows appended: 60  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261130_133609PT
+
+dailyfaceoff: 30 rows  confirmed=9  unconfirmed/blank-status=16  empty-goalie=0
+    Unconfirmed: 16
+    Confirmed: 9
+    Likely: 5
+gamedaytweets: 30 rows  confirmed=15  unconfirmed/blank-status=0  empty-goalie=1
+    Confirmed: 15
+    Guess: starter: 9
+    Guess: alternating: 5
+    Guess: back to back: 1
+
+Example rows:
+  2026-11-30 NSH dailyfaceoff   Juuse Saros          Confirmed          src=Nick Kieser  lead=30 min
+  2026-11-30 NSH gamedaytweets  Juuse Saros          Confirmed          src=KieserNick  lead=- min
+  2026-11-30 OTT dailyfaceoff   Linus Ullmark        Confirmed          src=Nick Kieser  lead=30 min
+  2026-11-30 OTT gamedaytweets  Linus Ullmark        Confirmed          src=KieserNick  lead=- min
+  2026-11-30 CAR dailyfaceoff   Brandon Bussi        Likely             src=Jonny Lazarus  lead=471 min
+  2026-11-30 CAR gamedaytweets  Brandon Bussi        Confirmed          src=SWhyno  lead=- min
+  2026-11-30 CBJ dailyfaceoff   Cam Talbot           Confirmed          src=Aaron Portzline  lead=472 min
+  2026-11-30 CBJ gamedaytweets  Cam Talbot           Confirmed          src=Aportzline  lead=- min

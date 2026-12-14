@@ -1,0 +1,9 @@
+[2026-12-10 14:30:31 PT] window pass 20261210 tag 1430 (dry_run=0 fliff=1)
+[2026-12-10 14:30:31 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-12-07T00:20:36+00:00)
+[2026-12-10 14:30:31 PT] STEP predict: python3 predict.py 20261210 --window-only --hhmm 1430
+kept unchanged (already scored by an earlier pass): Edmonton Oilers at Buffalo Sabres; Anaheim Ducks at Montreal Canadiens; Vegas Golden Knights at Ottawa Senators; Boston Bruins at Tampa Bay Lightning; Pittsburgh Penguins at Florida Panthers; Calgary Flames at New York Islanders; Minnesota Wild at Columbus Blue Jackets; Chicago Blackhawks at Winnipeg Jets
+window check at 14:30 PT
+  no unscored D snapshots for this slate
+NO_WINDOW_GAMES
+[2026-12-10 14:30:35 PT] NO_WINDOW_GAMES (predict exit 3), stopping

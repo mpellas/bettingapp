@@ -1,0 +1,114 @@
+DONE
+{
+  "coverage": {
+    "score_days_saved": 61,
+    "score_games": 427,
+    "regular_season_games": 427,
+    "majority_sides": 1013,
+    "majority_settled": 1004,
+    "majority_unmatched_team": 0,
+    "majority_unmatched_game": 0,
+    "majority_with_pregame_total": 387,
+    "majority_with_pregame_spread": 387,
+    "official_sides": 18,
+    "official_settled": 18,
+    "official_unmatched_team": 0,
+    "official_with_pregame_total": 0,
+    "gameline_events_pregame": 53,
+    "gameline_events_mapped": 52,
+    "goal_modifiers": [
+      "awarded-empty-net",
+      "empty-net",
+      "none",
+      "own-goal",
+      "penalty-shot"
+    ],
+    "from_raw": true
+  },
+  "baselines": [
+    {
+      "universe": "official_card",
+      "n": 18,
+      "wl": "12-6",
+      "win_pct": 0.6666666666666666,
+      "units": 3.302317106025546,
+      "wilson": [
+        0.4374906934425036,
+        0.8372144563633714
+      ],
+      "date_min": "20261018",
+      "date_max": "20261027",
+      "games": 13
+    },
+    {
+      "universe": "majority_all",
+      "n": 1004,
+      "wl": "522-482",
+      "win_pct": 0.5199203187250996,
+      "units": -62.40526099999999,
+      "wilson": [
+        0.4889992795630872,
+        0.5506894969271866
+      ],
+      "date_min": "20261105",
+      "date_max": "20261128",
+      "games": 122
+    },
+    {
+      "universe": "majority_in_band",
+      "n": 693,
+      "wl": "346-347",
+      "win_pct": 0.49927849927849927,
+      "units": -27.934412000000002,
+      "wilson": [
+        0.4621581496488833,
+        0.536406803993379
+      ],
+      "date_min": "20261105",
+      "date_max": "20261128",
+      "games": 121
+    },
+    {
+      "universe": "majority_4of7_in_band",
+      "n": 500,
+      "wl": "241-259",
+      "win_pct": 0.482,
+      "units": -34.47434,
+      "wilson": [
+        0.43850579699662956,
+        0.5257686892704829
+      ],
+      "date_min": "20261105",
+      "date_max": "20261128",
+      "games": 120
+    },
+    {
+      "universe": "majority_5of7_in_band",
+      "n": 165,
+      "wl": "91-74",
+      "win_pct": 0.5515151515151515,
+      "units": 7.771260999999999,
+      "wilson": [
+        0.4753152875783063,
+        0.6253707992628513
+      ],
+      "date_min": "20261105",
+      "date_max": "20261128",
+      "games": 94
+    },
+    {
+      "universe": "majority_6plus_in_band",
+      "n": 28,
+      "wl": "14-14",
+      "win_pct": 0.5,
+      "units": -1.2313329999999993,
+      "wilson": [
+        0.3263284683244634,
+        0.6736715316755366
+      ],
+      "date_min": "20261105",
+      "date_max": "20261128",
+      "games": 23
+    }
+  ]
+}

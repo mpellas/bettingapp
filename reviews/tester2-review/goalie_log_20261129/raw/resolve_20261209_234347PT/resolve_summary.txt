@@ -1,0 +1,44 @@
+Goalie resolve at 2026-12-09 23:43:47 PT
+Dates: 2026-12-09
+Newly resolved starters: 6
+Actuals file rows: 42  -> /workspace/tester2-review/goalie_log_20261129/goalie_actuals.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/resolve_20261209_234347PT
+
+Actual starters this run:
+  2026-12-09 DET Daniil Tarasov  (game 2026020496, starter_flag, TOI 26:57)
+  2026-12-09 NJD Connor Hellebuyck  (game 2026020496, starter_flag, TOI 60:00)
+  2026-12-09 TOR Sergei Bobrovsky  (game 2026020497, starter_flag, TOI 59:12)
+  2026-12-09 DAL Jake Oettinger  (game 2026020497, starter_flag, TOI 59:29)
+  2026-12-09 SJS Yaroslav Askarov  (game 2026020498, starter_flag, TOI 60:00)
+  2026-12-09 LAK Darcy Kuemper  (game 2026020498, starter_flag, TOI 60:00)
+
+Match rates use the latest snapshot of each kind (guess vs confirmed) per source/team/game, compared by accent-insensitive last name (and first initial when both sides have one).
+
+dailyfaceoff:
+  guess-vs-actual: 30/36 (83%)
+      miss: PHI predicted Joseph Woll vs Dan Vladar
+      miss: VGK predicted Carter Hart vs Adin Hill
+      miss: WPG predicted Stuart Skinner vs Nico Daws
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: CGY predicted Dustin Wolf vs Devin Cooley
+      miss: COL predicted Scott Wedgewood vs Ilya Nabokov
+  confirmed-vs-actual: 37/37 (100%)
+  median confirmation lead time: 427 min (n=37; signed, negative means after puck drop)
+
+gamedaytweets:
+  guess-vs-actual: 25/37 (68%)
+      miss: CAR predicted Pyotr Kochetkov vs Brandon Bussi
+      miss: NYR predicted Dylan Garand vs Joonas Korpisalo
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: PHI predicted Dan Vladar vs Joseph Woll
+      miss: VGK predicted Carter Hart vs Adin Hill
+      miss: WPG predicted Stuart Skinner vs Nico Daws
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: CGY predicted Dustin Wolf vs Devin Cooley
+      miss: COL predicted Scott Wedgewood vs Ilya Nabokov
+      miss: SEA predicted Joey Daccord vs Nikke Kokko
+      miss: SJS predicted Alex Nedeljkovic vs Yaroslav Askarov
+      miss: SJS predicted Alex Nedeljkovic vs Yaroslav Askarov
+  confirmed-vs-actual: 40/40 (100%)
+  median confirmation lead time: n/a (no confirm_time_pt / minutes_before_start on confirmed rows)
+

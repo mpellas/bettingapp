@@ -44,4 +44,6 @@ run shop_gate 1 $PY shop_gate.py "$DATE" "D_$T"; need "$G"
 run recent_form 1 $PY recent_form.py "$P"
 run build_sheet 1 $PY build_sheet.py "$P" "$G" "$S" --post "$POST"; need "$S"
 if [ $FLIFF = 1 ]; then run fliff_prices 1 $PY fliff_prices.py "$DATE" "$POST"; else say "SKIP fliff_prices (--no-fliff)"; fi
+# 2026-12-06 (user-approved, display only): flag tags for the majority list -> picks/<date>_<HHMM>_majority_flags.txt + majority/flags_log.csv (dates >= 20261207). Non-fatal; no pick/gate effect.
+run majority_flags 0 $PY majority/majority_flags.py "$DATE" "$T"
 say "DONE: picks $P, gate $G, sheet $S, post $POST"

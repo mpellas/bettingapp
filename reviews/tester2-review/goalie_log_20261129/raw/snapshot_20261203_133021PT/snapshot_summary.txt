@@ -1,0 +1,25 @@
+Goalie snapshot at 2026-12-03 13:30:21 PT
+Dates: 2026-12-03, 2026-12-04
+Rows appended: 64  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261203_133021PT
+
+dailyfaceoff: 32 rows  confirmed=19  unconfirmed/blank-status=8  empty-goalie=0
+    Confirmed: 19
+    Unconfirmed: 8
+    Likely: 5
+gamedaytweets: 32 rows  confirmed=22  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 22
+    Guess: back to back: 5
+    Guess: starter: 3
+    Guess: : 1
+    Guess: alternating: 1
+
+Example rows:
+  2026-12-03 CAR dailyfaceoff   Pyotr Kochetkov      Likely             src=Walt Ruff  lead=501 min
+  2026-12-03 CAR gamedaytweets  Pyotr Kochetkov      Confirmed          src=corylav  lead=- min
+  2026-12-03 CBJ dailyfaceoff   Jet Greaves          Confirmed          src=Dave Maetzold  lead=435 min
+  2026-12-03 CBJ gamedaytweets  Jet Greaves          Confirmed          src=Aportzline  lead=- min
+  2026-12-03 COL dailyfaceoff   Scott Wedgewood      Confirmed          src=Conor McGahey  lead=399 min
+  2026-12-03 COL gamedaytweets  Scott Wedgewood      Confirmed          src=cmasisak22  lead=- min
+  2026-12-03 DET dailyfaceoff   Daniil Tarasov       Confirmed          src=Ansar Khan  lead=454 min
+  2026-12-03 DET gamedaytweets  Daniil Tarasov       Confirmed          src=HeleneStJames  lead=- min

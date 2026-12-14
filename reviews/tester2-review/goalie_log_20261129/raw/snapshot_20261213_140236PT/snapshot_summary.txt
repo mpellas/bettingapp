@@ -1,0 +1,23 @@
+Goalie snapshot at 2026-12-13 14:02:36 PT
+Dates: 2026-12-13, 2026-12-14
+Rows appended: 36  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261213_140236PT
+
+dailyfaceoff: 18 rows  confirmed=5  unconfirmed/blank-status=13  empty-goalie=0
+    Unconfirmed: 13
+    Confirmed: 5
+gamedaytweets: 18 rows  confirmed=5  unconfirmed/blank-status=0  empty-goalie=0
+    Guess: starter: 8
+    Confirmed: 5
+    Guess: back to back: 4
+    Guess: alternating: 1
+
+Example rows:
+  2026-12-13 BOS dailyfaceoff   Michael DiPietro     Confirmed          src=Jim McBride  lead=63 min
+  2026-12-13 BOS gamedaytweets  Michael DiPietro     Confirmed          src=corylav  lead=- min
+  2026-12-13 CAR dailyfaceoff   Pyotr Kochetkov      Confirmed          src=Cory Lavalette  lead=101 min
+  2026-12-13 CAR gamedaytweets  Pyotr Kochetkov      Confirmed          src=corylav  lead=- min
+  2026-12-13 CBJ dailyfaceoff   Jet Greaves          Confirmed          src=Dave Maetzold  lead=143 min
+  2026-12-13 CBJ gamedaytweets  Jet Greaves          Guess: back to back src=-  lead=- min
+  2026-12-13 NYR dailyfaceoff   Dylan Garand         Confirmed          src=Colin Stephenson  lead=397 min
+  2026-12-13 NYR gamedaytweets  Dylan Garand         Confirmed          src=Peter_Baugh  lead=- min

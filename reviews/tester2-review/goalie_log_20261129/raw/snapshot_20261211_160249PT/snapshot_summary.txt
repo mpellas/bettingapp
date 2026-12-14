@@ -1,0 +1,24 @@
+Goalie snapshot at 2026-12-11 16:02:49 PT
+Dates: 2026-12-11, 2026-12-12
+Rows appended: 68  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261211_160249PT
+
+dailyfaceoff: 34 rows  confirmed=9  unconfirmed/blank-status=24  empty-goalie=0
+    Unconfirmed: 24
+    Confirmed: 9
+    Likely: 1
+gamedaytweets: 34 rows  confirmed=12  unconfirmed/blank-status=0  empty-goalie=0
+    Guess: starter: 19
+    Confirmed: 12
+    Guess: back to back: 2
+    Guess: alternating: 1
+
+Example rows:
+  2026-12-11 CAR dailyfaceoff   Brandon Bussi        Confirmed          src=Ryan Henkel  lead=29 min
+  2026-12-11 CAR gamedaytweets  Brandon Bussi        Confirmed          src=RyanHenkel_  lead=- min
+  2026-12-11 CGY dailyfaceoff   Devin Cooley         Confirmed          src=Adam Kimelman  lead=401 min
+  2026-12-11 CGY gamedaytweets  Devin Cooley         Confirmed          src=NHLAdamK  lead=- min
+  2026-12-11 DET dailyfaceoff   Daniil Tarasov       Confirmed          src=Michael Whitaker  lead=1791 min
+  2026-12-11 DET gamedaytweets  Daniil Tarasov       Confirmed          src=mwhitaker_89  lead=- min
+  2026-12-11 NYI dailyfaceoff   Semyon Varlamov      Confirmed          src=Stefen Rosner  lead=611 min
+  2026-12-11 NYI gamedaytweets  Semyon Varlamov      Confirmed          src=RyanHenkel_  lead=- min

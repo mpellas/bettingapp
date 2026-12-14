@@ -47,3 +47,12 @@ There is no checked-in sync script that copies live box paths into this repo. If
 - Do not rewrite git history or force-push to remove older copies. Tell reviewers that pre-redaction values remain in older commits.
 
 A helper at `.export-meta/redact_on_export.py` (gitignored export scaffolding, not part of this repo) applies the same replacements. It writes only to paths under the export checkout and refuses to edit the live working `/workspace/nhl-sog/NOTES.md`.
+
+## 2026-12-14 snapshot
+
+| Export path | Kind | What was done |
+|---|---|---|
+| `nhl-sog/NOTES.md`, `props-finder/user_bets/NOTES.md`, `reviews/tester1-review/check_item7_clv/NOTES.md`, `reviews/tester1-review/papertest_audit_20261102/live_copy/NOTES.md`, `reviews/tester1-review/xcheck_fixes_20261109/nhl_NOTES.md`, `reviews/tester2-review/20261103_stale_lineup.diff` | Ticket IDs and account balances | Re-copied from the box and re-run through `.export-meta/redact_on_export.py`; IDs and balances are `[redacted]`. |
+| `nhl-sog/shadow/xlineup/raw/20261103_*/*.json` and the copies under `reviews/tester1-review/nhl_check_20261126/in/` (44 files) | X API `next_token` cursors | The existing redacted export copies were kept; the live files differ from them only in the `next_token` values. |
+| `nhl-sog/oddspapi_test/betprops_xcheck_20261130/00_account_before.json`, `99_account_after.json` | OddsPapi account dumps containing the owner's email address | `email` replaced with `REDACTED`, matching the earlier account dumps. `api_key` was already `REDACTED` on the box. |
+| `nfl-props/.env`, `nfl-props/data/secrets/odds_api_key` | Live Odds API key | Not copied; placeholders unchanged. |

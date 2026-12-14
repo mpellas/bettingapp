@@ -1,0 +1,65 @@
+=== Tester2 independent BetProps xcheck (Nov 30, 2026) ===
+Paper only. Times are Pacific.
+
+CLAIM 1 — Pinnacle prices at BetProps source_at (from tick history)
+  20261130_1246: 7 of 7 American-odds exact vs last active Pinnacle tick at or before source_at
+    MATCH Adam Fox 1.5: BP 115/-155.0 vs Pin 115/-155 (pin tick 2026-11-30 07:07:59 PT)
+    MATCH Will Cuylle 1.5: BP -155/115.0 vs Pin -155/115 (pin tick 2026-11-30 07:07:59 PT)
+    MATCH Tye Kartye 1.5: BP -153/115.0 vs Pin -153/115 (pin tick 2026-11-30 07:12:20 PT) (American still exact; over dec 1.654 vs 1.653 (diff 0.001))
+    MATCH Travis Sanheim 1.5: BP 130/-175.0 vs Pin 130/-175 (pin tick 2026-11-30 07:07:59 PT)
+    MATCH Jamie Drysdale 1.5: BP 124/-165.0 vs Pin 124/-165 (pin tick 2026-11-30 07:21:46 PT)
+    MATCH Sam Rinzel 1.5: BP -165/120.0 vs Pin -165/120 (pin tick 2026-11-30 07:07:59 PT)
+    MATCH Mackenzie Weegar 1.5: BP -150/110.0 vs Pin -150/110 (pin tick 2026-11-30 07:28:00 PT) (American still exact; over dec 1.667 vs 1.666 (diff 0.001))
+  20261130_1550: 5 of 7 American-odds exact vs last active Pinnacle tick at or before source_at
+    MATCH Adam Fox 1.5: BP 115/-155.0 vs Pin 115/-155 (pin tick 2026-11-30 07:07:59 PT)
+    MATCH Will Cuylle 1.5: BP -155/115.0 vs Pin -155/115 (pin tick 2026-11-30 07:07:59 PT)
+    MATCH Tye Kartye 1.5: BP -153/115.0 vs Pin -153/115 (pin tick 2026-11-30 07:12:20 PT) (American still exact; over dec 1.654 vs 1.653 (diff 0.001))
+    MATCH Travis Sanheim 1.5: BP 130/-174.0 vs Pin 130/-174 (pin tick 2026-11-30 14:59:01 PT) (American still exact; under dec 1.575 vs 1.574 (diff 0.001))
+    STALE/MISMATCH Jamie Drysdale 1.5: BP 124/-165.0 vs Pin 128/-171 (pin tick 2026-11-30 15:42:55 PT)
+      last move before snap already in pin tick above; BP still showed the prior price. next pin tick after fetch: nan nan/nan
+    STALE/MISMATCH Sam Rinzel 1.5: BP -165/120.0 vs Pin -160/120 (pin tick 2026-11-30 15:14:53 PT)
+      last move before snap already in pin tick above; BP still showed the prior price. next pin tick after fetch: nan nan/nan
+    MATCH Mackenzie Weegar 1.5: BP -150/110.0 vs Pin -150/110 (pin tick 2026-11-30 07:28:00 PT) (American still exact; over dec 1.667 vs 1.666 (diff 0.001))
+
+CLAIM 2 — coverage
+  BetProps 20261130_1246: 75 player-lines, 7 with a priced Pinnacle line; priced books={'bet365': 51, 'bethard': 49, 'fanduel': 15, 'betsson': 44, 'pinnacle': 7, 'unibet': 13, 'betmgm': 34}; draftkings key present on 75 skott slots, priced DK lines=0
+  BetProps 20261130_1550: 81 player-lines, 7 with a priced Pinnacle line; priced books={'bet365': 77, 'bethard': 54, 'fanduel': 21, 'betsson': 54, 'pinnacle': 7, 'unibet': 13, 'betmgm': 34}; draftkings key present on 81 skott slots, priced DK lines=0
+  DK D-window captures (20261130_D_1236, 20261130_D_1336, 20261130_D_1500): 80 unique player-lines
+  DK player-lines also on BetProps 12:46: 8 of 80
+  DK player-lines also on BetProps 15:50: 8 of 80
+  DK player-lines also on BetProps either snapshot: 8 of 80
+  DK player-lines on OddsPapi Pinnacle (same player+line): 62 of 80
+  ... of those, had a 12:45 PM PT Pinnacle price: 62
+  DK on BetProps:
+    Adam Fox 1.5 (Carolina Hurricanes at New York Rangers) pinnacle_on_BP=True
+    Tye Kartye 1.5 (Carolina Hurricanes at New York Rangers) pinnacle_on_BP=True
+    Will Cuylle 1.5 (Carolina Hurricanes at New York Rangers) pinnacle_on_BP=True
+    Travis Sanheim 1.5 (Philadelphia Flyers at Toronto Maple Leafs) pinnacle_on_BP=True
+    Jamie Drysdale 1.5 (Philadelphia Flyers at Toronto Maple Leafs) pinnacle_on_BP=True
+    Sam Rinzel 1.5 (Chicago Blackhawks at Winnipeg Jets) pinnacle_on_BP=True
+    MacKenzie Weegar 1.5 (Montreal Canadiens at Utah Mammoth) pinnacle_on_BP=True
+    Barrett Hayton 1.5 (Montreal Canadiens at Utah Mammoth) pinnacle_on_BP=False
+
+CLAIM 3 — OddsPapi home/away labels
+  Historical-odds raw JSON body keys are only fixtureId + bookmakers (no participant/home/away).
+  Game labels in the CSV come from 03_fixtures_nov25-dec1.json via Yinzer's build step,
+  which wrote 'participant1 at participant2' and called that 'away at home'.
+  NHL.com 2026-11-30 schedule (venues confirm home):
+    CSV 'Nashville Predators at Ottawa Senators' (NSH at OTT) | OddsPapi p1=NSH p2=OTT | NHL OTT at NSH (Bridgestone Arena) | p1_is_nhl_home=True reversed=True
+    CSV 'New York Rangers at Carolina Hurricanes' (NYR at CAR) | OddsPapi p1=NYR p2=CAR | NHL CAR at NYR (Madison Square Garden) | p1_is_nhl_home=True reversed=True
+    CSV 'Pittsburgh Penguins at Columbus Blue Jackets' (PIT at CBJ) | OddsPapi p1=PIT p2=CBJ | NHL CBJ at PIT (PPG Paints Arena) | p1_is_nhl_home=True reversed=True
+    CSV 'Toronto Maple Leafs at Philadelphia Flyers' (TOR at PHI) | OddsPapi p1=TOR p2=PHI | NHL PHI at TOR (Scotiabank Arena) | p1_is_nhl_home=True reversed=True
+    CSV 'Winnipeg Jets at Chicago Blackhawks' (WPG at CHI) | OddsPapi p1=WPG p2=CHI | NHL CHI at WPG (Canada Life Centre) | p1_is_nhl_home=True reversed=True
+    CSV 'Utah Mammoth at Montreal Canadiens' (UTA at MTL) | OddsPapi p1=UTA p2=MTL | NHL MTL at UTA (Delta Center) | p1_is_nhl_home=True reversed=True
+  All 6 of 6 CSV game labels are reversed vs NHL.com.
+  Source: Yinzer's CSV-building assumption (participant1=away), not the hist JSON and
+  not an explicit home/away flag in OddsPapi (there isn't one). In the fixtures file,
+  participant1 is the NHL home team on all 6 games. Earlier 04/05 test files named
+  games as away@home (participant2@participant1), which matched NHL.com.
+  Affected: game, away, home, away_abbr, home_abbr. Not affected: player, team,
+  team_abbr, or over/under side. A home/away tag derived from those game columns
+  would also be wrong.
+
+Files written beside this script: pinnacle_price_xcheck.csv, dk_coverage_xcheck.csv,
+label_bug_xcheck.csv, nhl_schedule_2026-11-30.json.
+Paper only.

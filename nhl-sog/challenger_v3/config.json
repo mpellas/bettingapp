@@ -1,0 +1,23 @@
+{
+  "name": "nhl_sog_challenger_v3",
+  "mode": "paper_only_sidecar",
+  "base_model_hash": "c3ab760178",
+  "created_pt": "2026-11-29",
+  "approved": "yinzerduck, Betting App room, Nov 29 2026 ('Yes'): paper-only challenger, no rule change",
+  "A_ref_weights": {"last30": 0.5, "career": 0.5},
+  "A_clip": [0.80, 1.10],
+  "panel_min_date_B": "2026-10-11",
+  "panel_min_mu": 0.9,
+  "B_thresholds": [1, 2, 3, 4, 5],
+  "B_min_rows": 1500,
+  "B_l2": 0.5,
+  "C_seasons_weight": {"2025": 0.5, "2026": 1.0},
+  "C_shrink_games": 15,
+  "C_clip": [0.85, 1.15],
+  "D_min_rows": 200,
+  "D_l2": 20.0,
+  "band_min_price": -150,
+  "edge_min": 0.05,
+  "ev_min": 0.05,
+  "forward_from": "20261130"
+}

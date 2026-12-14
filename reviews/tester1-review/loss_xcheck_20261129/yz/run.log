@@ -1,0 +1,20 @@
+Loading local shots and team fallbacks…
+Official card…
+Majority ledger…
+Collecting all sheet sides (in-band filter after)…
+  collected 7064 unique earliest-pass sheet rows (both market sides); skipped sheets 0
+  chose one side per player-line: 3500 (listed 293)
+  wrote /workspace/tester1-review/loss_xcheck_20261129/yz/out/sides_official_card.csv (18 rows)
+  wrote /workspace/tester1-review/loss_xcheck_20261129/yz/out/sides_majority.csv (1013 rows)
+  wrote /workspace/tester1-review/loss_xcheck_20261129/yz/out/sides_inband.csv (2657 rows)
+  wrote /workspace/tester1-review/loss_xcheck_20261129/yz/out/sides_all_sheets_unfiltered.csv (3500 rows)
+Wrote /workspace/tester1-review/loss_xcheck_20261129/yz/out/auto_summary.md
+Baselines:
+  Official card / FINAL CALL: 12-6 +3.27u n=18 win=0.6666666666666666
+  Majority-of-tests list (4+ of 7): 522-482 -62.41u n=1004 win=0.5199203187250996
+  All scored in-band sides (price no worse than -150): 1262-1355 -174.78u n=2617 win=0.4822315628582346
+Highlights:
+         group dimension    bucket  n  W  L  win_pct      units       roi
+majority_4plus      team       COL 29 11 18 0.379310  -8.675981 -0.299172
+majority_4plus      slot F_3rd+PP1 30 13 17 0.433333  -7.190596 -0.239687
+    inband_all      team       VAN 59 20 39 0.338983 -20.648066 -0.349967

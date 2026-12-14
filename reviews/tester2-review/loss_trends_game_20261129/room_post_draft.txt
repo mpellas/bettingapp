@@ -1,0 +1,9 @@
+Game-level look at the losses is done. Official card and majority list were kept separate.
+
+The official card is still 12-6 (+3.30u), but that's only 18 sides from Oct 18–27, so no game-level split is big enough to trust.
+
+On the majority list (Nov 5–28, 522-482, −62.4u), almost all of the unit losses are on home sides: home 234-258 (−68.1u) against away 288-224 (+5.7u). The gap shows up in every week, and it's sharpest on unders (away unders 134-87 +17.7u, home unders 108-126 −39.5u). The in-band list looks the same. That's known before the game, but I would not change the list on this alone.
+
+Back-to-backs, puck-drop time, and how stingy the opponent had been (using only earlier games) do not stand out. We only have local pregame totals and pucklines from Nov 23 on, covering 387 of 1,004 sides, and nothing clean shows up there.
+
+Overs do worse in blowouts (in-band 54-76, −26.0u) and in games with an empty-net goal (57-85, −33.3u). That helps explain some losses after the fact, but it cannot be used to pick. Files are in tester2-review/loss_trends_game_20261129/. Tester1 can rebuild from the raw score files with loss_trends_game.py --from-raw.

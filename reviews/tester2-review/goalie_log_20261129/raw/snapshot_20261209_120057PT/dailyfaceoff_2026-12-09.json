@@ -1,0 +1,563 @@
+{
+  "props": {
+    "pageProps": {
+      "data": [
+        {
+          "homeTeamId": 18,
+          "homeTeamName": "New Jersey Devils",
+          "homeTeamAbbreviation": "NJD",
+          "homeTeamSlug": "new-jersey-devils",
+          "homeTeamFantasydataId": 10,
+          "homeTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/18/new-jersey-devils.svg",
+          "homeTeamPrimaryColor": "#E03A3E",
+          "homeTeamSecondaryColor": "#000000",
+          "homeGoalieId": 2465,
+          "homeGoalieLegacyId": 2861,
+          "homeGoalieFantasydataId": 30000801,
+          "homeGoaliePuckpediaUrlId": "connor-hellebuyck",
+          "homeGoalieSlug": "2465-connor-hellebuyck",
+          "homeGoalieName": "Connor Hellebuyck",
+          "homeGoalieRating": 72.1467383756466,
+          "homeGoaliePositionRank": 8,
+          "homeGoaliePositionRankColor": "#749f53",
+          "homeGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/4/416485a7-f978-4189-8d7e-c2a55b823d3c.jpg",
+          "homeGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/2465/Hellebuyck-Connor_NJD-Oct-26_.png",
+          "homeGoalieWins": 13,
+          "homeGoalieLosses": 1,
+          "homeGoalieOvertimeLosses": 0,
+          "homeGoalieShutouts": 1,
+          "homeGoalieSavePercentage": "0.911",
+          "homeGoalieGoalsAgainstAvg": "2.31",
+          "homeGoalieFantasySalary": null,
+          "homeGoalieCapHit": 8098182,
+          "homeGoalieContractLength": 7,
+          "homeGoalieContractExpiryYear": 2031,
+          "homeGoalieContractExpiresAs": "UFA",
+          "homeNewsStrengthId": 3,
+          "homeNewsStrengthName": "Likely",
+          "homeNewsDetails": "Hellebuyck was the first goalie off the ice at New Jersey's morning skate. ",
+          "homeNewsFantasyDetails": "Hellebuyck has been near-perfect since joining the Devils, going 13-1-0 and helping them climb the Eastern Conference standings. The 33-year-old American goalie saved 21 of 23 shots (.913 SV%) in his most recent outing, a 9-2 win over the New York Rangers. It was his sixth consecutive game allowing two or fewer goals (6-0-0). The Devils enter Wednesday's game as sizeable -206 home favourites against a struggling Detroit Red Wings team that has only scored six goals combined in their past four games (0-4-0). ",
+          "homeNewsSourceName": "Stephen Whyno",
+          "homeNewsSourceUrl": "https://x.com/SWhyno/status/2130691506717774127",
+          "homeNewsCreatedAt": "2026-12-09T15:51:36.199Z",
+          "awayTeamId": 11,
+          "awayTeamName": "Detroit Red Wings",
+          "awayTeamAbbreviation": "DET",
+          "awayTeamSlug": "detroit-red-wings",
+          "awayTeamFantasydataId": 3,
+          "awayTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/11/detroit-red-wings.svg",
+          "awayTeamPrimaryColor": "#EC1F26",
+          "awayTeamSecondaryColor": "#000000",
+          "awayGoalieId": 28133,
+          "awayGoalieLegacyId": null,
+          "awayGoalieFantasydataId": 30001448,
+          "awayGoaliePuckpediaUrlId": null,
+          "awayGoalieSlug": "28133-daniil-tarasov2",
+          "awayGoalieName": "Daniil Tarasov",
+          "awayGoalieRating": null,
+          "awayGoaliePositionRank": null,
+          "awayGoaliePositionRankColor": null,
+          "awayGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/5/5d663105-1f22-43a6-b6f0-8a133c5dda35.jpg",
+          "awayGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/28133/Tarasov-Daniil_DET-2026-2_.png",
+          "awayGoalieWins": 4,
+          "awayGoalieLosses": 6,
+          "awayGoalieOvertimeLosses": 2,
+          "awayGoalieShutouts": 2,
+          "awayGoalieSavePercentage": "0.921",
+          "awayGoalieGoalsAgainstAvg": "2.07",
+          "awayGoalieFantasySalary": null,
+          "awayGoalieCapHit": null,
+          "awayGoalieContractLength": null,
+          "awayGoalieContractExpiryYear": null,
+          "awayGoalieContractExpiresAs": null,
+          "awayNewsStrengthId": 2,
+          "awayNewsStrengthName": "Confirmed",
+          "awayNewsDetails": "Tarasov will start in New Jersey on Wednesday. ",
+          "awayNewsFantasyDetails": "John Gibson's early-season struggles helped Tarasov earn extra playing time, which he has made the most of, arguably playing the best of his career. That said, Tarasov allowed four goals on 26 shots (.846 SV%) in his most recent outing, a 4-0 loss to the Colorado Avalanche. The 27-year-old goalie has a 2.03 GAA and .923 SV% in his past five games (2-3-0). ",
+          "awayNewsSourceName": "Helene St. James",
+          "awayNewsSourceUrl": "https://x.com/HeleneStJames/status/2130349291256557827?a=zBjP85EpOOKMbwyXl3Q&s=20",
+          "awayNewsCreatedAt": "2026-12-08T17:11:31.107Z",
+          "date": "2026-12-09",
+          "time": "19:00",
+          "pointSpread": -1.5,
+          "homeTeamMoneylinePointSpread": 130,
+          "awayTeamMoneylinePointSpread": -155,
+          "fantasySalaryLogoUrl": "https://api.dailyfaceoff.com/assets/draft-kings-logo-d918238f1a1b005ca4f209aa628a9fa3c66f32bf069e7291a1a01ea3808ab37e.png",
+          "fantasySalaryProvider": "DraftKings",
+          "dateGmt": "2026-12-10T00:00:00.000Z",
+          "homeGoalieOverallScore": 100,
+          "awayGoalieOverallScore": 50
+        },
+        {
+          "homeTeamId": 10,
+          "homeTeamName": "Dallas Stars",
+          "homeTeamAbbreviation": "DAL",
+          "homeTeamSlug": "dallas-stars",
+          "homeTeamFantasydataId": 18,
+          "homeTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/10/dallas-stars.svg",
+          "homeTeamPrimaryColor": "#006A4E",
+          "homeTeamSecondaryColor": "#000000",
+          "homeGoalieId": 2813,
+          "homeGoalieLegacyId": 3223,
+          "homeGoalieFantasydataId": 30003658,
+          "homeGoaliePuckpediaUrlId": "jake-oettinger",
+          "homeGoalieSlug": "2813-jake-oettinger",
+          "homeGoalieName": "Jake Oettinger",
+          "homeGoalieRating": null,
+          "homeGoaliePositionRank": null,
+          "homeGoaliePositionRankColor": null,
+          "homeGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/c/ce86a64b-bc95-4faa-9893-4bd8ddf6f71c.jpg",
+          "homeGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/2813/Oettinger-Jake_DAL-2021_.png",
+          "homeGoalieWins": 16,
+          "homeGoalieLosses": 5,
+          "homeGoalieOvertimeLosses": 1,
+          "homeGoalieShutouts": 5,
+          "homeGoalieSavePercentage": "0.908",
+          "homeGoalieGoalsAgainstAvg": "2.1",
+          "homeGoalieFantasySalary": null,
+          "homeGoalieCapHit": 8250000,
+          "homeGoalieContractLength": 8,
+          "homeGoalieContractExpiryYear": 2033,
+          "homeGoalieContractExpiresAs": "UFA",
+          "homeNewsStrengthId": 2,
+          "homeNewsStrengthName": "Confirmed",
+          "homeNewsDetails": "Oettinger will start vs. Toronto on Wednesday. ",
+          "homeNewsFantasyDetails": "Oettinger was lightly tested in his most recent outing, saving 10 of 12 shots (.833 SV%) in a 5-2 win over the Vancouver Cancuks. The 27-year-old American goalie has been terrific between the pipes lately, posting a 7-1-0 record with a stellar 1.74 GAA and .928 SV% in his last nine appearances. The Stars enter Wednesday's game as -189 home favourites against the Toronto Maple Leafs, who have scored more than three goals only once in their past 15 games (3-9-3).",
+          "homeNewsSourceName": "Lia Assimakopoulos",
+          "homeNewsSourceUrl": "https://x.com/Lassimak/status/2130692286115692656?a=euRUlYoKp1s4Af68ao8&s=20",
+          "homeNewsCreatedAt": "2026-12-09T15:54:20.929Z",
+          "awayTeamId": 28,
+          "awayTeamName": "Toronto Maple Leafs",
+          "awayTeamAbbreviation": "TOR",
+          "awayTeamSlug": "toronto-maple-leafs",
+          "awayTeamFantasydataId": 7,
+          "awayTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/28/toronto-maple-leafs.svg",
+          "awayTeamPrimaryColor": "#003777",
+          "awayTeamSecondaryColor": "#000000",
+          "awayGoalieId": 1117,
+          "awayGoalieLegacyId": 1120,
+          "awayGoalieFantasydataId": 30000667,
+          "awayGoaliePuckpediaUrlId": "sergei-bobrovsky",
+          "awayGoalieSlug": "1117-sergei-bobrovsky",
+          "awayGoalieName": "Sergei Bobrovsky",
+          "awayGoalieRating": 68.37310761672731,
+          "awayGoaliePositionRank": 26,
+          "awayGoaliePositionRankColor": "#fff2d0",
+          "awayGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/4/433d0416-0f24-11e2-8525-18a905767e44.jpg",
+          "awayGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/1117/Bobrovsky-Sergei_TOR-2026_.png",
+          "awayGoalieWins": 3,
+          "awayGoalieLosses": 10,
+          "awayGoalieOvertimeLosses": 3,
+          "awayGoalieShutouts": 0,
+          "awayGoalieSavePercentage": "0.881",
+          "awayGoalieGoalsAgainstAvg": "3.5",
+          "awayGoalieFantasySalary": null,
+          "awayGoalieCapHit": 7000000,
+          "awayGoalieContractLength": 3,
+          "awayGoalieContractExpiryYear": 2029,
+          "awayGoalieContractExpiresAs": "UFA",
+          "awayNewsStrengthId": 2,
+          "awayNewsStrengthName": "Confirmed",
+          "awayNewsDetails": "Bobrovsky will start in Dallas on Wednesday. ",
+          "awayNewsFantasyDetails": "After playing just once in nearly three weeks in an attempt to rediscover his game, Bobrovsky has been playing much better lately. Despite consecutive losses (0-1-1), the 38-year-old veteran goalie has saved 60 of 65 shots (.923 SV%) in his last two games. The Maple Leafs enter Wednesday's game as +165 road underdogs against the Dallas Stars, a team that Bobrovsky has historically been excellent against, posting a 2.34 GAA and .922 SV% in 26 career games (21-2-2).",
+          "awayNewsSourceName": "Anna Dua",
+          "awayNewsSourceUrl": "https://x.com/AnnaNoelleDua/status/2130714562693586964?a=4KvFO-qOU9pjCIDOQsY&s=20",
+          "awayNewsCreatedAt": "2026-12-09T17:23:13.799Z",
+          "date": "2026-12-09",
+          "time": "19:30",
+          "pointSpread": -1.5,
+          "homeTeamMoneylinePointSpread": 136,
+          "awayTeamMoneylinePointSpread": -162,
+          "fantasySalaryLogoUrl": "https://api.dailyfaceoff.com/assets/draft-kings-logo-d918238f1a1b005ca4f209aa628a9fa3c66f32bf069e7291a1a01ea3808ab37e.png",
+          "fantasySalaryProvider": "DraftKings",
+          "dateGmt": "2026-12-10T00:30:00.000Z",
+          "homeGoalieOverallScore": 83,
+          "awayGoalieOverallScore": 33
+        },
+        {
+          "homeTeamId": 14,
+          "homeTeamName": "Los Angeles Kings",
+          "homeTeamAbbreviation": "LAK",
+          "homeTeamSlug": "los-angeles-kings",
+          "homeTeamFantasydataId": 26,
+          "homeTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/14/LAK-2025.svg",
+          "homeTeamPrimaryColor": "#000000",
+          "homeTeamSecondaryColor": "#AFB7BA",
+          "homeGoalieId": 1692,
+          "homeGoalieLegacyId": 2079,
+          "homeGoalieFantasydataId": 30000495,
+          "homeGoaliePuckpediaUrlId": "darcy-kuemper",
+          "homeGoalieSlug": "1692-darcy-kuemper",
+          "homeGoalieName": "Darcy Kuemper",
+          "homeGoalieRating": 73.42363053532002,
+          "homeGoaliePositionRank": 6,
+          "homeGoaliePositionRankColor": "#749f53",
+          "homeGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/4/42befb61-0f24-11e2-8525-18a905767e44.jpg",
+          "homeGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/1692/Kuemper-Darcy_LAK-2024-3_.png",
+          "homeGoalieWins": 10,
+          "homeGoalieLosses": 6,
+          "homeGoalieOvertimeLosses": 1,
+          "homeGoalieShutouts": 1,
+          "homeGoalieSavePercentage": "0.889",
+          "homeGoalieGoalsAgainstAvg": "3.09",
+          "homeGoalieFantasySalary": null,
+          "homeGoalieCapHit": 5250000,
+          "homeGoalieContractLength": 5,
+          "homeGoalieContractExpiryYear": 2027,
+          "homeGoalieContractExpiresAs": "UFA",
+          "homeNewsStrengthId": 3,
+          "homeNewsStrengthName": "Likely",
+          "homeNewsDetails": "Kuemper is expected to start vs. San Jose on Wednesday. ",
+          "homeNewsFantasyDetails": "Kuemper's season-best five-game winning streak ended in his last outing, as he allowed four goals on 28 shots (.857 SV%) in a 5-3 loss to the Minnesota Wild. Still, the veteran 36-year-old goalie has a solid 2.28 GAA and .916 SV% in his last six games (5-1-0). The Kings enter Wednesday's game as sizeable -213 home favourites against a struggling San Jose Sharks team that scored more than three goals yesterday for the first time in six games (2-3-1) in a 5-4 overtime win over the Seattle Kraken. ",
+          "homeNewsSourceName": "Zach Dooley",
+          "homeNewsSourceUrl": "https://x.com/DooleyLAK/status/2130740466002071733?a=jHPpJ2GlRY6WgFTqQmA&s=20",
+          "homeNewsCreatedAt": "2026-12-09T19:06:45.026Z",
+          "awayTeamId": 25,
+          "awayTeamName": "San Jose Sharks",
+          "awayTeamAbbreviation": "SJS",
+          "awayTeamSlug": "san-jose-sharks",
+          "awayTeamFantasydataId": 27,
+          "awayTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/25/san-jose-sharks.svg",
+          "awayTeamPrimaryColor": "#05535D",
+          "awayTeamSecondaryColor": "#F38F20",
+          "awayGoalieId": 2727,
+          "awayGoalieLegacyId": 3137,
+          "awayGoalieFantasydataId": 30002590,
+          "awayGoaliePuckpediaUrlId": "alex-nedeljkovic",
+          "awayGoalieSlug": "2727-alex-nedeljkovic",
+          "awayGoalieName": "Alex Nedeljkovic",
+          "awayGoalieRating": 66.8860476682736,
+          "awayGoaliePositionRank": null,
+          "awayGoaliePositionRankColor": null,
+          "awayGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/8/85bb5204-0b4b-4659-9cc7-fb7c0b899dd4.jpg",
+          "awayGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/2727/Nedeljkovic-Alex_SJS-11_30_25_.png",
+          "awayGoalieWins": 6,
+          "awayGoalieLosses": 6,
+          "awayGoalieOvertimeLosses": 1,
+          "awayGoalieShutouts": 0,
+          "awayGoalieSavePercentage": "0.873",
+          "awayGoalieGoalsAgainstAvg": "3.8",
+          "awayGoalieFantasySalary": null,
+          "awayGoalieCapHit": 3000000,
+          "awayGoalieContractLength": 2,
+          "awayGoalieContractExpiryYear": 2028,
+          "awayGoalieContractExpiresAs": "UFA",
+          "awayNewsStrengthId": null,
+          "awayNewsStrengthName": null,
+          "awayNewsDetails": null,
+          "awayNewsFantasyDetails": null,
+          "awayNewsSourceName": null,
+          "awayNewsSourceUrl": null,
+          "awayNewsCreatedAt": null,
+          "date": "2026-12-09",
+          "time": "21:30",
+          "pointSpread": -1.5,
+          "homeTeamMoneylinePointSpread": 114,
+          "awayTeamMoneylinePointSpread": -135,
+          "fantasySalaryLogoUrl": "https://api.dailyfaceoff.com/assets/draft-kings-logo-d918238f1a1b005ca4f209aa628a9fa3c66f32bf069e7291a1a01ea3808ab37e.png",
+          "fantasySalaryProvider": "DraftKings",
+          "dateGmt": "2026-12-10T02:30:00.000Z",
+          "homeGoalieOverallScore": 66,
+          "awayGoalieOverallScore": 16
+        }
+      ],
+      "date": "2026-12-09",
+      "specificDate": true,
+      "toolkitPosts": [
+        {
+          "node": {
+            "id": "cG9zdDozMjA1OTE=",
+            "databaseId": 320591,
+            "title": "What We Learned in Week 10 of Fantasy Hockey",
+            "excerpt": "<p>Defencemen lead the way, Linus Ullmark is in prime Vezina form (again), and some of the most unlikely names continue to struggle across the NHL. We&#8217;re a nice 69 days into the fantasy hockey season and are starting to witness some potentially historic performances from the league&#8217;s brightest rookie talents. As our week count hits [&hellip;]</p>\n",
+            "slug": "what-we-learned-in-week-10-of-fantasy-hockey",
+            "author": {
+              "node": {
+                "name": "Michael Bondy",
+                "slug": "beebsbondy"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "Daily Toolkit",
+                    "slug": "daily-toolkit"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Season Long Fantasy",
+                    "slug": "season-long-fantasy"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Fantasy",
+                    "slug": "fantasy-hockey"
+                  }
+                }
+              ]
+            },
+            "featuredImage": {
+              "node": {
+                "altText": "",
+                "mediaItemUrl": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/08/Cole-Hutson-scaled.jpg",
+                "mediaDetails": {
+                  "height": 1707,
+                  "width": 2560
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "id": "cG9zdDozMjA0NzU=",
+            "databaseId": 320475,
+            "title": "Fantasy Hockey 2026-27: Weekly Strength of Schedule and Streaming Targets — Week 11",
+            "excerpt": "<p>Welcome to Week 11 of the fantasy hockey season. The light nights alternate this week. Monday, Wednesday, Friday and Sunday are all light nights, with three or four games each. Tuesday (10 games), Thursday (11) and Saturday (13) are busy. The Carolina Hurricanes top the board with 4.02 True Games, despite playing only three times. [&hellip;]</p>\n",
+            "slug": "fantasy-hockey-2026-27-weekly-strength-of-schedule-and-streaming-targets-week-11",
+            "author": {
+              "node": {
+                "name": "Brock Seguin",
+                "slug": "brock-seguin"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "Daily Toolkit",
+                    "slug": "daily-toolkit"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Season Long Fantasy",
+                    "slug": "season-long-fantasy"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Fantasy",
+                    "slug": "fantasy-hockey"
+                  }
+                }
+              ]
+            },
+            "featuredImage": {
+              "node": {
+                "altText": "",
+                "mediaItemUrl": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/12/Tarasenko-VladNYR.png",
+                "mediaDetails": {
+                  "height": 1200,
+                  "width": 1856
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "id": "cG9zdDozMjAyNjM=",
+            "databaseId": 320263,
+            "title": "NHL Best Bets, Predictions, Picks, Odds for Saturday, December 5",
+            "excerpt": "<p>I decided to take yesterday off and jump right into it with an afternoon play and a night play. On Thursday night, I felt really good about my picks, but ultimately the betting gods laughed at my confidence. So here we are. Today, I&#8217;ll be honing in on the New Jersey Devils vs. Pittsburgh Penguins [&hellip;]</p>\n",
+            "slug": "nhl-best-bets-predictions-picks-odds-for-saturday-december-5",
+            "author": {
+              "node": {
+                "name": "Greg Liodice",
+                "slug": "gregliodice"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "Betting",
+                    "slug": "betting"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Fantasy",
+                    "slug": "fantasy-hockey"
+                  }
+                }
+              ]
+            },
+            "featuredImage": {
+              "node": {
+                "altText": "Pittsburgh Penguins forward, Bryan Rust",
+                "mediaItemUrl": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/12/2026-12-01T001506Z_1362478389_MT1USATODAY30482073_RTRMADP_3_NHL-COLUMBUS-BLUE-JACKETS-AT-PITTSBURGH-PENGUINS-scaled.jpg",
+                "mediaDetails": {
+                  "height": 1762,
+                  "width": 2560
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "id": "cG9zdDozMTkzMzc=",
+            "databaseId": 319337,
+            "title": "What We Learned in Week 9 of Fantasy Hockey",
+            "excerpt": "<p>Kyle Connor has been one of the biggest steals of fantasy drafts so far, the injury bug continues to rear its ugly head, and goaltending remains voodoo. American Thanksgiving provided us with a day off last Thursday, making streaming particularly difficult across a condensed six-day schedule. We&#8217;re now 62 days into our fantasy hockey campaigns [&hellip;]</p>\n",
+            "slug": "what-we-learned-in-week-9-of-fantasy-hockey",
+            "author": {
+              "node": {
+                "name": "Michael Bondy",
+                "slug": "beebsbondy"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "Daily Toolkit",
+                    "slug": "daily-toolkit"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Season Long Fantasy",
+                    "slug": "season-long-fantasy"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Fantasy",
+                    "slug": "fantasy-hockey"
+                  }
+                }
+              ]
+            },
+            "featuredImage": {
+              "node": {
+                "altText": "Winnipeg Jets winger Kyle Connor skates the puck through the neutral zone against the Detroit Red Wings",
+                "mediaItemUrl": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/10/2026-10-04T181223Z_1891890964_MT1USATODAY29997347_RTRMADP_3_NHL-WINNIPEG-JETS-AT-DETROIT-RED-WINGS-scaled.jpg",
+                "mediaDetails": {
+                  "height": 1707,
+                  "width": 2560
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "id": "cG9zdDozMTkwOTI=",
+            "databaseId": 319092,
+            "title": "Fantasy Hockey 2026-27: Weekly Strength of Schedule and Streaming Targets — Week 10",
+            "excerpt": "<p>Welcome to Week 10 of the fantasy hockey season. This is a dream schedule for streamers, with essentially five light nights to work with. Wednesday has just three games, Friday has four, Monday and Sunday have six each, and Tuesday&#8217;s nine games leave plenty of room in most lineups too. The only busy nights are [&hellip;]</p>\n",
+            "slug": "fantasy-hockey-2026-27-weekly-strength-of-schedule-and-streaming-targets-week-10",
+            "author": {
+              "node": {
+                "name": "Brock Seguin",
+                "slug": "brock-seguin"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "Daily Toolkit",
+                    "slug": "daily-toolkit"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Season Long Fantasy",
+                    "slug": "season-long-fantasy"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Fantasy",
+                    "slug": "fantasy-hockey"
+                  }
+                }
+              ]
+            },
+            "featuredImage": {
+              "node": {
+                "altText": "",
+                "mediaItemUrl": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/11/Kulich-JiriBUF-2026.png",
+                "mediaDetails": {
+                  "height": 1200,
+                  "width": 1856
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "id": "cG9zdDozMTg0NTQ=",
+            "databaseId": 318454,
+            "title": "NHL Best Bets, Predictions, Picks, Odds for Wednesday, November 25",
+            "excerpt": "<p>With a loaded 14-game slate on American Thanksgiving Eve, there were three games on the docket that stood out to me. My colleague Frank Ammirante also covered three separate games on Action Network, so be sure to check that out as well! Tonight, we&#8217;ll be covering the Carolina Hurricanes vs Tampa Bay Lightning, Nashville Predators [&hellip;]</p>\n",
+            "slug": "nhl-best-bets-predictions-picks-odds-for-wednesday-november-25",
+            "author": {
+              "node": {
+                "name": "Greg Liodice",
+                "slug": "gregliodice"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "Fantasy",
+                    "slug": "fantasy-hockey"
+                  }
+                }
+              ]
+            },
+            "featuredImage": {
+              "node": {
+                "altText": "Nashville Predators goalie Juuse Saros and defenseman Brady Skjei",
+                "mediaItemUrl": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/11/2026-11-22T003945Z_839270929_MT1USATODAY30419754_RTRMADP_3_NHL-PITTSBURGH-PENGUINS-AT-NASHVILLE-PREDATORS-scaled.jpg",
+                "mediaDetails": {
+                  "height": 1707,
+                  "width": 2560
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stubData": {
+        "metaTitle": "NHL Starting Goalies",
+        "metaDescription": "The most up-to-date NHL Starting Goalies for the most passionate hockey fans.",
+        "jsonLdSnippet": null,
+        "content": "\n<h2>Starting Goalies &#038; NHL Betting Strategy</h2>\n\n<div>Knowing who the starting goalies are tonight can make or break the success of your NHL bets. The goalie is a vital position, and how they play often dictates which team will emerge victorious. Before you bet, you should know who the top goalie is for each squad. The output of a true number-one goalie will differ significantly from a second or third-string netminder. By staying up to date on each team&#8217;s starting goalie, including their strengths, weaknesses, and team fit, you can formulate winning wagers for your bet slip. </div></br>\n\n<div>All of the information on this page is updated live, bringing you up-to-the-minute news so you know who&#8217;s set to play between the pipes in all of today&#8217;s games. Our expert team stays on top of the latest projected starting goalie news so you can use this information to develop your bets and/or fantasy hockey moves this evening. Check out the latest projected starters tonight and get a winning edge in tonight&#8217;s action.</div></br>\n\n<h2>Starting Goalies Influence On NHL Betting Odds</h2>\n\n<div>The NHL starting goalies tonight for both teams heading into an NHL matchup can majorly impact the betting odds offered by bookmakers. There can be a pretty sizeable talent gap between an elite starting goaltender and a backup, meaning the players set to strap on the pads can easily sway the opening lines. That&#8217;s not to say that a second-string goaltender can&#8217;t steal a game or two for his team over the course of the season (just ask Scott Foster), but it&#8217;s far more unlikely.</div></br>\n\n<div>Oddsmakers take the NHL starting goalies today into account when building out their starting lines because they understand that this position can shake up the end result of a contest, both in who wins and how many goals are scored.</div></br>\n\n<div>Expert NHL bettors can sometimes take advantage of the lines before official goalies playing tonight are announced. By relying on the NHL probable goalies rather than the confirmed starters, bettors can potentially land a bigger payout if they wager on a team before the odds shift out of, or into, their favour.</div></br>\n\n<h2>Defensive Strength &#038; Performance of Starting Goalies</h2>\n\n<div>The defensive strength of a team, no matter who the starting goalie is, is a major factor bettors should account for when analyzing their play. While some standout goaltenders are skilled enough to make up for a poor defense, less elite netminders could be left hanging out to dry on a nightly basis.</div></br>\n\n<div>Conversely, if a team&#8217;s goaltender is the weak point, but they have a strong defensive team built around it, this can help even an average netminder find success as it makes their lives easier.</div></br>\n\n<div>When it comes to laying down dollars, be sure to consider a starting goalie&#8217;s recent performances when evaluating a team&#8217;s potential success in tonight&#8217;s games. The goalie position can often rely on cold or hot streaks, with these trends lasting multiple games before a change occurs. Once you&#8217;ve factored in the team&#8217;s defensive strength and the starting NHL goalies&#8217; recent performances, you&#8217;ll be in a better position to make an informed decision about your next NHL bet.</div></br>\n\n<h3>Team Confidence &#038; Play Style</h3>\n\n<div>A hot goalie can be one of the hardest things for an opposing team to go up against. With every shot on goal resulting in a save, the team&#8217;s confidence behind a strong starting goalie can boost their play from top to bottom and change a squad&#8217;s play style.</div></br>\n\n<div>On the other hand, opposing teams may need to rethink their game plan prior to a matchup if they&#8217;re set for a collision course with one of the top trending netminders in the NHL. This may mean trying to target a goaltender&#8217;s weaknesses rather than the defense in front of him, or throwing a new strategy at the unsuspecting goaltender to catch them off guard and out of rhythm.</div></br>\n\n<div>Streaking or slumping starting NHL goalies can drastically alter your betting strategy as you may need to adapt to the current play of each team&#8217;s top netminder. Stay up-to-date with the latest trends and play of each club&#8217;s starting goalie (we recommend checking out <a href=\"https://www.dailyfaceoff.com/categories/shows\">DFO&#8217;s shows</a>) and format your NHL bets accordingly around them.</div></br>\n\n<h2>Back-to-Back Games &#038; Starting Goalies</h2>\n\n<div>While they don&#8217;t come about often, every NHL team will face back-to-back games sometime over the course of their schedule. With the heavy workload of scheduling an 82-game season, teams will rarely send out the same starting goalie in back-to-back games. Gone are the days of Glenn Hall and his unbreakable record of 502 consecutive regular-season goalie starts. The typical NHL starting goalies play around 50-60 games per year.</div></br>\n\n<div>With that being said, all bettors should understand the goalie rotations of each squad so they can prepare their bets accordingly. If a team&#8217;s top goalie takes centre stage on the first game of their back-to-back, then in all likelihood, their backup will appear in the cage in their second game.</div></br>\n\n<div>Check in here to stay informed on each team&#8217;s goalie rotation and learn how to place bets when a team is enduring a back-to-back situation.</div></br>\n\n<h2>Recent Performance &#038; Starting Goalie Trends</h2>\n\n<div>Ahead of tonight&#8217;s matchups, be sure to look into the recent performance and starting goalie trends before the puck drop. Looking at the statistical output of the starting goalies and their recent game trends can help you determine how well they might play in an upcoming clash. The starting NHL goalies tonight all experience varying successes and difficulties over the course of the season, with slumps and streaks challenging to break.</div></br>\n\n<div>For bettors, the recent stats and averages of NHL projected goalies participating in tonight&#8217;s action can be advantageous. Digging deep into the numbers around a goalie&#8217;s play, such as save percentage and goals-against average, as well as a team&#8217;s stats, such as shots allowed per game, can help determine what you can expect in their next tilt.</div></br>\n\n<div>By combining these stats with their opponents&#8217; recent offensive numbers, bettors can positively influence their wagers and formulate their next bets on a matchup.</div></br>\n\n<h2>Starting Goalie Matchups &#038; Team Strategies</h2>\n\n<div>Just like in any other sport, some players perform better in certain situations or against particular teams. This can definitely be said about starting NHL goalies, as they tend to find repeated success or failures against the same teams or play styles. While no two goalies are precisely alike, it&#8217;s important to identify each starting goalie&#8217;s strengths and weaknesses. </div></br>\n\n<div>Some goaltenders may thrive in up-close and personal situations, while others prefer tracking the puck from a range. Stay in the know about each goaltender&#8217;s abilities, and you can predict how the play style of their upcoming opponents may impact performance, and subsequently, your bets.</div></br>\n\n<div>Taking this into account can give bettors a massive leg up over the oddsmakers as you can identify winning opportunities that don&#8217;t show up in the stat sheet.</div></br>\n\n<h3>Over/Under Bets &#038; Goal Predictions</h3>\n\n<div>One of the biggest factors that play into the results of all Over/Under goal total bets is the play of the starting goalies for each team. The average NHL goal total line is set around 5.5-6.5 goals, which means bettors need to understand how each goaltender will fair heading into a contest before throwing down their wagers.</div></br>\n\n<div>For example, if two standout defensive teams with strong goaltending are set to go head-to-head, the smart money is to bet the Under, as it&#8217;s unlikely that either team will find offensive success. On the other hand, if two high-scoring offences with subpar goalies are squaring off, the Over is a safe bet.</div></br>\n\n<div>Knowing how each team&#8217;s play style counteracts against its opponents and the production of its respective starting goalies can strongly influence your bet slips. Use this information to help develop your predictions about the total number of goals in a game.</div></br>\n\n<h3>Live NHL Betting &#038; Real-Time Decisions</h3>\n\n<div>Allowing NHL bettors to get off the bench and into the game in real-time via live betting can be a great way to capitalize on a momentum swing within a matchup. Live NHL betting allows bettors to place wagers on the outcome of a matchup, goal totals, and select prop bets as the action unfolds. The odds value of these bets will continuously change as they reflect the plays in real-time.</div></br>\n\n<div>Knowing the goalies in each matchup or understanding how a goalie substitution may affect the outcome of the game can help you land your next winning wager while betting live. Bettors should also monitor line changes and injuries for both teams, as these can drastically change the game plan of both teams as they adjust on the fly.</div></br>\n\n<div>Don&#8217;t miss out on a second of the action as it unfolds in tonight&#8217;s NHL slate with the live betting options available at all of the top hockey betting sites.</div></br>\n\n<h2>NHL Starting Goalies FAQ</h2>\n\n\n\n<div class=\"schema-faq wp-block-yoast-faq-block\"><div class=\"schema-faq-section\" id=\"faq-question-1732065063806\"><strong class=\"schema-faq-question\"><strong>What Features Does The Daily Faceoff Starting Goalie Page Provide?</strong></strong> <p class=\"schema-faq-answer\">Daily Faceoff&#8217;s starting goalie page offers real-time projections for each NHL game, showing the likelihood of each goalie starting and their save percentages. This information is essential for bettors tracking goalies for daily bets and future matchups.</p> </div> <div class=\"schema-faq-section\" id=\"faq-question-1732065076051\"><strong class=\"schema-faq-question\"><strong>What Are Some Popular NHL Goalie Prop Bets?</strong></strong> <p class=\"schema-faq-answer\">Popular prop bets for goalies include predicting the number of saves they will make in a game. These bets depend on the goalie&#8217;s skill level and the offensive capabilities of the opposing team.</p> </div> <div class=\"schema-faq-section\" id=\"faq-question-1732065080923\"><strong class=\"schema-faq-question\"><strong>Who Are the Leading NHL Goalies Right Now?</strong></strong> <p class=\"schema-faq-answer\">Currently, the leading NHL goalies include Andrei Vasilevskiy, Connor Hellebuyck, Igor Shesterkin, Jake Oettinger, and Juuse Saros. They are recognized for their exceptional skills and consistent performance.</p> </div> <div class=\"schema-faq-section\" id=\"faq-question-1732065090019\"><strong class=\"schema-faq-question\"><strong>What Stats Define a Top NHL Goalie?</strong></strong> <p class=\"schema-faq-answer\">The main stats that define a top NHL goalie are goals-against average (GAA), save percentage (SV%), and wins. Additionally, their impact on the team&#8217;s overall performance and their ability to excel in playoff situations are critical indicators.</p> </div> <div class=\"schema-faq-section\" id=\"faq-question-1732065097802\"><strong class=\"schema-faq-question\"><strong>What Responsibilities Does an NHL Starting Goalie Have?</strong></strong> <p class=\"schema-faq-answer\">An NHL starting goalie is the key player in defending against scoring attempts. Their responsibilities include stopping shots, maintaining situational awareness, directing defenders, and managing penalties and game time effectively.</p> </div> </div>\n"
+      }
+    },
+    "__N_SSG": true
+  },
+  "page": "/starting-goalies/[[...date]]",
+  "query": {
+    "date": [
+      "2026-12-09"
+    ]
+  },
+  "buildId": "oKSSEeVXR52zY06IURWHe",
+  "isFallback": false,
+  "isExperimentalCompile": false,
+  "dynamicIds": [
+    61592,
+    50567
+  ],
+  "gsp": true,
+  "scriptLoader": [
+    {
+      "src": "https://cloud.umami.is/script.js",
+      "data-website-id": "abcc0428-425e-42b3-aeba-e0943b9a3d5a",
+      "data-domains": "dailyfaceoff.com,www.dailyfaceoff.com",
+      "strategy": "afterInteractive"
+    }
+  ]
+}

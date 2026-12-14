@@ -1,0 +1,40 @@
+2026-12-10T16:43:40-08:00 kickoff=2026-12-10T17:15-08:00 window_start=2026-12-10T16:47:00-08:00 dry_run=0
+sleeping 200s until window
+2026-12-10T16:47:02-08:00 one-shot capture exit 0
+2026-12-10T16:47:03-08:00 snaplines 2026 wk14 exit 0
+2026-12-10T16:47:03-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-12-10T16:44:30-08:00 (153s ago) last_capture=2026-12-10T16:47:01-08:00 (2s ago) recent_failed_passes=0 next_kickoff_min=30.5
+2026-12-10T16:47:04-08:00 STATUS OK
+2026-12-10T16:50:07-08:00 one-shot capture exit 0
+2026-12-10T16:50:08-08:00 snaplines 2026 wk14 exit 0
+2026-12-10T16:50:08-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-12-10T16:47:31-08:00 (157s ago) last_capture=2026-12-10T16:50:06-08:00 (2s ago) recent_failed_passes=0 next_kickoff_min=27.5
+2026-12-10T16:50:09-08:00 STATUS OK
+2026-12-10T16:53:12-08:00 one-shot capture exit 0
+2026-12-10T16:53:13-08:00 snaplines 2026 wk14 exit 0
+2026-12-10T16:53:13-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-12-10T16:50:32-08:00 (161s ago) last_capture=2026-12-10T16:53:11-08:00 (2s ago) recent_failed_passes=0 next_kickoff_min=24.5
+2026-12-10T16:53:14-08:00 STATUS OK
+2026-12-10T16:56:16-08:00 one-shot capture exit 0
+2026-12-10T16:56:17-08:00 snaplines 2026 wk14 exit 0
+2026-12-10T16:56:17-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-12-10T16:53:33-08:00 (164s ago) last_capture=2026-12-10T16:56:15-08:00 (2s ago) recent_failed_passes=0 next_kickoff_min=21.4
+2026-12-10T16:56:18-08:00 STATUS OK
+2026-12-10T16:59:20-08:00 one-shot capture exit 0
+2026-12-10T16:59:21-08:00 snaplines 2026 wk14 exit 0
+2026-12-10T16:59:22-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-12-10T16:56:35-08:00 (167s ago) last_capture=2026-12-10T16:59:19-08:00 (3s ago) recent_failed_passes=0 next_kickoff_min=18.4
+2026-12-10T16:59:23-08:00 STATUS OK
+2026-12-10T17:02:25-08:00 one-shot capture exit 0
+2026-12-10T17:02:26-08:00 snaplines 2026 wk14 exit 0
+2026-12-10T17:02:26-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-12-10T16:59:36-08:00 (170s ago) last_capture=2026-12-10T17:02:24-08:00 (2s ago) recent_failed_passes=0 next_kickoff_min=15.4
+2026-12-10T17:02:27-08:00 STATUS OK
+2026-12-10T17:05:30-08:00 one-shot capture exit 0
+2026-12-10T17:05:31-08:00 snaplines 2026 wk14 exit 0
+2026-12-10T17:05:31-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-12-10T17:02:37-08:00 (174s ago) last_capture=2026-12-10T17:05:29-08:00 (2s ago) recent_failed_passes=0 next_kickoff_min=12.4
+2026-12-10T17:05:32-08:00 STATUS OK
+2026-12-10T17:08:34-08:00 one-shot capture exit 0
+2026-12-10T17:08:35-08:00 snaplines 2026 wk14 exit 0
+2026-12-10T17:08:35-08:00 STATUS supervisors=1 workers=1 last_heartbeat=2026-12-10T17:05:38-08:00 (177s ago) last_capture=2026-12-10T17:08:33-08:00 (2s ago) recent_failed_passes=0 next_kickoff_min=9.4
+2026-12-10T17:08:36-08:00 STATUS OK
+2026-12-10T17:11:39-08:00 one-shot capture exit 0
+2026-12-10T17:11:40-08:00 snaplines 2026 wk14 exit 0
+2026-12-10T17:11:41-08:00 STATUS supervisors=1 workers=2 last_heartbeat=2026-12-10T17:11:40-08:00 (0s ago) last_capture=2026-12-10T17:11:38-08:00 (2s ago) recent_failed_passes=0 next_kickoff_min=3.3
+2026-12-10T17:11:42-08:00 STATUS UNHEALTHY
+2026-12-10T17:14:42-08:00 done: 9 captures in close window
+C rows by event: {401873109: 22}

@@ -1,0 +1,10 @@
+week,game_id,kickoff_pt,lines_no_pregame_file,props_D_captured_pt,last_pregame_file_before_kick_pt,cause,fixable_with_schedule_trigger,mechanism
+5,2026_05_TB_DAL,Thu 10-08 17:15,20,Mon 10-05 19:18,none (first snapshot-mode file Sun 10-11 03:25),Thursday game; pregame step only ran on Sunday,yes,run pregame at kickoff-3h for every game from schedules gameday/gametime
+7,2026_07_NE_CHI,Thu 10-22 17:15,24,Thu 10-22 09:28,none (first file Sun 10-25 03:22),Thursday game; pregame step only ran on Sunday,yes,same
+8,2026_08_CAR_GB,Thu 10-29 17:15,18,Wed 10-28 18:01,none (first file Sun 11-01 06:53),Thursday game; pregame step only ran on Sunday,yes,same
+9,(14 games),Thu 11-05 to Sun 11-08,223,rebuilt Sun 11-08 22:00 (after games),none before kickoff,capture/box outage Thu night to Sun afternoon; D not captured in time,no,data source cannot fix; needs a watchdog alert when no pregame file exists at kickoff-3h
+10,2026_10_SEA_LV,Sun 11-15 13:05,3,Thu 11-12 14:29,Thu 11-12 14:03,lines captured 26 min after the last pregame run; no Sunday run,yes,rerun pregame after each D capture / at kickoff-3h
+11,2026_11_LV_DEN,Sun 11-22 13:25,3,Sun 11-22 09:15,Sun 11-22 07:03,lines captured after the morning run; next run 16:32,yes,same
+12,2026_12_GB_LA,Wed 11-25 17:00,25,Wed 11-25 13:54,none (first file Wed 11-25 20:17),Wednesday game; nobody ran pregame before kickoff,yes,same as Thursday games
+12,2026_12_PHI_DAL,Thu 11-26 13:30,1,Thu 11-26 06:41,Wed 11-25 20:17,line captured Thu morning; next run Thu 14:00 (after kickoff),yes,rerun after each D capture / at kickoff-3h
+12,2026_12_TEN_JAX,Sun 11-29 10:00,1,Sun 11-29 06:48,Sat 11-28 21:03 (has the row),not a real failure: wk12 summary was scored Sat 9:06 AM before that file existed,n/a,clears on the normal post-week track run

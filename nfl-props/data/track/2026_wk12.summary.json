@@ -1,57 +1,58 @@
 {
  "season": 2026,
  "week": 12,
- "scored_at": "2026-11-28T09:06:38-08:00",
+ "scored_at": "2026-12-01T08:57:31-08:00",
  "universe": "every line in the decision snapshot D (>=3h before kickoff)",
- "n_lines_D": 311,
- "n_scored": 71,
- "n_void": 50,
- "n_pending": 190,
+ "n_lines_D": 341,
+ "n_scored": 287,
+ "n_void": 54,
+ "n_pending": 0,
  "voids_by_reason": {
-  "no pregame prediction file created before kickoff": 27,
-  "no closing snapshot C": 23
+  "no pregame prediction file created before kickoff": 26,
+  "no closing snapshot C": 23,
+  "pulled_before_close": 5
  },
  "voids_by_market": {
-  "rec_yds": 31,
-  "rush_yds": 15,
-  "pass_yds": 4
+  "rec_yds": 32,
+  "rush_yds": 17,
+  "pass_yds": 5
  },
  "lines_by_market": {
-  "rec_yds": 189,
-  "rush_yds": 92,
-  "pass_yds": 30
+  "rec_yds": 212,
+  "rush_yds": 97,
+  "pass_yds": 32
  },
- "n_with_C": 97,
- "share_started_no_C_capture_failure": 0.19166666666666668,
- "n_pulled_before_close": 0,
+ "n_with_C": 313,
+ "share_started_no_C_capture_failure": 0.06744868035190615,
+ "n_pulled_before_close": 5,
  "n_pulled_before_close_by_model_side": {
-  "over": 0,
-  "under": 0,
+  "over": 3,
+  "under": 2,
   "no_prediction": 0
  },
- "share_started_pulled_before_close": 0.0,
- "n_out_of_model_scope": 85,
+ "share_started_pulled_before_close": 0.01466275659824047,
+ "n_out_of_model_scope": 105,
  "out_of_scope_by_market": {
-  "rec_yds": 47,
-  "rush_yds": 35,
-  "pass_yds": 3
+  "rec_yds": 61,
+  "rush_yds": 39,
+  "pass_yds": 5
  },
- "corr_logit_p_model_vs_move": -0.0037499478645614645,
+ "corr_logit_p_model_vs_move": 0.07688051625997833,
  "z_clv": {
   "voids_excluded": {
-   "n": 44,
-   "mean": 0.0042395268382918625,
+   "n": 182,
+   "mean": 0.0030650506538759635,
    "ci95_game_clustered": [
-    0.00021807666034472407,
-    0.0072781207059866805
+    -0.0032329104848440437,
+    0.010559317847344669
    ]
   },
   "voids_as_zero": {
-   "n": 94,
-   "mean": 0.0019844593711153395,
+   "n": 236,
+   "mean": 0.002363725504260277,
    "ci95_game_clustered": [
-    3.252020373561686e-05,
-    0.005077758632083731
+    -0.0023706021369621962,
+    0.00831093890745313
    ]
   }
  },
@@ -62,28 +63,28 @@
   "reason": "prices absent, flat, or < 80% coverage: the provisional without-prices bar applies"
  },
  "ll_gain_vs_ln2_at_C": {
-  "n": 44,
-  "mean": -0.057611376051701635,
+  "n": 182,
+  "mean": -0.02376092298581592,
   "ci95_game_clustered": [
-   -0.09566218125481575,
-   -0.028067256096607693
+   -0.055428806033755995,
+   0.008194572207811725
   ]
  },
  "z_clv_incl_out_of_scope": {
   "voids_excluded": {
-   "n": 71,
-   "mean": 0.005497449903183851,
+   "n": 287,
+   "mean": 0.006550559119031168,
    "ci95_game_clustered": [
-    0.003941301095638771,
-    0.006724143644193657
+    0.0017042655569947558,
+    0.012077028838054202
    ]
   },
   "voids_as_zero": {
-   "n": 121,
-   "mean": 0.003225776389471516,
+   "n": 341,
+   "mean": 0.005513227176427991,
    "ci95_game_clustered": [
-    0.0008331205568016913,
-    0.005698857628281501
+    0.001496308441408388,
+    0.01038732547954312
    ]
   }
  },
@@ -91,159 +92,159 @@
   "label": "INTERIM (weekly number only; prereg verdict is weeks 5-18 pooled via track final)",
   "main_passes": false,
   "adverse_passes": false,
-  "failure_rule_triggered": true,
+  "failure_rule_triggered": false,
   "signal_z_clv_main": {
-   "n": 44,
-   "n_games": 3,
-   "mean": 0.0042395268382918625,
+   "n": 182,
+   "n_games": 14,
+   "mean": 0.0030650506538759635,
    "ci95_game_clustered": [
-    0.00021807666034472407,
-    0.0072781207059866805
+    -0.0032329104848440437,
+    0.010559317847344669
    ],
-   "p_one_sided_gt0": 0.0
+   "p_one_sided_gt0": 0.18825
   },
   "signal_z_clv_adverse": {
-   "n": 44,
-   "n_games": 3,
-   "mean": 0.0042395268382918625,
+   "n": 185,
+   "n_games": 14,
+   "mean": 0.0016639957784077045,
    "ci95_game_clustered": [
-    0.00021807666034472407,
-    0.0072781207059866805
+    -0.005241283175203237,
+    0.009581632307453786
    ],
-   "p_one_sided_gt0": 0.0
+   "p_one_sided_gt0": 0.331
   },
   "ll_gain_vs_ln2_at_C": {
-   "n": 44,
-   "n_games": 3,
-   "mean": -0.057611376051701635,
+   "n": 182,
+   "n_games": 14,
+   "mean": -0.02376092298581592,
    "ci95_game_clustered": [
-    -0.09566218125481575,
-    -0.028067256096607693
+    -0.055428806033755995,
+    0.008194572207811725
    ],
-   "p_one_sided_gt0": 1.0
+   "p_one_sided_gt0": 0.92775
   },
-  "ll_criterion_ok": false,
+  "ll_criterion_ok": true,
   "break_even_main": {
    "rule": "without prices: top-20% |lean| hit rate at line_D",
-   "n": 9,
-   "hit_rate": 0.5555555555555556,
+   "n": 37,
+   "hit_rate": 0.6216216216216216,
    "ci95_game_clustered": [
-    0.0,
-    0.6666666666666666
+    0.5217164855072464,
+    0.7586206896551724
    ],
    "bar": 0.535,
-   "pass": false,
+   "pass": true,
    "side_counts": {
-    "n": 9,
-    "n_over": 7,
-    "n_under": 2,
-    "share_over": 0.7777777777777778,
-    "share_under": 0.2222222222222222
+    "n": 37,
+    "n_over": 29,
+    "n_under": 8,
+    "share_over": 0.7837837837837838,
+    "share_under": 0.21621621621621623
    },
-   "n_strong_lean": 9,
+   "n_strong_lean": 37,
    "matched_control": {
-    "n_strong": 9,
-    "n_board": 44,
-    "strong_lean_hit_rate": 0.5555555555555556,
-    "matched_control_hit_rate": 0.40059523809523806,
-    "diff": 0.15496031746031752,
+    "n_strong": 37,
+    "n_board": 182,
+    "strong_lean_hit_rate": 0.6216216216216216,
+    "matched_control_hit_rate": 0.5172916772629826,
+    "diff": 0.10432994435863896,
     "ci95_game_clustered": [
-     -0.34375,
-     0.27559523809523806
+     0.005441084762619033,
+     0.2365725340063391
     ],
-    "pass": false,
+    "pass": true,
     "market_side_rates": {
-     "pass_yds|under": 0.6,
-     "rush_yds|under": 0.5714285714285714,
-     "rec_yds|under": 0.65625,
-     "pass_yds|over": 0.4,
-     "rush_yds|over": 0.4285714285714286,
-     "rec_yds|over": 0.34375
+     "pass_yds|under": 0.4090909090909091,
+     "rush_yds|under": 0.4146341463414634,
+     "rec_yds|under": 0.4789915966386555,
+     "pass_yds|over": 0.5909090909090908,
+     "rush_yds|over": 0.5853658536585367,
+     "rec_yds|over": 0.5210084033613445
     },
     "side_counts": {
-     "n": 9,
-     "n_over": 7,
-     "n_under": 2,
-     "share_over": 0.7777777777777778,
-     "share_under": 0.2222222222222222
+     "n": 37,
+     "n_over": 29,
+     "n_under": 8,
+     "share_over": 0.7837837837837838,
+     "share_under": 0.21621621621621623
     }
    },
-   "hit_rate_pass": false,
-   "matched_control_pass": false
+   "hit_rate_pass": true,
+   "matched_control_pass": true
   },
   "break_even_adverse": {
    "rule": "without prices: top-20% |lean| hit rate at line_D (adverse)",
-   "n": 9,
-   "hit_rate": 0.5555555555555556,
+   "n": 37,
+   "hit_rate": 0.6216216216216216,
    "ci95_game_clustered": [
-    0.0,
-    0.6666666666666666
+    0.5217164855072464,
+    0.7586206896551724
    ],
    "bar": 0.535,
-   "pass": false,
+   "pass": true,
    "side_counts": {
-    "n": 9,
-    "n_over": 7,
-    "n_under": 2,
-    "share_over": 0.7777777777777778,
-    "share_under": 0.2222222222222222
+    "n": 37,
+    "n_over": 29,
+    "n_under": 8,
+    "share_over": 0.7837837837837838,
+    "share_under": 0.21621621621621623
    },
-   "n_strong_lean": 9,
+   "n_strong_lean": 37,
    "matched_control": {
-    "n_strong": 9,
-    "n_board": 44,
-    "strong_lean_hit_rate": 0.5555555555555556,
-    "matched_control_hit_rate": 0.40059523809523806,
-    "diff": 0.15496031746031752,
+    "n_strong": 37,
+    "n_board": 182,
+    "strong_lean_hit_rate": 0.6216216216216216,
+    "matched_control_hit_rate": 0.5172916772629826,
+    "diff": 0.10432994435863896,
     "ci95_game_clustered": [
-     -0.34375,
-     0.27559523809523806
+     0.005441084762619033,
+     0.2365725340063391
     ],
-    "pass": false,
+    "pass": true,
     "market_side_rates": {
-     "pass_yds|under": 0.6,
-     "rush_yds|under": 0.5714285714285714,
-     "rec_yds|under": 0.65625,
-     "pass_yds|over": 0.4,
-     "rush_yds|over": 0.4285714285714286,
-     "rec_yds|over": 0.34375
+     "pass_yds|under": 0.4090909090909091,
+     "rush_yds|under": 0.4146341463414634,
+     "rec_yds|under": 0.4789915966386555,
+     "pass_yds|over": 0.5909090909090908,
+     "rush_yds|over": 0.5853658536585367,
+     "rec_yds|over": 0.5210084033613445
     },
     "side_counts": {
-     "n": 9,
-     "n_over": 7,
-     "n_under": 2,
-     "share_over": 0.7777777777777778,
-     "share_under": 0.2222222222222222
+     "n": 37,
+     "n_over": 29,
+     "n_under": 8,
+     "share_over": 0.7837837837837838,
+     "share_under": 0.21621621621621623
     }
    },
-   "hit_rate_pass": false,
-   "matched_control_pass": false
+   "hit_rate_pass": true,
+   "matched_control_pass": true
   },
   "blanket_unders": {
    "rule": "blanket unders (always under at line_D, full board; reported only, does not void PASS)",
-   "n": 44,
-   "hit_rate": 0.6363636363636364,
+   "n": 182,
+   "hit_rate": 0.45604395604395603,
    "ci95_game_clustered": [
-    0.5,
-    0.8
+    0.37277004909983635,
+    0.5443928262748488
    ],
    "bar": 0.535,
    "pass": false
   },
   "hit_rate_full_board_diagnostic": {
    "rule": "DIAGNOSTIC only: full-board model-side hit rate",
-   "n": 44,
-   "hit_rate": 0.45454545454545453,
+   "n": 182,
+   "hit_rate": 0.4945054945054945,
    "ci95_game_clustered": [
-    0.35294117647058826,
-    0.5333333333333333
+    0.4293193717277487,
+    0.5664739884393064
    ],
    "bar": 0.535,
    "pass": false
   },
   "pulled_in_scope": {
-   "over": 0,
-   "under": 0
+   "over": 1,
+   "under": 2
   },
   "label_raw_week_only": "FAIL",
   "label_note": "Single-week label set by scripts/label_interim.py: a single week is not a prereg verdict. Numbers unchanged."
@@ -287,6 +288,6 @@
  },
  "file": "data/track/2026_wk12.parquet",
  "void_report": "data/track/2026_wk12_voids.csv",
- "sha256": "b8e3322737204d2b84c9c3922908c827ef174d682b565c7d58bda381d64a09d0",
- "sha256_voids": "72712989a62b7f1576aaa5794bda87c28a25d0b73a59831a994d7881fe211404"
+ "sha256": "e04717065f99aab3088911aaa895bea666b1b106f6dafc05ec970866f9192fb2",
+ "sha256_voids": "4eaac7e7f3782194bffa352a68107e1717684141515fc3adb202369033a1f4c6"
 }

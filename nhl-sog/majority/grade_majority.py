@@ -1,7 +1,8 @@
 """Grade NHL SOG majority-list sides (agrees_n >= 4 of 7).
 
 Each window or line-capture pass is read from the frozen build_sheet workbook
-(sheets/<YYYYMMDD>_D_<HHMM>_picks.xlsx), which is the scored evidence posted
+(sheets/<YYYYMMDD>_D_<HHMM>_picks.xlsx, or the unstamped morning line-capture
+sheet sheets/<YYYYMMDD>_D_picks.xlsx), which is the scored evidence posted
 to the room. D / GATE CSVs supply nhl_id and gameId. Text room posts are not
 parsed, so an incomplete majority note cannot drop a side that was on the sheet.
 
@@ -41,6 +42,9 @@ from urllib.error import URLError, HTTPError
 import numpy as np
 import pandas as pd
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import majority_flags  # noqa: E402  (display-only flags, 2026-12-06)
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 os.chdir(ROOT)
@@ -50,8 +54,10 @@ OUT = os.path.join(HERE, "graded_sides.csv")
 UA = {"User-Agent": "Mozilla/5.0"}
 
 SHEET_RE = re.compile(r"^(\d{8})_D_(\d{4})_picks\.xlsx$")
+UNSTAMPED_SHEET_RE = re.compile(r"^(\d{8})_D_picks\.xlsx$")
 D_RE = re.compile(r"^(\d{8})_D_(\d{4})\.csv$")
 DAY_D_RE = re.compile(r"^(\d{8})_D\.csv$")
+ROOM_STAMP_RE = re.compile(r"^(\d{8})_(\d{4})_(room|post|kickoff)\.txt$")
 
 # Columns written to graded_sides.csv (stable order for diffs / re-runs).
 COLS = [
@@ -59,6 +65,8 @@ COLS = [
     "side", "line", "agrees_n", "dk_price", "fliff_price", "fliff_status",
     "price", "price_source", "in_band", "actual", "game_finished", "result",
     "units",
+    # display-only flags (2026-12-06): written at list time from the frozen sheet; blank before 20261207 (see majority_flags.py)
+    "pos", "flags", "clean", "game_sides_5p",
 ]
 
 FINAL_STATES = {"OFF", "FINAL", "FINAL_OT", "FINAL_SO"}
@@ -120,12 +128,40 @@ def dates_in_range(args) -> list[str]:
 
 # ---- pass discovery -------------------------------------------------------
 
+def infer_unstamped_hhmm(day: str, sheet_path: str) -> str:
+    """Stable HHMM for an unstamped line-capture sheet ({day}_D_picks.xlsx).
+
+    Morning line-capture passes write sheets/{day}_D_picks.xlsx (no HHMM) and
+    usually a stamped room/post file such as picks/{day}_{HHMM}_room.txt.
+    Prefer a same-day stamped room/post/kickoff file written within 30 minutes
+    of the sheet; otherwise use the sheet's local mtime. A stamped workbook at
+    the same HHMM still wins in discover_passes.
+    """
+    sheet_mtime = os.path.getmtime(sheet_path)
+    best = None
+    for f in glob.glob(os.path.join("picks", f"{day}_*.txt")):
+        m = ROOM_STAMP_RE.match(os.path.basename(f))
+        if not m:
+            continue
+        delta = abs(os.path.getmtime(f) - sheet_mtime)
+        cand = (delta, m.group(2))
+        if delta <= 30 * 60 and (best is None or cand < best):
+            best = cand
+    if best:
+        return best[1]
+    return datetime.fromtimestamp(sheet_mtime).strftime("%H%M")
+
+
 def discover_passes(dates: list[str]) -> tuple[list[tuple[str, str, str]], list[str]]:
     """Return ([(date, hhmm, sheet_or_empty)], skipped_dates).
 
     A date is skipped when it has no D-window scored file and no sheet.
     The 9:12 Nov 9 line-capture (no D, no sheet) is not a skipped date if
     later passes that day have scored files.
+
+    Unstamped morning sheets (sheets/{date}_D_picks.xlsx) are included. They
+    were previously missed whenever a later stamped pass existed the same day,
+    because discovery only matched {date}_D_{HHMM}_picks.xlsx.
     """
     passes = []
     skipped = []
@@ -140,7 +176,25 @@ def discover_passes(dates: list[str]) -> tuple[list[tuple[str, str, str]], list[
             m = D_RE.match(os.path.basename(f))
             if m:
                 d_stamps.add(m.group(2))
-        has_day_d = os.path.exists(os.path.join("picks", f"{d}_D.csv"))
+        day_d = os.path.join("picks", f"{d}_D.csv")
+        has_day_d = os.path.exists(day_d) and bool(DAY_D_RE.match(os.path.basename(day_d)))
+        unstamped_sheet = os.path.join("sheets", f"{d}_D_picks.xlsx")
+        if os.path.exists(unstamped_sheet) and UNSTAMPED_SHEET_RE.match(os.path.basename(unstamped_sheet)):
+            hhmm = infer_unstamped_hhmm(d, unstamped_sheet)
+            # A stamped workbook keeps its HHMM. If that stamp is already taken,
+            # pick a free one so the morning sheet is not dropped.
+            if hhmm in stamps and stamps[hhmm]:
+                alt = datetime.fromtimestamp(os.path.getmtime(unstamped_sheet)).strftime("%H%M")
+                if alt not in stamps or not stamps[alt]:
+                    hhmm = alt
+                else:
+                    for i in range(0, 24 * 60):
+                        cand = f"{i:04d}"
+                        if cand not in stamps or not stamps[cand]:
+                            hhmm = cand
+                            break
+            if hhmm not in stamps or not stamps[hhmm]:
+                stamps[hhmm] = unstamped_sheet
         for hhmm in d_stamps:
             stamps.setdefault(hhmm, "")
         if not stamps and not has_day_d:
@@ -234,7 +288,7 @@ def in_band(price) -> "pd._libs.missing.NAType | bool":
 
 # ---- collect majority sides ----------------------------------------------
 
-def sides_from_sheet(path: str, day: str, hhmm: str, d_index: pd.DataFrame, F: pd.DataFrame) -> pd.DataFrame:
+def sides_from_sheet(path: str, day: str, hhmm: str, d_index: pd.DataFrame, F: pd.DataFrame, flags_always: bool = False) -> pd.DataFrame:
     df = pd.read_excel(path)
     if "agrees_n" not in df.columns:
         return pd.DataFrame()
@@ -264,6 +318,12 @@ def sides_from_sheet(path: str, day: str, hhmm: str, d_index: pd.DataFrame, F: p
                     merged.loc[miss, c] = fallback.loc[miss, c].values
         df = merged
 
+    # Display-only flags (O25 / HOT / MODEL_AHEAD / GAME4 / clean), from sheet columns only. Forward from FLAG_FROM;
+    # MAJ_FLAGS_ALL=1 (in-sample reference script) or flags_always=True computes them for earlier dates too.
+    df = df.drop_duplicates(["player", "side", "line", "game"]).reset_index(drop=True)
+    want_flags = flags_always or os.environ.get("MAJ_FLAGS_ALL") == "1" or day >= majority_flags.FLAG_FROM
+    if want_flags:
+        df = majority_flags.compute_flags(df, majority_flags.player_info())
     rows = []
     for _, r in df.iterrows():
         fprice, fstatus = fliff_for(F, r["list_id"], r["player"], r["side"], r["line"])
@@ -285,6 +345,11 @@ def sides_from_sheet(path: str, day: str, hhmm: str, d_index: pd.DataFrame, F: p
             "price": price if pd.notna(price) else np.nan,
             "price_source": src,
             "in_band": in_band(price),
+            "team": r.get("team", "") if want_flags else "",
+            "pos": r.get("pos", "") if want_flags else "",
+            "flags": r.get("flags", "") if want_flags else "",
+            "clean": r.get("clean", "") if want_flags else "",
+            "game_sides_5p": r.get("game_sides_5p", np.nan) if want_flags else np.nan,
         })
     return pd.DataFrame(rows)
 
@@ -367,24 +432,46 @@ def load_local_shots() -> tuple[dict, dict, set]:
     return shots, covered_dates, games
 
 
-def fetch_day_results(day: str) -> tuple[dict, dict]:
+def format_official_final(g: dict) -> str:
+    """One NHL.com final, e.g. 'COL 4–NYR 3 OT'. Empty if no score yet."""
+    away = g.get("awayTeam") or {}
+    home = g.get("homeTeam") or {}
+    a_ab, h_ab = away.get("abbrev"), home.get("abbrev")
+    a_sc, h_sc = away.get("score"), home.get("score")
+    if not a_ab or not h_ab or a_sc is None or h_sc is None:
+        return ""
+    state = str(g.get("gameState") or "")
+    ptype = str((g.get("periodDescriptor") or {}).get("periodType") or "")
+    extra = ""
+    if ptype == "SO" or state == "FINAL_SO":
+        extra = " SO"
+    elif ptype == "OT" or state == "FINAL_OT":
+        extra = " OT"
+    return f"{a_ab} {int(a_sc)}–{h_ab} {int(h_sc)}{extra}"
+
+
+def fetch_day_results(day: str) -> tuple[dict, dict, list]:
     """Live NHL pull (same family of endpoints as grade.py / three_records.py).
 
-    Returns shots[(nhl_id, gameId)] and finished[gameId] = bool.
-    In-progress games are marked not finished and their shots are ignored.
+    Returns shots[(nhl_id, gameId)], finished[gameId] = bool, and official
+    NHL.com finals (strings) for finished games. In-progress games are marked
+    not finished and their shots are ignored.
     """
-    shots, finished = {}, {}
+    shots, finished, finals = {}, {}, []
     try:
         score = get_json(f"https://api-web.nhle.com/v1/score/{iso(day)}")
     except Exception as e:
         print(f"warning: score API failed for {day}: {e}", file=sys.stderr)
-        return shots, finished
+        return shots, finished, finals
     for g in score.get("games") or []:
         gid = int(g["id"])
         state = str(g.get("gameState") or "")
         finished[gid] = state in FINAL_STATES or state.startswith("FINAL")
         if not finished[gid]:
             continue
+        line = format_official_final(g)
+        if line:
+            finals.append(line)
         try:
             box = get_json(f"https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore")
         except Exception as e:
@@ -434,7 +521,7 @@ def fetch_day_results(day: str) -> tuple[dict, dict]:
                 shots[k] = int(x["shots"])
     except Exception as e:
         print(f"warning: stats API failed for {day}: {e}", file=sys.stderr)
-    return shots, finished
+    return shots, finished, finals
 
 
 def grade_rows(sides: pd.DataFrame) -> pd.DataFrame:
@@ -452,6 +539,7 @@ def grade_rows(sides: pd.DataFrame) -> pd.DataFrame:
     # from a partial box.
     need = sorted(set(sides["date"].astype(str)))
     live_shots, live_finished = {}, {}
+    official_finals: dict[str, list[str]] = {}
     today = ymd(date.today())
     # 2026-11-28: NHL.com corrects boxscores after game night, so re-pull the
     # live box for the last REFRESH_DAYS days (all days with MAJ_REFRESH_ALL=1)
@@ -463,9 +551,11 @@ def grade_rows(sides: pd.DataFrame) -> pd.DataFrame:
             # Still need finished flags? Historical days with a graded CSV or
             # a game log through that date are complete. Skip the live pull.
             continue
-        s, f = fetch_day_results(d)
+        s, f, finals = fetch_day_results(d)
         live_shots.update(s)
         live_finished.update(f)
+        if finals:
+            official_finals[d] = finals
 
     # Historical dates already in graded/ or the live game log are treated
     # as finished (those files are written after the night's games end).
@@ -543,6 +633,8 @@ def grade_rows(sides: pd.DataFrame) -> pd.DataFrame:
     out["game_finished"] = finished_flag
     out["result"] = results
     out["units"] = units
+    # Official NHL.com finals (not the per-game W-L of sides) for the summary.
+    out.attrs["official_finals"] = official_finals
     return out
 
 
@@ -624,7 +716,7 @@ def _units_block(df: pd.DataFrame) -> str:
     )
 
 
-def print_summary(df: pd.DataFrame, skipped: list[str], n_collected: int) -> None:
+def print_summary(df: pd.DataFrame, skipped: list[str], n_collected: int, official_finals: dict | None = None) -> None:
     print("NHL SOG majority-list grader (4 or more of 7)")
     print(f"Unique sides collected: {n_collected}")
     if skipped:
@@ -660,6 +752,14 @@ def print_summary(df: pd.DataFrame, skipped: list[str], n_collected: int) -> Non
         games = ", ".join(sorted(pending.game.astype(str).unique()))
         print(f"Pending (game not final): {len(pending)} sides in {games}")
 
+    finals = official_finals or {}
+    if finals:
+        print()
+        print("Official NHL.com finals (not the W-L of sides in a game):")
+        for d in sorted(finals):
+            label = datetime.strptime(d, "%Y%m%d").strftime("%b %-d")
+            print(f"  {label}: {', '.join(finals[d])}")
+
     print()
     print(f"Progress toward 100 graded sides: {decided} decided (W+L)"
           f"{'' if not v else f', {v} void'}{'' if not p else f', {p} pending'}.")
@@ -688,7 +788,15 @@ def main(argv=None):
         merged["units"] = merged["units"].round(6)
     os.makedirs(HERE, exist_ok=True)
     merged.to_csv(OUT, index=False)
-    print_summary(merged, skipped, n_collected)
+    official_finals = getattr(graded, "attrs", {}).get("official_finals") if graded is not None else None
+    print_summary(merged, skipped, n_collected, official_finals=official_finals)
+    # Display-only flag records, forward only from 2026-12-07 (added 2026-12-06; paper only, no gate)
+    try:
+        import flags_report
+        print()
+        print(flags_report.forward_report(merged, os.path.join(HERE, "flags_forward_report.md"), majority_flags.FLAGS_LOG))
+    except Exception as _e:
+        print(f"flags forward report skipped: {_e}")
     print(f"\nWrote {len(merged)} rows to {OUT}")
     # Pass list, for the run log.
     if passes:

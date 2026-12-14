@@ -1,0 +1,809 @@
+{
+  "props": {
+    "pageProps": {
+      "data": [
+        {
+          "homeTeamId": 17,
+          "homeTeamName": "Nashville Predators",
+          "homeTeamAbbreviation": "NSH",
+          "homeTeamSlug": "nashville-predators",
+          "homeTeamFantasydataId": 21,
+          "homeTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/17/nashville-predators.svg",
+          "homeTeamPrimaryColor": "#FDBB2F",
+          "homeTeamSecondaryColor": "#002E62",
+          "homeGoalieId": 2557,
+          "homeGoalieLegacyId": 2951,
+          "homeGoalieFantasydataId": 30000222,
+          "homeGoaliePuckpediaUrlId": "juuse-saros",
+          "homeGoalieSlug": "2557-juuse-saros",
+          "homeGoalieName": "Juuse Saros",
+          "homeGoalieRating": 69.62417243488171,
+          "homeGoaliePositionRank": 20,
+          "homeGoaliePositionRankColor": "#a9c98e",
+          "homeGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/8/85eb0b12-69b6-4069-9538-1aa6553ee315.jpg",
+          "homeGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/2557/Saros-Juuse_NSH-2026_.png",
+          "homeGoalieWins": 9,
+          "homeGoalieLosses": 5,
+          "homeGoalieOvertimeLosses": 5,
+          "homeGoalieShutouts": 1,
+          "homeGoalieSavePercentage": "0.913",
+          "homeGoalieGoalsAgainstAvg": "2.56",
+          "homeGoalieFantasySalary": null,
+          "homeGoalieCapHit": 7740000,
+          "homeGoalieContractLength": 8,
+          "homeGoalieContractExpiryYear": 2033,
+          "homeGoalieContractExpiresAs": "UFA",
+          "homeNewsStrengthId": 2,
+          "homeNewsStrengthName": "Confirmed",
+          "homeNewsDetails": "Saros will start vs. Ottawa on Monday. ",
+          "homeNewsFantasyDetails": "After a couple of concerning seasons, Saros seems to have returned to elite form. Despite a poor showing in his most recent outing, allowing five goals on 35 shots (.857 SV%) in a 6-5 shootout loss to the Utah Mammoth, Saros has been reliable on most nights. The 31-year-old Finnish goalie has an excellent 2.07 GAA and .929 SV% in nine November appearances (6-1-1). The Predators enter Monday's game as +123 home underdogs against the Ottawa Senators. ",
+          "homeNewsSourceName": "Nick Kieser",
+          "homeNewsSourceUrl": "https://x.com/KieserNick/status/2127454948325753266?a=-6Ux6aubwDXY5xVZFpc&s=20",
+          "homeNewsCreatedAt": "2026-11-30T17:30:20.477Z",
+          "awayTeamId": 21,
+          "awayTeamName": "Ottawa Senators",
+          "awayTeamAbbreviation": "OTT",
+          "awayTeamSlug": "ottawa-senators",
+          "awayTeamFantasydataId": 5,
+          "awayTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/21/ottawa_senators_21.svg",
+          "awayTeamPrimaryColor": "#000000",
+          "awayTeamSecondaryColor": "#E4173E",
+          "awayGoalieId": 2534,
+          "awayGoalieLegacyId": 2920,
+          "awayGoalieFantasydataId": 30001374,
+          "awayGoaliePuckpediaUrlId": "linus-ullmark",
+          "awayGoalieSlug": "2534-linus-ullmark",
+          "awayGoalieName": "Linus Ullmark",
+          "awayGoalieRating": 66.3175930588282,
+          "awayGoaliePositionRank": 45,
+          "awayGoaliePositionRankColor": "#ffd66a",
+          "awayGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/d/d4dd5956-5c99-4e69-b21f-713b64327eca.jpg",
+          "awayGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/2534/Ullmark-Linus_OTT-2025_.png",
+          "awayGoalieWins": 14,
+          "awayGoalieLosses": 2,
+          "awayGoalieOvertimeLosses": 0,
+          "awayGoalieShutouts": 0,
+          "awayGoalieSavePercentage": "0.932",
+          "awayGoalieGoalsAgainstAvg": "1.68",
+          "awayGoalieFantasySalary": null,
+          "awayGoalieCapHit": 8250000,
+          "awayGoalieContractLength": 4,
+          "awayGoalieContractExpiryYear": 2029,
+          "awayGoalieContractExpiresAs": "UFA",
+          "awayNewsStrengthId": 2,
+          "awayNewsStrengthName": "Confirmed",
+          "awayNewsDetails": "Ullmark will start in Nashville on Monday. ",
+          "awayNewsFantasyDetails": "After allowing four goals on 31 shots (.871 SV%) in a 5-3 loss to the Florida Panthers last week, his worst performance of the season, Ullmark returned to form on Saturday, saving 18 of 20 shots (.900 SV%) in a 6-2 win over the Tampa Bay Lightning. The 33-year-old Swedish goalie has been elite this season, allowing two or fewer goals in all but two of 15 games (13-2-0). The Senators enter Monday's game as -136 road favourites against the Nashville Predators. ",
+          "awayNewsSourceName": "Nick Kieser",
+          "awayNewsSourceUrl": "https://x.com/KieserNick/status/2127454948325753266?a=-6Ux6aubwDXY5xVZFpc&s=20",
+          "awayNewsCreatedAt": "2026-11-30T17:30:02.047Z",
+          "date": "2026-11-30",
+          "time": "13:00",
+          "pointSpread": 1.5,
+          "homeTeamMoneylinePointSpread": -205,
+          "awayTeamMoneylinePointSpread": 170,
+          "fantasySalaryLogoUrl": "https://api.dailyfaceoff.com/assets/draft-kings-logo-d918238f1a1b005ca4f209aa628a9fa3c66f32bf069e7291a1a01ea3808ab37e.png",
+          "fantasySalaryProvider": "DraftKings",
+          "dateGmt": "2026-11-30T18:00:00.000Z",
+          "homeGoalieOverallScore": 75,
+          "awayGoalieOverallScore": 100
+        },
+        {
+          "homeTeamId": 20,
+          "homeTeamName": "New York Rangers",
+          "homeTeamAbbreviation": "NYR",
+          "homeTeamSlug": "new-york-rangers",
+          "homeTeamFantasydataId": 12,
+          "homeTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/20/new-york-rangers.svg",
+          "homeTeamPrimaryColor": "#0161AB",
+          "homeTeamSecondaryColor": "#E6393F",
+          "homeGoalieId": 2556,
+          "homeGoalieLegacyId": 2955,
+          "homeGoalieFantasydataId": 30000393,
+          "homeGoaliePuckpediaUrlId": "joonas-korpisalo",
+          "homeGoalieSlug": "2556-joonas-korpisalo",
+          "homeGoalieName": "Joonas Korpisalo",
+          "homeGoalieRating": 63.32367185220641,
+          "homeGoaliePositionRank": 62,
+          "homeGoaliePositionRankColor": "#ff5d53",
+          "homeGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/9/9dd8b7c0-36dc-4a48-bcc7-5ac043f7883c.jpg",
+          "homeGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/2556/Korpisalo-Joonas_NYR-2026_.png",
+          "homeGoalieWins": 4,
+          "homeGoalieLosses": 1,
+          "homeGoalieOvertimeLosses": 0,
+          "homeGoalieShutouts": 1,
+          "homeGoalieSavePercentage": "0.93",
+          "homeGoalieGoalsAgainstAvg": "2.01",
+          "homeGoalieFantasySalary": null,
+          "homeGoalieCapHit": 4000000,
+          "homeGoalieContractLength": 5,
+          "homeGoalieContractExpiryYear": 2028,
+          "homeGoalieContractExpiresAs": "UFA",
+          "homeNewsStrengthId": 2,
+          "homeNewsStrengthName": "Confirmed",
+          "homeNewsDetails": "Korpisalo will start vs. Carolina on Saturday. ",
+          "homeNewsFantasyDetails": "Korpisalo has yet to play consecutive games since making his debut in early November, returning from a lower-body injury. That said, he will do so on Monday, after earning his first shutout of the season on Saturday, stopping all 30 shots he faced in a 1-0 win over the Calgary Flames. The 32-year-old Finnish goalie has allowed three or fewer goals in all but one of his five games this season (4-1-0). The Rangers enter Monday's game as +178 road underdogs against a red-hot Carolina Hurricanes team that is 8-0-1 in their past nine games.",
+          "homeNewsSourceName": "Mollie Walker",
+          "homeNewsSourceUrl": "https://x.com/MollieeWalkerr/status/2127443608387125250?a=6GxBZ5bZc3wFa73fp5M&s=20",
+          "homeNewsCreatedAt": "2026-11-30T16:46:19.593Z",
+          "awayTeamId": 6,
+          "awayTeamName": "Carolina Hurricanes",
+          "awayTeamAbbreviation": "CAR",
+          "awayTeamSlug": "carolina-hurricanes",
+          "awayTeamFantasydataId": 9,
+          "awayTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/6/carolina-hurricanes.svg",
+          "awayTeamPrimaryColor": "#E03A3E",
+          "awayTeamSecondaryColor": "#000000",
+          "awayGoalieId": 30153,
+          "awayGoalieLegacyId": null,
+          "awayGoalieFantasydataId": 30005573,
+          "awayGoaliePuckpediaUrlId": "brandon-bussi",
+          "awayGoalieSlug": "30153-brandon-bussi",
+          "awayGoalieName": "Brandon Bussi",
+          "awayGoalieRating": null,
+          "awayGoaliePositionRank": null,
+          "awayGoaliePositionRankColor": null,
+          "awayGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/1/119ce4f9-d0b7-4d2d-8398-dc4c0f28f796.jpg",
+          "awayGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/30153/Bussi-Brandon_CAR-12-17-25_.png",
+          "awayGoalieWins": 6,
+          "awayGoalieLosses": 2,
+          "awayGoalieOvertimeLosses": 2,
+          "awayGoalieShutouts": 0,
+          "awayGoalieSavePercentage": "0.891",
+          "awayGoalieGoalsAgainstAvg": "2.66",
+          "awayGoalieFantasySalary": null,
+          "awayGoalieCapHit": 1900000,
+          "awayGoalieContractLength": 3,
+          "awayGoalieContractExpiryYear": 2029,
+          "awayGoalieContractExpiresAs": "UFA",
+          "awayNewsStrengthId": 2,
+          "awayNewsStrengthName": "Confirmed",
+          "awayNewsDetails": "Bussi led the Hurricanes onto the ice for warmups. ",
+          "awayNewsFantasyDetails": "Early-season struggles for Brandon Bussi led the Hurricanes to lean on Pyotr Kochetkov, but Bussi has played better recently and will return to the crease on Monday for his third start in his last four games. The 28-year-old Bussi was excellent in his most recent outing, saving 32 of 33 shots (.970 SV%) in a 3-1 win over the Tampa Bay Lightning. Bussi has won four stragiht games, posting a stellar 1.75 GAA and .930 SV%. The Hurricanes enter Monday's game as signiciant -200 road favourites against the New York Rangers, whom Bussi helped defeated less than two weeks ago, saving 25 of 27 shots (.926 SV%) in a 5-2 win.\r\n",
+          "awayNewsSourceName": "Stephen Whyno",
+          "awayNewsSourceUrl": "https://x.com/SWhyno/status/2127545902164590606",
+          "awayNewsCreatedAt": "2026-11-30T23:32:40.110Z",
+          "date": "2026-11-30",
+          "time": "19:00",
+          "pointSpread": 1.5,
+          "homeTeamMoneylinePointSpread": -148,
+          "awayTeamMoneylinePointSpread": 124,
+          "fantasySalaryLogoUrl": "https://api.dailyfaceoff.com/assets/draft-kings-logo-d918238f1a1b005ca4f209aa628a9fa3c66f32bf069e7291a1a01ea3808ab37e.png",
+          "fantasySalaryProvider": "DraftKings",
+          "dateGmt": "2026-12-01T00:00:00.000Z",
+          "homeGoalieOverallScore": 33,
+          "awayGoalieOverallScore": 83
+        },
+        {
+          "homeTeamId": 24,
+          "homeTeamName": "Pittsburgh Penguins",
+          "homeTeamAbbreviation": "PIT",
+          "homeTeamSlug": "pittsburgh-penguins",
+          "homeTeamFantasydataId": 14,
+          "homeTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/24/pittsburgh-penguins.svg",
+          "homeTeamPrimaryColor": "#000000",
+          "homeTeamSecondaryColor": "#D1BD80",
+          "homeGoalieId": 36361,
+          "homeGoalieLegacyId": null,
+          "homeGoalieFantasydataId": 30005896,
+          "homeGoaliePuckpediaUrlId": "sergei-murashov",
+          "homeGoalieSlug": "36361-sergei-murashov",
+          "homeGoalieName": "Sergei Murashov",
+          "homeGoalieRating": null,
+          "homeGoaliePositionRank": null,
+          "homeGoaliePositionRankColor": null,
+          "homeGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/3/3c86d061-d5de-4d6d-bb4b-0e613e043c94.jpg",
+          "homeGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/36361/Murashov-Sergei_PIT-2026-2_.png",
+          "homeGoalieWins": 3,
+          "homeGoalieLosses": 6,
+          "homeGoalieOvertimeLosses": 1,
+          "homeGoalieShutouts": 0,
+          "homeGoalieSavePercentage": "0.889",
+          "homeGoalieGoalsAgainstAvg": "3.31",
+          "homeGoalieFantasySalary": null,
+          "homeGoalieCapHit": 936110,
+          "homeGoalieContractLength": 3,
+          "homeGoalieContractExpiryYear": 2027,
+          "homeGoalieContractExpiresAs": "RFA",
+          "homeNewsStrengthId": 2,
+          "homeNewsStrengthName": "Confirmed",
+          "homeNewsDetails": "Murashov will start vs. Columbus on Monday. ",
+          "homeNewsFantasyDetails": "The Penguins haven't received consistent goaltending all season, but rookie Sergei Murashov has shown some encouraging signs in recent weeks. The 22-year-old Russian goalie saved 20 of 23 shots (.870 SV%) in his most recent outing, a 6-3 win over the Buffalo Sabres. In five November games (3-2-0), Murashov has a serviceable 2.80 GAA and .907 SV%. The Penguins enter Monday's game as slight -112 home favourites against the Columbus Blue Jackets, who have only scored four goals combined in their past three games (0-2-1).",
+          "homeNewsSourceName": "Dan Potash",
+          "homeNewsSourceUrl": "https://x.com/DanPotashTV/status/2127438323639783559?a=6oCrV_XnTG9OhRalB-8&s=20",
+          "homeNewsCreatedAt": "2026-11-30T16:27:11.318Z",
+          "awayTeamId": 9,
+          "awayTeamName": "Columbus Blue Jackets",
+          "awayTeamAbbreviation": "CBJ",
+          "awayTeamSlug": "columbus-blue-jackets",
+          "awayTeamFantasydataId": 16,
+          "awayTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/9/columbus-blue-jackets.svg",
+          "awayTeamPrimaryColor": "#00285C",
+          "awayTeamSecondaryColor": "#E03A3E",
+          "awayGoalieId": 1059,
+          "awayGoalieLegacyId": 1062,
+          "awayGoalieFantasydataId": 30000563,
+          "awayGoaliePuckpediaUrlId": "cam-talbot",
+          "awayGoalieSlug": "1059-cam-talbot",
+          "awayGoalieName": "Cam Talbot",
+          "awayGoalieRating": 65.3121540678732,
+          "awayGoaliePositionRank": 52,
+          "awayGoaliePositionRankColor": "#ffc1b8",
+          "awayGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/4/4333f6f1-0f24-11e2-8525-18a905767e44.jpg",
+          "awayGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/1059/Talbot-Cam_CBJ-2026_.png",
+          "awayGoalieWins": 7,
+          "awayGoalieLosses": 5,
+          "awayGoalieOvertimeLosses": 1,
+          "awayGoalieShutouts": 0,
+          "awayGoalieSavePercentage": "0.907",
+          "awayGoalieGoalsAgainstAvg": "2.61",
+          "awayGoalieFantasySalary": null,
+          "awayGoalieCapHit": 950000,
+          "awayGoalieContractLength": 1,
+          "awayGoalieContractExpiryYear": 2027,
+          "awayGoalieContractExpiresAs": "UFA",
+          "awayNewsStrengthId": 2,
+          "awayNewsStrengthName": "Confirmed",
+          "awayNewsDetails": "Talbot will start in Pittsburgh on Monday. ",
+          "awayNewsFantasyDetails": "Jet Greaves was expected to lead the way between the pipes for Columbus this season, but Talbot has outplayed Greaves this season and earned more playing time. The 39-year-old Talbot was solid in his most recent game, saving 24 of 26 shots (.923 SV%), but lost 3-2 in a shootout to the New Jersey Devils. In eight November games (4-3-1), Talbot has a solid 2.47 GAA and a .915 SV%. The Blue Jackets enter Monday's game as slight +102 road underdogs against a Pittsburgh Penguins team riding a rare two-game winning streak. ",
+          "awayNewsSourceName": "Aaron Portzline",
+          "awayNewsSourceUrl": "https://x.com/Aportzline/status/2127434033906987394",
+          "awayNewsCreatedAt": "2026-11-30T16:08:02.890Z",
+          "date": "2026-11-30",
+          "time": "19:00",
+          "pointSpread": -1.5,
+          "homeTeamMoneylinePointSpread": 210,
+          "awayTeamMoneylinePointSpread": -258,
+          "fantasySalaryLogoUrl": "https://api.dailyfaceoff.com/assets/draft-kings-logo-d918238f1a1b005ca4f209aa628a9fa3c66f32bf069e7291a1a01ea3808ab37e.png",
+          "fantasySalaryProvider": "DraftKings",
+          "dateGmt": "2026-12-01T00:00:00.000Z",
+          "homeGoalieOverallScore": 41,
+          "awayGoalieOverallScore": 50
+        },
+        {
+          "homeTeamId": 28,
+          "homeTeamName": "Toronto Maple Leafs",
+          "homeTeamAbbreviation": "TOR",
+          "homeTeamSlug": "toronto-maple-leafs",
+          "homeTeamFantasydataId": 7,
+          "homeTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/28/toronto-maple-leafs.svg",
+          "homeTeamPrimaryColor": "#003777",
+          "homeTeamSecondaryColor": "#000000",
+          "homeGoalieId": 2432,
+          "homeGoalieLegacyId": 2832,
+          "homeGoalieFantasydataId": 30000259,
+          "homeGoaliePuckpediaUrlId": "anthony-stolarz",
+          "homeGoalieSlug": "2432-anthony-stolarz",
+          "homeGoalieName": "Anthony Stolarz",
+          "homeGoalieRating": 68.29012838242392,
+          "homeGoaliePositionRank": 29,
+          "homeGoaliePositionRankColor": "#fff2d0",
+          "homeGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/c/c7049cf3-86d8-4bd0-9323-1a5d027da2ab.jpg",
+          "homeGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/2432/Stolarz-Anthony_TOR-2024_-2.png",
+          "homeGoalieWins": 7,
+          "homeGoalieLosses": 5,
+          "homeGoalieOvertimeLosses": 1,
+          "homeGoalieShutouts": 0,
+          "homeGoalieSavePercentage": "0.907",
+          "homeGoalieGoalsAgainstAvg": "2.63",
+          "homeGoalieFantasySalary": null,
+          "homeGoalieCapHit": 3750000,
+          "homeGoalieContractLength": 4,
+          "homeGoalieContractExpiryYear": 2030,
+          "homeGoalieContractExpiresAs": "UFA",
+          "homeNewsStrengthId": 3,
+          "homeNewsStrengthName": "Likely",
+          "homeNewsDetails": "Stolarz is in the starter's crease at Toronto's morning skate. ",
+          "homeNewsFantasyDetails": "Stolarz will return to the crease on Monday after a rare night off on Saturday, as the Maple Leafs have leaned heavily on him in recent weeks. When the Maple Leafs signed Bobrovsky to a three-year, $7 million AAV contract ($21M total) in the offseason, they hoped he could solidify their crease and return the team to the postseason. That said, Stolarz has severely outplayed Bobrovsky. The 32-year-old Stolarz only has two wins in November (2-4-1), but has a serviceable 2.60 GAA and .905 SV%. The Maple Leafs enter Monday's game as -126 home favourites against a Philadelphia Flyers team that is 4-2-0 in their past six games. ",
+          "homeNewsSourceName": "Andre Leal",
+          "homeNewsSourceUrl": "https://x.com/leal_andre19/status/2127425434757582939?a=pkDPGwl6DFeVeGDK7T8&s=20",
+          "homeNewsCreatedAt": "2026-11-30T15:34:44.981Z",
+          "awayTeamId": 22,
+          "awayTeamName": "Philadelphia Flyers",
+          "awayTeamAbbreviation": "PHI",
+          "awayTeamSlug": "philadelphia-flyers",
+          "awayTeamFantasydataId": 13,
+          "awayTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/22/philadelphia-flyers.svg",
+          "awayTeamPrimaryColor": "#F47940",
+          "awayTeamSecondaryColor": "#000000",
+          "awayGoalieId": 3831,
+          "awayGoalieLegacyId": null,
+          "awayGoalieFantasydataId": 30002786,
+          "awayGoaliePuckpediaUrlId": "dan-vladar",
+          "awayGoalieSlug": "3831-dan-vladar",
+          "awayGoalieName": "Dan Vladar",
+          "awayGoalieRating": null,
+          "awayGoaliePositionRank": null,
+          "awayGoaliePositionRankColor": null,
+          "awayGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/6/62207370-ad28-485d-856d-ddf7d4806b7b.jpg",
+          "awayGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/3831/Vladar-Dan_PHI-11_30_25_.png",
+          "awayGoalieWins": 5,
+          "awayGoalieLosses": 5,
+          "awayGoalieOvertimeLosses": 4,
+          "awayGoalieShutouts": 0,
+          "awayGoalieSavePercentage": "0.875",
+          "awayGoalieGoalsAgainstAvg": "3.2",
+          "awayGoalieFantasySalary": null,
+          "awayGoalieCapHit": 3350000,
+          "awayGoalieContractLength": 2,
+          "awayGoalieContractExpiryYear": 2027,
+          "awayGoalieContractExpiresAs": "UFA",
+          "awayNewsStrengthId": 2,
+          "awayNewsStrengthName": "Confirmed",
+          "awayNewsDetails": "Vladar will start in Toronto on Monday. ",
+          "awayNewsFantasyDetails": "Vladar hasn't matched the career-best 2.42 GAA and .906 SV% he posted in 52 games last season (29-14-7), but he's been more reliable lately after a slow start to the 2026-27 season. The 29-year-old Czech goalie saved 18 of 20 shots (.900 SV%) in his most recent game, a 5-2 win over the Vancouver Canucks. Despite a pedestrian 3.13 GAA and .865 SV% in November, he has helped his team collect a point in five of seven games (3-2-2). The Flyers enter Monday's outing as +114 road underdogs against the Toronto Maple Leafs, who have points in three straight games (2-0-1).",
+          "awayNewsSourceName": "Jackie Spiegel",
+          "awayNewsSourceUrl": "https://x.com/jackiespiegel93/status/2127453455287562490?a=9xua1W5M3KW1wzDCOio&s=20",
+          "awayNewsCreatedAt": "2026-11-30T17:27:00.638Z",
+          "date": "2026-11-30",
+          "time": "19:30",
+          "pointSpread": -1.5,
+          "homeTeamMoneylinePointSpread": 185,
+          "awayTeamMoneylinePointSpread": -225,
+          "fantasySalaryLogoUrl": "https://api.dailyfaceoff.com/assets/draft-kings-logo-d918238f1a1b005ca4f209aa628a9fa3c66f32bf069e7291a1a01ea3808ab37e.png",
+          "fantasySalaryProvider": "DraftKings",
+          "dateGmt": "2026-12-01T00:30:00.000Z",
+          "homeGoalieOverallScore": 66,
+          "awayGoalieOverallScore": 16
+        },
+        {
+          "homeTeamId": 2,
+          "homeTeamName": "Winnipeg Jets",
+          "homeTeamAbbreviation": "WPG",
+          "homeTeamSlug": "winnipeg-jets",
+          "homeTeamFantasydataId": 22,
+          "homeTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/2/winnipeg-jets.svg",
+          "homeTeamPrimaryColor": "#002E62",
+          "homeTeamSecondaryColor": "#0168AB",
+          "homeGoalieId": 4741,
+          "homeGoalieLegacyId": null,
+          "homeGoalieFantasydataId": 30003729,
+          "homeGoaliePuckpediaUrlId": "stuart-skinner",
+          "homeGoalieSlug": "4741-stuart-skinner",
+          "homeGoalieName": "Stuart Skinner",
+          "homeGoalieRating": null,
+          "homeGoaliePositionRank": null,
+          "homeGoaliePositionRankColor": null,
+          "homeGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/9/971ba282-9576-47aa-b6fb-b963403fea6e.jpg",
+          "homeGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/4741/Skinner-Stuart_WPG-2026_.png",
+          "homeGoalieWins": 9,
+          "homeGoalieLosses": 5,
+          "homeGoalieOvertimeLosses": 4,
+          "homeGoalieShutouts": 0,
+          "homeGoalieSavePercentage": "0.891",
+          "homeGoalieGoalsAgainstAvg": "3.11",
+          "homeGoalieFantasySalary": null,
+          "homeGoalieCapHit": 3750000,
+          "homeGoalieContractLength": 2,
+          "homeGoalieContractExpiryYear": 2028,
+          "homeGoalieContractExpiresAs": "UFA",
+          "homeNewsStrengthId": 3,
+          "homeNewsStrengthName": "Likely",
+          "homeNewsDetails": "Skinner is in the starter's crease vs. Chicago on Monday. ",
+          "homeNewsFantasyDetails": "The Jets have alternated goalies in recent weeks and will return to Skinner on Monday. The 28-year-old Skinner was stellar in his most recent outing, saving 26 of 27 shots (.963 SV%) in a 3-1 win over the New York Islanders. He has had an up-and-down season but has been solid lately, allowing two or fewer goals in three of his last four games (2-1-1) and posting a .926 SV%. The Jets enter Monday's game as sizeable -272 home favourites against a Chicago Blackhawks team that won 3-2 yesterday over the Minnesota Wild for their fifth straight win. ",
+          "homeNewsSourceName": "Mitchell Clinton",
+          "homeNewsSourceUrl": "https://x.com/MitchellClinton/status/2127423796558852299?a=WU1oVChplq_hI-zwvJE&s=20",
+          "homeNewsCreatedAt": "2026-11-30T15:26:49.792Z",
+          "awayTeamId": 7,
+          "awayTeamName": "Chicago Blackhawks",
+          "awayTeamAbbreviation": "CHI",
+          "awayTeamSlug": "chicago-blackhawks",
+          "awayTeamFantasydataId": 17,
+          "awayTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/7/chicago-blackhawks.svg",
+          "awayTeamPrimaryColor": "#E3263A",
+          "awayTeamSecondaryColor": "#000000",
+          "awayGoalieId": 30793,
+          "awayGoalieLegacyId": null,
+          "awayGoalieFantasydataId": 30004830,
+          "awayGoaliePuckpediaUrlId": "drew-commesso",
+          "awayGoalieSlug": "30793-drew-commesso",
+          "awayGoalieName": "Drew Commesso",
+          "awayGoalieRating": null,
+          "awayGoaliePositionRank": null,
+          "awayGoaliePositionRankColor": null,
+          "awayGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/9/95958d1d-9afe-4da8-ba6b-a01a11ddd011.jpg",
+          "awayGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/30793/Commesso-Drew_CHI-2024_.png",
+          "awayGoalieWins": 1,
+          "awayGoalieLosses": 0,
+          "awayGoalieOvertimeLosses": 0,
+          "awayGoalieShutouts": 0,
+          "awayGoalieSavePercentage": "0.88",
+          "awayGoalieGoalsAgainstAvg": "3.0",
+          "awayGoalieFantasySalary": null,
+          "awayGoalieCapHit": 875000,
+          "awayGoalieContractLength": 2,
+          "awayGoalieContractExpiryYear": 2028,
+          "awayGoalieContractExpiresAs": "RFA",
+          "awayNewsStrengthId": 3,
+          "awayNewsStrengthName": "Likely",
+          "awayNewsDetails": "Commesso is expected to start in Winnipeg on Monday. ",
+          "awayNewsFantasyDetails": "Commesso was drafted 46th overall by the Chicago Blackhawks in the 2020 NHL Entry Draft and has drawn into a handful of games for the team over the past three seasons. The 24-year-old goalie has only played one game this season, saving 22 of 25 shots (.880 SV%) in a 6-3 win over the Vancouver Canucks. The Blackhawks enter Monday's game as sizeable +236 road underdogs against the Winnipeg Jets, who are coming off a 2-1 loss to the New Jersey Devils. ",
+          "awayNewsSourceName": "Vinnie Parise",
+          "awayNewsSourceUrl": "https://thehockeynews.com/nhl/chicago-blackhawks/latest-news/blackhawks-vs-jets-projected-lineup-how-to-watch-more-ahead-of-game-28",
+          "awayNewsCreatedAt": "2026-11-30T19:47:13.982Z",
+          "date": "2026-11-30",
+          "time": "19:30",
+          "pointSpread": -1.5,
+          "homeTeamMoneylinePointSpread": -118,
+          "awayTeamMoneylinePointSpread": -102,
+          "fantasySalaryLogoUrl": "https://api.dailyfaceoff.com/assets/draft-kings-logo-d918238f1a1b005ca4f209aa628a9fa3c66f32bf069e7291a1a01ea3808ab37e.png",
+          "fantasySalaryProvider": "DraftKings",
+          "dateGmt": "2026-12-01T00:30:00.000Z",
+          "homeGoalieOverallScore": 91,
+          "awayGoalieOverallScore": 8
+        },
+        {
+          "homeTeamId": 798,
+          "homeTeamName": "Utah Mammoth",
+          "homeTeamAbbreviation": "UTA",
+          "homeTeamSlug": "utah-mammoth",
+          "homeTeamFantasydataId": 41,
+          "homeTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/798/UtahMammoth.svg",
+          "homeTeamPrimaryColor": "#010101",
+          "homeTeamSecondaryColor": "#6CACE4",
+          "homeGoalieId": 26614,
+          "homeGoalieLegacyId": null,
+          "homeGoalieFantasydataId": 30004957,
+          "homeGoaliePuckpediaUrlId": "karel-vejmelka",
+          "homeGoalieSlug": "26614-karel-vejmelka",
+          "homeGoalieName": "Karel Vejmelka",
+          "homeGoalieRating": null,
+          "homeGoaliePositionRank": null,
+          "homeGoaliePositionRankColor": null,
+          "homeGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/d/d8099c30-1c1e-4c66-abbd-7d9de11ba05f.jpg",
+          "homeGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/26614/Vejmelka-Karel_Utah-2025_.png",
+          "homeGoalieWins": 8,
+          "homeGoalieLosses": 7,
+          "homeGoalieOvertimeLosses": 2,
+          "homeGoalieShutouts": 2,
+          "homeGoalieSavePercentage": "0.865",
+          "homeGoalieGoalsAgainstAvg": "3.23",
+          "homeGoalieFantasySalary": null,
+          "homeGoalieCapHit": 4750000,
+          "homeGoalieContractLength": 5,
+          "homeGoalieContractExpiryYear": 2030,
+          "homeGoalieContractExpiresAs": "UFA",
+          "homeNewsStrengthId": 3,
+          "homeNewsStrengthName": "Likely",
+          "homeNewsDetails": "Vejmelka was the first goalie off the ice at Utah's morning skate. ",
+          "homeNewsFantasyDetails": "The Mammoth have alternated goalies in recent weeks, hoping one of Karel Vejmelka or Sebastian Cossa can take the reins. Still, neither has performed consistently. The 30-year-old Vejmelka struggled in his most recent outing, allowing five goals on 21 shots (.762 SV%), but managed a 6-5 shootout win over the Nashville Predators. In seven November games (4-4-0), Vejmelka posted an ugly 3.37 GAA and .843 SV%. The Mammoth enter Monday's outing as slight -102 home underdogs against the Montreal Canadiens, who have scored two or fewer goals in four of their past five games (1-4-0). ",
+          "homeNewsSourceName": "Cole Bagley",
+          "homeNewsSourceUrl": "https://x.com/BagleyKSLsports/status/2127460998835749272?a=auH21QVE4x7QSJywn2Q&s=20",
+          "homeNewsCreatedAt": "2026-11-30T17:54:39.665Z",
+          "awayTeamId": 16,
+          "awayTeamName": "Montreal Canadiens",
+          "awayTeamAbbreviation": "MTL",
+          "awayTeamSlug": "montreal-canadiens",
+          "awayTeamFantasydataId": 4,
+          "awayTeamLogoSvg": "https://api.dailyfaceoff.com/uploads/team/logo_svg/16/montreal-canadiens.svg",
+          "awayTeamPrimaryColor": "#BF2F38",
+          "awayTeamSecondaryColor": "#213770",
+          "awayGoalieId": 38444,
+          "awayGoalieLegacyId": null,
+          "awayGoalieFantasydataId": null,
+          "awayGoaliePuckpediaUrlId": "jacob-fowler",
+          "awayGoalieSlug": "38444-jacob-fowler",
+          "awayGoalieName": "Jacob Fowler",
+          "awayGoalieRating": null,
+          "awayGoaliePositionRank": null,
+          "awayGoaliePositionRankColor": null,
+          "awayGoalieFantasydataFaceUrl": "https://bctn-data.s3.amazonaws.com/headshots/nhl/200x200/8/8a709519-f33f-40b1-90d6-684ebe3a2e5c.jpg",
+          "awayGoalieHeadshotUrl": "https://api.dailyfaceoff.com/uploads/player/headshot/38444/Fowler-Jacob_MTL-2026-2_.png",
+          "awayGoalieWins": 10,
+          "awayGoalieLosses": 4,
+          "awayGoalieOvertimeLosses": 2,
+          "awayGoalieShutouts": 2,
+          "awayGoalieSavePercentage": "0.911",
+          "awayGoalieGoalsAgainstAvg": "2.54",
+          "awayGoalieFantasySalary": null,
+          "awayGoalieCapHit": 945833,
+          "awayGoalieContractLength": 3,
+          "awayGoalieContractExpiryYear": 2028,
+          "awayGoalieContractExpiresAs": "RFA",
+          "awayNewsStrengthId": 2,
+          "awayNewsStrengthName": "Confirmed",
+          "awayNewsDetails": "Fowler will start on Monday in Utah. ",
+          "awayNewsFantasyDetails": "After a terrific start to the 2026-27 season, posting an impressive 1.54 GAA and .942 SV% in his first seven games (6-1-0), Fowler has been flirting with league averages since. In his last nine games (4-3-2), Fowler has a pedestrian 3.34 GAA and .890 SV%. Still, the Canadiens enter Monday's game as slight -108 road favourites against a Utah Mammoth team that has scored four or more goals in three straight games (2-1-0). ",
+          "awayNewsSourceName": "Renaud Lavoie",
+          "awayNewsSourceUrl": "https://x.com/renlavoietva/status/2127135650570981458",
+          "awayNewsCreatedAt": "2026-11-29T20:22:38.434Z",
+          "date": "2026-11-30",
+          "time": "21:30",
+          "pointSpread": 1.5,
+          "homeTeamMoneylinePointSpread": -258,
+          "awayTeamMoneylinePointSpread": 210,
+          "fantasySalaryLogoUrl": "https://api.dailyfaceoff.com/assets/draft-kings-logo-d918238f1a1b005ca4f209aa628a9fa3c66f32bf069e7291a1a01ea3808ab37e.png",
+          "fantasySalaryProvider": "DraftKings",
+          "dateGmt": "2026-12-01T02:30:00.000Z",
+          "homeGoalieOverallScore": 25,
+          "awayGoalieOverallScore": 58
+        }
+      ],
+      "date": "2026-11-30",
+      "specificDate": true,
+      "toolkitPosts": [
+        {
+          "node": {
+            "id": "cG9zdDozMTkzNDQ=",
+            "databaseId": 319344,
+            "title": "PWHL Signings Round-Up: Havoc sign three, Goldeneyes ink Constantinople",
+            "excerpt": "<p>The 2026-27 PWHL season is just days away and teams ahave nearly completed their 24-player rosters. </p>\n",
+            "slug": "pwhl-signings-hamilton-havoc-sign-elyssa-biederman-megan-woodworth-mya-vaslet-emma-sofie-norstrome-vancouver-goldeneyes-jules-constantinople",
+            "author": {
+              "node": {
+                "name": "Ben Steiner",
+                "slug": "bensteiner"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "Fantasy",
+                    "slug": "fantasy-hockey"
+                  }
+                }
+              ]
+            },
+            "featuredImage": {
+              "node": {
+                "altText": "",
+                "mediaItemUrl": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/06/20250316_174849-scaled.jpg",
+                "mediaDetails": {
+                  "height": 1920,
+                  "width": 2560
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "id": "cG9zdDozMTkzMzc=",
+            "databaseId": 319337,
+            "title": "What We Learned in Week 9 of Fantasy Hockey",
+            "excerpt": "<p>Kyle Connor has been one of the biggest steals of fantasy drafts so far, the injury bug continues to rear its ugly head, and goaltending remains voodoo. American Thanksgiving provided us with a day off last Thursday, making streaming particularly difficult across a condensed six-day schedule. We&#8217;re now 62 days into our fantasy hockey campaigns [&hellip;]</p>\n",
+            "slug": "what-we-learned-in-week-9-of-fantasy-hockey",
+            "author": {
+              "node": {
+                "name": "Michael Bondy",
+                "slug": "beebsbondy"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "Daily Toolkit",
+                    "slug": "daily-toolkit"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Season Long Fantasy",
+                    "slug": "season-long-fantasy"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Fantasy",
+                    "slug": "fantasy-hockey"
+                  }
+                }
+              ]
+            },
+            "featuredImage": {
+              "node": {
+                "altText": "Winnipeg Jets winger Kyle Connor skates the puck through the neutral zone against the Detroit Red Wings",
+                "mediaItemUrl": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/10/2026-10-04T181223Z_1891890964_MT1USATODAY29997347_RTRMADP_3_NHL-WINNIPEG-JETS-AT-DETROIT-RED-WINGS-scaled.jpg",
+                "mediaDetails": {
+                  "height": 1707,
+                  "width": 2560
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "id": "cG9zdDozMTkwOTI=",
+            "databaseId": 319092,
+            "title": "Fantasy Hockey 2026-27: Weekly Strength of Schedule and Streaming Targets — Week 10",
+            "excerpt": "<p>Welcome to Week 10 of the fantasy hockey season. This is a dream schedule for streamers, with essentially five light nights to work with. Wednesday has just three games, Friday has four, Monday and Sunday have six each, and Tuesday&#8217;s nine games leave plenty of room in most lineups too. The only busy nights are [&hellip;]</p>\n",
+            "slug": "fantasy-hockey-2026-27-weekly-strength-of-schedule-and-streaming-targets-week-10",
+            "author": {
+              "node": {
+                "name": "Brock Seguin",
+                "slug": "brock-seguin"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "Daily Toolkit",
+                    "slug": "daily-toolkit"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Season Long Fantasy",
+                    "slug": "season-long-fantasy"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Fantasy",
+                    "slug": "fantasy-hockey"
+                  }
+                }
+              ]
+            },
+            "featuredImage": {
+              "node": {
+                "altText": "",
+                "mediaItemUrl": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/11/Kulich-JiriBUF-2026.png",
+                "mediaDetails": {
+                  "height": 1200,
+                  "width": 1856
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "id": "cG9zdDozMTg0NTQ=",
+            "databaseId": 318454,
+            "title": "NHL Best Bets, Predictions, Picks, Odds for Wednesday, November 25",
+            "excerpt": "<p>With a loaded 14-game slate on American Thanksgiving Eve, there were three games on the docket that stood out to me. My colleague Frank Ammirante also covered three separate games on Action Network, so be sure to check that out as well! Tonight, we&#8217;ll be covering the Carolina Hurricanes vs Tampa Bay Lightning, Nashville Predators [&hellip;]</p>\n",
+            "slug": "nhl-best-bets-predictions-picks-odds-for-wednesday-november-25",
+            "author": {
+              "node": {
+                "name": "Greg Liodice",
+                "slug": "gregliodice"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "Fantasy",
+                    "slug": "fantasy-hockey"
+                  }
+                }
+              ]
+            },
+            "featuredImage": {
+              "node": {
+                "altText": "Nashville Predators goalie Juuse Saros and defenseman Brady Skjei",
+                "mediaItemUrl": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/11/2026-11-22T003945Z_839270929_MT1USATODAY30419754_RTRMADP_3_NHL-PITTSBURGH-PENGUINS-AT-NASHVILLE-PREDATORS-scaled.jpg",
+                "mediaDetails": {
+                  "height": 1707,
+                  "width": 2560
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "id": "cG9zdDozMTgyMjA=",
+            "databaseId": 318220,
+            "title": "Vegas Golden Knights vs Edmonton Oilers NHL Prediction, Pick, Odds, November 24",
+            "excerpt": "<p>The Vegas Golden Knights take on the Edmonton Oilers tonight at 8:00 p.m. ET at Rogers Centre in Edmonton, AB. Vegas is currently a -118 favorite on the moneyline, while Edmonton is listed at -102 to complete the upset. The total is set at 6.5 goals (+106o / -135u) Let&#8217;s take a look at my [&hellip;]</p>\n",
+            "slug": "vegas-golden-knights-vs-edmonton-oilers-nhl-prediction-pick-odds-november-24",
+            "author": {
+              "node": {
+                "name": "Greg Liodice",
+                "slug": "gregliodice"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "Betting",
+                    "slug": "betting"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Fantasy",
+                    "slug": "fantasy-hockey"
+                  }
+                }
+              ]
+            },
+            "featuredImage": {
+              "node": {
+                "altText": "Vegas Golden Knights",
+                "mediaItemUrl": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/11/2026-11-22T024302Z_1604093177_MT1USATODAY30421589_RTRMADP_3_NHL-VEGAS-GOLDEN-KNIGHTS-AT-WINNIPEG-JETS-scaled.jpg",
+                "mediaDetails": {
+                  "height": 1706,
+                  "width": 2560
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "id": "cG9zdDozMTc4NzY=",
+            "databaseId": 317876,
+            "title": "What We Learned in Week 8 of Fantasy Hockey",
+            "excerpt": "<p>St. Louis is exciting, players are still going down left and right, and rookies are stepping up with unexpectedly big performances. We are 55 days into the fantasy hockey season, and Cutter Gauthier has finally stopped scoring—for two games, at least. Week 8 featured an unusual league-wide day off on Friday, leaving us with only [&hellip;]</p>\n",
+            "slug": "what-we-learned-in-week-8-of-fantasy-hockey",
+            "author": {
+              "node": {
+                "name": "Michael Bondy",
+                "slug": "beebsbondy"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "Daily Toolkit",
+                    "slug": "daily-toolkit"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Season Long Fantasy",
+                    "slug": "season-long-fantasy"
+                  }
+                },
+                {
+                  "node": {
+                    "name": "Fantasy",
+                    "slug": "fantasy-hockey"
+                  }
+                }
+              ]
+            },
+            "featuredImage": {
+              "node": {
+                "altText": "",
+                "mediaItemUrl": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/03/Thomas-RobertSTL-2026.png",
+                "mediaDetails": {
+                  "height": 1200,
+                  "width": 1856
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stubData": {
+        "metaTitle": "NHL Starting Goalies",
+        "metaDescription": "The most up-to-date NHL Starting Goalies for the most passionate hockey fans.",
+        "jsonLdSnippet": null,
+        "content": "\n<h2>Starting Goalies &#038; NHL Betting Strategy</h2>\n\n<div>Knowing who the starting goalies are tonight can make or break the success of your NHL bets. The goalie is a vital position, and how they play often dictates which team will emerge victorious. Before you bet, you should know who the top goalie is for each squad. The output of a true number-one goalie will differ significantly from a second or third-string netminder. By staying up to date on each team&#8217;s starting goalie, including their strengths, weaknesses, and team fit, you can formulate winning wagers for your bet slip. </div></br>\n\n<div>All of the information on this page is updated live, bringing you up-to-the-minute news so you know who&#8217;s set to play between the pipes in all of today&#8217;s games. Our expert team stays on top of the latest projected starting goalie news so you can use this information to develop your bets and/or fantasy hockey moves this evening. Check out the latest projected starters tonight and get a winning edge in tonight&#8217;s action.</div></br>\n\n<h2>Starting Goalies Influence On NHL Betting Odds</h2>\n\n<div>The NHL starting goalies tonight for both teams heading into an NHL matchup can majorly impact the betting odds offered by bookmakers. There can be a pretty sizeable talent gap between an elite starting goaltender and a backup, meaning the players set to strap on the pads can easily sway the opening lines. That&#8217;s not to say that a second-string goaltender can&#8217;t steal a game or two for his team over the course of the season (just ask Scott Foster), but it&#8217;s far more unlikely.</div></br>\n\n<div>Oddsmakers take the NHL starting goalies today into account when building out their starting lines because they understand that this position can shake up the end result of a contest, both in who wins and how many goals are scored.</div></br>\n\n<div>Expert NHL bettors can sometimes take advantage of the lines before official goalies playing tonight are announced. By relying on the NHL probable goalies rather than the confirmed starters, bettors can potentially land a bigger payout if they wager on a team before the odds shift out of, or into, their favour.</div></br>\n\n<h2>Defensive Strength &#038; Performance of Starting Goalies</h2>\n\n<div>The defensive strength of a team, no matter who the starting goalie is, is a major factor bettors should account for when analyzing their play. While some standout goaltenders are skilled enough to make up for a poor defense, less elite netminders could be left hanging out to dry on a nightly basis.</div></br>\n\n<div>Conversely, if a team&#8217;s goaltender is the weak point, but they have a strong defensive team built around it, this can help even an average netminder find success as it makes their lives easier.</div></br>\n\n<div>When it comes to laying down dollars, be sure to consider a starting goalie&#8217;s recent performances when evaluating a team&#8217;s potential success in tonight&#8217;s games. The goalie position can often rely on cold or hot streaks, with these trends lasting multiple games before a change occurs. Once you&#8217;ve factored in the team&#8217;s defensive strength and the starting NHL goalies&#8217; recent performances, you&#8217;ll be in a better position to make an informed decision about your next NHL bet.</div></br>\n\n<h3>Team Confidence &#038; Play Style</h3>\n\n<div>A hot goalie can be one of the hardest things for an opposing team to go up against. With every shot on goal resulting in a save, the team&#8217;s confidence behind a strong starting goalie can boost their play from top to bottom and change a squad&#8217;s play style.</div></br>\n\n<div>On the other hand, opposing teams may need to rethink their game plan prior to a matchup if they&#8217;re set for a collision course with one of the top trending netminders in the NHL. This may mean trying to target a goaltender&#8217;s weaknesses rather than the defense in front of him, or throwing a new strategy at the unsuspecting goaltender to catch them off guard and out of rhythm.</div></br>\n\n<div>Streaking or slumping starting NHL goalies can drastically alter your betting strategy as you may need to adapt to the current play of each team&#8217;s top netminder. Stay up-to-date with the latest trends and play of each club&#8217;s starting goalie (we recommend checking out <a href=\"https://www.dailyfaceoff.com/categories/shows\">DFO&#8217;s shows</a>) and format your NHL bets accordingly around them.</div></br>\n\n<h2>Back-to-Back Games &#038; Starting Goalies</h2>\n\n<div>While they don&#8217;t come about often, every NHL team will face back-to-back games sometime over the course of their schedule. With the heavy workload of scheduling an 82-game season, teams will rarely send out the same starting goalie in back-to-back games. Gone are the days of Glenn Hall and his unbreakable record of 502 consecutive regular-season goalie starts. The typical NHL starting goalies play around 50-60 games per year.</div></br>\n\n<div>With that being said, all bettors should understand the goalie rotations of each squad so they can prepare their bets accordingly. If a team&#8217;s top goalie takes centre stage on the first game of their back-to-back, then in all likelihood, their backup will appear in the cage in their second game.</div></br>\n\n<div>Check in here to stay informed on each team&#8217;s goalie rotation and learn how to place bets when a team is enduring a back-to-back situation.</div></br>\n\n<h2>Recent Performance &#038; Starting Goalie Trends</h2>\n\n<div>Ahead of tonight&#8217;s matchups, be sure to look into the recent performance and starting goalie trends before the puck drop. Looking at the statistical output of the starting goalies and their recent game trends can help you determine how well they might play in an upcoming clash. The starting NHL goalies tonight all experience varying successes and difficulties over the course of the season, with slumps and streaks challenging to break.</div></br>\n\n<div>For bettors, the recent stats and averages of NHL projected goalies participating in tonight&#8217;s action can be advantageous. Digging deep into the numbers around a goalie&#8217;s play, such as save percentage and goals-against average, as well as a team&#8217;s stats, such as shots allowed per game, can help determine what you can expect in their next tilt.</div></br>\n\n<div>By combining these stats with their opponents&#8217; recent offensive numbers, bettors can positively influence their wagers and formulate their next bets on a matchup.</div></br>\n\n<h2>Starting Goalie Matchups &#038; Team Strategies</h2>\n\n<div>Just like in any other sport, some players perform better in certain situations or against particular teams. This can definitely be said about starting NHL goalies, as they tend to find repeated success or failures against the same teams or play styles. While no two goalies are precisely alike, it&#8217;s important to identify each starting goalie&#8217;s strengths and weaknesses. </div></br>\n\n<div>Some goaltenders may thrive in up-close and personal situations, while others prefer tracking the puck from a range. Stay in the know about each goaltender&#8217;s abilities, and you can predict how the play style of their upcoming opponents may impact performance, and subsequently, your bets.</div></br>\n\n<div>Taking this into account can give bettors a massive leg up over the oddsmakers as you can identify winning opportunities that don&#8217;t show up in the stat sheet.</div></br>\n\n<h3>Over/Under Bets &#038; Goal Predictions</h3>\n\n<div>One of the biggest factors that play into the results of all Over/Under goal total bets is the play of the starting goalies for each team. The average NHL goal total line is set around 5.5-6.5 goals, which means bettors need to understand how each goaltender will fair heading into a contest before throwing down their wagers.</div></br>\n\n<div>For example, if two standout defensive teams with strong goaltending are set to go head-to-head, the smart money is to bet the Under, as it&#8217;s unlikely that either team will find offensive success. On the other hand, if two high-scoring offences with subpar goalies are squaring off, the Over is a safe bet.</div></br>\n\n<div>Knowing how each team&#8217;s play style counteracts against its opponents and the production of its respective starting goalies can strongly influence your bet slips. Use this information to help develop your predictions about the total number of goals in a game.</div></br>\n\n<h3>Live NHL Betting &#038; Real-Time Decisions</h3>\n\n<div>Allowing NHL bettors to get off the bench and into the game in real-time via live betting can be a great way to capitalize on a momentum swing within a matchup. Live NHL betting allows bettors to place wagers on the outcome of a matchup, goal totals, and select prop bets as the action unfolds. The odds value of these bets will continuously change as they reflect the plays in real-time.</div></br>\n\n<div>Knowing the goalies in each matchup or understanding how a goalie substitution may affect the outcome of the game can help you land your next winning wager while betting live. Bettors should also monitor line changes and injuries for both teams, as these can drastically change the game plan of both teams as they adjust on the fly.</div></br>\n\n<div>Don&#8217;t miss out on a second of the action as it unfolds in tonight&#8217;s NHL slate with the live betting options available at all of the top hockey betting sites.</div></br>\n\n<h2>NHL Starting Goalies FAQ</h2>\n\n\n\n<div class=\"schema-faq wp-block-yoast-faq-block\"><div class=\"schema-faq-section\" id=\"faq-question-1732065063806\"><strong class=\"schema-faq-question\"><strong>What Features Does The Daily Faceoff Starting Goalie Page Provide?</strong></strong> <p class=\"schema-faq-answer\">Daily Faceoff&#8217;s starting goalie page offers real-time projections for each NHL game, showing the likelihood of each goalie starting and their save percentages. This information is essential for bettors tracking goalies for daily bets and future matchups.</p> </div> <div class=\"schema-faq-section\" id=\"faq-question-1732065076051\"><strong class=\"schema-faq-question\"><strong>What Are Some Popular NHL Goalie Prop Bets?</strong></strong> <p class=\"schema-faq-answer\">Popular prop bets for goalies include predicting the number of saves they will make in a game. These bets depend on the goalie&#8217;s skill level and the offensive capabilities of the opposing team.</p> </div> <div class=\"schema-faq-section\" id=\"faq-question-1732065080923\"><strong class=\"schema-faq-question\"><strong>Who Are the Leading NHL Goalies Right Now?</strong></strong> <p class=\"schema-faq-answer\">Currently, the leading NHL goalies include Andrei Vasilevskiy, Connor Hellebuyck, Igor Shesterkin, Jake Oettinger, and Juuse Saros. They are recognized for their exceptional skills and consistent performance.</p> </div> <div class=\"schema-faq-section\" id=\"faq-question-1732065090019\"><strong class=\"schema-faq-question\"><strong>What Stats Define a Top NHL Goalie?</strong></strong> <p class=\"schema-faq-answer\">The main stats that define a top NHL goalie are goals-against average (GAA), save percentage (SV%), and wins. Additionally, their impact on the team&#8217;s overall performance and their ability to excel in playoff situations are critical indicators.</p> </div> <div class=\"schema-faq-section\" id=\"faq-question-1732065097802\"><strong class=\"schema-faq-question\"><strong>What Responsibilities Does an NHL Starting Goalie Have?</strong></strong> <p class=\"schema-faq-answer\">An NHL starting goalie is the key player in defending against scoring attempts. Their responsibilities include stopping shots, maintaining situational awareness, directing defenders, and managing penalties and game time effectively.</p> </div> </div>\n"
+      }
+    },
+    "__N_SSG": true
+  },
+  "page": "/starting-goalies/[[...date]]",
+  "query": {
+    "date": [
+      "2026-11-30"
+    ]
+  },
+  "buildId": "GYq-EMMdhOODdzYBATqrn",
+  "isFallback": false,
+  "isExperimentalCompile": false,
+  "dynamicIds": [
+    61592,
+    50567
+  ],
+  "gsp": true,
+  "scriptLoader": [
+    {
+      "src": "https://cloud.umami.is/script.js",
+      "data-website-id": "abcc0428-425e-42b3-aeba-e0943b9a3d5a",
+      "data-domains": "dailyfaceoff.com,www.dailyfaceoff.com",
+      "strategy": "afterInteractive"
+    }
+  ]
+}

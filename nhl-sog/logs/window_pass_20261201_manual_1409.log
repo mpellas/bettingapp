@@ -1,0 +1,113 @@
+[2026-12-01 14:09:46 PT] window pass 20261201 tag 1409 (dry_run=0 fliff=1)
+[2026-12-01 14:09:46 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-11-30T00:57:10+00:00)
+[2026-12-01 14:09:47 PT] STEP predict: python3 predict.py 20261201 --window-only --hhmm 1409
+kept unchanged (already scored by an earlier pass): Calgary Flames at Detroit Red Wings; San Jose Sharks at New Jersey Devils; Florida Panthers at New York Islanders; Vancouver Canucks at Washington Capitals
+window check at 14:09 PT
+  Colorado Avalanche at Boston Bruins: IN WINDOW (170 min to drop, D snapshot 173 min out)
+  Buffalo Sabres at Edmonton Oilers: IN WINDOW (170 min to drop, D snapshot 173 min out)
+picks/20261201_D.csv merged: 2 game(s) written, 4 game(s) kept byte-identical
+picks/20261201_D_1409.csv 32 lines; 0 with blended EV>0
+             player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+        Nazem Kadri   2.5 -105  -125    0.480 2.568         0.466   -0.065    -0.062 F_top6+PP1           1.025               
+       Brock Nelson   2.5 +135  -185    0.396 2.145         0.361   -0.074    -0.067     F_top6           1.033               
+     Jaden Schwartz   1.5 -135  +100    0.535 1.681         0.493   -0.073    -0.065      F_3rd           1.104     UNDER     
+  Gabriel Landeskog   1.5 -175  +130    0.594 1.818         0.533   -0.071    -0.059     F_top6           1.033               
+   Artturi Lehkonen   2.5 +120  -160    0.425 2.100         0.349   -0.074    -0.059 F_top6+PP1           1.025               
+        Devon Toews   1.5 -125  -110    0.515 1.813         0.531   -0.072    -0.075      D+PP1           1.003               
+        Pavel Zacha   1.5 -180  +130    0.596 1.970         0.574   -0.074    -0.069 F_top6+PP1           0.995               
+        Nicolas Roy   1.5 +110  -145    0.446 1.535         0.448   -0.063    -0.064      F_3rd           1.104     UNDER     
+     Charlie McAvoy   1.5 -120  -115    0.505 1.757         0.515   -0.073    -0.075      D+PP1           0.952               
+         Cale Makar   2.5 -115  -115    0.500 2.523         0.455   -0.069    -0.061          D           0.988               
+  Casey Mittelstadt   1.5 +110  -145    0.446 1.315         0.375   -0.071    -0.058      F_3rd           0.980               
+      Morgan Geekie   2.5 +135  -185    0.396 2.138         0.359   -0.074    -0.067 F_top6+PP1           0.995               
+         JJ Peterka   2.5 +115  -155    0.434 2.257         0.389   -0.073    -0.064     F_top6           0.990               
+      Fraser Minten   1.5 -120  -115    0.505 1.622         0.475   -0.077    -0.072     F_top6           0.990               
+    Matthew Poitras   1.5 -110  -120    0.490 1.204         0.337   -0.079    -0.051      F_4th           1.027               
+        T.J. Hughes   2.5 +130  -175    0.406 2.076         0.343   -0.074    -0.061 F_top6+PP1           1.025               
+       Sam Malinski   1.5 -140  +105    0.545 1.748         0.513   -0.069    -0.063          D           0.988               
+       James Hagens   2.5 +120  -160    0.425 1.846         0.283   -0.081    -0.054      F_3rd           0.980               
+     Mattias Ekholm   1.5 +140  -190    0.389 1.483         0.431   -0.062    -0.070          D           0.991               
+Ryan Nugent-Hopkins   1.5 -165  +120    0.578 2.210         0.634   -0.067    -0.078 F_top6+PP1           1.017               
+       Jason Zucker   1.5 +110  -150    0.442 1.353         0.388   -0.076    -0.066      F_3rd           0.909      OVER     
+     Leon Draisaitl   3.5 +105  -140    0.455 3.542         0.464   -0.066    -0.067 F_top6+PP1           1.017               
+    Kasperi Kapanen   1.5 -105  -125    0.480 1.486         0.432   -0.068    -0.059 F_top6+PP1           1.017               
+     Connor McDavid   2.5 -150  +110    0.558 3.457         0.651   -0.063    -0.081 F_top6+PP1           1.017               
+      Tage Thompson   3.5 +130  -175    0.406 3.082         0.370   -0.071    -0.064 F_top6+PP1           0.972               
+      Rasmus Dahlin   2.5 +135  -185    0.396 2.339         0.410   -0.068    -0.071      D+PP1           0.955               
+      Evan Bouchard   2.5 -110  -125    0.485 2.866         0.534   -0.069    -0.078      D+PP1           1.000               
+   Vasily Podkolzin   1.5 -155  +115    0.566 2.087         0.604   -0.065    -0.072     F_top6           1.026               
+         Jack Quinn   2.5 +110  -145    0.446 2.437         0.434   -0.065    -0.063 F_top6+PP1           0.972               
+          Josh Doan   1.5 -130  -105    0.525 1.600         0.468   -0.077    -0.066 F_top6+PP1           0.972               
+        Jiri Kulich   1.5 -175  +130    0.594 2.003         0.583   -0.067    -0.065     F_top6           0.990               
+       Isaac Howard   1.5 +125  -170    0.414 1.059         0.286   -0.083    -0.059      F_4th           1.070               
+[2026-12-01 14:09:51 PT] STEP challenger: python3 challenger/predict_challenger.py 20261201 --window-only --picks picks/20261201_D_1409.csv
+/workspace/nhl-sog/challenger/shadow/20261201_D_3386583f18.csv merged: 2 game(s) written, 4 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261201_D_3386583f18_1409.csv 32 lines; skipped []  
+[2026-12-01 14:09:58 PT] STEP shop_gate: python3 shop_gate.py 20261201 D_1409
+picks/20261201_D_1409_GATE.csv 32 lines; 0 vetoed; 0 leans; 32 pass veto; 0 DK-listable
+Empty DataFrame
+Columns: [player, game, line, slot, ev_base, ev_now, pp_base, pp_now, pick, shop_veto]
+Index: []
+role_change: {'promotion': 9, 'demotion': 5}
+           player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                     role_reason
+Gabriel Landeskog   1.5     F_top6     f2    pp1   NaN           False             True                                          role changed (promotion: history F_top6, today f2/pp1)
+ Artturi Lehkonen   2.5 F_top6+PP1     f1    pp2   NaN            True            False           lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f1/pp2)
+      Devon Toews   1.5      D+PP1     d2    pp2   NaN            True            False                lineup: off PP1, today pp2; role changed (demotion: history D+PP1, today d2/pp2)
+      Nicolas Roy   1.5      F_3rd     f2    pp1   NaN           False             True                                           role changed (promotion: history F_3rd, today f2/pp1)
+       Cale Makar   2.5          D     d1    pp1   NaN           False             True                                               role changed (promotion: history D, today d1/pp1)
+Casey Mittelstadt   1.5      F_3rd     f1    pp2   NaN           False             True                                           role changed (promotion: history F_3rd, today f1/pp2)
+       JJ Peterka   2.5     F_top6     f2    pp1   NaN           False             True                                          role changed (promotion: history F_top6, today f2/pp1)
+    Fraser Minten   1.5     F_top6     f3    pp2   NaN            True            False     lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+  Matthew Poitras   1.5      F_4th     f2    pp2   NaN           False             True                                           role changed (promotion: history F_4th, today f2/pp2)
+      T.J. Hughes   2.5 F_top6+PP1     f1    pp2   NaN            True            False           lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f1/pp2)
+     James Hagens   2.5      F_3rd     f1    pp1   NaN           False             True                                           role changed (promotion: history F_3rd, today f1/pp1)
+        Josh Doan   1.5 F_top6+PP1     f3    pp1   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6+PP1, today f3/pp1)
+      Jiri Kulich   1.5     F_top6     f1    pp1   NaN           False             True                                          role changed (promotion: history F_top6, today f1/pp1)
+     Isaac Howard   1.5      F_4th     f2    pp2   NaN           False             True                                           role changed (promotion: history F_4th, today f2/pp2)
+[2026-12-01 14:10:01 PT] STEP recent_form: python3 recent_form.py picks/20261201_D_1409.csv
+                 player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0           Nazem Kadri   2.5    0.480      2.704          0.507              True           0.493              False
+1          Brock Nelson   2.5    0.396      2.470          0.448              True           0.552              False
+2        Jaden Schwartz   1.5    0.535      1.653          0.492             False           0.508               True
+3     Gabriel Landeskog   1.5    0.594      2.167          0.637              True           0.363              False
+4      Artturi Lehkonen   2.5    0.425      2.751          0.519              True           0.481              False
+5           Devon Toews   1.5    0.515      1.808          0.539              True           0.461              False
+6           Pavel Zacha   1.5    0.596      1.903          0.567             False           0.433               True
+7           Nicolas Roy   1.5    0.446      1.900          0.566              True           0.434              False
+8        Charlie McAvoy   1.5    0.505      1.378          0.401             False           0.599               True
+9            Cale Makar   2.5    0.500      2.525          0.463             False           0.537               True
+10    Casey Mittelstadt   1.5    0.446      1.267          0.361             False           0.639               True
+11        Morgan Geekie   2.5    0.396      2.617          0.486              True           0.514              False
+12           JJ Peterka   2.5    0.434      2.822          0.536              True           0.464              False
+13        Fraser Minten   1.5    0.505      1.821          0.543              True           0.457              False
+14      Matthew Poitras   1.5    0.490      1.564          0.463             False           0.537               True
+15          T.J. Hughes   2.5    0.406      2.698          0.506              True           0.494              False
+16         Sam Malinski   1.5    0.545      2.147          0.632              True           0.368              False
+17         James Hagens   2.5    0.425      2.482          0.452              True           0.548              False
+18       Mattias Ekholm   1.5    0.389      1.228          0.347             False           0.653               True
+19  Ryan Nugent-Hopkins   1.5    0.578      0.963          0.251             False           0.749               True
+20         Jason Zucker   1.5    0.442      1.120          0.308             False           0.692               True
+21       Leon Draisaitl   3.5    0.455      3.394          0.440             False           0.560               True
+22      Kasperi Kapanen   1.5    0.480      0.988          0.260             False           0.740               True
+23       Connor McDavid   2.5    0.558      2.420          0.435             False           0.565               True
+24        Tage Thompson   3.5    0.406      2.945          0.340             False           0.660               True
+25        Rasmus Dahlin   2.5    0.396      2.054          0.338             False           0.662               True
+26        Evan Bouchard   2.5    0.485      2.569          0.474             False           0.526               True
+27     Vasily Podkolzin   1.5    0.566      2.097          0.620              True           0.380              False
+28           Jack Quinn   2.5    0.446      3.287          0.638              True           0.362              False
+29            Josh Doan   1.5    0.525      1.295          0.372             False           0.628               True
+30          Jiri Kulich   1.5    0.594      2.646          0.741              True           0.259              False
+31         Isaac Howard   1.5    0.414      0.752          0.174             False           0.826               True
+[2026-12-01 14:10:01 PT] STEP build_sheet: python3 build_sheet.py picks/20261201_D_1409.csv picks/20261201_D_1409_GATE.csv sheets/20261201_D_1409_picks.xlsx --post picks/20261201_1409_post.txt
+post text -> picks/20261201_1409_post.txt
+          player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+41  Jason Zucker  UNDER   1.5           -127    0.612    0.557     0.692  Fliff check     
+status
+Skipped        63
+Fliff check     1
+[2026-12-01 14:10:08 PT] STEP fliff_prices: python3 fliff_prices.py 20261201 picks/20261201_1409_post.txt
+Fliff prices, NHL shots on goal, 20261201 (2:10 PM PT):
+- Jason Zucker UNDER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+Credits: 5 of 10 used today; 492 remaining on the account.  csv -> ./fliff_prices/20261201_1410.csv
+[2026-12-01 14:10:10 PT] DONE: picks picks/20261201_D_1409.csv, gate picks/20261201_D_1409_GATE.csv, sheet sheets/20261201_D_1409_picks.xlsx, post picks/20261201_1409_post.txt

@@ -1,0 +1,57 @@
+Goalie resolve at 2026-12-08 23:41:33 PT
+Dates: 2026-12-08
+Newly resolved starters: 20
+Actuals file rows: 36  -> /workspace/tester2-review/goalie_log_20261129/goalie_actuals.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/resolve_20261208_234133PT
+
+Actual starters this run:
+  2026-12-08 VGK Adin Hill  (game 2026020486, starter_flag, TOI 60:00)
+  2026-12-08 MTL Jacob Fowler  (game 2026020486, starter_flag, TOI 56:57)
+  2026-12-08 ANA Lukas Dostal  (game 2026020487, starter_flag, TOI 40:53)
+  2026-12-08 OTT Linus Ullmark  (game 2026020487, starter_flag, TOI 60:00)
+  2026-12-08 BOS Jeremy Swayman  (game 2026020488, starter_flag, TOI 60:00)
+  2026-12-08 FLA Jacob Markstrom  (game 2026020488, starter_flag, TOI 59:55)
+  2026-12-08 NYR Dylan Garand  (game 2026020490, starter_flag, TOI 60:00)
+  2026-12-08 CAR Pyotr Kochetkov  (game 2026020490, starter_flag, TOI 60:00)
+  2026-12-08 PHI Joseph Woll  (game 2026020492, starter_flag, TOI 57:57)
+  2026-12-08 WPG Nico Daws  (game 2026020492, starter_flag, TOI 60:00)
+  2026-12-08 CHI Spencer Knight  (game 2026020489, starter_flag, TOI 15:52)
+  2026-12-08 PIT Sergei Murashov  (game 2026020489, starter_flag, TOI 60:00)
+  2026-12-08 COL Ilya Nabokov  (game 2026020491, starter_flag, TOI 59:20)
+  2026-12-08 STL Joel Hofer  (game 2026020491, starter_flag, TOI 60:00)
+  2026-12-08 NSH Juuse Saros  (game 2026020493, starter_flag, TOI 58:46)
+  2026-12-08 CGY Devin Cooley  (game 2026020493, starter_flag, TOI 59:41)
+  2026-12-08 EDM Devon Levi  (game 2026020494, starter_flag, TOI 60:00)
+  2026-12-08 MIN Jesper Wallstedt  (game 2026020494, starter_flag, TOI 59:55)
+  2026-12-08 SEA Nikke Kokko  (game 2026020495, starter_flag, TOI 63:47)
+  2026-12-08 SJS Yaroslav Askarov  (game 2026020495, starter_flag, TOI 08:39)
+
+Match rates use the latest snapshot of each kind (guess vs confirmed) per source/team/game, compared by accent-insensitive last name (and first initial when both sides have one).
+
+dailyfaceoff:
+  guess-vs-actual: 25/31 (81%)
+      miss: PHI predicted Joseph Woll vs Dan Vladar
+      miss: VGK predicted Carter Hart vs Adin Hill
+      miss: WPG predicted Stuart Skinner vs Nico Daws
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: CGY predicted Dustin Wolf vs Devin Cooley
+      miss: COL predicted Scott Wedgewood vs Ilya Nabokov
+  confirmed-vs-actual: 33/33 (100%)
+  median confirmation lead time: 423 min (n=33; signed, negative means after puck drop)
+
+gamedaytweets:
+  guess-vs-actual: 21/32 (66%)
+      miss: CAR predicted Pyotr Kochetkov vs Brandon Bussi
+      miss: NYR predicted Dylan Garand vs Joonas Korpisalo
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: PHI predicted Dan Vladar vs Joseph Woll
+      miss: VGK predicted Carter Hart vs Adin Hill
+      miss: WPG predicted Stuart Skinner vs Nico Daws
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: CGY predicted Dustin Wolf vs Devin Cooley
+      miss: COL predicted Scott Wedgewood vs Ilya Nabokov
+      miss: SEA predicted Joey Daccord vs Nikke Kokko
+      miss: SJS predicted Alex Nedeljkovic vs Yaroslav Askarov
+  confirmed-vs-actual: 34/34 (100%)
+  median confirmation lead time: n/a (no confirm_time_pt / minutes_before_start on confirmed rows)
+

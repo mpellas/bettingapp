@@ -1,0 +1,23 @@
+Goalie snapshot at 2026-12-06 13:18:08 PT
+Dates: 2026-12-06
+Rows appended: 24  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261206_131808PT
+
+dailyfaceoff: 12 rows  confirmed=5  unconfirmed/blank-status=5  empty-goalie=0
+    Confirmed: 5
+    Unconfirmed: 5
+    Likely: 2
+gamedaytweets: 12 rows  confirmed=5  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 5
+    Guess: starter: 4
+    Guess: back to back: 3
+
+Example rows:
+  2026-12-06 PIT dailyfaceoff   Sergei Murashov      Confirmed          src=Josh Getzoff  lead=116 min
+  2026-12-06 PIT gamedaytweets  Sergei Murashov      Confirmed          src=JG_PxP  lead=- min
+  2026-12-06 SJS dailyfaceoff   Yaroslav Askarov     Confirmed          src=Sheng Peng  lead=128 min
+  2026-12-06 SJS gamedaytweets  Yaroslav Askarov     Confirmed          src=JG_PxP  lead=- min
+  2026-12-06 NSH dailyfaceoff   Justus Annunen       Unconfirmed        src=-  lead=- min
+  2026-12-06 NSH gamedaytweets  Justus Annunen       Guess: back to back src=-  lead=- min
+  2026-12-06 STL dailyfaceoff   Jordan Binnington    Confirmed          src=Lou Korac  lead=60 min
+  2026-12-06 STL gamedaytweets  Joel Hofer           Guess: starter     src=-  lead=- min

@@ -1,0 +1,44 @@
+line 0.5 1-3 -2.6u
+line 1.5 349-289 -14.0u
+line 2.5 147-168 -45.6u
+line 3.5 25-20 +1.8u
+line 4.5 0-2 -2.0u
+(0.5, 'OVER') 1-2 -1.6u
+(0.5, 'UNDER') 0-1 -1.0u
+(1.5, 'OVER') 194-152 -8.6u
+(1.5, 'UNDER') 155-137 -5.4u
+(2.5, 'OVER') 72-99 -27.9u
+(2.5, 'UNDER') 75-69 -17.7u
+(3.5, 'OVER') 13-15 -1.5u
+(3.5, 'UNDER') 12-5 +3.2u
+(4.5, 'OVER') 0-1 -1.0u
+(4.5, 'UNDER') 0-1 -1.0u
+O2.5 ex COL 68-94 -27.3u
+inband COL 10-12 -3.2u games 6
+inband VAN 9-9 -0.7u games 6
+                   w  n  l
+player                    
+Tommy Novak        0  6  6
+Jake Guentzel      1  6  5
+Morgan Geekie      0  5  5
+Porter Martone     1  6  5
+Kent Johnson       1  5  4
+Adam Fox           1  5  4
+Brayden Schenn     0  4  4
+Jason Robertson    1  5  4
+Mavrik Bourque     0  4  4
+Matt Coronato      0  4  4
+Macklin Celebrini  1  5  4
+Mika Zibanejad     1  5  4
+Roman Kantserov    1  5  4
+Sidney Crosby      0  4  4
+Tim Stutzle        1  5  4
+Trevor Connelly    1  5  4
+rest-minus-O2.5 winrate 0.119 CI [0.029 0.205]
+['group', 'date', 'list_id', 'appeared_on', 'game', 'gameId', 'nhl_id', 'player', 'team', 'player_team', 'side', 'line', 'agrees_n', 'dk_price', 'fliff_price', 'fliff_status', 'price', 'price_source', 'in_band', 'actual', 'game_finished', 'result', 'units', 'slot', 'position', 'ev_now', 'pp_now', 'dfo_line', 'dfo_pp', 'toi_r5', 'toi_bucket', 'line_bucket', 'mu_used', 'volume_bucket', 'edge_pts', 'edge_bucket', 'agree_bucket', 'price_bucket', 'sheet_status', 'side_pick_reason', 'role_change']
+2657
+inband all 1262-1355 -174.8u games=215
+O2.5 150-207 -49.4u games=164
+COL 0-0 +0.0u games=0
+VAN 0-0 +0.0u games=0
+{'model_edge_or_agree': 2400, 'listed_status': 217}

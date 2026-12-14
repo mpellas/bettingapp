@@ -1,0 +1,24 @@
+Goalie snapshot at 2026-12-05 13:21:11 PT
+Dates: 2026-12-05, 2026-12-06
+Rows appended: 72  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261205_132111PT
+
+dailyfaceoff: 36 rows  confirmed=15  unconfirmed/blank-status=19  empty-goalie=0
+    Unconfirmed: 19
+    Confirmed: 15
+    Likely: 2
+gamedaytweets: 36 rows  confirmed=21  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 21
+    Guess: starter: 6
+    Guess: back to back: 5
+    Guess: alternating: 4
+
+Example rows:
+  2026-12-05 BOS dailyfaceoff   Jeremy Swayman       Confirmed          src=Adam Pellerin  lead=1509 min
+  2026-12-05 BOS gamedaytweets  Jeremy Swayman       Confirmed          src=smclaughlin9  lead=- min
+  2026-12-05 DET dailyfaceoff   John Gibson          Confirmed          src=Helene St. James  lead=1480 min
+  2026-12-05 DET gamedaytweets  John Gibson          Confirmed          src=smclaughlin9  lead=- min
+  2026-12-05 FLA dailyfaceoff   Akira Schmid         Confirmed          src=Doug Plagens  lead=149 min
+  2026-12-05 FLA gamedaytweets  Akira Schmid         Confirmed          src=DougPlagens  lead=- min
+  2026-12-05 MTL dailyfaceoff   Jacob Fowler         Confirmed          src=Renaud Lavoie  lead=1466 min
+  2026-12-05 MTL gamedaytweets  Jacob Fowler         Confirmed          src=-  lead=- min

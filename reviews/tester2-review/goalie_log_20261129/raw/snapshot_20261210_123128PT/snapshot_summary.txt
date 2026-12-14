@@ -1,0 +1,24 @@
+Goalie snapshot at 2026-12-10 12:31:28 PT
+Dates: 2026-12-10, 2026-12-11
+Rows appended: 60  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261210_123128PT
+
+dailyfaceoff: 30 rows  confirmed=15  unconfirmed/blank-status=10  empty-goalie=0
+    Confirmed: 15
+    Unconfirmed: 10
+    Likely: 5
+gamedaytweets: 30 rows  confirmed=21  unconfirmed/blank-status=0  empty-goalie=1
+    Confirmed: 21
+    Guess: starter: 6
+    Guess: alternating: 2
+    Guess: back to back: 1
+
+Example rows:
+  2026-12-10 ANA dailyfaceoff   Ville Husso          Unconfirmed        src=-  lead=- min
+  2026-12-10 ANA gamedaytweets  Lukas Dostal         Guess: starter     src=-  lead=- min
+  2026-12-10 BOS dailyfaceoff   Michael DiPietro     Confirmed          src=Jim McBride  lead=413 min
+  2026-12-10 BOS gamedaytweets  Michael DiPietro     Confirmed          src=globejimmcbride  lead=- min
+  2026-12-10 BUF dailyfaceoff   Colten Ellis         Confirmed          src=Matthew Fairburn  lead=435 min
+  2026-12-10 BUF gamedaytweets  Colten Ellis         Confirmed          src=MikeInBuffalo  lead=- min
+  2026-12-10 CBJ dailyfaceoff   Jet Greaves          Confirmed          src=Aaron Portzline  lead=455 min
+  2026-12-10 CBJ gamedaytweets  Jet Greaves          Confirmed          src=mark_scheig  lead=- min

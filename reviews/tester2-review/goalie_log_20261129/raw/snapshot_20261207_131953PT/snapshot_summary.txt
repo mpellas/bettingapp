@@ -1,0 +1,24 @@
+Goalie snapshot at 2026-12-07 13:19:53 PT
+Dates: 2026-12-07, 2026-12-08
+Rows appended: 56  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261207_131953PT
+
+dailyfaceoff: 28 rows  confirmed=6  unconfirmed/blank-status=21  empty-goalie=0
+    Unconfirmed: 21
+    Confirmed: 6
+    Likely: 1
+gamedaytweets: 28 rows  confirmed=7  unconfirmed/blank-status=0  empty-goalie=0
+    Guess: starter: 15
+    Confirmed: 7
+    Guess: alternating: 4
+    Guess: back to back: 2
+
+Example rows:
+  2026-12-07 COL dailyfaceoff   Ilya Nabokov         Confirmed          src=Conor McGahey  lead=116 min
+  2026-12-07 COL gamedaytweets  Ilya Nabokov         Confirmed          src=brennan_vogt  lead=- min
+  2026-12-07 NYI dailyfaceoff   Ilya Sorokin         Confirmed          src=Stefen Rosner  lead=113 min
+  2026-12-07 NYI gamedaytweets  Ilya Sorokin         Confirmed          src=stefen_rosner  lead=- min
+  2026-12-07 CBJ dailyfaceoff   Jet Greaves          Confirmed          src=Dave Maetzold  lead=384 min
+  2026-12-07 CBJ gamedaytweets  Jet Greaves          Confirmed          src=DMaetzMedia  lead=- min
+  2026-12-07 NJD dailyfaceoff   Connor Hellebuyck    Confirmed          src=Amanda Stein  lead=500 min
+  2026-12-07 NJD gamedaytweets  Connor Hellebuyck    Confirmed          src=amandacstein  lead=- min

@@ -1,0 +1,25 @@
+Goalie snapshot at 2026-12-04 13:21:01 PT
+Dates: 2026-12-04, 2026-12-05
+Rows appended: 64  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261204_132101PT
+
+dailyfaceoff: 32 rows  confirmed=7  unconfirmed/blank-status=21  empty-goalie=0
+    Unconfirmed: 21
+    Confirmed: 7
+    Likely: 4
+gamedaytweets: 32 rows  confirmed=9  unconfirmed/blank-status=0  empty-goalie=0
+    Guess: starter: 15
+    Confirmed: 9
+    Guess: back to back: 4
+    Guess: alternating: 3
+    Guess: : 1
+
+Example rows:
+  2026-12-04 NYI dailyfaceoff   Semyon Varlamov      Confirmed          src=Stefen Rosner  lead=1859 min
+  2026-12-04 NYI gamedaytweets  Semyon Varlamov      Guess: back to back src=-  lead=- min
+  2026-12-04 SJS dailyfaceoff   Yaroslav Askarov     Unconfirmed        src=-  lead=- min
+  2026-12-04 SJS gamedaytweets  Yaroslav Askarov     Guess: back to back src=-  lead=- min
+  2026-12-04 CHI dailyfaceoff   Drew Commesso        Likely             src=Kalen Lumpkins  lead=1314 min
+  2026-12-04 CHI gamedaytweets  Drew Commesso        Guess:             src=-  lead=- min
+  2026-12-04 STL dailyfaceoff   Joel Hofer           Confirmed          src=Jeremy Rutherford  lead=502 min
+  2026-12-04 STL gamedaytweets  Joel Hofer           Confirmed          src=jprutherford  lead=- min

@@ -1,0 +1,30 @@
+Hold about 10 minutes for the testers' cross-check before betting.
+
+**NO BETS (props)** — NFL week 12 Sunday price-shop, 8:52 AM PT, games before 3 PM PT (9 games: New York Giants at Indianapolis Colts, New Orleans Saints at Cincinnati Bengals, Atlanta Falcons at Minnesota Vikings, Baltimore Ravens at Houston Texans, New York Jets at Miami Dolphins, and Tennessee Titans at Jacksonville Jaguars at 10:00 AM PT; New England Patriots at Los Angeles Chargers 1:05 PM; Washington Commanders at Arizona Cardinals and Seattle Seahawks at San Francisco 49ers 1:25 PM PT).
+Odds API: 27 credits used, 317 remaining. Raw pull: props-finder/raw/20261129T1652/. Builder (build_nov01_v2): PASS 0 of 895 sides. Best DK/Fliff EV was -1.1%. Paper only, nothing placed.
+
+ESPN injury snapshot at 8:44 AM PT (official inactives may still be updating): notable outs include Tee Higgins (Cincinnati Bengals, Saints at Bengals) and Omar Cooper Jr. (New York Jets, Jets at Dolphins). Neither is on the lists below. The evidence feed flagged Justin Jefferson (Minnesota Vikings) as Out, but that snapshot for Falcons at Vikings does not list him as out — treat those Jefferson rows as unconfirmed and drop them if he is inactive.
+
+**NFL Spread Picks** (paper shadow only, not official bets; locked 8:44 AM PT from the 6:48 AM PT D line)
+1. Miami Dolphins -6.0 at -111 (DK), New York Jets at Miami Dolphins, 10:00 AM PT. Model 69.6% vs no-vig 50.3% (edge 19.3 pts).
+2. Jacksonville Jaguars -13.5 at -115 (DK), Tennessee Titans at Jacksonville Jaguars, 10:00 AM PT. Model 56.9% vs no-vig 51.2% (edge 5.7 pts).
+Forward graded count: 0 of the 100-side bar (5 picks on the ledger, 0 decided).
+
+**Majority of tests** (informational only; 4 or more of 7; "N of 11" includes the new tests). 36 sides on this slate, none made the official card (all are negative EV vs the median no-vig price). Prices are the actual book prices; shop-at is not reported (the builder did not produce one). Full list: props-finder/analysis/nov29/nfl_wk12_nov29_0852_list.md (CSV: majority_tests_20261129_0900.csv).
+- Devaughn Vele (New Orleans Saints), Saints at Bengals 10:00 AM PT, UNDER 25.5 rec yds: 5 of 7; 6 of 11. DK -111, EV -1.1% (closest to the card; 1 sharp book, model 34.4% under the 55% bar). Fliff UNDER 24.5 at -120 is also 5 of 7.
+- Jakobi Meyers (Jacksonville Jaguars), Titans at Jaguars 10:00 AM PT, OVER 63.5 rec yds: 5 of 7; 5 of 11. DK -112, EV -5.4%; model 36.8%. PrizePicks OVER 35.5 is 5 of 7; 6 of 11, no book price at that line.
+- Josh Cameron (Jacksonville Jaguars), Titans at Jaguars 10:00 AM PT, OVER 45.5 rec yds: 5 of 7; 5 of 11. DK -110, EV -5.0%; line harder than the model line. PrizePicks OVER 13.5 is 5 of 7; 6 of 11, no book price.
+- Anthony Richardson (Indianapolis Colts), Giants at Colts 10:00 AM PT, UNDER 163.5 pass yds: 5 of 7; 5 of 11. DK -113, EV -5.8%; not in the model universe.
+- Tyler Shough (New Orleans Saints), Saints at Bengals 10:00 AM PT, UNDER 222.5 pass yds: 5 of 7; 5 of 11. DK -111, EV -7.1%. Fliff UNDER 224.5 at -120 is also 5 of 7.
+- Samaje Perine (Cincinnati Bengals), Saints at Bengals 10:00 AM PT, OVER 28.5 rush yds: 5 of 7; 5 of 11. DK -110, EV -4.6%; model 48.4%. PrizePicks OVER 23.5 is 5 of 7; 6 of 11, no book price.
+Also 4 of 7, all DK unless noted:
+- Xavier Hutchinson (Houston Texans), Ravens at Texans 10:00 AM PT, OVER 31.5 rec yds: 4 of 7; 6 of 11. DK -115, EV -6.0%; model 46.4%.
+- Nico Collins (Houston Texans), Ravens at Texans, OVER 62.5 rec yds: 4 of 7; 5 of 11. DK -111, EV -5.0%. Tank Dell (Houston Texans), Ravens at Texans, OVER 34.5 rec yds: 4 of 7; 5 of 11, DK -114, EV -5.4%.
+- Mac Jones (San Francisco 49ers), Seahawks at 49ers 1:25 PM PT, UNDER 207.5 pass yds: 4 of 7; 5 of 11. DK -111, EV -5.0%; not in the model universe.
+- Treylon Burks (Washington Commanders), Commanders at Cardinals 1:25 PM PT, OVER 25.5 rec yds: 4 of 7; 5 of 11. DK -110, EV -4.6%. Antonio Williams (Washington Commanders), Commanders at Cardinals, OVER 47.5 rec yds: 4 of 7; 4 of 11, DK -110.
+- Derrick Henry (Baltimore Ravens), Ravens at Texans, UNDER 53.5 rush yds: 4 of 7; 4 of 11. DK -113, EV -5.8%. Fliff UNDER 54.5 at -120; PrizePicks UNDER 78.5 rush yds is 4 of 7; 5 of 11, no book price at that line.
+- Justin Jefferson (Minnesota Vikings), Falcons at Vikings 10:00 AM PT, OVER 87.5 rec yds: 4 of 7; 4 of 11. DK -111. Evidence feed flagged injury Out (unconfirmed; see above). PrizePicks OVER 76.5 is 4 of 7; 5 of 11, no book price.
+- Also 4 of 7 at DK, Saints at Bengals unless noted: Tyler Shough OVER 22.5 rush yds (-109); Chris Olave UNDER 61.5 rec yds (-111); Travis Etienne UNDER 12.5 rec yds (-117); Jack Endries (Cincinnati Bengals) OVER 10.5 rec yds (-116); Alvin Kamara UNDER 8.5 rec yds (-114); and Ameer Abdullah (Jacksonville Jaguars), Titans at Jaguars, OVER 17.5 rush yds, DK -113.
+
+**Model-led shadow log** (paper only, never picks): 67 DK/Fliff sides with model >= 55% and price >= -150, file props-finder/analysis/nov29/shadow_modelled_20261129_0900.csv, sha1 6c35dea07271c39da4af79ffe95096418988a90c.
+Paper only; nothing placed.

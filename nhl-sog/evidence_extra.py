@@ -86,8 +86,18 @@ def _schedule(iso):
     y = int(iso[:4]); ss = f'{y}{y+1}' if int(iso[5:7]) >= 9 else f'{y-1}{y}'
     if ss not in _SCHED:
         import requests
-        d = requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and season={ss}'}, timeout=60).json()['data']
-        G = pd.DataFrame(d)[['id', 'gameDate', 'homeTeamId', 'visitingTeamId']]
+        # 2026-12-06 (user-approved): api.nhle.com/stats/rest/en/game began returning 'Invalid filter'; same columns now from api-web.nhle.com weekly schedule
+        d, cur, end = [], f'{ss[:4]}-09-20', min(f'{ss[4:]}-06-30', (pd.Timestamp.now() + pd.Timedelta(days=14)).strftime('%Y-%m-%d'))
+        while cur <= end:
+            wk = requests.get(f'https://api-web.nhle.com/v1/schedule/{cur}', headers={'User-Agent': 'Mozilla/5.0'}, timeout=60).json()
+            for day in wk.get('gameWeek') or []:
+                for gm in day.get('games') or []:
+                    if gm.get('gameType') == 2:
+                        d.append({'id': gm['id'], 'gameDate': day['date'], 'homeTeamId': gm['homeTeam']['id'], 'visitingTeamId': gm['awayTeam']['id']})
+            nxt = wk.get('nextStartDate')
+            if not nxt or nxt <= cur: break
+            cur = nxt
+        G = pd.DataFrame(d, columns=['id', 'gameDate', 'homeTeamId', 'visitingTeamId']).drop_duplicates('id')
         played = {}
         for gd, h, v in zip(G.gameDate, G.homeTeamId, G.visitingTeamId):
             played.setdefault(gd, set()).update((h, v))

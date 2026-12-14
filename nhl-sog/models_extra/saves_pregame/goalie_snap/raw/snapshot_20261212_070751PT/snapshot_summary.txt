@@ -1,0 +1,23 @@
+Goalie snapshot at 2026-12-12 07:07:51 PT
+Dates: 2026-12-12
+Rows appended: 52  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261212_070751PT
+
+dailyfaceoff: 26 rows  confirmed=2  unconfirmed/blank-status=24  empty-goalie=0
+    Unconfirmed: 24
+    Confirmed: 2
+gamedaytweets: 26 rows  confirmed=4  unconfirmed/blank-status=0  empty-goalie=0
+    Guess: starter: 19
+    Confirmed: 4
+    Guess: back to back: 2
+    Guess: alternating: 1
+
+Example rows:
+  2026-12-12 BOS dailyfaceoff   Jeremy Swayman       Unconfirmed        src=-  lead=- min
+  2026-12-12 BOS gamedaytweets  Jeremy Swayman       Guess: starter     src=-  lead=- min
+  2026-12-12 CBJ dailyfaceoff   Cam Talbot           Unconfirmed        src=-  lead=- min
+  2026-12-12 CBJ gamedaytweets  Cam Talbot           Guess: starter     src=-  lead=- min
+  2026-12-12 MTL dailyfaceoff   Jakub Dobes          Confirmed          src=Montreal Canadiens  lead=1451 min
+  2026-12-12 MTL gamedaytweets  Jakub Dobes          Confirmed          src=CanadiensMTL  lead=- min
+  2026-12-12 NJD dailyfaceoff   Connor Hellebuyck    Unconfirmed        src=-  lead=- min
+  2026-12-12 NJD gamedaytweets  Connor Hellebuyck    Guess: starter     src=-  lead=- min

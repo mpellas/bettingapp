@@ -1124,3 +1124,631 @@ gap check 2026-11-13..2026-11-27 (excl.): 90 completed games, 90 checked vs boxs
 gap check OK
 gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
 gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020426: shots differ from boxscore for 1 players [8482155]
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 1 problems
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020331/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 27, in <module>
+    b = requests.get(f'https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore', timeout=30).json()['playerByGameStats']
+        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 727, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020331/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020418: shots differ from boxscore for 1 players [8478398]
+  game 2026020420: shots differ from boxscore for 1 players [8477939]
+  game 2026020421: shots differ from boxscore for 1 players [8482702]
+  game 2026020422: shots differ from boxscore for 1 players [8482111]
+  game 2026020424: shots differ from boxscore for 1 players [8478449]
+  game 2026020426: shots differ from boxscore for 1 players [8473986]
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 6 problems
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020415/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 27, in <module>
+    b = requests.get(f'https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore', timeout=30).json()['playerByGameStats']
+        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 727, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020415/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+  File "/usr/lib/python3.13/http/client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/util.py", line 39, in reraise
+    raise value
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 542, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, f"Read timed out. (read timeout={timeout_value})"
+    ) from err
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.nhle.com', port=443): Read timed out. (read timeout=60)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.nhle.com', port=443): Read timed out. (read timeout=60)
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-17..2026-12-01 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020402/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 27, in <module>
+    b = requests.get(f'https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore', timeout=30).json()['playerByGameStats']
+        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 727, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020402/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+gap check 2026-11-17..2026-12-01 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-17..2026-12-01 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-17..2026-12-01 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+gap check 2026-11-23..2026-12-07 (excl.): 104 completed games, 104 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020505: shots differ from boxscore for 2 players [8477501, 8474716]
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 1 problems
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020510: shots differ from boxscore for 1 players [8482877]
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 1 problems
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020513: shots differ from boxscore for 1 players [8479675]
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 1 problems
+GAP CHECK FAILED:
+  game 2026020513: shots differ from boxscore for 1 players [8479675]
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 1 problems

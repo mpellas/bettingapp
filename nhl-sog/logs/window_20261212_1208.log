@@ -1,0 +1,9 @@
+[2026-12-12 12:09:00 PT] window pass 20261212 tag 1208 (dry_run=0 fliff=1)
+[2026-12-12 12:09:00 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-12-07T00:20:36+00:00)
+[2026-12-12 12:09:00 PT] STEP predict: python3 predict.py 20261212 --window-only --hhmm 1208
+kept unchanged (already scored by an earlier pass): New Jersey Devils at Boston Bruins; Montreal Canadiens at Columbus Blue Jackets; Pittsburgh Penguins at Tampa Bay Lightning; Winnipeg Jets at Minnesota Wild
+window check at 12:09 PT
+  no unscored D snapshots for this slate
+NO_WINDOW_GAMES
+[2026-12-12 12:09:03 PT] NO_WINDOW_GAMES (predict exit 3), stopping

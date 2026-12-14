@@ -1,0 +1,9 @@
+[2026-12-13 14:02:37 PT] window pass 20261213 tag 1402 (dry_run=0 fliff=1)
+[2026-12-13 14:02:37 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-12-07T00:20:36+00:00)
+[2026-12-13 14:02:37 PT] STEP predict: python3 predict.py 20261213 --window-only --hhmm 1402
+kept unchanged (already scored by an earlier pass): Boston Bruins at Carolina Hurricanes
+window check at 14:02 PT
+  no unscored D snapshots for this slate
+NO_WINDOW_GAMES
+[2026-12-13 14:02:40 PT] NO_WINDOW_GAMES (predict exit 3), stopping

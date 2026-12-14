@@ -1,0 +1,24 @@
+Goalie snapshot at 2026-12-08 13:21:22 PT
+Dates: 2026-12-08, 2026-12-09
+Rows appended: 52  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261208_132122PT
+
+dailyfaceoff: 26 rows  confirmed=15  unconfirmed/blank-status=6  empty-goalie=0
+    Confirmed: 15
+    Unconfirmed: 6
+    Likely: 5
+gamedaytweets: 26 rows  confirmed=15  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 15
+    Guess: starter: 6
+    Guess: back to back: 3
+    Guess: alternating: 2
+
+Example rows:
+  2026-12-08 ANA dailyfaceoff   Lukas Dostal         Unconfirmed        src=-  lead=- min
+  2026-12-08 ANA gamedaytweets  Lukas Dostal         Guess: starter     src=-  lead=- min
+  2026-12-08 BOS dailyfaceoff   Jeremy Swayman       Confirmed          src=Jim McBride  lead=435 min
+  2026-12-08 BOS gamedaytweets  Jeremy Swayman       Confirmed          src=globejimmcbride  lead=- min
+  2026-12-08 CAR dailyfaceoff   Pyotr Kochetkov      Likely             src=Walt Ruff  lead=374 min
+  2026-12-08 CAR gamedaytweets  Pyotr Kochetkov      Guess: alternating src=-  lead=- min
+  2026-12-08 FLA dailyfaceoff   Jacob Markstrom      Confirmed          src=Florida Panthers  lead=478 min
+  2026-12-08 FLA gamedaytweets  Jacob Markstrom      Confirmed          src=FlaPanthers  lead=- min

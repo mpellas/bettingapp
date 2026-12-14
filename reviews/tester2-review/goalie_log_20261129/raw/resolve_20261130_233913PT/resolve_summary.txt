@@ -1,0 +1,36 @@
+Goalie resolve at 2026-11-30 23:39:13 PT
+Dates: 2026-11-30
+Newly resolved starters: 12
+Actuals file rows: 16  -> /workspace/tester2-review/goalie_log_20261129/goalie_actuals.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/resolve_20261130_233913PT
+
+Actual starters this run:
+  2026-11-30 OTT Linus Ullmark  (game 2026020430, starter_flag, TOI 60:00)
+  2026-11-30 NSH Juuse Saros  (game 2026020430, starter_flag, TOI 58:30)
+  2026-11-30 CAR Brandon Bussi  (game 2026020431, starter_flag, TOI 59:28)
+  2026-11-30 NYR Joonas Korpisalo  (game 2026020431, starter_flag, TOI 60:00)
+  2026-11-30 CBJ Cam Talbot  (game 2026020432, starter_flag, TOI 59:43)
+  2026-11-30 PIT Sergei Murashov  (game 2026020432, starter_flag, TOI 58:45)
+  2026-11-30 PHI Dan Vladar  (game 2026020433, starter_flag, TOI 57:52)
+  2026-11-30 TOR Anthony Stolarz  (game 2026020433, starter_flag, TOI 60:00)
+  2026-11-30 CHI Drew Commesso  (game 2026020434, starter_flag, TOI 59:27)
+  2026-11-30 WPG Stuart Skinner  (game 2026020434, starter_flag, TOI 57:48)
+  2026-11-30 MTL Jacob Fowler  (game 2026020435, starter_flag, TOI 63:52)
+  2026-11-30 UTA Karel Vejmelka  (game 2026020435, starter_flag, TOI 63:52)
+
+Match rates use the latest snapshot of each kind (guess vs confirmed) per source/team/game, compared by accent-insensitive last name (and first initial when both sides have one).
+
+dailyfaceoff:
+  guess-vs-actual: 10/11 (91%)
+      miss: PHI predicted Joseph Woll vs Dan Vladar
+  confirmed-vs-actual: 15/15 (100%)
+  median confirmation lead time: 30 min (n=15; signed, negative means after puck drop)
+
+gamedaytweets:
+  guess-vs-actual: 9/12 (75%)
+      miss: CAR predicted Pyotr Kochetkov vs Brandon Bussi
+      miss: NYR predicted Dylan Garand vs Joonas Korpisalo
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+  confirmed-vs-actual: 15/15 (100%)
+  median confirmation lead time: n/a (no confirm_time_pt / minutes_before_start on confirmed rows)
+

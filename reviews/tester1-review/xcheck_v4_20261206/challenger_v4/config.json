@@ -1,0 +1,23 @@
+{
+  "name": "nhl_sog_challenger_v4",
+  "mode": "paper_only_sidecar",
+  "base_model_hash": "c3ab760178",
+  "created_pt": "2026-12-06",
+  "approved": "yinzerduck, Betting App room, Dec 6 2026 ('Progress with all recommended updates')",
+  "forward_from": "20261207",
+  "train_from": "2026-10-11",
+  "train_min_n_prior": 5,
+  "stage1_features": ["ln(r10/muA)", "ln(r5/muA)", "ln(season_to_date/muA)"],
+  "stage1_l2": 30.0,
+  "season_min_games": 5,
+  "stage2_features": ["line_up", "line_down", "pp_gain", "pp_loss"],
+  "stage2_l2": 40.0,
+  "usual_slot_min_obs": 3,
+  "usual_slot_window": 10,
+  "stageP_l2": 40.0,
+  "use_pairing": true,
+  "stage3_thresholds": [2, 3, 4, 5],
+  "stage3_l2": 20.0,
+  "form_shrink": 0.3,
+  "A_clip": [0.80, 1.10]
+}

@@ -1,0 +1,24 @@
+Goalie resolve at 2026-11-29 18:06:45 PT
+Dates: 2026-11-29
+Newly resolved starters: 4
+Actuals file rows: 4  -> /workspace/tester1-review/goalie_xcheck_20261129/rebuild/goalie_actuals.csv
+Raw saved under: /workspace/tester1-review/goalie_xcheck_20261129/rebuild/raw/resolve_20261129_180645PT
+
+Actual starters this run:
+  2026-11-29 MIN Filip Gustavsson  (game 2026020428, starter_flag, TOI 58:44)
+  2026-11-29 CHI Spencer Knight  (game 2026020428, starter_flag, TOI 60:00)
+  2026-11-29 VAN Leevi Meriläinen  (game 2026020429, starter_flag, TOI 61:48)
+  2026-11-29 BOS Michael DiPietro  (game 2026020429, starter_flag, TOI 62:47)
+
+Match rates use the latest snapshot of each kind (guess vs confirmed) per source/team/game, compared by accent-insensitive last name (and first initial when both sides have one).
+
+dailyfaceoff:
+  guess-vs-actual: n/a (no rows)
+  confirmed-vs-actual: 4/4 (100%)
+  median confirmation lead time: 30 min (n=4; signed, negative means after puck drop)
+
+gamedaytweets:
+  guess-vs-actual: n/a (no rows)
+  confirmed-vs-actual: 4/4 (100%)
+  median confirmation lead time: n/a (no confirm_time_pt / minutes_before_start on confirmed rows)
+

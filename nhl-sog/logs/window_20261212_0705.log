@@ -1,0 +1,131 @@
+[2026-12-12 07:05:14 PT] window pass 20261212 tag 0705 (dry_run=0 fliff=1)
+[2026-12-12 07:05:14 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-12-07T00:20:36+00:00)
+[2026-12-12 07:05:14 PT] STEP predict: python3 predict.py 20261212 --window-only --hhmm 0705
+window check at 07:05 PT
+  New Jersey Devils at Boston Bruins: IN WINDOW (175 min to drop, D snapshot 176 min out)
+  Montreal Canadiens at Columbus Blue Jackets: IN WINDOW (175 min to drop, D snapshot 176 min out)
+picks/20261212_D.csv merged: 2 game(s) written, 0 game(s) kept byte-identical
+picks/20261212_D_0705.csv 29 lines; 0 with blended EV>0
+           player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+  Dougie Hamilton   2.5 -105  -130    0.475 2.366         0.416   -0.078    -0.067          D           1.002               
+     Connor Brown   1.5 -160  +115    0.570 1.801         0.528   -0.078    -0.070 F_top6+PP1           1.040               
+      Pavel Zacha   1.5 -185  +135    0.604 1.992         0.580   -0.071    -0.067 F_top6+PP1           0.944               
+       Timo Meier   3.5 +110  -150    0.442 3.274         0.409   -0.074    -0.068 F_top6+PP1           1.040               
+   Charlie McAvoy   1.5 -145  +110    0.554 1.686         0.495   -0.069    -0.057      D+PP1           0.982               
+    Nico Hischier   2.5 +140  -195    0.387 2.295         0.399   -0.071    -0.073 F_top6+PP1           1.040               
+Casey Mittelstadt   1.5 -125  -105    0.520 1.355         0.389   -0.075    -0.051 F_top6+PP1           0.944               
+    Morgan Geekie   2.5 +125  -170    0.414 2.037         0.333   -0.078    -0.063 F_top6+PP1           0.944               
+      Jack Hughes   3.5 -105  -130    0.475 3.443         0.444   -0.075    -0.069 F_top6+PP1           1.040               
+       JJ Peterka   2.5 +115  -155    0.434 2.170         0.367   -0.075    -0.063 F_top6+PP1           0.944               
+ Luke Evangelista   2.5 +140  -190    0.389 1.907         0.299   -0.078    -0.060     F_top6           1.046               
+      Luke Hughes   2.5 +125  -170    0.414 2.026         0.330   -0.078    -0.062      D+PP1           1.018               
+  Arseny Gritsyuk   2.5 +110  -145    0.446 2.292         0.398   -0.069    -0.060      F_3rd           1.112     UNDER     
+    Fraser Minten   1.5 -130  -105    0.525 1.692         0.496   -0.074    -0.069     F_top6           0.941               
+  Matthew Poitras   1.5 -105  -125    0.480 1.271         0.360   -0.075    -0.053      F_4th           1.011               
+    Charlie Coyle   1.5 -165  +125    0.584 2.034         0.591   -0.062    -0.064 F_top6+PP1           1.031               
+Valeri Nichushkin   1.5 -135  +100    0.535 1.820         0.533   -0.069    -0.069     F_top6           1.036               
+     Dylan Larkin   2.5 +100  -135    0.465 2.833         0.527   -0.063    -0.075 F_top6+PP1           1.021               
+    Ivan Provorov   1.5 -125  -110    0.515 1.698         0.498   -0.075    -0.072          D           0.951               
+    Zach Werenski   2.5 -160  +120    0.575 3.065         0.576   -0.065    -0.066      D+PP1           0.989               
+    Conor Garland   1.5 +140  -190    0.389 1.502         0.437   -0.061    -0.071      F_3rd           0.999               
+      Nick Suzuki   2.5 +115  -155    0.434 2.488         0.446   -0.067    -0.069 F_top6+PP1           1.021               
+      Noah Dobson   1.5 -170  +125    0.586 2.306         0.655   -0.063    -0.077          D           1.117     UNDER     
+    Cole Caufield   2.5 -150  +110    0.558 2.826         0.525   -0.074    -0.067 F_top6+PP1           1.021               
+     Kent Johnson   1.5 -175  +130    0.594 1.882         0.551   -0.070    -0.061 F_top6+PP1           1.031               
+    Matthew Knies   1.5 -135  +100    0.535 1.658         0.486   -0.073    -0.065 F_top6+PP1           1.031               
+ Juraj Slafkovsky   1.5 -155  +115    0.566 2.205         0.633   -0.063    -0.075 F_top6+PP1           1.021               
+      Lane Hutson   1.5 -155  +115    0.566 1.979         0.577   -0.067    -0.069      D+PP1           1.074               
+    Adam Fantilli   2.5 +135  -180    0.398 2.251         0.388   -0.065    -0.063 F_top6+PP1           1.031               
+[2026-12-12 07:05:21 PT] STEP challenger: python3 challenger/predict_challenger.py 20261212 --window-only --picks picks/20261212_D_0705.csv
+/workspace/nhl-sog/challenger/shadow/20261212_D_3386583f18.csv merged: 2 game(s) written, 0 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261212_D_3386583f18_0705.csv 29 lines; skipped []  
+[2026-12-12 07:07:30 PT] STEP shop_gate: python3 shop_gate.py 20261212 D_0705
+picks/20261212_D_0705_GATE.csv 29 lines; 0 vetoed; 0 leans; 29 pass veto; 0 DK-listable
+Empty DataFrame
+Columns: [player, game, line, slot, ev_base, ev_now, pp_base, pp_now, pick, shop_veto]
+Index: []
+role_change: {'promotion': 3, 'demotion': 3}
+           player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                     role_reason
+  Arseny Gritsyuk   2.5      F_3rd     f2    pp2   NaN           False             True                                           role changed (promotion: history F_3rd, today f2/pp2)
+  Matthew Poitras   1.5      F_4th     f2    pp2   NaN           False             True                                           role changed (promotion: history F_4th, today f2/pp2)
+    Charlie Coyle   1.5 F_top6+PP1     f3    pp1   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6+PP1, today f3/pp1)
+Valeri Nichushkin   1.5     F_top6     f3    pp2   NaN            True            False     lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+    Conor Garland   1.5      F_3rd     f2    pp2   NaN           False             True                                           role changed (promotion: history F_3rd, today f2/pp2)
+    Adam Fantilli   2.5 F_top6+PP1     f2    pp2   NaN            True            False           lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f2/pp2)
+[2026-12-12 07:07:32 PT] STEP recent_form: python3 recent_form.py picks/20261212_D_0705.csv
+               player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0     Dougie Hamilton   2.5    0.475      2.782          0.526              True           0.474              False
+1        Connor Brown   1.5    0.570      2.711          0.753              True           0.247              False
+2         Pavel Zacha   1.5    0.604      1.813          0.541             False           0.459               True
+3          Timo Meier   3.5    0.442      3.115          0.379             False           0.621               True
+4      Charlie McAvoy   1.5    0.554      1.504          0.443             False           0.557               True
+5       Nico Hischier   2.5    0.387      2.328          0.411              True           0.589              False
+6   Casey Mittelstadt   1.5    0.520      1.066          0.288             False           0.712               True
+7       Morgan Geekie   2.5    0.414      2.481          0.451              True           0.549              False
+8         Jack Hughes   3.5    0.475      3.282          0.416             False           0.584               True
+9          JJ Peterka   2.5    0.434      1.917          0.301             False           0.699               True
+10   Luke Evangelista   2.5    0.389      2.146          0.363             False           0.637               True
+11        Luke Hughes   2.5    0.414      2.284          0.400             False           0.600               True
+12    Arseny Gritsyuk   2.5    0.446      3.194          0.619              True           0.381              False
+13      Fraser Minten   1.5    0.525      2.012          0.597              True           0.403              False
+14    Matthew Poitras   1.5    0.480      1.536          0.454             False           0.546               True
+15      Charlie Coyle   1.5    0.584      2.443          0.701              True           0.299              False
+16  Valeri Nichushkin   1.5    0.535      1.979          0.588              True           0.412              False
+17       Dylan Larkin   2.5    0.465      3.064          0.591              True           0.409              False
+18      Ivan Provorov   1.5    0.515      1.261          0.359             False           0.641               True
+19      Zach Werenski   2.5    0.575      3.106          0.600              True           0.400              False
+20      Conor Garland   1.5    0.389      1.366          0.396              True           0.604              False
+21        Nick Suzuki   2.5    0.434      2.684          0.502              True           0.498              False
+22        Noah Dobson   1.5    0.586      2.396          0.691              True           0.309              False
+23      Cole Caufield   2.5    0.558      1.717          0.247             False           0.753               True
+24       Kent Johnson   1.5    0.594      1.650          0.491             False           0.509               True
+25      Matthew Knies   1.5    0.535      2.055          0.609              True           0.391              False
+26   Juraj Slafkovsky   1.5    0.566      2.428          0.698              True           0.302              False
+27        Lane Hutson   1.5    0.566      2.590          0.731              True           0.269              False
+28      Adam Fantilli   2.5    0.398      2.486          0.453              True           0.547              False
+[2026-12-12 07:07:32 PT] STEP build_sheet: python3 build_sheet.py picks/20261212_D_0705.csv picks/20261212_D_0705_GATE.csv sheets/20261212_D_0705_picks.xlsx --post picks/20261212_0705_post.txt
+post text -> picks/20261212_0705_post.txt
+              player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+19        JJ Peterka  UNDER   2.5           -132    0.633    0.567     0.699  Fliff check     
+21  Luke Evangelista  UNDER   2.5           -160    0.701    0.611     0.637  Fliff check     
+23       Luke Hughes  UNDER   2.5           -144    0.670    0.586     0.600  Fliff check     
+44       Noah Dobson   OVER   1.5           -143    0.655    0.586     0.691  Fliff check     
+52  Juraj Slafkovsky   OVER   1.5           -132    0.633    0.567     0.698  Fliff check     
+status
+Skipped        53
+Fliff check     5
+[2026-12-12 07:07:40 PT] STEP fliff_prices: python3 fliff_prices.py 20261212 picks/20261212_0705_post.txt
+Fliff prices, NHL shots on goal, 20261212 (7:07 AM PT):
+- JJ Peterka UNDER 2.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Luke Evangelista UNDER 2.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Luke Hughes UNDER 2.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Noah Dobson OVER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Juraj Slafkovsky OVER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+Credits: 2 of 10 used today; 399 remaining on the account.  csv -> ./fliff_prices/20261212_0707.csv
+[2026-12-12 07:07:41 PT] STEP majority_flags: python3 majority/majority_flags.py 20261212 0705
+Majority list 20261212_0705: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from 2026-12-07.
+
+5 or more of 7: 4 sides
+- Ivan Provorov (CBJ) UNDER 1.5, Montreal Canadiens at Columbus Blue Jackets, 5 of 7, DK -110 [flags: HOT]
+- Casey Mittelstadt (BOS) UNDER 1.5, New Jersey Devils at Boston Bruins, 5 of 7, DK -105 [CLEAN]
+- Dougie Hamilton (NJD) UNDER 2.5, New Jersey Devils at Boston Bruins, 5 of 7, DK -130 [flags: HOT, MODEL_AHEAD]
+- Morgan Geekie (BOS) UNDER 2.5, New Jersey Devils at Boston Bruins, 5 of 7, DK -170 [flags: MODEL_AHEAD]
+
+4 of 7 (logged only, not a lean): 13 sides
+- Charlie Coyle (CBJ) OVER 1.5, Montreal Canadiens at Columbus Blue Jackets, 4 of 7, DK -165 [flags: HOT; 4 of 7: logged only, not a lean]
+- Conor Garland (CBJ) OVER 1.5, Montreal Canadiens at Columbus Blue Jackets, 4 of 7, DK +140 [4 of 7: logged only, not a lean]
+- Dylan Larkin (MTL) OVER 2.5, Montreal Canadiens at Columbus Blue Jackets, 4 of 7, DK +100 [flags: O25(F); 4 of 7: logged only, not a lean]
+- Juraj Slafkovsky (MTL) OVER 1.5, Montreal Canadiens at Columbus Blue Jackets, 4 of 7, DK -155 [flags: HOT; 4 of 7: logged only, not a lean]
+- Lane Hutson (MTL) OVER 1.5, Montreal Canadiens at Columbus Blue Jackets, 4 of 7, DK -155 [flags: HOT; 4 of 7: logged only, not a lean]
+- Matthew Knies (CBJ) UNDER 1.5, Montreal Canadiens at Columbus Blue Jackets, 4 of 7, DK +100 [flags: MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Valeri Nichushkin (CBJ) OVER 1.5, Montreal Canadiens at Columbus Blue Jackets, 4 of 7, DK -135 [4 of 7: logged only, not a lean]
+- Connor Brown (NJD) OVER 1.5, New Jersey Devils at Boston Bruins, 4 of 7, DK -160 [flags: HOT; 4 of 7: logged only, not a lean]
+- Fraser Minten (BOS) UNDER 1.5, New Jersey Devils at Boston Bruins, 4 of 7, DK -105 [flags: MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- JJ Peterka (BOS) UNDER 2.5, New Jersey Devils at Boston Bruins, 4 of 7, DK -155 [4 of 7: logged only, not a lean]
+- Luke Hughes (NJD) UNDER 2.5, New Jersey Devils at Boston Bruins, 4 of 7, DK -170 [4 of 7: logged only, not a lean]
+- Pavel Zacha (BOS) UNDER 1.5, New Jersey Devils at Boston Bruins, 4 of 7, DK +135 [4 of 7: logged only, not a lean]
+- Timo Meier (NJD) OVER 3.5, New Jersey Devils at Boston Bruins, 4 of 7, DK +110 [4 of 7: logged only, not a lean]
+
+[wrote /workspace/nhl-sog/picks/20261212_0705_majority_flags.txt; logged to /workspace/nhl-sog/majority/flags_log.csv]
+[2026-12-12 07:07:41 PT] DONE: picks picks/20261212_D_0705.csv, gate picks/20261212_D_0705_GATE.csv, sheet sheets/20261212_D_0705_picks.xlsx, post picks/20261212_0705_post.txt

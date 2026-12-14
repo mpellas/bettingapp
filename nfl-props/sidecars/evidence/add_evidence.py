@@ -148,7 +148,12 @@ def main():
         if not pid or pd.isna(team): res.append({}); continue
         sig = E.over_signals(D, pid, mk, pos, team, oppt, S, W, g.home_team, g.away_team, spread, total, roof,
                              temp if temp is not None else np.nan, wind, wtext, line_now=lo[0], line_open=lo[1], extra_status=inj)
-        sig['champ'] = E.champ(r.get('model_p'), r.get('mkt_p'))
+        # 2026-12-05: all_sides_v2 inputs name the no-vig column fair_prob (not mkt_p) and use model_p 0.0 as a 'not comparable'
+        # placeholder; before this the champ signal read 'no model coverage' on every such row. Real model_p / mkt_p unchanged.
+        _mp, _kp = r.get('model_p'), r.get('mkt_p')
+        if _kp is None or pd.isna(_kp): _kp = r.get('fair_prob')
+        if _mp is not None and pd.notna(_mp) and float(_mp) <= 0: _mp = None
+        sig['champ'] = E.champ(_mp, _kp)
         c = E.combine(r.player, str(r.side), float(r.line), mk, sig)
         try:  # 2026-11-09 extra tests: display only, never changes agrees_n
             o = str(r.side).lower().startswith('o'); fp = r.get('fair_prob', r.get('mkt_p'))

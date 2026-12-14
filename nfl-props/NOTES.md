@@ -110,3 +110,5 @@ Confirmed from `data/track/2026_wk09.summary.json`, `data/track/2026_wk10.summar
 - Week 11: 155 of 271 D lines (57.2%) voided for "no closing snapshot C" (`share_started_no_C_capture_failure` = 0.572; 184 voids total; 87 scored after MNF settled).
 
 Weeks 10 and 11 each exceed the prereg kill criterion of 20% of lines voided for missing closes. Two such weeks mean "stop and fix capture." This entry records the user's decision to keep publishing lists and nightly grades while that fix is underway, and to keep weeks 9–11 out of any edge claims.
+
+- Nov 29, 2026 5:14 PM PT: refreshed data/cache/schedules.parquet from nflverse nfldata games.csv (same 7,548 rows and columns; backup schedules.parquet.bak_20261129). The stale Nov 26 cache had wrong week 12 kickoffs (LV@CLE 1:00 PM ET vs actual 8:20 PM ET; TEN@JAX; NE@LAC), which made snaplines void LV@CLE lines as kickoff_moved (found by Tester2). Data cache only; no frozen file, price or close changed.

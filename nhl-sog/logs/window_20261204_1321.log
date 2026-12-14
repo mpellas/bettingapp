@@ -1,0 +1,94 @@
+[2026-12-04 13:21:10 PT] window pass 20261204 tag 1321 (dry_run=0 fliff=1)
+[2026-12-04 13:21:10 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-11-30T00:57:10+00:00)
+[2026-12-04 13:21:10 PT] STEP predict: python3 predict.py 20261204 --window-only --hhmm 1321
+window check at 13:21 PT
+  San Jose Sharks at New York Islanders: IN WINDOW (159 min to drop, D snapshot 159 min out)
+picks/20261204_D.csv merged: 1 game(s) written, 0 game(s) kept byte-identical
+picks/20261204_D_1321.csv 25 lines; 0 with blended EV>0
+             player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+     Brayden Schenn   1.5 -105  -130    0.475 1.690         0.496   -0.070    -0.074 F_top6+PP1           1.080               
+      Tyler Toffoli   1.5 -155  +115    0.566 2.056         0.597   -0.066    -0.071  F_3rd+PP1           1.026               
+       Dmitry Orlov   0.5 -235  +170    0.654 1.323         0.723   -0.062    -0.076      D+PP1           1.006               
+Jean-Gabriel Pageau   1.5 +130  -175    0.406 1.288         0.366   -0.071    -0.063      F_3rd           1.060               
+       Jacob Trouba   1.5 -105  -130    0.475 1.621         0.475   -0.072    -0.072          D           0.991               
+      Darnell Nurse   1.5 +115  -155    0.434 1.634         0.479   -0.063    -0.072          D           0.991               
+          Bo Horvat   3.5 +125  -170    0.414 3.011         0.355   -0.076    -0.064 F_top6+PP1           1.080               
+ Alexander Wennberg   1.5 +165  -230    0.351 1.441         0.418   -0.060    -0.074 F_top6+PP1           1.020               
+        Adam Pelech   1.5 +115  -155    0.434 1.315         0.375   -0.074    -0.063          D           1.028               
+      Tony DeAngelo   1.5 -120  -115    0.505 1.536         0.448   -0.080    -0.069          D           1.028               
+         Ben Hutton   1.5 +115  -155    0.434 1.189         0.332   -0.079    -0.060          D           1.028               
+      Mathew Barzal   2.5 +110  -150    0.442 2.467         0.441   -0.071    -0.071 F_top6+PP1           1.080               
+    Mason Marchment   1.5 -115  -115    0.500 1.954         0.570   -0.059    -0.072     F_top6           1.020               
+    Simon Holmstrom   1.5 -125  -105    0.520 1.467         0.426   -0.072    -0.054     F_top6           1.094     UNDER     
+    Matias Maccelli   1.5 -110  -120    0.490 1.440         0.417   -0.072    -0.058     F_top6           1.094     UNDER     
+      Emil Heineman   1.5 +100  -135    0.465 1.540         0.449   -0.071    -0.068     F_top6           1.094     UNDER     
+        Collin Graf   1.5 +130  -175    0.406 1.228         0.345   -0.073    -0.062     F_top6           1.020               
+         Will Smith   2.5 +140  -190    0.389 2.176         0.368   -0.070    -0.065 F_top6+PP1           1.020               
+      Calum Ritchie   1.5 +130  -175    0.406 1.290         0.367   -0.071    -0.063      F_3rd           1.060               
+       Luca Cagnoni   1.5 -105  -130    0.475 1.580         0.462   -0.073    -0.071          D           0.991               
+  Macklin Celebrini   3.5 +105  -140    0.455 3.397         0.435   -0.069    -0.065 F_top6+PP1           1.020               
+   Matthew Schaefer   2.5 -165  +120    0.578 2.995         0.561   -0.073    -0.070      D+PP1           1.047               
+       Michael Misa   1.5 +120  -160    0.425 1.380         0.397   -0.068    -0.063     F_top6           1.020               
+      Victor Eklund   1.5 +110  -150    0.442 1.401         0.404   -0.075    -0.068 F_top6+PP1           1.080               
+      Ivar Stenberg   1.5 -130  -105    0.525 1.675         0.491   -0.075    -0.069 F_top6+PP1           1.020               
+[2026-12-04 13:21:15 PT] STEP challenger: python3 challenger/predict_challenger.py 20261204 --window-only --picks picks/20261204_D_1321.csv
+/workspace/nhl-sog/challenger/shadow/20261204_D_3386583f18.csv merged: 1 game(s) written, 0 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261204_D_3386583f18_1321.csv 25 lines; skipped []  
+[2026-12-04 13:21:38 PT] STEP shop_gate: python3 shop_gate.py 20261204 D_1321
+picks/20261204_D_1321_GATE.csv 25 lines; 1 vetoed; 0 leans; 24 pass veto; 0 DK-listable
+         player                                  game  line   slot ev_base ev_now pp_base pp_now  pick                                                                                shop_veto
+Matias Maccelli San Jose Sharks at New York Islanders   1.5 F_top6      f3     f3     pp1    pp1   NaN lineup: below recent top-6, today f3; role changed (mixed: history F_top6, today f3/pp1)
+role_change: {'demotion': 5, 'promotion': 2, 'mixed': 1}
+         player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                 role_reason
+  Tyler Toffoli   1.5  F_3rd+PP1     f2    pp1   NaN           False             True                                   role changed (promotion: history F_3rd+PP1, today f2/pp1)
+   Dmitry Orlov   0.5      D+PP1     d3    pp2   NaN            True            False            lineup: off PP1, today pp2; role changed (demotion: history D+PP1, today d3/pp2)
+Mason Marchment   1.5     F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+Matias Maccelli   1.5     F_top6     f3    pp1   NaN            True             True    lineup: below recent top-6, today f3; role changed (mixed: history F_top6, today f3/pp1)
+     Will Smith   2.5 F_top6+PP1     f1    pp2   NaN            True            False       lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f1/pp2)
+   Luca Cagnoni   1.5          D     d3    pp1   NaN           False             True                                           role changed (promotion: history D, today d3/pp1)
+   Michael Misa   1.5     F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+  Victor Eklund   1.5 F_top6+PP1     f1    pp2   NaN            True            False       lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f1/pp2)
+[2026-12-04 13:21:39 PT] STEP recent_form: python3 recent_form.py picks/20261204_D_1321.csv
+                 player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0        Brayden Schenn   1.5    0.475      0.767          0.179             False           0.821               True
+1         Tyler Toffoli   1.5    0.566      1.590          0.472             False           0.528               True
+2          Dmitry Orlov   0.5    0.654      1.298          0.727              True           0.273              False
+3   Jean-Gabriel Pageau   1.5    0.406      1.213          0.342             False           0.658               True
+4          Jacob Trouba   1.5    0.475      1.492          0.440             False           0.560               True
+5         Darnell Nurse   1.5    0.434      1.442          0.423             False           0.577               True
+6             Bo Horvat   3.5    0.414      2.448          0.231             False           0.769               True
+7    Alexander Wennberg   1.5    0.351      1.803          0.538              True           0.462              False
+8           Adam Pelech   1.5    0.434      1.474          0.433             False           0.567               True
+9         Tony DeAngelo   1.5    0.505      1.821          0.543              True           0.457              False
+10           Ben Hutton   1.5    0.434      1.583          0.470              True           0.530              False
+11        Mathew Barzal   2.5    0.442      2.575          0.475              True           0.525              False
+12      Mason Marchment   1.5    0.500      1.636          0.487             False           0.513               True
+13      Simon Holmstrom   1.5    0.520      1.458          0.428             False           0.572               True
+14      Matias Maccelli   1.5    0.490      1.671          0.498              True           0.502              False
+15        Emil Heineman   1.5    0.465      0.791          0.188             False           0.812               True
+16          Collin Graf   1.5    0.406      0.997          0.263             False           0.737               True
+17           Will Smith   2.5    0.389      1.443          0.177             False           0.823               True
+18        Calum Ritchie   1.5    0.406      0.972          0.254             False           0.746               True
+19         Luca Cagnoni   1.5    0.475      1.968          0.585              True           0.415              False
+20    Macklin Celebrini   3.5    0.455      3.655          0.496              True           0.504              False
+21     Matthew Schaefer   2.5    0.578      2.662          0.497             False           0.503               True
+22         Michael Misa   1.5    0.425      1.735          0.518              True           0.482              False
+23        Victor Eklund   1.5    0.442      0.865          0.215             False           0.785               True
+24        Ivar Stenberg   1.5    0.525      1.257          0.358             False           0.642               True
+[2026-12-04 13:21:40 PT] STEP build_sheet: python3 build_sheet.py picks/20261204_D_1321.csv picks/20261204_D_1321_GATE.csv sheets/20261204_D_1321_picks.xlsx --post picks/20261204_1321_post.txt
+post text -> picks/20261204_1321_post.txt
+                player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+13           Bo Horvat  UNDER   3.5           -143    0.645    0.586     0.769  Fliff check     
+14  Alexander Wennberg   OVER   1.5            182    0.418    0.351     0.538  Fliff check     
+33         Collin Graf  UNDER   1.5           -148    0.655    0.594     0.737  Fliff check     
+status
+Skipped        47
+Fliff check     3
+[2026-12-04 13:21:48 PT] STEP fliff_prices: python3 fliff_prices.py 20261204 picks/20261204_1321_post.txt
+Fliff prices, NHL shots on goal, 20261204 (1:21 PM PT):
+- Bo Horvat UNDER 3.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Alexander Wennberg OVER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Collin Graf UNDER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+Credits: 1 of 10 used today; 484 remaining on the account.  csv -> ./fliff_prices/20261204_1321.csv
+[2026-12-04 13:21:49 PT] DONE: picks picks/20261204_D_1321.csv, gate picks/20261204_D_1321_GATE.csv, sheet sheets/20261204_D_1321_picks.xlsx, post picks/20261204_1321_post.txt

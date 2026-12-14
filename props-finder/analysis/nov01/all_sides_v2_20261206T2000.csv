@@ -1,0 +1,600 @@
+status,source,game,team,player,market,line,side,book,price,fair_prob,ev_pct,n_books,sharps,model_p,reason
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,josh allen,pass_yds,229.5,Over,draftkings,-111,0.4979,-5.36,1,,0.0,no books at exact line; 0 sharp book(s) at line; EV -5.36% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,josh allen,pass_yds,229.5,Under,draftkings,-113,0.5021,-5.36,1,,0.4333,no books at exact line; 0 sharp book(s) at line; EV -5.36% < 2; model 43.3% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,tommy devito,pass_yds,173.5,Over,draftkings,-111,0.4989,-5.16,4,pinnacle,,1 sharp book(s) at line; EV -5.16% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,tommy devito,pass_yds,173.5,Under,draftkings,-113,0.5011,-5.55,4,pinnacle,,1 sharp book(s) at line; EV -5.55% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,dj moore,reception_yds,56.5,Over,draftkings,-114,0.497,-6.69,2,,0.0,0 sharp book(s) at line; EV -6.69% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,dj moore,reception_yds,56.5,Under,draftkings,-110,0.503,-3.98,2,,0.6351,0 sharp book(s) at line; EV -3.98% < 2
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,dalton kincaid,reception_yds,39.5,Over,draftkings,-113,0.5011,-5.55,2,,0.0,0 sharp book(s) at line; EV -5.55% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,dalton kincaid,reception_yds,39.5,Under,draftkings,-111,0.4989,-5.16,2,,0.6167,0 sharp book(s) at line; EV -5.16% < 2
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,khalil shakir,reception_yds,36.5,Over,draftkings,-114,0.5042,-5.35,1,,0.5492,no books at exact line; 0 sharp book(s) at line; EV -5.35% < 2; model 54.9% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,khalil shakir,reception_yds,36.5,Under,draftkings,-110,0.4958,-5.35,1,,0.0,no books at exact line; 0 sharp book(s) at line; EV -5.35% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,hunter henry,reception_yds,27.5,Over,draftkings,-112,0.5023,-4.92,6,"fanduel,pinnacle",0.4854,EV -4.92% < 2; model 48.5% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,hunter henry,reception_yds,27.5,Under,draftkings,-112,0.4977,-5.79,6,"fanduel,pinnacle",0.5146,EV -5.79% < 2; model 51.5% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,mack hollins,reception_yds,27.5,Over,draftkings,-109,0.4937,-5.34,3,,0.0,0 sharp book(s) at line; EV -5.34% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,mack hollins,reception_yds,27.5,Under,draftkings,-115,0.5063,-5.34,3,,0.4182,0 sharp book(s) at line; EV -5.34% < 2; model 41.8% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,demario douglas,reception_yds,26.5,Over,draftkings,-112,0.5,-5.36,5,"fanduel,pinnacle",0.5492,EV -5.36% < 2; model 54.9% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,demario douglas,reception_yds,26.5,Under,draftkings,-112,0.5,-5.36,5,"fanduel,pinnacle",0.4508,EV -5.36% < 2; model 45.1% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,rhamondre stevenson,reception_yds,21.5,Over,draftkings,-112,0.4974,-5.85,6,"fanduel,pinnacle",0.4189,EV -5.85% < 2; model 41.9% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,rhamondre stevenson,reception_yds,21.5,Under,draftkings,-112,0.5026,-4.87,6,"fanduel,pinnacle",0.5811,EV -4.87% < 2
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,eli raridon,reception_yds,20.5,Over,draftkings,-109,0.4918,-5.7,2,,0.0,0 sharp book(s) at line; EV -5.70% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,eli raridon,reception_yds,20.5,Under,draftkings,-115,0.5082,-4.98,2,,0.3972,0 sharp book(s) at line; EV -4.98% < 2; model 39.7% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,romeo doubs,reception_yds,19.5,Over,draftkings,-111,0.5,-4.95,3,,0.592,0 sharp book(s) at line; EV -4.95% < 2
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,romeo doubs,reception_yds,19.5,Under,draftkings,-113,0.5,-5.75,3,,0.0,0 sharp book(s) at line; EV -5.75% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,ty johnson,reception_yds,16.5,Over,draftkings,-108,0.5,-3.7,2,,0.4367,0 sharp book(s) at line; EV -3.70% < 2; model 43.7% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,ty johnson,reception_yds,16.5,Under,fliff,-115,0.5,-6.53,2,,0.5633,0 sharp book(s) at line; EV -6.53% < 2
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,dawson knox,reception_yds,8.5,Over,draftkings,-113,0.5021,-5.36,1,,,no books at exact line; 0 sharp book(s) at line; EV -5.36% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,dawson knox,reception_yds,8.5,Under,draftkings,-111,0.4979,-5.36,1,,,no books at exact line; 0 sharp book(s) at line; EV -5.36% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,james cook,reception_yds,5.5,Over,draftkings,-121,0.5178,-5.42,1,,,no books at exact line; 0 sharp book(s) at line; EV -5.42% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,james cook,reception_yds,5.5,Under,draftkings,-104,0.4822,-5.42,1,,,no books at exact line; 0 sharp book(s) at line; EV -5.42% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,james cook,rush_yds,89.5,Over,draftkings,-111,0.5,-4.95,8,"fanduel,pinnacle",0.5835,EV -4.95% < 2
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,james cook,rush_yds,89.5,Under,draftkings,-113,0.5,-5.75,8,"fanduel,pinnacle",0.4165,EV -5.75% < 2; model 41.6% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,rhamondre stevenson,rush_yds,53.5,Over,draftkings,-112,0.5,-5.36,7,"fanduel,pinnacle",0.3966,EV -5.36% < 2; model 39.7% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,rhamondre stevenson,rush_yds,53.5,Under,draftkings,-112,0.5,-5.36,7,"fanduel,pinnacle",0.0,EV -5.36% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,josh allen,rush_yds,26.5,Over,draftkings,-108,0.4913,-5.39,4,,,0 sharp book(s) at line; EV -5.39% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,josh allen,rush_yds,26.5,Under,draftkings,-116,0.5087,-5.27,4,,,0 sharp book(s) at line; EV -5.27% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,tommy devito,rush_yds,17.5,Over,draftkings,-118,0.5114,-5.52,2,,,0 sharp book(s) at line; EV -5.52% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,tommy devito,rush_yds,17.5,Under,draftkings,-106,0.4886,-5.04,2,,,0 sharp book(s) at line; EV -5.04% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,corey kiner,rush_yds,14.5,Over,draftkings,-111,0.5,-4.95,8,"fanduel,pinnacle",0.6143,EV -4.95% < 2
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,corey kiner,rush_yds,14.5,Under,draftkings,-113,0.5,-5.75,8,"fanduel,pinnacle",0.3857,EV -5.75% < 2; model 38.6% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,ray davis,rush_yds,6.5,Over,draftkings,-107,0.4969,-3.87,7,"fanduel,pinnacle",,EV -3.87% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,ray davis,rush_yds,6.5,Under,draftkings,-117,0.5031,-6.69,7,"fanduel,pinnacle",,EV -6.69% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,eli raridon,reception_yds,19.5,Over,fliff,-120,0.5025,-7.87,6,"fanduel,pinnacle",0.6028,EV -7.87% < 2
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,eli raridon,reception_yds,19.5,Under,fliff,-120,0.4975,-8.79,6,"fanduel,pinnacle",0.3972,EV -8.79% < 2; model 39.7% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,mack hollins,reception_yds,25.5,Over,fliff,-125,0.5,-10.0,3,"fanduel,pinnacle",0.5818,EV -10.00% < 2
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,mack hollins,reception_yds,25.5,Under,fliff,-120,0.5,-8.33,3,"fanduel,pinnacle",0.0,EV -8.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,dawson knox,reception_yds,9.5,Over,fliff,-120,0.5,-8.33,7,"fanduel,pinnacle",,EV -8.33% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,dawson knox,reception_yds,9.5,Under,fliff,-120,0.5,-8.33,7,"fanduel,pinnacle",,EV -8.33% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,khalil shakir,reception_yds,39.5,Over,fliff,-120,0.5,-8.33,6,"fanduel,pinnacle",0.0,EV -8.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,khalil shakir,reception_yds,39.5,Under,fliff,-120,0.5,-8.33,6,"fanduel,pinnacle",0.4508,EV -8.33% < 2; model 45.1% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,tommy devito,rush_yds,19.5,Over,fliff,-115,0.5,-6.52,6,"fanduel,pinnacle",,EV -6.52% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,tommy devito,rush_yds,19.5,Under,fliff,-125,0.5,-10.0,6,"fanduel,pinnacle",,EV -10.00% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,josh allen,rush_yds,25.5,Over,fliff,-125,0.5046,-9.17,3,"fanduel,pinnacle",,EV -9.17% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,josh allen,rush_yds,25.5,Under,fliff,-120,0.4954,-9.17,3,"fanduel,pinnacle",,EV -9.17% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,james cook,reception_yds,6.5,Over,fliff,-120,0.5111,-6.31,3,,,0 sharp book(s) at line; EV -6.31% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,james cook,reception_yds,6.5,Under,fliff,-125,0.4889,-11.99,3,,,0 sharp book(s) at line; EV -11.99% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,josh allen,pass_yds,228.5,Over,fliff,-120,0.5051,-7.41,2,,0.5667,0 sharp book(s) at line; EV -7.41% < 2
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,josh allen,pass_yds,228.5,Under,fliff,-120,0.4949,-9.26,2,,0.4333,0 sharp book(s) at line; EV -9.26% < 2; model 43.3% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,tommy devito,pass_yds,170.5,Over,fliff,-120,0.5,-8.33,1,,,no books at exact line; 0 sharp book(s) at line; EV -8.33% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,tommy devito,pass_yds,170.5,Under,fliff,-120,0.5,-8.33,1,,,no books at exact line; 0 sharp book(s) at line; EV -8.33% < 2; not in model universe
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,dj moore,reception_yds,54.5,Over,fliff,-125,0.5046,-9.17,1,,0.3649,no books at exact line; 0 sharp book(s) at line; EV -9.17% < 2; model 36.5% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,dj moore,reception_yds,54.5,Under,fliff,-120,0.4954,-9.17,1,,0.0,no books at exact line; 0 sharp book(s) at line; EV -9.17% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,dalton kincaid,reception_yds,37.5,Over,fliff,-115,0.5054,-5.51,2,,0.3833,0 sharp book(s) at line; EV -5.51% < 2; model 38.3% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,BUF,dalton kincaid,reception_yds,37.5,Under,fliff,-125,0.4946,-10.97,2,,0.0,0 sharp book(s) at line; EV -10.97% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,demario douglas,reception_yds,25.5,Over,fliff,-120,0.4954,-9.17,1,,0.5492,no books at exact line; 0 sharp book(s) at line; EV -9.17% < 2; model 54.9% < 55.0%
+fail,DK/Fliff,Buffalo Bills @ New England Patriots,NE,demario douglas,reception_yds,25.5,Under,fliff,-125,0.5046,-9.17,1,,0.0,no books at exact line; 0 sharp book(s) at line; EV -9.17% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,bo nix,pass_yds,204.5,Over,draftkings,-111,0.4989,-5.16,4,,0.5508,0 sharp book(s) at line; EV -5.16% < 2
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,bo nix,pass_yds,204.5,Under,draftkings,-113,0.5011,-5.55,4,,0.4492,0 sharp book(s) at line; EV -5.55% < 2; model 44.9% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,kyle mccord,pass_yds,138.5,Over,draftkings,-112,0.5,-5.36,5,,0.7041,0 sharp book(s) at line; EV -5.36% < 2
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,kyle mccord,pass_yds,138.5,Under,draftkings,-112,0.5,-5.36,5,,0.0,0 sharp book(s) at line; EV -5.36% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,jaylen waddle,reception_yds,40.5,Over,draftkings,-112,0.5,-5.36,4,,0.4437,0 sharp book(s) at line; EV -5.36% < 2; model 44.4% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,jaylen waddle,reception_yds,40.5,Under,draftkings,-112,0.5,-5.36,4,,0.5563,0 sharp book(s) at line; EV -5.36% < 2
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,caleb douglas,reception_yds,38.5,Over,draftkings,-113,0.5011,-5.55,6,"fanduel,pinnacle",0.5509,EV -5.55% < 2
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,caleb douglas,reception_yds,38.5,Under,draftkings,-111,0.4989,-5.16,6,"fanduel,pinnacle",0.0,EV -5.16% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,greg dulcich,reception_yds,24.5,Over,draftkings,-116,0.5084,-5.33,5,,0.5339,0 sharp book(s) at line; EV -5.33% < 2; model 53.4% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,greg dulcich,reception_yds,24.5,Under,draftkings,-108,0.4916,-5.33,5,,0.0,0 sharp book(s) at line; EV -5.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,courtland sutton,reception_yds,24.5,Over,draftkings,-115,0.5063,-5.34,5,pinnacle,0.5085,1 sharp book(s) at line; EV -5.34% < 2; model 50.9% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,courtland sutton,reception_yds,24.5,Under,draftkings,-109,0.4937,-5.34,5,pinnacle,0.0,1 sharp book(s) at line; EV -5.34% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,pat bryant,reception_yds,24.5,Over,draftkings,-115,0.5101,-4.63,3,,0.5335,0 sharp book(s) at line; EV -4.63% < 2; model 53.4% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,pat bryant,reception_yds,24.5,Under,draftkings,-109,0.4899,-6.07,3,,0.4665,0 sharp book(s) at line; EV -6.07% < 2; model 46.6% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,chris bell,reception_yds,18.5,Over,draftkings,-113,0.5,-5.75,7,"fanduel,pinnacle",,EV -5.75% < 2; not in model universe
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,chris bell,reception_yds,18.5,Under,draftkings,-111,0.5,-4.95,7,"fanduel,pinnacle",,EV -4.95% < 2; not in model universe
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,rj harvey,reception_yds,18.5,Over,draftkings,-111,0.4989,-5.16,2,,0.4692,0 sharp book(s) at line; EV -5.16% < 2; model 46.9% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,rj harvey,reception_yds,18.5,Under,draftkings,-113,0.5011,-5.55,2,,0.5308,0 sharp book(s) at line; EV -5.55% < 2; model 53.1% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,evan engram,reception_yds,18.5,Over,draftkings,-108,0.4899,-5.65,4,,0.0,0 sharp book(s) at line; EV -5.65% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,evan engram,reception_yds,18.5,Under,draftkings,-116,0.5101,-5.01,4,,0.4744,0 sharp book(s) at line; EV -5.01% < 2; model 47.4% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,jonah coleman,reception_yds,16.5,Over,draftkings,-113,0.5,-5.75,7,"fanduel,pinnacle",0.5807,EV -5.75% < 2
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,jonah coleman,reception_yds,16.5,Under,draftkings,-111,0.5,-4.95,7,"fanduel,pinnacle",0.0,EV -4.95% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,ollie gordon,reception_yds,14.5,Over,fliff,-115,0.5025,-6.05,8,"fanduel,pinnacle",,EV -6.05% < 2; not in model universe
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,ollie gordon,reception_yds,14.5,Under,draftkings,-106,0.4975,-3.32,8,"fanduel,pinnacle",,EV -3.32% < 2; not in model universe
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,kevin coleman,reception_yds,12.5,Over,draftkings,-107,0.4897,-5.26,5,,,0 sharp book(s) at line; EV -5.26% < 2; not in model universe
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,kevin coleman,reception_yds,12.5,Under,draftkings,-118,0.5103,-5.73,5,,,0 sharp book(s) at line; EV -5.73% < 2; not in model universe
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,jonah coleman,rush_yds,78.5,Over,draftkings,-110,0.4979,-4.95,2,,0.2665,0 sharp book(s) at line; EV -4.95% < 2; model 26.7% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,jonah coleman,rush_yds,78.5,Under,draftkings,-114,0.5021,-5.74,2,,0.0,0 sharp book(s) at line; EV -5.74% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,ollie gordon,rush_yds,51.5,Over,draftkings,-113,0.5,-5.75,3,,0.6131,0 sharp book(s) at line; EV -5.75% < 2
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,ollie gordon,rush_yds,51.5,Under,draftkings,-111,0.5,-4.95,3,,0.3869,0 sharp book(s) at line; EV -4.95% < 2; model 38.7% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,rj harvey,rush_yds,16.5,Over,draftkings,-107,0.4897,-5.27,2,,0.4553,0 sharp book(s) at line; EV -5.27% < 2; model 45.5% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,rj harvey,rush_yds,16.5,Under,draftkings,-117,0.5103,-5.35,2,,0.5447,0 sharp book(s) at line; EV -5.35% < 2; model 54.5% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,bo nix,rush_yds,7.5,Over,draftkings,-117,0.5095,-5.51,5,fanduel,,1 sharp book(s) at line; EV -5.51% < 2; not in model universe
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,bo nix,rush_yds,7.5,Under,draftkings,-107,0.4905,-5.1,5,fanduel,,1 sharp book(s) at line; EV -5.10% < 2; not in model universe
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,evan engram,reception_yds,16.5,Over,fliff,-120,0.5,-8.33,5,"fanduel,pinnacle",0.5256,EV -8.33% < 2; model 52.6% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,evan engram,reception_yds,16.5,Under,fliff,-120,0.5,-8.33,5,"fanduel,pinnacle",0.0,EV -8.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,greg dulcich,reception_yds,23.5,Over,fliff,-125,0.5095,-8.29,3,fanduel,0.5339,1 sharp book(s) at line; EV -8.29% < 2; model 53.4% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,greg dulcich,reception_yds,23.5,Under,fliff,-115,0.4905,-8.29,3,fanduel,0.0,1 sharp book(s) at line; EV -8.29% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,pat bryant,reception_yds,25.5,Over,fliff,-125,0.5,-10.0,5,"fanduel,pinnacle",0.0,EV -10.00% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,pat bryant,reception_yds,25.5,Under,fliff,-120,0.5,-8.33,5,"fanduel,pinnacle",0.4665,EV -8.33% < 2; model 46.6% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,courtland sutton,reception_yds,23.5,Over,fliff,-120,0.5,-8.33,3,fanduel,0.5085,1 sharp book(s) at line; EV -8.33% < 2; model 50.9% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,courtland sutton,reception_yds,23.5,Under,fliff,-120,0.5,-8.33,3,fanduel,0.0,1 sharp book(s) at line; EV -8.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,jonah coleman,rush_yds,76.5,Over,fliff,-120,0.5,-8.33,4,"fanduel,pinnacle",0.2665,EV -8.33% < 2; model 26.7% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,jonah coleman,rush_yds,76.5,Under,fliff,-120,0.5,-8.33,4,"fanduel,pinnacle",0.0,EV -8.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,rj harvey,rush_yds,15.5,Over,fliff,-120,0.5026,-7.86,6,"fanduel,pinnacle",0.4553,EV -7.86% < 2; model 45.5% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,rj harvey,rush_yds,15.5,Under,fliff,-125,0.4974,-10.46,6,"fanduel,pinnacle",0.0,EV -10.46% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,rj harvey,reception_yds,17.5,Over,fliff,-120,0.4969,-8.9,3,,0.4692,0 sharp book(s) at line; EV -8.90% < 2; model 46.9% < 55.0%
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,rj harvey,reception_yds,17.5,Under,fliff,-125,0.5031,-9.44,3,,0.0,0 sharp book(s) at line; EV -9.44% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,bo nix,pass_yds,200.5,Over,fliff,-120,0.5,-8.33,1,,0.5508,no books at exact line; 0 sharp book(s) at line; EV -8.33% < 2
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,DEN,bo nix,pass_yds,200.5,Under,fliff,-120,0.5,-8.33,1,,0.0,no books at exact line; 0 sharp book(s) at line; EV -8.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,kyle mccord,pass_yds,139.5,Over,fliff,-120,0.5,-8.33,1,,0.7041,no books at exact line; 0 sharp book(s) at line; EV -8.33% < 2
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,kyle mccord,pass_yds,139.5,Under,fliff,-120,0.5,-8.33,1,,0.0,no books at exact line; 0 sharp book(s) at line; EV -8.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,chris bell,reception_yds,17.5,Over,fliff,-125,0.5046,-9.17,1,,,no books at exact line; 0 sharp book(s) at line; EV -9.17% < 2; not in model universe
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,chris bell,reception_yds,17.5,Under,fliff,-120,0.4954,-9.17,1,,,no books at exact line; 0 sharp book(s) at line; EV -9.17% < 2; not in model universe
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,kevin coleman,reception_yds,11.5,Over,fliff,-115,0.4905,-8.29,1,,,no books at exact line; 0 sharp book(s) at line; EV -8.29% < 2; not in model universe
+fail,DK/Fliff,Miami Dolphins @ Denver Broncos,MIA,kevin coleman,reception_yds,11.5,Under,fliff,-125,0.5095,-8.29,1,,,no books at exact line; 0 sharp book(s) at line; EV -8.29% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,kirk cousins,pass_yds,241.5,Over,draftkings,-111,0.4989,-5.16,4,,0.0,0 sharp book(s) at line; EV -5.16% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,kirk cousins,pass_yds,241.5,Under,draftkings,-113,0.5011,-5.55,4,,0.4378,0 sharp book(s) at line; EV -5.55% < 2; model 43.8% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,bryce young,pass_yds,227.5,Over,draftkings,-112,0.5,-5.36,2,,0.0,0 sharp book(s) at line; EV -5.36% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,bryce young,pass_yds,227.5,Under,draftkings,-112,0.5,-5.36,2,,0.479,0 sharp book(s) at line; EV -5.36% < 2; model 47.9% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,justin jefferson,reception_yds,86.5,Over,draftkings,-110,0.4958,-5.35,1,,0.0,injury Out; no books at exact line; 0 sharp book(s) at line; EV -5.35% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,justin jefferson,reception_yds,86.5,Under,draftkings,-114,0.5042,-5.35,1,,0.706,injury Out; no books at exact line; 0 sharp book(s) at line; EV -5.35% < 2
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,tetairoa mcmillan,reception_yds,59.5,Over,draftkings,-110,0.5,-4.55,6,fanduel,0.0,1 sharp book(s) at line; EV -4.55% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,tetairoa mcmillan,reception_yds,59.5,Under,draftkings,-114,0.5,-6.14,6,fanduel,0.5103,1 sharp book(s) at line; EV -6.14% < 2; model 51.0% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,jalen coker,reception_yds,48.5,Over,draftkings,-114,0.5,-6.14,4,,0.0,0 sharp book(s) at line; EV -6.14% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,jalen coker,reception_yds,48.5,Under,draftkings,-110,0.5,-4.55,4,,0.5574,0 sharp book(s) at line; EV -4.55% < 2
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,t j hockenson,reception_yds,47.5,Over,draftkings,-114,0.5021,-5.74,2,,0.3502,0 sharp book(s) at line; EV -5.74% < 2; model 35.0% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,t j hockenson,reception_yds,47.5,Under,draftkings,-110,0.4979,-4.95,2,,0.6498,0 sharp book(s) at line; EV -4.95% < 2
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,jordan addison,reception_yds,44.5,Over,draftkings,-109,0.5019,-3.76,2,,0.43,0 sharp book(s) at line; EV -3.76% < 2; model 43.0% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,jordan addison,reception_yds,44.5,Under,draftkings,-115,0.4981,-6.88,2,,0.57,0 sharp book(s) at line; EV -6.88% < 2
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,darren waller,reception_yds,22.5,Over,draftkings,-110,0.5,-4.55,5,pinnacle,0.0,1 sharp book(s) at line; EV -4.55% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,darren waller,reception_yds,22.5,Under,draftkings,-114,0.5,-6.14,5,pinnacle,0.5014,1 sharp book(s) at line; EV -6.14% < 2; model 50.1% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,tommy tremble,reception_yds,18.5,Over,draftkings,-108,0.4916,-5.33,3,,,0 sharp book(s) at line; EV -5.33% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,tommy tremble,reception_yds,18.5,Under,draftkings,-116,0.5084,-5.33,3,,,0 sharp book(s) at line; EV -5.33% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,chuba hubbard,reception_yds,16.5,Over,draftkings,-111,0.5,-4.95,7,"fanduel,pinnacle",0.5369,EV -4.95% < 2; model 53.7% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,chuba hubbard,reception_yds,16.5,Under,draftkings,-113,0.5,-5.75,7,"fanduel,pinnacle",0.4631,EV -5.75% < 2; model 46.3% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,mitchell evans,reception_yds,11.5,Over,draftkings,-116,0.5093,-5.17,6,fanduel,,1 sharp book(s) at line; EV -5.17% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,mitchell evans,reception_yds,11.5,Under,draftkings,-108,0.4907,-5.49,6,fanduel,,1 sharp book(s) at line; EV -5.49% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,aaron jones,reception_yds,7.5,Over,draftkings,-114,0.5,-6.14,8,"fanduel,pinnacle",,EV -6.14% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,aaron jones,reception_yds,7.5,Under,draftkings,-110,0.5,-4.55,8,"fanduel,pinnacle",,EV -4.55% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,john metchie,reception_yds,7.5,Over,draftkings,-106,0.4873,-5.29,3,fanduel,,1 sharp book(s) at line; EV -5.29% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,john metchie,reception_yds,7.5,Under,draftkings,-118,0.5127,-5.29,3,fanduel,,1 sharp book(s) at line; EV -5.29% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,jordan mason,reception_yds,3.5,Over,draftkings,-110,0.4958,-5.35,3,,,0 sharp book(s) at line; EV -5.35% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,jordan mason,reception_yds,3.5,Under,draftkings,-114,0.5042,-5.35,3,,,0 sharp book(s) at line; EV -5.35% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,chuba hubbard,rush_yds,72.5,Over,draftkings,-113,0.5021,-5.36,1,,0.0,no books at exact line; 0 sharp book(s) at line; EV -5.36% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,chuba hubbard,rush_yds,72.5,Under,draftkings,-111,0.4979,-5.36,1,,0.3672,no books at exact line; 0 sharp book(s) at line; EV -5.36% < 2; model 36.7% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,jordan mason,rush_yds,58.5,Over,draftkings,-110,0.4826,-7.87,2,,0.0,0 sharp book(s) at line; EV -7.87% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,jordan mason,rush_yds,58.5,Under,draftkings,-114,0.5174,-2.87,2,,0.5324,0 sharp book(s) at line; EV -2.87% < 2; model 53.2% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,aaron jones,rush_yds,39.5,Over,draftkings,-114,0.5042,-5.35,5,,0.4953,0 sharp book(s) at line; EV -5.35% < 2; model 49.5% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,aaron jones,rush_yds,39.5,Under,draftkings,-110,0.4958,-5.35,5,,0.0,0 sharp book(s) at line; EV -5.35% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,jonathon brooks,rush_yds,6.5,Over,draftkings,-105,0.4949,-3.37,6,"fanduel,pinnacle",,EV -3.37% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,jonathon brooks,rush_yds,6.5,Under,draftkings,-120,0.5051,-7.41,6,"fanduel,pinnacle",,EV -7.41% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,bryce young,rush_yds,2.5,Over,draftkings,-122,0.5101,-7.17,5,"fanduel,pinnacle",,EV -7.17% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,bryce young,rush_yds,2.5,Under,draftkings,-103,0.4899,-3.45,5,"fanduel,pinnacle",,EV -3.45% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,kirk cousins,rush_yds,0.5,Over,draftkings,102,0.4797,-3.1,5,"fanduel,pinnacle",,EV -3.10% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,kirk cousins,rush_yds,0.5,Under,draftkings,-128,0.5203,-7.32,5,"fanduel,pinnacle",,EV -7.32% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,tommy tremble,reception_yds,17.5,Over,fliff,-115,0.5,-6.52,4,fanduel,,1 sharp book(s) at line; EV -6.52% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,tommy tremble,reception_yds,17.5,Under,fliff,-125,0.5,-10.0,4,fanduel,,1 sharp book(s) at line; EV -10.00% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,t j hockenson,reception_yds,46.5,Over,fliff,-120,0.5,-8.33,7,"fanduel,pinnacle",0.3502,EV -8.33% < 2; model 35.0% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,t j hockenson,reception_yds,46.5,Under,fliff,-120,0.5,-8.33,7,"fanduel,pinnacle",0.0,EV -8.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,jordan mason,rush_yds,54.5,Over,fliff,-125,0.5028,-9.5,4,"fanduel,pinnacle",0.4676,EV -9.50% < 2; model 46.8% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,jordan mason,rush_yds,54.5,Under,fliff,-120,0.4972,-8.84,4,"fanduel,pinnacle",0.0,EV -8.84% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,darren waller,reception_yds,21.5,Over,fliff,-125,0.5043,-9.23,2,,0.4986,0 sharp book(s) at line; EV -9.23% < 2; model 49.9% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,darren waller,reception_yds,21.5,Under,fliff,-115,0.4957,-7.32,2,,0.5014,0 sharp book(s) at line; EV -7.32% < 2; model 50.1% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,chuba hubbard,rush_yds,69.5,Over,fliff,-120,0.5203,-4.61,3,,0.6328,0 sharp book(s) at line; EV -4.61% < 2
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,chuba hubbard,rush_yds,69.5,Under,fliff,-120,0.4797,-12.06,3,,0.0,0 sharp book(s) at line; EV -12.06% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,kirk cousins,pass_yds,239.5,Over,fliff,-120,0.5,-8.33,1,,0.0,no books at exact line; 0 sharp book(s) at line; EV -8.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,kirk cousins,pass_yds,239.5,Under,fliff,-120,0.5,-8.33,1,,0.4378,no books at exact line; 0 sharp book(s) at line; EV -8.33% < 2; model 43.8% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,bryce young,pass_yds,224.5,Over,fliff,-120,0.5,-8.33,2,,0.521,0 sharp book(s) at line; EV -8.33% < 2; model 52.1% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,bryce young,pass_yds,224.5,Under,fliff,-120,0.5,-8.33,2,,0.0,0 sharp book(s) at line; EV -8.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,justin jefferson,reception_yds,83.5,Over,fliff,-120,0.5,-8.33,2,,0.294,injury Out; 0 sharp book(s) at line; EV -8.33% < 2; model 29.4% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,justin jefferson,reception_yds,83.5,Under,fliff,-120,0.5,-8.33,2,,0.0,injury Out; 0 sharp book(s) at line; EV -8.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,tetairoa mcmillan,reception_yds,58.5,Over,fliff,-120,0.4918,-9.84,2,pinnacle,0.4897,1 sharp book(s) at line; EV -9.84% < 2; model 49.0% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,tetairoa mcmillan,reception_yds,58.5,Under,fliff,-125,0.5082,-8.52,2,pinnacle,0.5103,1 sharp book(s) at line; EV -8.52% < 2; model 51.0% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,jalen coker,reception_yds,47.5,Over,fliff,-120,0.4977,-8.75,2,pinnacle,0.4426,1 sharp book(s) at line; EV -8.75% < 2; model 44.3% < 55.0%
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,jalen coker,reception_yds,47.5,Under,fliff,-125,0.5023,-9.59,2,pinnacle,0.5574,1 sharp book(s) at line; EV -9.59% < 2
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,jordan addison,reception_yds,46.5,Over,fliff,-120,0.5,-8.33,1,,0.0,no books at exact line; 0 sharp book(s) at line; EV -8.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,MIN,jordan addison,reception_yds,46.5,Under,fliff,-120,0.5,-8.33,1,,0.57,no books at exact line; 0 sharp book(s) at line; EV -8.33% < 2
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,mitchell evans,reception_yds,10.5,Over,fliff,-120,0.5153,-5.53,2,,,0 sharp book(s) at line; EV -5.53% < 2; not in model universe
+fail,DK/Fliff,Carolina Panthers @ Minnesota Vikings,CAR,mitchell evans,reception_yds,10.5,Under,fliff,-120,0.4847,-11.14,2,,,0 sharp book(s) at line; EV -11.14% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,joe milton,pass_yds,205.5,Over,draftkings,-111,0.4989,-5.16,2,,0.4125,0 sharp book(s) at line; EV -5.16% < 2; model 41.2% < 55.0%
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,joe milton,pass_yds,205.5,Under,draftkings,-113,0.5011,-5.55,2,,0.0,0 sharp book(s) at line; EV -5.55% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,kedon slovis,pass_yds,182.5,Over,draftkings,-111,0.4989,-5.16,2,,,0 sharp book(s) at line; EV -5.16% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,kedon slovis,pass_yds,182.5,Under,draftkings,-113,0.5011,-5.55,2,,,0 sharp book(s) at line; EV -5.55% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,devonta smith,reception_yds,71.5,Over,draftkings,-110,0.5,-4.55,6,"fanduel,pinnacle",0.3247,EV -4.55% < 2; model 32.5% < 55.0%
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,devonta smith,reception_yds,71.5,Under,draftkings,-114,0.5,-6.14,6,"fanduel,pinnacle",0.0,EV -6.14% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,trey mcbride,reception_yds,54.5,Over,draftkings,-113,0.5,-5.75,7,"fanduel,pinnacle",0.0,EV -5.75% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,trey mcbride,reception_yds,54.5,Under,draftkings,-111,0.5,-4.95,7,"fanduel,pinnacle",0.4654,EV -4.95% < 2; model 46.5% < 55.0%
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,makai lemon,reception_yds,36.5,Over,draftkings,-114,0.5021,-5.74,2,,0.5472,0 sharp book(s) at line; EV -5.74% < 2; model 54.7% < 55.0%
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,makai lemon,reception_yds,36.5,Under,draftkings,-110,0.4979,-4.95,2,,0.0,0 sharp book(s) at line; EV -4.95% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,simi fehoko,reception_yds,30.5,Over,draftkings,-114,0.5,-6.14,4,,,0 sharp book(s) at line; EV -6.14% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,simi fehoko,reception_yds,30.5,Under,draftkings,-110,0.5,-4.55,4,,,0 sharp book(s) at line; EV -4.55% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,darius cooper,reception_yds,24.5,Over,draftkings,-115,0.5077,-5.09,6,fanduel,0.5141,1 sharp book(s) at line; EV -5.09% < 2; model 51.4% < 55.0%
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,darius cooper,reception_yds,24.5,Under,draftkings,-109,0.4923,-5.6,6,fanduel,0.4859,1 sharp book(s) at line; EV -5.60% < 2; model 48.6% < 55.0%
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,harrison wallace,reception_yds,24.5,Over,draftkings,-111,0.5,-4.95,6,"fanduel,pinnacle",0.0,EV -4.95% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,harrison wallace,reception_yds,24.5,Under,draftkings,-113,0.5,-5.75,6,"fanduel,pinnacle",0.5857,EV -5.75% < 2
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,zach ertz,reception_yds,11.5,Over,draftkings,-113,0.5026,-5.26,4,,,0 sharp book(s) at line; EV -5.26% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,zach ertz,reception_yds,11.5,Under,draftkings,-111,0.4974,-5.45,4,,,0 sharp book(s) at line; EV -5.45% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,eli stowers,reception_yds,9.5,Over,draftkings,-114,0.5031,-5.56,3,,,0 sharp book(s) at line; EV -5.56% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,eli stowers,reception_yds,9.5,Under,draftkings,-110,0.4969,-5.14,3,,,0 sharp book(s) at line; EV -5.14% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,tyler allgeier,reception_yds,9.5,Over,draftkings,-113,0.5011,-5.55,4,,,0 sharp book(s) at line; EV -5.55% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,tyler allgeier,reception_yds,9.5,Under,draftkings,-111,0.4989,-5.16,4,,,0 sharp book(s) at line; EV -5.16% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,elijah higgins,reception_yds,9.5,Over,draftkings,-107,0.4897,-5.27,2,,,0 sharp book(s) at line; EV -5.27% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,elijah higgins,reception_yds,9.5,Under,draftkings,-117,0.5103,-5.35,2,,,0 sharp book(s) at line; EV -5.35% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,elijah moore,reception_yds,6.5,Over,draftkings,-116,0.5084,-5.33,5,fanduel,,1 sharp book(s) at line; EV -5.33% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,elijah moore,reception_yds,6.5,Under,draftkings,-108,0.4916,-5.33,5,fanduel,,1 sharp book(s) at line; EV -5.33% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,will shipley,reception_yds,6.5,Over,draftkings,-111,0.4989,-5.16,2,,,0 sharp book(s) at line; EV -5.16% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,will shipley,reception_yds,6.5,Under,draftkings,-113,0.5011,-5.55,2,,,0 sharp book(s) at line; EV -5.55% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,saquon barkley,reception_yds,5.5,Over,draftkings,-106,0.4877,-5.22,7,"fanduel,pinnacle",,EV -5.22% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,saquon barkley,reception_yds,5.5,Under,draftkings,-119,0.5123,-5.72,7,"fanduel,pinnacle",,EV -5.72% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,tyler allgeier,rush_yds,62.5,Over,draftkings,-112,0.5,-5.36,6,"fanduel,pinnacle",0.3942,EV -5.36% < 2; model 39.4% < 55.0%
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,tyler allgeier,rush_yds,62.5,Under,draftkings,-112,0.5,-5.36,6,"fanduel,pinnacle",0.6058,EV -5.36% < 2
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,saquon barkley,rush_yds,55.5,Over,draftkings,-111,0.4989,-5.16,2,,0.0,0 sharp book(s) at line; EV -5.16% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,saquon barkley,rush_yds,55.5,Under,draftkings,-113,0.5011,-5.55,2,,0.5608,0 sharp book(s) at line; EV -5.55% < 2
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,joe milton,rush_yds,27.5,Over,draftkings,-109,0.4937,-5.34,3,,,0 sharp book(s) at line; EV -5.34% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,joe milton,rush_yds,27.5,Under,draftkings,-115,0.5063,-5.34,3,,,0 sharp book(s) at line; EV -5.34% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,will shipley,rush_yds,21.5,Over,draftkings,-109,0.4918,-5.7,2,,,0 sharp book(s) at line; EV -5.70% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,will shipley,rush_yds,21.5,Under,draftkings,-115,0.5082,-4.98,2,,,0 sharp book(s) at line; EV -4.98% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,evan hull,rush_yds,8.5,Over,draftkings,-106,0.4905,-4.67,5,fanduel,,1 sharp book(s) at line; EV -4.67% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,evan hull,rush_yds,8.5,Under,draftkings,-118,0.5095,-5.88,5,fanduel,,1 sharp book(s) at line; EV -5.88% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,kedon slovis,rush_yds,5.5,Over,draftkings,-107,0.5,-3.27,5,fanduel,,1 sharp book(s) at line; EV -3.27% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,kedon slovis,rush_yds,5.5,Under,draftkings,-118,0.5,-7.63,5,fanduel,,1 sharp book(s) at line; EV -7.63% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,kedon slovis,pass_yds,177.5,Over,fliff,-120,0.5022,-7.94,4,"fanduel,pinnacle",,EV -7.94% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,kedon slovis,pass_yds,177.5,Under,fliff,-120,0.4978,-8.73,4,"fanduel,pinnacle",,EV -8.73% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,joe milton,pass_yds,210.5,Over,fliff,-120,0.5,-8.33,3,"fanduel,pinnacle",0.0,EV -8.33% < 2; line harder than model line_D for this side
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,joe milton,pass_yds,210.5,Under,fliff,-120,0.5,-8.33,3,"fanduel,pinnacle",0.5875,EV -8.33% < 2
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,simi fehoko,reception_yds,29.5,Over,fliff,-120,0.5,-8.33,4,"fanduel,pinnacle",,EV -8.33% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,simi fehoko,reception_yds,29.5,Under,fliff,-120,0.5,-8.33,4,"fanduel,pinnacle",,EV -8.33% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,tyler allgeier,reception_yds,8.5,Over,fliff,-125,0.5045,-9.2,4,"fanduel,pinnacle",,EV -9.20% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,tyler allgeier,reception_yds,8.5,Under,fliff,-120,0.4955,-9.15,4,"fanduel,pinnacle",,EV -9.15% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,makai lemon,reception_yds,37.5,Over,fliff,-120,0.5062,-7.2,4,"fanduel,pinnacle",0.5472,EV -7.20% < 2; model 54.7% < 55.0%
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,makai lemon,reception_yds,37.5,Under,fliff,-120,0.4938,-9.46,4,"fanduel,pinnacle",0.4528,EV -9.46% < 2; model 45.3% < 55.0%
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,zach ertz,reception_yds,10.5,Over,fliff,-125,0.5095,-8.29,3,"fanduel,pinnacle",,EV -8.29% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,zach ertz,reception_yds,10.5,Under,fliff,-115,0.4905,-8.29,3,"fanduel,pinnacle",,EV -8.29% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,elijah higgins,reception_yds,8.5,Over,fliff,-120,0.5082,-6.83,7,"fanduel,pinnacle",,EV -6.83% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,elijah higgins,reception_yds,8.5,Under,fliff,-120,0.4918,-9.84,7,"fanduel,pinnacle",,EV -9.84% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,eli stowers,reception_yds,8.5,Over,fliff,-120,0.5051,-7.41,4,fanduel,,1 sharp book(s) at line; EV -7.41% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,eli stowers,reception_yds,8.5,Under,fliff,-120,0.4949,-9.26,4,fanduel,,1 sharp book(s) at line; EV -9.26% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,will shipley,rush_yds,19.5,Over,fliff,-120,0.5,-8.33,7,"fanduel,pinnacle",,EV -8.33% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,will shipley,rush_yds,19.5,Under,fliff,-120,0.5,-8.33,7,"fanduel,pinnacle",,EV -8.33% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,joe milton,rush_yds,25.5,Over,fliff,-125,0.5,-10.0,5,"fanduel,pinnacle",,EV -10.00% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,joe milton,rush_yds,25.5,Under,fliff,-115,0.5,-6.52,5,"fanduel,pinnacle",,EV -6.52% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,saquon barkley,rush_yds,51.5,Over,fliff,-120,0.5,-8.33,3,"fanduel,pinnacle",0.4392,EV -8.33% < 2; model 43.9% < 55.0%
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,saquon barkley,rush_yds,51.5,Under,fliff,-120,0.5,-8.33,3,"fanduel,pinnacle",0.5608,EV -8.33% < 2
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,elijah moore,reception_yds,7.5,Over,fliff,-115,0.4905,-8.29,1,,,no books at exact line; 0 sharp book(s) at line; EV -8.29% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,PHI,elijah moore,reception_yds,7.5,Under,fliff,-125,0.5095,-8.29,1,,,no books at exact line; 0 sharp book(s) at line; EV -8.29% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,kedon slovis,rush_yds,6.5,Over,fliff,-110,0.481,-8.17,1,,,no books at exact line; 0 sharp book(s) at line; EV -8.17% < 2; not in model universe
+fail,DK/Fliff,Philadelphia Eagles @ Arizona Cardinals,ARI,kedon slovis,rush_yds,6.5,Under,fliff,-130,0.519,-8.17,1,,,no books at exact line; 0 sharp book(s) at line; EV -8.17% < 2; not in model universe
+fail,PrizePicks,,JAX,trevor lawrence,pass_yds,240.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,JAX,trevor lawrence,pass_yds,240.5,Under,prizepicks,,,,0,,0.1823,no books at exact line; 0 sharp book(s) at line; model 18.2% < 54.2%
+fail,PrizePicks,,,dan jones,pass_yds,192.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,dan jones,pass_yds,192.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,parker washington,reception_yds,67.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,parker washington,reception_yds,67.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,brenton strange,reception_yds,41.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,brenton strange,reception_yds,41.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,tyler warren,reception_yds,40.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,tyler warren,reception_yds,40.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,SF,keenan allen,reception_yds,37.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,SF,keenan allen,reception_yds,37.5,Under,prizepicks,,,,0,,0.5165,no books at exact line; 0 sharp book(s) at line; model 51.6% < 54.2%
+fail,PrizePicks,,JAX,jakobi meyers,reception_yds,35.5,Over,prizepicks,,,,0,,0.4604,no books at exact line; 0 sharp book(s) at line; model 46.0% < 54.2%
+fail,PrizePicks,,JAX,jakobi meyers,reception_yds,35.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,KC,josh downs,reception_yds,32.5,Over,prizepicks,,,,0,,0.351,no books at exact line; 0 sharp book(s) at line; model 35.1% < 54.2%
+fail,PrizePicks,,KC,josh downs,reception_yds,32.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,,laquon treadwell,reception_yds,23.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,laquon treadwell,reception_yds,23.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jonathan taylor,reception_yds,14.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jonathan taylor,reception_yds,14.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,bhayshul tuten,reception_yds,14.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,bhayshul tuten,reception_yds,14.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,JAX,josh cameron,reception_yds,13.5,Over,prizepicks,,,,0,,0.3043,no books at exact line; 0 sharp book(s) at line; model 30.4% < 54.2%
+fail,PrizePicks,,JAX,josh cameron,reception_yds,13.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,JAX,travis hunter,reception_yds,13.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,JAX,travis hunter,reception_yds,13.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,JAX,brian thomas,reception_yds,10.5,Over,prizepicks,,,,0,,0.5016,no books at exact line; 0 sharp book(s) at line; model 50.2% < 54.2%
+fail,PrizePicks,,JAX,brian thomas,reception_yds,10.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,JAX,nate boerkircher,reception_yds,8.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,JAX,nate boerkircher,reception_yds,8.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,ashton dulin,reception_yds,3.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,ashton dulin,reception_yds,3.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,seth mcgowan,reception_yds,0.5,,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,will mallory,reception_yds,0.5,,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,bhayshul tuten,rush_yds,67.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,bhayshul tuten,rush_yds,67.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jonathan taylor,rush_yds,50.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jonathan taylor,rush_yds,50.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,JAX,chris rodriguez,rush_yds,32.5,Over,prizepicks,,,,0,,0.264,no books at exact line; 0 sharp book(s) at line; model 26.4% < 54.2%
+fail,PrizePicks,,JAX,chris rodriguez,rush_yds,32.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,,seth mcgowan,rush_yds,24.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,seth mcgowan,rush_yds,24.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,JAX,trevor lawrence,rush_yds,11.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,JAX,trevor lawrence,rush_yds,11.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,dan jones,rush_yds,7.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,dan jones,rush_yds,7.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DET,jared goff,pass_yds,257.5,Over,prizepicks,,,,0,,0.5278,no books at exact line; 0 sharp book(s) at line; model 52.8% < 54.2%
+fail,PrizePicks,,DET,jared goff,pass_yds,257.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,,kyler murray,pass_yds,224.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,kyler murray,pass_yds,224.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DET,amon ra st brown,reception_yds,77.5,Over,prizepicks,,,,0,,0.4379,no books at exact line; 0 sharp book(s) at line; model 43.8% < 54.2%
+fail,PrizePicks,,DET,amon ra st brown,reception_yds,77.5,Under,prizepicks,,,,0,,0.5621,no books at exact line; 0 sharp book(s) at line
+fail,PrizePicks,,MIN,justin jefferson,reception_yds,76.5,Over,prizepicks,,,,0,,0.294,injury Out; no books at exact line; 0 sharp book(s) at line; model 29.4% < 54.2%
+fail,PrizePicks,,MIN,justin jefferson,reception_yds,76.5,Under,prizepicks,,,,0,,0.0,injury Out; no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,DET,jameson williams,reception_yds,51.5,Over,prizepicks,,,,0,,0.5111,no books at exact line; 0 sharp book(s) at line; model 51.1% < 54.2%
+fail,PrizePicks,,DET,jameson williams,reception_yds,51.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,DET,sam laporta,reception_yds,45.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,DET,sam laporta,reception_yds,45.5,Under,prizepicks,,,,0,,0.5447,no books at exact line; 0 sharp book(s) at line
+fail,PrizePicks,,MIN,t j hockenson,reception_yds,42.5,Over,prizepicks,,,,0,,0.3502,no books at exact line; 0 sharp book(s) at line; model 35.0% < 54.2%
+fail,PrizePicks,,MIN,t j hockenson,reception_yds,42.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,MIN,jordan addison,reception_yds,38.5,Over,prizepicks,,,,0,,0.43,no books at exact line; 0 sharp book(s) at line; model 43.0% < 54.2%
+fail,PrizePicks,,MIN,jordan addison,reception_yds,38.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,DET,jahmyr gibbs,reception_yds,30.5,Over,prizepicks,,,,0,,0.3985,no books at exact line; 0 sharp book(s) at line; model 39.9% < 54.2%
+fail,PrizePicks,,DET,jahmyr gibbs,reception_yds,30.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,DET,isaac teslaa,reception_yds,17.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DET,isaac teslaa,reception_yds,17.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jauan jennings,reception_yds,12.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jauan jennings,reception_yds,12.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,MIN,aaron jones,reception_yds,9.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,MIN,aaron jones,reception_yds,9.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,MIN,jordan mason,reception_yds,3.5,,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,brock wright,reception_yds,3.5,,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DET,jahmyr gibbs,rush_yds,86.5,Over,prizepicks,,,,0,,0.4259,no books at exact line; 0 sharp book(s) at line; model 42.6% < 54.2%
+fail,PrizePicks,,DET,jahmyr gibbs,rush_yds,86.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,MIN,jordan mason,rush_yds,49.5,Over,prizepicks,,,,0,,0.4676,no books at exact line; 0 sharp book(s) at line; model 46.8% < 54.2%
+fail,PrizePicks,,MIN,jordan mason,rush_yds,49.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,MIN,aaron jones,rush_yds,27.5,Over,prizepicks,,,,0,,0.4953,no books at exact line; 0 sharp book(s) at line; model 49.5% < 54.2%
+fail,PrizePicks,,MIN,aaron jones,rush_yds,27.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,,kyler murray,rush_yds,24.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,kyler murray,rush_yds,24.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DET,sione vaki,rush_yds,4.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DET,sione vaki,rush_yds,4.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DET,jared goff,rush_yds,0.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DET,jared goff,rush_yds,0.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mike penix,pass_yds,229.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mike penix,pass_yds,229.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,TB,baker mayfield,pass_yds,214.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,TB,baker mayfield,pass_yds,214.5,Under,prizepicks,,,,0,,0.4197,no books at exact line; 0 sharp book(s) at line; model 42.0% < 54.2%
+fail,PrizePicks,,ATL,drake london,reception_yds,79.5,Over,prizepicks,,,,0,,0.3162,no books at exact line; 0 sharp book(s) at line; model 31.6% < 54.2%
+fail,PrizePicks,,ATL,drake london,reception_yds,79.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,TB,chris godwin,reception_yds,41.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,TB,chris godwin,reception_yds,41.5,Under,prizepicks,,,,0,,0.3637,no books at exact line; 0 sharp book(s) at line; model 36.4% < 54.2%
+fail,PrizePicks,,ATL,kyle pitts,reception_yds,35.5,Over,prizepicks,,,,0,,0.3622,no books at exact line; 0 sharp book(s) at line; model 36.2% < 54.2%
+fail,PrizePicks,,ATL,kyle pitts,reception_yds,35.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,TB,cade otton,reception_yds,33.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,TB,cade otton,reception_yds,33.5,Under,prizepicks,,,,0,,0.4389,no books at exact line; 0 sharp book(s) at line; model 43.9% < 54.2%
+fail,PrizePicks,,ATL,bijan robinson,reception_yds,31.5,Over,prizepicks,,,,0,,0.277,no books at exact line; 0 sharp book(s) at line; model 27.7% < 54.2%
+fail,PrizePicks,,ATL,bijan robinson,reception_yds,31.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,,tez johnson,reception_yds,31.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,tez johnson,reception_yds,31.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,TB,ted hurst,reception_yds,30.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,TB,ted hurst,reception_yds,30.5,Under,prizepicks,,,,0,,0.495,no books at exact line; 0 sharp book(s) at line; model 49.5% < 54.2%
+fail,PrizePicks,,,jahan dotson,reception_yds,22.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jahan dotson,reception_yds,22.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,TB,bucky irving,reception_yds,16.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,TB,bucky irving,reception_yds,16.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,kenny gainwell,reception_yds,11.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,kenny gainwell,reception_yds,11.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,zachariah branch,reception_yds,8.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,zachariah branch,reception_yds,8.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,olamide zaccheaus,reception_yds,8.5,,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,austin hooper,reception_yds,5.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,austin hooper,reception_yds,5.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,ATL,bijan robinson,rush_yds,80.5,Over,prizepicks,,,,0,,0.3434,no books at exact line; 0 sharp book(s) at line; model 34.3% < 54.2%
+fail,PrizePicks,,ATL,bijan robinson,rush_yds,80.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,TB,bucky irving,rush_yds,69.5,Over,prizepicks,,,,0,,0.4267,no books at exact line; 0 sharp book(s) at line; model 42.7% < 54.2%
+fail,PrizePicks,,TB,bucky irving,rush_yds,69.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,TB,baker mayfield,rush_yds,16.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,TB,baker mayfield,rush_yds,16.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,kenny gainwell,rush_yds,14.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,kenny gainwell,rush_yds,14.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,khalil herbert,rush_yds,8.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,khalil herbert,rush_yds,8.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,TB,sean tucker,rush_yds,6.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,TB,sean tucker,rush_yds,6.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mike penix,rush_yds,2.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mike penix,rush_yds,2.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DAL,dak prescott,pass_yds,270.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,DAL,dak prescott,pass_yds,270.5,Under,prizepicks,,,,0,,0.4751,no books at exact line; 0 sharp book(s) at line; model 47.5% < 54.2%
+fail,PrizePicks,,,jacoby brissett,pass_yds,258.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jacoby brissett,pass_yds,258.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DAL,ceedee lamb,reception_yds,84.5,Over,prizepicks,,,,0,,0.4067,no books at exact line; 0 sharp book(s) at line; model 40.7% < 54.2%
+fail,PrizePicks,,DAL,ceedee lamb,reception_yds,84.5,Under,prizepicks,,,,0,,0.5933,no books at exact line; 0 sharp book(s) at line
+fail,PrizePicks,,ARI,trey mcbride,reception_yds,72.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,ARI,trey mcbride,reception_yds,72.5,Under,prizepicks,,,,0,,0.4654,no books at exact line; 0 sharp book(s) at line; model 46.5% < 54.2%
+fail,PrizePicks,,DAL,george pickens,reception_yds,65.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,DAL,george pickens,reception_yds,65.5,Under,prizepicks,,,,0,,0.4876,no books at exact line; 0 sharp book(s) at line; model 48.8% < 54.2%
+fail,PrizePicks,,,mike wilson,reception_yds,58.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mike wilson,reception_yds,58.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,kendrick bourne,reception_yds,38.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,kendrick bourne,reception_yds,38.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DAL,ryan flournoy,reception_yds,37.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,DAL,ryan flournoy,reception_yds,37.5,Under,prizepicks,,,,0,,0.5264,no books at exact line; 0 sharp book(s) at line; model 52.6% < 54.2%
+fail,PrizePicks,,ARI,elijah higgins,reception_yds,17.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,ARI,elijah higgins,reception_yds,17.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jake ferguson,reception_yds,17.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jake ferguson,reception_yds,17.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DAL,brevyn spann ford,reception_yds,14.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DAL,brevyn spann ford,reception_yds,14.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DAL,javonte williams,reception_yds,11.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DAL,javonte williams,reception_yds,11.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,reggie virgil,reception_yds,11.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,reggie virgil,reception_yds,11.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jeremiyah love,reception_yds,10.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jeremiyah love,reception_yds,10.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,ARI,tyler allgeier,reception_yds,6.5,,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,bam knight,reception_yds,2.5,,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DAL,javonte williams,rush_yds,76.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,DAL,javonte williams,rush_yds,76.5,Under,prizepicks,,,,0,,0.4829,no books at exact line; 0 sharp book(s) at line; model 48.3% < 54.2%
+fail,PrizePicks,,,jeremiyah love,rush_yds,45.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jeremiyah love,rush_yds,45.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,tyler goodson,rush_yds,19.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,tyler goodson,rush_yds,19.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,bam knight,rush_yds,19.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,bam knight,rush_yds,19.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,ARI,tyler allgeier,rush_yds,13.5,Over,prizepicks,,,,0,,0.3942,no books at exact line; 0 sharp book(s) at line; model 39.4% < 54.2%
+fail,PrizePicks,,ARI,tyler allgeier,rush_yds,13.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,,jacoby brissett,rush_yds,10.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jacoby brissett,rush_yds,10.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DAL,dak prescott,rush_yds,8.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,DAL,dak prescott,rush_yds,8.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,MIN,kirk cousins,pass_yds,233.5,Over,prizepicks,,,,0,,0.5622,no books at exact line; 0 sharp book(s) at line
+fail,PrizePicks,,MIN,kirk cousins,pass_yds,233.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,,geno smith,pass_yds,225.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,geno smith,pass_yds,225.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,brock bowers,reception_yds,69.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,brock bowers,reception_yds,69.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,garrett wilson,reception_yds,63.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,garrett wilson,reception_yds,63.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,tre tucker,reception_yds,48.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,tre tucker,reception_yds,48.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,omar cooper,reception_yds,41.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,omar cooper,reception_yds,41.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,ashton jeanty,reception_yds,28.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,ashton jeanty,reception_yds,28.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,adonai mitchell,reception_yds,25.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,adonai mitchell,reception_yds,25.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mike mayer,reception_yds,25.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mike mayer,reception_yds,25.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mason taylor,reception_yds,22.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mason taylor,reception_yds,22.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jalen nailor,reception_yds,17.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jalen nailor,reception_yds,17.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,kenyon sadiq,reception_yds,16.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,kenyon sadiq,reception_yds,16.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,braelon allen,reception_yds,16.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,braelon allen,reception_yds,16.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jack bech,reception_yds,9.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,jack bech,reception_yds,9.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,isaiah davis,reception_yds,3.5,,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,isaiah williams,reception_yds,0.5,,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,braelon allen,rush_yds,79.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,braelon allen,rush_yds,79.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,ashton jeanty,rush_yds,49.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,ashton jeanty,rush_yds,49.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mike washington,rush_yds,31.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mike washington,rush_yds,31.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,isaiah davis,rush_yds,10.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,isaiah davis,rush_yds,10.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,geno smith,rush_yds,6.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,geno smith,rush_yds,6.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,MIN,kirk cousins,rush_yds,0.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,MIN,kirk cousins,rush_yds,0.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,CIN,joe burrow,pass_yds,272.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,CIN,joe burrow,pass_yds,272.5,Under,prizepicks,,,,0,,0.3583,no books at exact line; 0 sharp book(s) at line; model 35.8% < 54.2%
+fail,PrizePicks,,TEN,cam ward,pass_yds,192.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,TEN,cam ward,pass_yds,192.5,Under,prizepicks,,,,0,,0.3213,no books at exact line; 0 sharp book(s) at line; model 32.1% < 54.2%
+fail,PrizePicks,,CIN,ja marr chase,reception_yds,83.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,CIN,ja marr chase,reception_yds,83.5,Under,prizepicks,,,,0,,0.4641,no books at exact line; 0 sharp book(s) at line; model 46.4% < 54.2%
+fail,PrizePicks,,CIN,tee higgins,reception_yds,70.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,CIN,tee higgins,reception_yds,70.5,Under,prizepicks,,,,0,,0.437,no books at exact line; 0 sharp book(s) at line; model 43.7% < 54.2%
+fail,PrizePicks,,,wan dale robinson,reception_yds,48.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,wan dale robinson,reception_yds,48.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,TEN,elic ayomanor,reception_yds,33.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,TEN,elic ayomanor,reception_yds,33.5,Under,prizepicks,,,,0,,0.4614,no books at exact line; 0 sharp book(s) at line; model 46.1% < 54.2%
+fail,PrizePicks,,CIN,mike gesicki,reception_yds,22.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,CIN,mike gesicki,reception_yds,22.5,Under,prizepicks,,,,0,,0.551,no books at exact line; 0 sharp book(s) at line
+fail,PrizePicks,,TEN,calvin ridley,reception_yds,22.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,TEN,calvin ridley,reception_yds,22.5,Under,prizepicks,,,,0,,0.5563,no books at exact line; 0 sharp book(s) at line
+fail,PrizePicks,,TEN,gunnar helm,reception_yds,21.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,TEN,gunnar helm,reception_yds,21.5,Under,prizepicks,,,,0,,0.4342,no books at exact line; 0 sharp book(s) at line; model 43.4% < 54.2%
+fail,PrizePicks,,CIN,chase brown,reception_yds,20.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,CIN,chase brown,reception_yds,20.5,Under,prizepicks,,,,0,,0.4447,no books at exact line; 0 sharp book(s) at line; model 44.5% < 54.2%
+fail,PrizePicks,,TEN,tony pollard,reception_yds,12.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,TEN,tony pollard,reception_yds,12.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,CIN,dohnte meyers,reception_yds,12.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,CIN,dohnte meyers,reception_yds,12.5,Under,prizepicks,,,,0,,0.2156,no books at exact line; 0 sharp book(s) at line; model 21.6% < 54.2%
+fail,PrizePicks,,TEN,dan bellinger,reception_yds,9.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,TEN,dan bellinger,reception_yds,9.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,chimere dike,reception_yds,9.5,,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,drew sample,reception_yds,8.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,drew sample,reception_yds,8.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,CIN,samaje perine,reception_yds,7.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,CIN,samaje perine,reception_yds,7.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mike carter,reception_yds,7.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mike carter,reception_yds,7.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,TEN,tony pollard,rush_yds,65.5,Over,prizepicks,,,,0,,0.391,no books at exact line; 0 sharp book(s) at line; model 39.1% < 54.2%
+fail,PrizePicks,,TEN,tony pollard,rush_yds,65.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,CIN,chase brown,rush_yds,57.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,CIN,chase brown,rush_yds,57.5,Under,prizepicks,,,,0,,0.4466,no books at exact line; 0 sharp book(s) at line; model 44.7% < 54.2%
+fail,PrizePicks,,CIN,samaje perine,rush_yds,23.5,Over,prizepicks,,,,0,,0.5087,no books at exact line; 0 sharp book(s) at line; model 50.9% < 54.2%
+fail,PrizePicks,,CIN,samaje perine,rush_yds,23.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,,mike carter,rush_yds,12.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mike carter,rush_yds,12.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,TEN,cam ward,rush_yds,8.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,TEN,cam ward,rush_yds,8.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,CIN,joe burrow,rush_yds,5.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,CIN,joe burrow,rush_yds,5.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,aaron rodgers,pass_yds,218.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,aaron rodgers,pass_yds,218.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,deshaun watson,pass_yds,210.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,deshaun watson,pass_yds,210.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,PIT,dk metcalf,reception_yds,54.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,PIT,dk metcalf,reception_yds,54.5,Under,prizepicks,,,,0,,0.4356,no books at exact line; 0 sharp book(s) at line; model 43.6% < 54.2%
+fail,PrizePicks,,,denzel boston,reception_yds,49.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,denzel boston,reception_yds,49.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,CLE,kc concepcion,reception_yds,46.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,CLE,kc concepcion,reception_yds,46.5,Under,prizepicks,,,,0,,0.4361,no books at exact line; 0 sharp book(s) at line; model 43.6% < 54.2%
+fail,PrizePicks,,PIT,germie bernard,reception_yds,43.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,PIT,germie bernard,reception_yds,43.5,Under,prizepicks,,,,0,,0.3243,no books at exact line; 0 sharp book(s) at line; model 32.4% < 54.2%
+fail,PrizePicks,,CLE,harold fannin,reception_yds,34.5,Over,prizepicks,,,,0,,0.5892,no books at exact line; 0 sharp book(s) at line
+fail,PrizePicks,,CLE,harold fannin,reception_yds,34.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,PIT,pat freiermuth,reception_yds,24.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,PIT,pat freiermuth,reception_yds,24.5,Under,prizepicks,,,,0,,0.4407,no books at exact line; 0 sharp book(s) at line; model 44.1% < 54.2%
+fail,PrizePicks,,PIT,jaylen warren,reception_yds,22.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,PIT,jaylen warren,reception_yds,22.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,CLE,jerry jeudy,reception_yds,21.5,Over,prizepicks,,,,0,,0.5937,no books at exact line; 0 sharp book(s) at line
+fail,PrizePicks,,CLE,jerry jeudy,reception_yds,21.5,Under,prizepicks,,,,0,,0.4063,no books at exact line; 0 sharp book(s) at line; model 40.6% < 54.2%
+fail,PrizePicks,,PIT,darnell washington,reception_yds,21.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,PIT,darnell washington,reception_yds,21.5,Under,prizepicks,,,,0,,0.4254,no books at exact line; 0 sharp book(s) at line; model 42.5% < 54.2%
+fail,PrizePicks,,CLE,dylan sampson,reception_yds,16.5,Over,prizepicks,,,,0,,0.4709,no books at exact line; 0 sharp book(s) at line; model 47.1% < 54.2%
+fail,PrizePicks,,CLE,dylan sampson,reception_yds,16.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,PIT,rico dowdle,reception_yds,14.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,PIT,rico dowdle,reception_yds,14.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,CLE,quinshon judkins,reception_yds,9.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,CLE,quinshon judkins,reception_yds,9.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,PIT,jaylen warren,rush_yds,65.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,PIT,jaylen warren,rush_yds,65.5,Under,prizepicks,,,,0,,0.5871,no books at exact line; 0 sharp book(s) at line
+fail,PrizePicks,,CLE,quinshon judkins,rush_yds,46.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,CLE,quinshon judkins,rush_yds,46.5,Under,prizepicks,,,,0,,0.5243,no books at exact line; 0 sharp book(s) at line; model 52.4% < 54.2%
+fail,PrizePicks,,PIT,rico dowdle,rush_yds,29.5,Over,prizepicks,,,,0,,0.4055,no books at exact line; 0 sharp book(s) at line; model 40.6% < 54.2%
+fail,PrizePicks,,PIT,rico dowdle,rush_yds,29.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,,deshaun watson,rush_yds,25.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,deshaun watson,rush_yds,25.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,CLE,dylan sampson,rush_yds,11.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,CLE,dylan sampson,rush_yds,11.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,aaron rodgers,rush_yds,0.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,aaron rodgers,rush_yds,0.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,josh allen,pass_yds,247.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,BUF,josh allen,pass_yds,247.5,Under,prizepicks,,,,0,,0.4333,no books at exact line; 0 sharp book(s) at line; model 43.3% < 54.2%
+fail,PrizePicks,,,lamar jackson,pass_yds,239.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,lamar jackson,pass_yds,239.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,zay flowers,reception_yds,88.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,zay flowers,reception_yds,88.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,dj moore,reception_yds,55.5,Over,prizepicks,,,,0,,0.3649,no books at exact line; 0 sharp book(s) at line; model 36.5% < 54.2%
+fail,PrizePicks,,BUF,dj moore,reception_yds,55.5,Under,prizepicks,,,,0,,0.6351,no books at exact line; 0 sharp book(s) at line
+fail,PrizePicks,,BUF,khalil shakir,reception_yds,41.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,BUF,khalil shakir,reception_yds,41.5,Under,prizepicks,,,,0,,0.4508,no books at exact line; 0 sharp book(s) at line; model 45.1% < 54.2%
+fail,PrizePicks,,BUF,dalton kincaid,reception_yds,41.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,BUF,dalton kincaid,reception_yds,41.5,Under,prizepicks,,,,0,,0.6167,no books at exact line; 0 sharp book(s) at line
+fail,PrizePicks,,,ja kobi lane,reception_yds,31.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,ja kobi lane,reception_yds,31.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,keon coleman,reception_yds,29.5,Over,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,BUF,keon coleman,reception_yds,29.5,Under,prizepicks,,,,0,,0.4592,no books at exact line; 0 sharp book(s) at line; model 45.9% < 54.2%
+fail,PrizePicks,,,mark andrews,reception_yds,27.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,mark andrews,reception_yds,27.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,rashod bateman,reception_yds,25.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,rashod bateman,reception_yds,25.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,ty johnson,reception_yds,14.5,Over,prizepicks,,,,0,,0.4367,no books at exact line; 0 sharp book(s) at line; model 43.7% < 54.2%
+fail,PrizePicks,,BUF,ty johnson,reception_yds,14.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,,justice hill,reception_yds,10.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,justice hill,reception_yds,10.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,james cook,reception_yds,9.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,james cook,reception_yds,9.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,josh cuevas,reception_yds,9.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,josh cuevas,reception_yds,9.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,josh palmer,reception_yds,8.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,josh palmer,reception_yds,8.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,dawson knox,reception_yds,7.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,dawson knox,reception_yds,7.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,derrick henry,reception_yds,6.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,derrick henry,reception_yds,6.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,matt hibner,reception_yds,0.5,,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,james cook,rush_yds,83.5,Over,prizepicks,,,,0,,0.5835,no books at exact line; 0 sharp book(s) at line
+fail,PrizePicks,,BUF,james cook,rush_yds,83.5,Under,prizepicks,,,,0,,0.0,no books at exact line; 0 sharp book(s) at line; line harder than model line_D for this side
+fail,PrizePicks,,,derrick henry,rush_yds,78.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,derrick henry,rush_yds,78.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,josh allen,rush_yds,35.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,josh allen,rush_yds,35.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,lamar jackson,rush_yds,24.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,lamar jackson,rush_yds,24.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,justice hill,rush_yds,9.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,,justice hill,rush_yds,9.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,ray davis,rush_yds,4.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,ray davis,rush_yds,4.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,ty johnson,rush_yds,1.5,Over,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe
+fail,PrizePicks,,BUF,ty johnson,rush_yds,1.5,Under,prizepicks,,,,0,,,no books at exact line; 0 sharp book(s) at line; not in model universe

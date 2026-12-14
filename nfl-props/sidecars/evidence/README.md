@@ -21,3 +21,15 @@ to `--dlines` (DK D lines + pregame predictions). Runtime ~30 s (ESPN summaries 
   script, injuries and weather are exactly what real lines already price. Weather uses recorded game weather
   (hindsight) and the script uses nflverse closing spreads/totals.
 Not adopted as a gate.
+
+## Majority-pass list + grader (added 2026-12-05; shadow/context only, paper only)
+Weeks: Sunday Dec 6, 2026 is NFL **week 13** (nflverse/ESPN); week 12 was Nov 29. The forward ledger starts at week 13.
+Input = props-finder price-shop output `analysis/<day>/all_sides_v2_<pullstamp>.csv` (real DK/Fliff prices from the saved Odds API pull;
+ESPN's DK prop feed has no prices) + `add_evidence.py` evidence (run automatically if the `_evidence.csv` twin is missing; 0 credits).
+    .venv/bin/python sidecars/evidence/majority_list.py --season 2026 --week 13 --group 1000      # group = kickoff HHMM PT (1000, 1305, 1325, 1720)
+      -> majority/wk13_1000_sides.csv (every side; merged by side key; rows of kicked-off games are never overwritten), majority/wk13_1000_room.txt, and the room text on stdout
+      --dlines = fallback with NO price-shop file: prices blank, champion test marked no-data (nothing assumed), hit/books no-data
+    .venv/bin/python sidecars/evidence/majority/grade_majority_nfl.py --season 2026 --week 13      # nightly: appends majority/graded_sides.csv (DK price, agrees_n >= 4)
+Membership = agrees_n >= 5 of 7 only. Extra tests (hit, books, pace, rest) are shown with their own N of M (M = tests_all_n), never used for membership.
+"Had data" per signal = its why-text is not an n/a / no-coverage / no-price text (nfl_evidence conflates 'neutral' and 'no data' in the sign column; the why text separates them).
+add_evidence.py 2026-12-05 fix: all_sides_v2 inputs carry fair_prob (not mkt_p) and model_p 0.0 as a placeholder, so `champ` was 'no model coverage' on every such row; now uses fair_prob and treats model_p <= 0 as no coverage.

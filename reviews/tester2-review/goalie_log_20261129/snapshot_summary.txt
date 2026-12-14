@@ -1,0 +1,23 @@
+Goalie snapshot at 2026-11-29 18:04:04 PT
+Dates: 2026-11-29, 2026-11-30
+Rows appended: 32  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261129_180404PT
+
+dailyfaceoff: 16 rows  confirmed=5  unconfirmed/blank-status=11  empty-goalie=0
+    Unconfirmed: 11
+    Confirmed: 5
+gamedaytweets: 16 rows  confirmed=4  unconfirmed/blank-status=0  empty-goalie=0
+    Guess: starter: 7
+    Confirmed: 4
+    Guess: alternating: 4
+    Guess: back to back: 1
+
+Example rows:
+  2026-11-29 CHI dailyfaceoff   Spencer Knight       Confirmed          src=Scott Powers  lead=29 min
+  2026-11-29 CHI gamedaytweets  Spencer Knight       Confirmed          src=ByScottPowers  lead=- min
+  2026-11-29 MIN dailyfaceoff   Filip Gustavsson     Confirmed          src=Joe Smith  lead=30 min
+  2026-11-29 MIN gamedaytweets  Filip Gustavsson     Confirmed          src=JoeSmithNHL  lead=- min
+  2026-11-29 BOS dailyfaceoff   Michael DiPietro     Confirmed          src=Scott McLaughlin  lead=1747 min
+  2026-11-29 BOS gamedaytweets  Michael DiPietro     Confirmed          src=ThomasDrance  lead=- min
+  2026-11-29 VAN dailyfaceoff   Leevi Merilainen     Confirmed          src=Scott Powers  lead=30 min
+  2026-11-29 VAN gamedaytweets  Leevi Merilainen     Confirmed          src=ThomasDrance  lead=- min

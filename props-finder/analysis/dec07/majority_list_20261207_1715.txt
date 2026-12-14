@@ -1,0 +1,15 @@
+[majority] running (0 credits): /workspace/nfl-props/sidecars/evidence/add_evidence.py --analysis /workspace/props-finder/analysis/dec07/all_sides_v2_20261208T0014.csv --week 13 --season 2026
+Majority pass (5 of 7 or better) - NFL week 13, 5:15 PM PT kickoff group (1 games). Paper only; the 7 tests are display only, membership uses the 7 only.
+1. Emanuel Wilson (SEA), Dallas Cowboys @ Seattle Seahawks 5:15 PM PT, OVER 21.5 rushing yards: 5 of 7 (6 of 7 had data); 6 of 11 with extra tests (10 of 11 had data). DK -113, in band; not on the official card: 0 sharp book(s) at line; EV -5.75% < 2; line harder than model line_D for this side.
+   core: for: usage + (usage L3 +19% (carries 19.3 vs 15.9; carry sh 0.63 vs 0.52; snap% 0.46 vs 0.40)); opp + (DAL allows 108/g to RBs (+16% vs lg), EPA/play +0.066); injury + (Jadarian Price RB out (2.4 tgt/g)); script + (SEA fav 6, team total 28.8); move + (DK line 19.5 -> 21.5 (+2)) | against: none | neutral: weather | no data: champ
+   extra (display only): hit + (over 21.5 hit 5 of 7 this season (71%), 7 of 10 last 10 (70%) vs no-vig 50%); books 0 (consensus no-vig 50% vs draftkings no-vig 50% (-0.2 pts)); pace 0 (pace: SEA runs 64.1 plays/g, DAL faces 66.3/g, expected 65.2 vs league 64.3 (+0.9)); rest 0 (rest: SEA 8 days (normal week) vs DAL 11 days)
+2. Zach Charbonnet (SEA), Dallas Cowboys @ Seattle Seahawks 5:15 PM PT, OVER 78.5 rushing yards: 5 of 7 (6 of 7 had data); 5 of 11 with extra tests (10 of 11 had data). DK -110, in band; not on the official card: 0 sharp book(s) at line; EV -4.95% < 2; line harder than model line_D for this side.
+   core: for: usage + (usage L3 +14% (carries 17.0 vs 14.2; carry sh 0.55 vs 0.49; snap% 0.64 vs 0.57)); opp + (DAL allows 108/g to RBs (+16% vs lg), EPA/play +0.066); injury + (Jadarian Price RB out (2.4 tgt/g)); script + (SEA fav 6, team total 28.8); move + (DK line 67.5 -> 78.5 (+11)) | against: none | neutral: weather | no data: champ
+   extra (display only): hit - (over 78.5 hit 1 of 4 this season (25%), 2 of 10 last 10 (20%) vs no-vig 50%); books 0 (consensus no-vig 50% vs draftkings no-vig 50% (+0.2 pts)); pace 0 (pace: SEA runs 64.1 plays/g, DAL faces 66.3/g, expected 65.2 vs league 64.3 (+0.9)); rest 0 (rest: SEA 8 days (normal week) vs DAL 11 days)
+Official card in this group: 0 DraftKings side(s).
+At 4 of 7: 4 sides (logged only, not listed). Scored DraftKings sides by agrees_n: 0:9, 1:9, 2:11, 3:3, 4:4, 5:2, 6:0, 7:0; 38 scored.
+Signals always 7. Sides with data per signal (of 38 scored DK sides): champ 18, usage 38, opp 38, injury 38, script 38, move 38, weather 38. Extra tests: hit 38, books 32, pace 38, rest 38.
+Not DraftKings (no DK price at that line), 5+ of 7, logged only: Emanuel Wilson (SEA) OVER 20.5 rush @ fliff 6/7; Zach Charbonnet (SEA) OVER 77.5 rush @ fliff 5/7.
+Sources: all_sides_v2_20261208T0014_evidence.csv (pull 2026-12-08 00:14Z).
+
+[majority] 78 side rows in sidecars/evidence/majority/wk13_1715_sides.csv

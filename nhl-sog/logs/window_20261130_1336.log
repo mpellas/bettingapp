@@ -1,0 +1,116 @@
+[2026-11-30 13:36:10 PT] window pass 20261130 tag 1336 (dry_run=0 fliff=1)
+[2026-11-30 13:36:10 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-11-30T00:57:10+00:00)
+[2026-11-30 13:36:10 PT] STEP predict: python3 predict.py 20261130 --window-only --hhmm 1336
+kept unchanged (already scored by an earlier pass): Carolina Hurricanes at New York Rangers; Columbus Blue Jackets at Pittsburgh Penguins
+window check at 13:36 PT
+  Philadelphia Flyers at Toronto Maple Leafs: IN WINDOW (174 min to drop, D snapshot 175 min out)
+  Chicago Blackhawks at Winnipeg Jets: IN WINDOW (174 min to drop, D snapshot 175 min out)
+picks/20261130_D.csv merged: 2 game(s) written, 2 game(s) kept byte-identical
+picks/20261130_D_1336.csv 33 lines; 0 with blended EV>0
+          player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+    John Tavares   1.5 -160  +120    0.575 2.424         0.681   -0.057    -0.077 F_top6+PP1           0.977               
+   Morgan Rielly   1.5 +120  -160    0.425 1.469         0.427   -0.065    -0.065          D           0.930               
+       Nick Paul   1.5 +135  -185    0.396 1.474         0.428   -0.066    -0.072     F_top6           0.972               
+William Nylander   2.5 +130  -175    0.406 2.698         0.496   -0.056    -0.073     F_top6           0.972               
+  Travis Sanheim   1.5 +115  -155    0.434 1.445         0.419   -0.070    -0.067          D           1.080               
+Christian Dvorak   1.5 -115  -115    0.500 1.601         0.468   -0.068    -0.062     F_top6           1.113     UNDER     
+ Michael Bunting   1.5 +135  -180    0.398 1.431         0.414   -0.062    -0.065      F_4th           1.085     UNDER     
+  Darren Raddysh   2.5 +105  -140    0.455 2.253         0.388   -0.073    -0.061      D+PP1           0.956               
+  Travis Konecny   1.5 -185  +140    0.609 2.317         0.658   -0.058    -0.068 F_top6+PP1           1.110     UNDER     
+   Jack Roslovic   1.5 -130  -105    0.525 1.816         0.532   -0.071    -0.073     F_top6           0.972               
+ Auston Matthews   2.5 -170  +125    0.586 3.323         0.627   -0.066    -0.073 F_top6+PP1           0.977               
+    Owen Tippett   2.5 +140  -190    0.389 2.391         0.423   -0.063    -0.070      F_3rd           1.078               
+   Trevor Zegras   1.5 -145  +105    0.548 1.849         0.542   -0.074    -0.073 F_top6+PP1           1.110     UNDER     
+Kirill Marchenko   1.5 -195  +145    0.618 1.990         0.580   -0.068    -0.060 F_top6+PP1           0.977               
+  Jamie Drysdale   1.5 +125  -165    0.416 1.337         0.383   -0.067    -0.060          D           1.080               
+  Tyson Foerster   1.5 -175  +130    0.594 1.994         0.581   -0.067    -0.065 F_top6+PP1           1.110     UNDER     
+  Matvei Michkov   1.5 -105  -125    0.480 1.866         0.546   -0.057    -0.069 F_top6+PP1           1.110     UNDER     
+    Easton Cowan   1.5 +105  -145    0.452 1.661         0.487   -0.070    -0.077     F_top6           0.972               
+  Porter Martone   1.5 -130  -105    0.525 1.754         0.514   -0.073    -0.071  F_3rd+PP1           1.092     UNDER     
+   Gavin McKenna   1.5 +120  -165    0.422 1.403         0.405   -0.074    -0.070  F_3rd+PP1           0.995               
+  Mark Scheifele   2.5 +135  -180    0.398 2.298         0.399   -0.064    -0.064 F_top6+PP1           1.053               
+     Ryan Donato   1.5 +115  -155    0.434 1.824         0.534   -0.057    -0.076      F_3rd           1.102     UNDER     
+     Kyle Connor   3.5 -125  -110    0.515 3.843         0.522   -0.073    -0.074 F_top6+PP1           1.053               
+      Neal Pionk   1.5 -130  -105    0.525 1.668         0.489   -0.075    -0.068          D           1.053               
+ Gabriel Vilardi   2.5 +120  -165    0.422 1.998         0.323   -0.083    -0.064 F_top6+PP1           1.053               
+   Morgan Barron   1.5 -125  -110    0.515 1.507         0.439   -0.080    -0.066     F_top6           1.056               
+   Cole Perfetti   2.5 +120  -160    0.425 2.102         0.349   -0.074    -0.059 F_top6+PP1           1.053               
+   Dawson Mercer   1.5 -145  +105    0.548 1.878         0.549   -0.074    -0.074     F_top6           1.056               
+     Frank Nazar   1.5 -195  +145    0.618 1.960         0.572   -0.068    -0.059 F_top6+PP1           0.965               
+      Sam Rinzel   1.5 -150  +110    0.558 1.704         0.500   -0.076    -0.065      D+PP1           1.005               
+ Roman Kantserov   1.5 -125  -110    0.515 1.649         0.483   -0.076    -0.071 F_top6+PP1           0.965               
+  Anton Frondell   1.5 -165  +125    0.584 1.818         0.533   -0.067    -0.057     F_top6           0.960               
+    Viggo Bjorck   1.5 +125  -170    0.414 1.237         0.348   -0.076    -0.064      F_3rd           1.007               
+[2026-11-30 13:36:16 PT] STEP challenger: python3 challenger/predict_challenger.py 20261130 --window-only --picks picks/20261130_D_1336.csv
+/workspace/nhl-sog/challenger/shadow/20261130_D_3386583f18.csv merged: 2 game(s) written, 2 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261130_D_3386583f18_1336.csv 33 lines; skipped []  
+[2026-11-30 13:36:23 PT] STEP shop_gate: python3 shop_gate.py 20261130 D_1336
+picks/20261130_D_1336_GATE.csv 33 lines; 2 vetoed; 0 leans; 31 pass veto; 0 DK-listable
+        player                                       game  line       slot ev_base ev_now pp_base pp_now  pick           shop_veto
+  Owen Tippett Philadelphia Flyers at Toronto Maple Leafs   2.5      F_3rd      f2     f2     pp2    pp2   NaN gtd;espn_day-to-day
+Matvei Michkov Philadelphia Flyers at Toronto Maple Leafs   1.5 F_top6+PP1      f3     f3     pp2    pp2   NaN                 gtd
+role_change: {'promotion': 7, 'demotion': 4}
+          player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                                                 role_reason
+Christian Dvorak   1.5     F_top6     f1    pp1   NaN           False             True                                                                      role changed (promotion: history F_top6, today f1/pp1)
+ Michael Bunting   1.5      F_4th     f3    NaN   NaN           False             True                                                                     role changed (promotion: history F_4th, today f3/no_pp)
+  Travis Konecny   1.5 F_top6+PP1     f1    pp2   NaN            True            False                                       lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f1/pp2)
+    Owen Tippett   2.5      F_3rd     f2    pp2   NaN           False             True                                                                       role changed (promotion: history F_3rd, today f2/pp2)
+   Trevor Zegras   1.5 F_top6+PP1     f4    pp1   NaN            True            False                             lineup: below recent top-6, today f4; role changed (demotion: history F_top6+PP1, today f4/pp1)
+Kirill Marchenko   1.5 F_top6+PP1     f3    pp1   NaN            True            False                             lineup: below recent top-6, today f3; role changed (demotion: history F_top6+PP1, today f3/pp1)
+  Jamie Drysdale   1.5          D     d2    pp1   NaN           False             True                                                                           role changed (promotion: history D, today d2/pp1)
+  Matvei Michkov   1.5 F_top6+PP1     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f3/pp2)
+  Porter Martone   1.5  F_3rd+PP1     f2    pp1   NaN           False             True                                                                   role changed (promotion: history F_3rd+PP1, today f2/pp1)
+     Ryan Donato   1.5      F_3rd     f2    pp2   NaN           False             True                                                                       role changed (promotion: history F_3rd, today f2/pp2)
+  Anton Frondell   1.5     F_top6     f1    pp1   NaN           False             True                                                                      role changed (promotion: history F_top6, today f1/pp1)
+[2026-11-30 13:36:25 PT] STEP recent_form: python3 recent_form.py picks/20261130_D_1336.csv
+              player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0       John Tavares   1.5    0.575      2.146          0.632              True           0.368              False
+1      Morgan Rielly   1.5    0.425      1.101          0.301             False           0.699               True
+2          Nick Paul   1.5    0.396      1.628          0.484              True           0.516              False
+3   William Nylander   2.5    0.406      1.518          0.196             False           0.804               True
+4     Travis Sanheim   1.5    0.434      1.437          0.421             False           0.579               True
+5   Christian Dvorak   1.5    0.500      1.903          0.567              True           0.433              False
+6    Michael Bunting   1.5    0.398      1.587          0.471              True           0.529              False
+7     Darren Raddysh   2.5    0.455      3.137          0.607              True           0.393              False
+8     Travis Konecny   1.5    0.609      2.882          0.783              True           0.217              False
+9      Jack Roslovic   1.5    0.525      2.321          0.674              True           0.326              False
+10   Auston Matthews   2.5    0.586      3.351          0.651              True           0.349              False
+11      Owen Tippett   2.5    0.389      2.493          0.454              True           0.546              False
+12     Trevor Zegras   1.5    0.548      1.306          0.375             False           0.625               True
+13  Kirill Marchenko   1.5    0.618      2.085          0.617             False           0.383               True
+14    Jamie Drysdale   1.5    0.416      1.028          0.274             False           0.726               True
+15    Tyson Foerster   1.5    0.594      1.723          0.514             False           0.486               True
+16    Matvei Michkov   1.5    0.480      1.080          0.294             False           0.706               True
+17      Easton Cowan   1.5    0.452      1.766          0.527              True           0.473              False
+18    Porter Martone   1.5    0.525      1.713          0.511             False           0.489               True
+19     Gavin McKenna   1.5    0.422      0.909          0.231             False           0.769               True
+20    Mark Scheifele   2.5    0.398      1.900          0.296             False           0.704               True
+21       Ryan Donato   1.5    0.434      1.518          0.448              True           0.552              False
+22       Kyle Connor   3.5    0.515      4.178          0.601              True           0.399              False
+23        Neal Pionk   1.5    0.525      1.244          0.353             False           0.647               True
+24   Gabriel Vilardi   2.5    0.422      2.366          0.421             False           0.579               True
+25     Morgan Barron   1.5    0.515      2.326          0.675              True           0.325              False
+26     Cole Perfetti   2.5    0.425      1.354          0.155             False           0.845               True
+27     Dawson Mercer   1.5    0.548      1.545          0.457             False           0.543               True
+28       Frank Nazar   1.5    0.618      2.439          0.700              True           0.300              False
+29        Sam Rinzel   1.5    0.558      2.155          0.634              True           0.366              False
+30   Roman Kantserov   1.5    0.515      1.611          0.479             False           0.521               True
+31    Anton Frondell   1.5    0.584      1.322          0.381             False           0.619               True
+32      Viggo Bjorck   1.5    0.414      0.827          0.201             False           0.799               True
+[2026-11-30 13:36:25 PT] STEP build_sheet: python3 build_sheet.py picks/20261130_D_1336.csv picks/20261130_D_1336_GATE.csv sheets/20261130_D_1336_picks.xlsx --post picks/20261130_1336_post.txt
+post text -> picks/20261130_1336_post.txt
+           player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+42    Ryan Donato   OVER   1.5            129    0.534    0.433     0.448  Fliff check     
+53  Cole Perfetti  UNDER   2.5           -137    0.651    0.575     0.845  Fliff check     
+65   Viggo Bjorck  UNDER   1.5           -143    0.652    0.586     0.799  Fliff check     
+status
+Skipped        63
+Fliff check     3
+[2026-11-30 13:36:33 PT] STEP fliff_prices: python3 fliff_prices.py 20261130 picks/20261130_1336_post.txt
+Fliff prices, NHL shots on goal, 20261130 (1:36 PM PT):
+- Ryan Donato OVER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Cole Perfetti UNDER 2.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Viggo Bjorck UNDER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+Credits: 2 of 10 used today; 311 remaining on the account.  csv -> ./fliff_prices/20261130_1336.csv
+[2026-11-30 13:36:35 PT] DONE: picks picks/20261130_D_1336.csv, gate picks/20261130_D_1336_GATE.csv, sheet sheets/20261130_D_1336_picks.xlsx, post picks/20261130_1336_post.txt

@@ -1,0 +1,69 @@
+[2026-11-30 15:00:26 PT] window pass 20261130 tag 1500 (dry_run=0 fliff=1)
+[2026-11-30 15:00:26 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-11-30T00:57:10+00:00)
+[2026-11-30 15:00:26 PT] STEP predict: python3 predict.py 20261130 --window-only --hhmm 1500
+kept unchanged (already scored by an earlier pass): Carolina Hurricanes at New York Rangers; Columbus Blue Jackets at Pittsburgh Penguins; Philadelphia Flyers at Toronto Maple Leafs; Chicago Blackhawks at Winnipeg Jets
+window check at 15:00 PT
+  Montreal Canadiens at Utah Mammoth: IN WINDOW (210 min to drop, D snapshot 210 min out)
+picks/20261130_D.csv merged: 1 game(s) written, 4 game(s) kept byte-identical
+picks/20261130_D_1500.csv 16 lines; 0 with blended EV>0
+          player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+      Anders Lee   2.5 +120  -160    0.425 2.359         0.415   -0.067    -0.064      F_3rd           0.996               
+Vincent Trocheck   1.5 -180  +130    0.596 2.521         0.700   -0.064    -0.084 F_top6+PP1           1.042               
+MacKenzie Weegar   1.5 -155  +115    0.566 1.929         0.563   -0.068    -0.068          D           0.974               
+    Dylan Larkin   2.5 -105  -130    0.475 2.721         0.501   -0.069    -0.074 F_top6+PP1           0.952               
+   Lawson Crouse   1.5 -105  -130    0.475 1.766         0.518   -0.068    -0.076     F_top6           1.049               
+  Clayton Keller   2.5 -125  -110    0.515 2.646         0.484   -0.076    -0.071 F_top6+PP1           1.042               
+     Nick Suzuki   2.5 +130  -175    0.406 2.253         0.388   -0.068    -0.065 F_top6+PP1           0.952               
+ Kailer Yamamoto   1.5 +110  -150    0.442 1.496         0.435   -0.072    -0.070     F_top6           1.049               
+  Barrett Hayton   1.5 -145  +105    0.548 1.965         0.573   -0.072    -0.076     F_top6           1.049               
+     Noah Dobson   1.5 -140  +105    0.545 1.860         0.545   -0.066    -0.066          D           0.969               
+   Cole Caufield   2.5 -115  -115    0.500 2.702         0.497   -0.066    -0.065 F_top6+PP1           0.952               
+    Alex Newhook   1.5 +115  -155    0.434 1.360         0.390   -0.073    -0.064     F_top6           0.943               
+  Dylan Guenther   2.5 -135  +100    0.535 2.594         0.472   -0.075    -0.063 F_top6+PP1           1.042               
+Juraj Slafkovsky   1.5 -185  +140    0.609 1.956         0.571   -0.065    -0.057 F_top6+PP1           0.952               
+     Lane Hutson   1.5 -145  +110    0.554 1.805         0.529   -0.066    -0.061      D+PP1           0.965               
+    Ivan Demidov   1.5 -115  -120    0.495 1.825         0.535   -0.071    -0.078 F_top6+PP1           0.952               
+[2026-11-30 15:00:31 PT] STEP challenger: python3 challenger/predict_challenger.py 20261130 --window-only --picks picks/20261130_D_1500.csv
+/workspace/nhl-sog/challenger/shadow/20261130_D_3386583f18.csv merged: 1 game(s) written, 4 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261130_D_3386583f18_1500.csv 16 lines; skipped []  
+[2026-11-30 15:00:38 PT] STEP shop_gate: python3 shop_gate.py 20261130 D_1500
+picks/20261130_D_1500_GATE.csv 16 lines; 0 vetoed; 0 leans; 16 pass veto; 0 DK-listable
+Empty DataFrame
+Columns: [player, game, line, slot, ev_base, ev_now, pp_base, pp_now, pick, shop_veto]
+Index: []
+role_change: {'demotion': 2, 'promotion': 1}
+         player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                 role_reason
+     Anders Lee   2.5      F_3rd     f2    pp1   NaN           False             True                                       role changed (promotion: history F_3rd, today f2/pp1)
+Kailer Yamamoto   1.5     F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+   Ivan Demidov   1.5 F_top6+PP1     f1    pp2   NaN            True            False       lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f1/pp2)
+[2026-11-30 15:00:40 PT] STEP recent_form: python3 recent_form.py picks/20261130_D_1500.csv
+              player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0         Anders Lee   2.5    0.425      2.907          0.556              True           0.444              False
+1   Vincent Trocheck   1.5    0.596      2.436          0.699              True           0.301              False
+2   MacKenzie Weegar   1.5    0.566      1.963          0.584              True           0.416              False
+3       Dylan Larkin   2.5    0.475      2.967          0.569              True           0.431              False
+4      Lawson Crouse   1.5    0.475      2.019          0.599              True           0.401              False
+5     Clayton Keller   2.5    0.515      2.226          0.384             False           0.616               True
+6        Nick Suzuki   2.5    0.406      2.373          0.423              True           0.577              False
+7    Kailer Yamamoto   1.5    0.442      0.986          0.259             False           0.741               True
+8     Barrett Hayton   1.5    0.548      2.335          0.677              True           0.323              False
+9        Noah Dobson   1.5    0.545      1.536          0.454             False           0.546               True
+10     Cole Caufield   2.5    0.500      2.559          0.471             False           0.529               True
+11      Alex Newhook   1.5    0.434      1.596          0.474              True           0.526              False
+12    Dylan Guenther   2.5    0.535      1.957          0.312             False           0.688               True
+13  Juraj Slafkovsky   1.5    0.609      1.969          0.586             False           0.414               True
+14       Lane Hutson   1.5    0.554      2.500          0.713              True           0.287              False
+15      Ivan Demidov   1.5    0.495      2.052          0.608              True           0.392              False
+[2026-11-30 15:00:40 PT] STEP build_sheet: python3 build_sheet.py picks/20261130_D_1500.csv picks/20261130_D_1500_GATE.csv sheets/20261130_D_1500_picks.xlsx --post picks/20261130_1500_post.txt
+post text -> picks/20261130_1500_post.txt
+             player  side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+2  Vincent Trocheck  OVER   1.5           -151      0.7    0.597     0.699  Fliff check     
+status
+Skipped        31
+Fliff check     1
+[2026-11-30 15:00:45 PT] STEP fliff_prices: python3 fliff_prices.py 20261130 picks/20261130_1500_post.txt
+Fliff prices, NHL shots on goal, 20261130 (3:00 PM PT):
+- Vincent Trocheck OVER 1.5: Fliff -200, worse than shop-at -151 (DK -180)
+Credits: 3 of 10 used today; 310 remaining on the account.  csv -> ./fliff_prices/20261130_1500.csv
+[2026-11-30 15:00:47 PT] DONE: picks picks/20261130_D_1500.csv, gate picks/20261130_D_1500_GATE.csv, sheet sheets/20261130_D_1500_picks.xlsx, post picks/20261130_1500_post.txt

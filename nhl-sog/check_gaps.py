@@ -9,7 +9,20 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 days = int(sys.argv[sys.argv.index('--days') + 1]) if '--days' in sys.argv else 14
 today = dt.date.today().isoformat(); start = (dt.date.today() - dt.timedelta(days)).isoformat() if days else '2021-09-01'
 df = pd.concat([pd.read_pickle(f) for f in sorted(glob.glob('data/s*.pkl'))])
-g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+def _sched(start, today):  # 2026-12-06: api.nhle.com/stats/rest/en/game returns "Invalid filter" since ~Dec 2; use api-web weekly schedule
+    rows, d = [], dt.date.fromisoformat(start)
+    end = dt.date.fromisoformat(today)
+    while d < end:
+        j = requests.get(f'https://api-web.nhle.com/v1/schedule/{d.isoformat()}', timeout=60).json()
+        for wk in j.get('gameWeek', []):
+            for x in wk.get('games', []):
+                if x.get('gameType') == 2 and start <= wk['date'] < today:
+                    rows.append({'id': x['id'], 'gameDate': wk['date'], 'season': x['season'],
+                                 'gameStateId': 7 if x.get('gameState') in ('OFF', 'FINAL') else 0,
+                                 'gameScheduleStateId': 1 if x.get('gameScheduleState') == 'OK' else 0})
+        d += dt.timedelta(7)
+    return pd.DataFrame(rows).drop_duplicates('id') if rows else pd.DataFrame()
+g = _sched(start, today)
 g = g[g.season >= 20212022] if len(g) else g
 fin = g[g.gameStateId.isin([6, 7]) & (g.gameScheduleStateId == 1)] if len(g) else g
 c = df.groupby('gameId').agg(n=('playerId', 'size'), teams=('teamAbbrev', 'nunique'))

@@ -1,0 +1,47 @@
+#!/bin/bash
+# One-command NHL window pass (2026-11-29, Tester1, from audit PR #2 item 4).
+# Runs the order that used to live only in the routine prompts (NOTES.md "Window-only extra passes"):
+#   verify_freeze.py -> predict.py -> challenger/predict_challenger.py -> shop_gate.py -> recent_form.py -> build_sheet.py -> fliff_prices.py
+# Wrapper only: calls the existing scripts unchanged, never --rescore, touches no frozen file.
+# The room post (picks/<date>_<T>_room.txt) and FINAL CALL are still written by the routine from the outputs.
+#
+# Usage: ./window_pass.sh YYYYMMDD [HHMM] [--dry-run] [--no-fliff]
+#   HHMM defaults to the PT clock at start (the list tag).
+#   --dry-run prints the commands only. --no-fliff stops before fliff_prices.py (no Odds API credit).
+# Exit: 0 done, 3 NO_WINDOW_GAMES (nothing to do), otherwise the failing step's code; the log names the step.
+set -u -o pipefail
+cd "$(dirname "$(readlink -f "$0")")" || exit 1
+DATE=""; T=""; DRY=0; FLIFF=1
+for a in "$@"; do case "$a" in
+  --dry-run) DRY=1;; --no-fliff) FLIFF=0;;
+  [0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]) DATE=$a;;
+  [0-9][0-9][0-9][0-9]) T=$a;;
+  *) echo "unknown arg: $a"; exit 2;; esac; done
+[ -n "$DATE" ] || { sed -n 2,13p "$0"; exit 2; }
+[ -n "$T" ] || T=$(TZ=America/Los_Angeles date +%H%M)
+PY=${PYTHON:-python3}
+mkdir -p logs; LOG=logs/window_${DATE}_${T}.log
+P=picks/${DATE}_D_${T}.csv; G=picks/${DATE}_D_${T}_GATE.csv
+S=sheets/${DATE}_D_${T}_picks.xlsx; POST=picks/${DATE}_${T}_post.txt
+say(){ echo "[$(TZ=America/Los_Angeles date '+%F %T PT')] $*" | tee -a "$LOG"; }
+run(){ # run NAME FATAL(1/0) CMD...
+  local name=$1 fatal=$2; shift 2
+  say "STEP $name: $*"
+  [ $DRY = 1 ] && return 0
+  "$@" 2>&1 | tee -a "$LOG"; local rc=${PIPESTATUS[0]}
+  if [ $rc -ne 0 ]; then
+    if [ "$name" = predict ] && [ $rc -eq 3 ]; then say "NO_WINDOW_GAMES (predict exit 3), stopping"; exit 3; fi
+    if [ $fatal = 1 ]; then say "FAILED at step $name (exit $rc); later steps not run"; exit $rc; fi
+    say "WARN step $name exit $rc (shadow only), continuing"
+  fi
+}
+need(){ [ $DRY = 1 ] || [ -s "$1" ] || { say "FAILED: expected output $1 missing"; exit 4; }; }
+say "window pass $DATE tag $T (dry_run=$DRY fliff=$FLIFF)"
+run verify_freeze 1 $PY verify_freeze.py   # Tester2 hash lock: exit 1 "HASH MISMATCH" stops the pass, no picks
+run predict 1 $PY predict.py "$DATE" --window-only --hhmm "$T"; need "$P"
+run challenger 0 $PY challenger/predict_challenger.py "$DATE" --window-only --picks "$P"
+run shop_gate 1 $PY shop_gate.py "$DATE" "D_$T"; need "$G"
+run recent_form 1 $PY recent_form.py "$P"
+run build_sheet 1 $PY build_sheet.py "$P" "$G" "$S" --post "$POST"; need "$S"
+if [ $FLIFF = 1 ]; then run fliff_prices 1 $PY fliff_prices.py "$DATE" "$POST"; else say "SKIP fliff_prices (--no-fliff)"; fi
+say "DONE: picks $P, gate $G, sheet $S, post $POST"

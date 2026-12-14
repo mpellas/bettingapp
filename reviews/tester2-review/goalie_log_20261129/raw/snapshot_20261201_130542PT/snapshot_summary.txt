@@ -1,0 +1,22 @@
+Goalie snapshot at 2026-12-01 13:05:42 PT
+Dates: 2026-12-01, 2026-12-02
+Rows appended: 48  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261201_130542PT
+
+dailyfaceoff: 24 rows  confirmed=13  unconfirmed/blank-status=7  empty-goalie=0
+    Confirmed: 13
+    Unconfirmed: 7
+    Likely: 4
+gamedaytweets: 24 rows  confirmed=17  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 17
+    Guess: starter: 7
+
+Example rows:
+  2026-12-01 CGY dailyfaceoff   Devin Cooley         Confirmed          src=Derek Wills  lead=432 min
+  2026-12-01 CGY gamedaytweets  Devin Cooley         Confirmed          src=SteinbergYYC  lead=- min
+  2026-12-01 DET dailyfaceoff   Daniil Tarasov       Confirmed          src=Max Bultman  lead=1831 min
+  2026-12-01 DET gamedaytweets  Daniil Tarasov       Confirmed          src=HeleneStJames  lead=- min
+  2026-12-01 FLA dailyfaceoff   Jacob Markstrom      Unconfirmed        src=-  lead=- min
+  2026-12-01 FLA gamedaytweets  Jacob Markstrom      Guess: starter     src=-  lead=- min
+  2026-12-01 NYI dailyfaceoff   Ilya Sorokin         Confirmed          src=Stefen Rosner  lead=497 min
+  2026-12-01 NYI gamedaytweets  Ilya Sorokin         Confirmed          src=stefen_rosner  lead=- min

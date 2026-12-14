@@ -1,0 +1,24 @@
+Goalie snapshot at 2026-12-02 13:31:59 PT
+Dates: 2026-12-02, 2026-12-03
+Rows appended: 60  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261202_133159PT
+
+dailyfaceoff: 30 rows  confirmed=4  unconfirmed/blank-status=23  empty-goalie=0
+    Unconfirmed: 23
+    Confirmed: 4
+    Likely: 3
+gamedaytweets: 30 rows  confirmed=6  unconfirmed/blank-status=0  empty-goalie=0
+    Guess: starter: 13
+    Guess: alternating: 10
+    Confirmed: 6
+    Guess: back to back: 1
+
+Example rows:
+  2026-12-02 MTL dailyfaceoff   Jacob Fowler         Confirmed          src=Renaud Lavoie  lead=505 min
+  2026-12-02 MTL gamedaytweets  Jacob Fowler         Confirmed          src=renlavoietva  lead=- min
+  2026-12-02 TBL dailyfaceoff   Andrei Vasilevskiy   Likely             src=Renaud Lavoie  lead=366 min
+  2026-12-02 TBL gamedaytweets  Andrei Vasilevskiy   Guess: starter     src=-  lead=- min
+  2026-12-02 PIT dailyfaceoff   Arturs Silovs        Confirmed          src=Josh Getzoff  lead=415 min
+  2026-12-02 PIT gamedaytweets  Arturs Silovs        Confirmed          src=JG_PxP  lead=- min
+  2026-12-02 STL dailyfaceoff   Joel Hofer           Confirmed          src=Lou Korac  lead=352 min
+  2026-12-02 STL gamedaytweets  Joel Hofer           Confirmed          src=-  lead=- min

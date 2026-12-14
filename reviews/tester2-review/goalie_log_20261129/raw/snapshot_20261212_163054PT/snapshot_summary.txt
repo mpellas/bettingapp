@@ -1,0 +1,24 @@
+Goalie snapshot at 2026-12-12 16:30:54 PT
+Dates: 2026-12-12, 2026-12-13
+Rows appended: 68  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261212_163054PT
+
+dailyfaceoff: 34 rows  confirmed=21  unconfirmed/blank-status=10  empty-goalie=0
+    Confirmed: 21
+    Unconfirmed: 10
+    Likely: 3
+gamedaytweets: 34 rows  confirmed=24  unconfirmed/blank-status=0  empty-goalie=1
+    Confirmed: 24
+    Guess: back to back: 7
+    Guess: alternating: 2
+    Guess: starter: 1
+
+Example rows:
+  2026-12-12 BOS dailyfaceoff   Jeremy Swayman       Confirmed          src=Joe McDonald  lead=61 min
+  2026-12-12 BOS gamedaytweets  Jeremy Swayman       Confirmed          src=smclaughlin9  lead=- min
+  2026-12-12 CBJ dailyfaceoff   Cam Talbot           Confirmed          src=Mark Scheig  lead=147 min
+  2026-12-12 CBJ gamedaytweets  Cam Talbot           Confirmed          src=mark_scheig  lead=- min
+  2026-12-12 MTL dailyfaceoff   Jakub Dobes          Confirmed          src=Montreal Canadiens  lead=1451 min
+  2026-12-12 MTL gamedaytweets  Jakub Dobes          Confirmed          src=mark_scheig  lead=- min
+  2026-12-12 NJD dailyfaceoff   Connor Hellebuyck    Confirmed          src=Rachel Herzog  lead=126 min
+  2026-12-12 NJD gamedaytweets  Connor Hellebuyck    Confirmed          src=smclaughlin9  lead=- min

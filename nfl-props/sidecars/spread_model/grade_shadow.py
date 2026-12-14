@@ -103,7 +103,13 @@ def verify_freeze() -> tuple[bool, str]:
 
 def _load_ledger() -> pd.DataFrame:
     if LEDGER.exists():
-        return pd.read_csv(LEDGER, dtype={"event": str, "espn": str})
+        df = pd.read_csv(LEDGER, dtype={"event": str, "espn": str})
+        # Timestamp columns can load as float64 when every value is NA, which
+        # then rejects ISO strings on first score. Keep them as object.
+        for col in ("first_scored_utc", "close_captured_utc", "first_written_utc", "updated_utc", "D_captured_utc"):
+            if col in df.columns:
+                df[col] = df[col].astype("object")
+        return df
     return pd.DataFrame(columns=LEDGER_COLS)
 
 

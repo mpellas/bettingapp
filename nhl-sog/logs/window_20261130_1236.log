@@ -1,0 +1,105 @@
+[2026-11-30 12:36:11 PT] window pass 20261130 tag 1236 (dry_run=0 fliff=1)
+[2026-11-30 12:36:11 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-11-30T00:57:10+00:00)
+[2026-11-30 12:36:11 PT] STEP predict: python3 predict.py 20261130 --window-only --hhmm 1236
+window check at 12:36 PT
+  Carolina Hurricanes at New York Rangers: IN WINDOW (204 min to drop, D snapshot 204 min out)
+  Columbus Blue Jackets at Pittsburgh Penguins: IN WINDOW (204 min to drop, D snapshot 204 min out)
+picks/20261130_D.csv merged: 2 game(s) written, 0 game(s) kept byte-identical
+picks/20261130_D_1236.csv 31 lines; 0 with blended EV>0
+             player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+        Taylor Hall   1.5 -145  +105    0.548 1.789         0.525   -0.076    -0.071      F_3rd           0.946               
+     Mika Zibanejad   1.5 -180  +135    0.602 2.326         0.660   -0.059    -0.071 F_top6+PP1           0.887      OVER     
+        J.T. Miller   2.5 +130  -175    0.406 2.419         0.429   -0.064    -0.068 F_top6+PP1           0.887      OVER     
+Shayne Gostisbehere   1.5 -105  -130    0.475 1.590         0.465   -0.073    -0.071      D+PP1           1.041               
+    William Carrier   1.5 +115  -155    0.434 1.314         0.375   -0.074    -0.063      F_3rd           0.946               
+      Sebastian Aho   2.5 +100  -135    0.465 2.721         0.501   -0.066    -0.072 F_top6+PP1           0.991               
+           Adam Fox   1.5 +115  -155    0.434 1.732         0.508   -0.060    -0.074      D+PP1           0.831      OVER     
+        Sean Walker   1.5 -145  +105    0.548 2.034         0.591   -0.070    -0.078          D           1.089     UNDER     
+  Andrei Svechnikov   2.5 +100  -135    0.465 2.586         0.470   -0.069    -0.070 F_top6+PP1           0.991               
+    Pavel Dorofeyev   2.5 -105  -130    0.475 2.434         0.433   -0.076    -0.068 F_top6+PP1           0.887      OVER     
+         Tye Kartye   1.5 -150  +110    0.558 1.689         0.495   -0.076    -0.064     F_top6           0.904      OVER     
+  Alexis Lafreniere   1.5 -170  +125    0.586 1.994         0.581   -0.069    -0.068 F_top6+PP1           0.887      OVER     
+        Seth Jarvis   2.5 +115  -155    0.434 2.318         0.404   -0.071    -0.066 F_top6+PP1           0.991               
+        Will Cuylle   1.5 -145  +110    0.554 1.896         0.555   -0.064    -0.064     F_top6           0.904      OVER     
+    Logan Stankoven   2.5 +115  -155    0.434 2.330         0.407   -0.071    -0.066     F_top6           0.988               
+      Jackson Blake   2.5 +120  -165    0.422 2.272         0.393   -0.075    -0.069 F_top6+PP1           0.991               
+      Sidney Crosby   2.5 +130  -175    0.406 2.604         0.474   -0.059    -0.072 F_top6+PP1           1.009               
+      Evgeni Malkin   2.5 +130  -180    0.404 2.416         0.429   -0.069    -0.074 F_top6+PP1           1.009               
+        Kris Letang   1.5 -105  -130    0.475 1.907         0.557   -0.064    -0.079          D           1.104     UNDER     
+      Erik Karlsson   2.5 +120  -165    0.422 2.524         0.455   -0.068    -0.074      D+PP1           1.062               
+      Charlie Coyle   1.5 -155  +115    0.566 2.015         0.586   -0.066    -0.070 F_top6+PP1           1.002               
+     Rickard Rakell   2.5 +100  -135    0.465 2.851         0.530   -0.063    -0.075 F_top6+PP1           1.009               
+         Bryan Rust   2.5 +115  -155    0.434 2.130         0.357   -0.076    -0.062     F_top6           0.999               
+  Valeri Nichushkin   1.5 -125  -110    0.515 1.792         0.525   -0.073    -0.075     F_top6           1.004               
+      Ivan Provorov   1.5 -140  +105    0.545 1.691         0.496   -0.071    -0.061          D           0.960               
+      Zach Werenski   3.5 +110  -150    0.442 3.212         0.397   -0.076    -0.067      D+PP1           0.981               
+        Tommy Novak   1.5 -155  +115    0.566 1.848         0.541   -0.070    -0.065 F_top6+PP1           1.009               
+       Kent Johnson   2.5 +120  -165    0.422 1.992         0.321   -0.083    -0.064 F_top6+PP1           1.002               
+      Matthew Knies   1.5 -145  +105    0.548 1.676         0.491   -0.079    -0.068 F_top6+PP1           1.002               
+      Adam Fantilli   2.5 -125  -110    0.515 2.583         0.469   -0.078    -0.069 F_top6+PP1           1.002               
+         Ben Kindel   2.5 +140  -190    0.389 2.074         0.342   -0.073    -0.063 F_top6+PP1           1.009               
+[2026-11-30 12:36:17 PT] STEP challenger: python3 challenger/predict_challenger.py 20261130 --window-only --picks picks/20261130_D_1236.csv
+/workspace/nhl-sog/challenger/shadow/20261130_D_3386583f18.csv merged: 2 game(s) written, 0 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261130_D_3386583f18_1236.csv 31 lines; skipped []  
+[2026-11-30 12:36:42 PT] STEP shop_gate: python3 shop_gate.py 20261130 D_1236
+picks/20261130_D_1236_GATE.csv 31 lines; 4 vetoed; 0 leans; 27 pass veto; 0 DK-listable
+         player                                         game  line       slot ev_base ev_now pp_base pp_now  pick           shop_veto
+Pavel Dorofeyev      Carolina Hurricanes at New York Rangers   2.5 F_top6+PP1      f1     f1     pp1    pp1   NaN                 gtd
+Logan Stankoven      Carolina Hurricanes at New York Rangers   2.5     F_top6      f2     f2     pp2    pp2   NaN gtd;espn_day-to-day
+ Rickard Rakell Columbus Blue Jackets at Pittsburgh Penguins   2.5 F_top6+PP1      f1     f1     pp1    pp1   NaN gtd;espn_day-to-day
+     Bryan Rust Columbus Blue Jackets at Pittsburgh Penguins   2.5     F_top6      f1     f1     pp1    pp1   NaN                 gtd
+role_change: {'demotion': 4, 'promotion': 3}
+         player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                     role_reason
+    Taylor Hall   1.5      F_3rd     f2    pp2   NaN           False             True                                           role changed (promotion: history F_3rd, today f2/pp2)
+William Carrier   1.5      F_3rd     f1    NaN   NaN           False             True                                         role changed (promotion: history F_3rd, today f1/no_pp)
+    Seth Jarvis   2.5 F_top6+PP1     f3    pp1   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6+PP1, today f3/pp1)
+  Charlie Coyle   1.5 F_top6+PP1     f3    pp1   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6+PP1, today f3/pp1)
+     Bryan Rust   2.5     F_top6     f1    pp1   NaN           False             True                                          role changed (promotion: history F_top6, today f1/pp1)
+    Tommy Novak   1.5 F_top6+PP1     f2    pp2   NaN            True            False           lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f2/pp2)
+     Ben Kindel   2.5 F_top6+PP1     f2    pp2   NaN            True            False           lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f2/pp2)
+[2026-11-30 12:36:44 PT] STEP recent_form: python3 recent_form.py picks/20261130_D_1236.csv
+                 player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0           Taylor Hall   1.5    0.548      2.116          0.625              True           0.375              False
+1        Mika Zibanejad   1.5    0.602      2.037          0.604              True           0.396              False
+2           J.T. Miller   2.5    0.406      2.729          0.513              True           0.487              False
+3   Shayne Gostisbehere   1.5    0.475      1.577          0.468             False           0.532               True
+4       William Carrier   1.5    0.434      1.359          0.394             False           0.606               True
+5         Sebastian Aho   2.5    0.465      2.756          0.520              True           0.480              False
+6              Adam Fox   1.5    0.434      1.851          0.552              True           0.448              False
+7           Sean Walker   1.5    0.548      2.388          0.689              True           0.311              False
+8     Andrei Svechnikov   2.5    0.465      2.672          0.500              True           0.500              False
+9       Pavel Dorofeyev   2.5    0.475      2.830          0.538              True           0.462              False
+10           Tye Kartye   1.5    0.558      2.555          0.724              True           0.276              False
+11    Alexis Lafreniere   1.5    0.586      1.959          0.583             False           0.417               True
+12          Seth Jarvis   2.5    0.434      2.219          0.382             False           0.618               True
+13          Will Cuylle   1.5    0.554      2.171          0.638              True           0.362              False
+14      Logan Stankoven   2.5    0.434      2.467          0.448              True           0.552              False
+15        Jackson Blake   2.5    0.422      2.516          0.460              True           0.540              False
+16        Sidney Crosby   2.5    0.406      2.349          0.417              True           0.583              False
+17        Evgeni Malkin   2.5    0.404      2.346          0.416              True           0.584              False
+18          Kris Letang   1.5    0.475      2.120          0.626              True           0.374              False
+19        Erik Karlsson   2.5    0.422      2.582          0.477              True           0.523              False
+20        Charlie Coyle   1.5    0.566      2.734          0.757              True           0.243              False
+21       Rickard Rakell   2.5    0.465      3.060          0.590              True           0.410              False
+22           Bryan Rust   2.5    0.434      1.329          0.150             False           0.850               True
+23    Valeri Nichushkin   1.5    0.515      1.788          0.534              True           0.466              False
+24        Ivan Provorov   1.5    0.545      2.114          0.624              True           0.376              False
+25        Zach Werenski   3.5    0.442      4.135          0.593              True           0.407              False
+26          Tommy Novak   1.5    0.566      2.269          0.662              True           0.338              False
+27         Kent Johnson   2.5    0.422      2.712          0.509              True           0.491              False
+28        Matthew Knies   1.5    0.548      2.586          0.730              True           0.270              False
+29        Adam Fantilli   2.5    0.515      2.819          0.535              True           0.465              False
+30           Ben Kindel   2.5    0.389      2.248          0.390              True           0.610              False
+[2026-11-30 12:36:44 PT] STEP build_sheet: python3 build_sheet.py picks/20261130_D_1236.csv picks/20261130_D_1236_GATE.csv sheets/20261130_D_1236_picks.xlsx --post picks/20261130_1236_post.txt
+post text -> picks/20261130_1236_post.txt
+         player  side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+36  Kris Letang  OVER   1.5            109    0.557    0.475     0.626  Fliff check     
+status
+Skipped        61
+Fliff check     1
+[2026-11-30 12:36:51 PT] STEP fliff_prices: python3 fliff_prices.py 20261130 picks/20261130_1236_post.txt
+Fliff prices, NHL shots on goal, 20261130 (12:36 PM PT):
+- Kris Letang OVER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+Credits: 1 of 10 used today; 312 remaining on the account.  csv -> ./fliff_prices/20261130_1236.csv
+[2026-11-30 12:36:52 PT] DONE: picks picks/20261130_D_1236.csv, gate picks/20261130_D_1236_GATE.csv, sheet sheets/20261130_D_1236_picks.xlsx, post picks/20261130_1236_post.txt

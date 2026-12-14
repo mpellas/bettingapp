@@ -1,0 +1,9 @@
+[2026-11-30 14:09:03 PT] window pass 20261130 tag 1409 (dry_run=0 fliff=1)
+[2026-11-30 14:09:03 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-11-30T00:57:10+00:00)
+[2026-11-30 14:09:04 PT] STEP predict: python3 predict.py 20261130 --window-only --hhmm 1409
+kept unchanged (already scored by an earlier pass): Carolina Hurricanes at New York Rangers; Columbus Blue Jackets at Pittsburgh Penguins; Philadelphia Flyers at Toronto Maple Leafs; Chicago Blackhawks at Winnipeg Jets
+window check at 14:09 PT
+  no unscored D snapshots for this slate
+NO_WINDOW_GAMES
+[2026-11-30 14:09:07 PT] NO_WINDOW_GAMES (predict exit 3), stopping

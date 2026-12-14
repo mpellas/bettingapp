@@ -1,0 +1,2295 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    
+    <title>NHL odds comparison & fair odds — BetProps</title>
+    <meta name="description" content="Compare NHL player props and match odds across sportsbooks. Find the best price for each line and explore model fair odds and edges on supported markets.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://bet-props.com/Nhl/odds">
+    <meta name="google-site-verification" content="MvJcqbumneeC2TWS8GqXkNnzWmj1Q9SjSArfQueO8WQ">
+    
+
+    
+    <meta property="og:site_name" content="BetProps">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="NHL odds comparison & fair odds — BetProps">
+    <meta property="og:description" content="Compare NHL player props and match odds across sportsbooks. Find the best price for each line and explore model fair odds and edges on supported markets.">
+    <meta property="og:url" content="https://bet-props.com/Nhl/odds">
+    <meta property="og:image" content="https://bet-props.com/static/img/og-default.15c53d6e262e.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="BetProps — NHL player prop odds, compared">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NHL odds comparison & fair odds — BetProps">
+    <meta name="twitter:description" content="Compare NHL player props and match odds across sportsbooks. Find the best price for each line and explore model fair odds and edges on supported markets.">
+    <meta name="twitter:image" content="https://bet-props.com/static/img/og-default.15c53d6e262e.png">
+    <meta name="twitter:image:alt" content="BetProps — NHL player prop odds, compared">
+    <meta property="og:locale" content="en_US">
+    
+
+    
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="icon" type="image/png" href="/favicon.png" sizes="192x192">
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/img/apple-touch-icon.a9f9699e9a19.png">
+    <meta name="theme-color" content="#0a121f">
+    <link rel="preconnect" href="https://a.espncdn.com" crossorigin>
+    <link rel="dns-prefetch" href="https://a.espncdn.com">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://bet-props.com/#website",
+          "name": "BetProps",
+          "alternateName": ["Bet Props", "bet-props.com"],
+          "url": "https://bet-props.com/",
+          "inLanguage": "en",
+          "publisher": { "@id": "https://bet-props.com/#organization" },
+          "description": "Compare NHL player props and match odds. Explore fair odds, model edges, historical line movement, player stats and shot-price adjustments.",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://bet-props.com/Nhl/players/?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://bet-props.com/#organization",
+          "name": "BetProps",
+          "url": "https://bet-props.com",
+          "description": "BetProps provides NHL odds comparison, odds analytics, historical prices and player statistics for hockey bettors, fantasy players and analysts.",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://bet-props.com/#logo",
+            "url": "https://bet-props.com/logo.png",
+            "contentUrl": "https://bet-props.com/logo.png",
+            "width": 512,
+            "height": 512,
+            "caption": "BetProps logo"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "url": "https://bet-props.com/contact/"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://bet-props.com/#app",
+          "name": "BetProps NHL Props Desk",
+          "url": "https://bet-props.com/",
+          "applicationCategory": "SportsApplication",
+          "operatingSystem": "Any",
+          "inLanguage": "en",
+          "publisher": { "@id": "https://bet-props.com/#organization" },
+          "description": "NHL odds comparison, fair-odds estimates, model edges, historical odds movement and player statistics.",
+          "featureList": [
+            "NHL player prop and match odds comparison",
+            "Model fair-odds estimates and price edges",
+            "Historical moneyline and player prop line movement",
+            "Player game logs and historical season statistics",
+            "Strength-state and ice-time splits",
+            "Shot-price adjustments using team shot totals"
+          ]
+        }
+      ]
+    }
+    </script>
+
+    
+    <link rel="preload" href="/static/fonts/ibm-plex-sans-latin-400-normal.0ceb759015a6.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/fonts/ibm-plex-sans-condensed-latin-700-normal.bc65f4c9d8ef.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/static/css/main.f0f8a72e93e2.css">
+    <link rel="stylesheet" href="/static/css/site-chrome.87c2713fa690.css">
+    <link rel="stylesheet" href="/static/css/research-ui.4a399463d878.css">
+    
+<link href="/static/css/odds_tables.a39f11f950e8.css" rel="stylesheet">
+<link href="/static/css/moneyline-history.bf5c9be86839.css" rel="stylesheet">
+
+    
+
+    
+    <script>
+      window.bpTrack = function (name, props) {
+        if (typeof window.plausible !== 'function') return;
+        window.plausible(name, props ? { props: props } : undefined);
+      };
+      
+    </script>
+    
+    <script src="/static/js/odds-format.9357bdab4b29.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    
+    
+
+
+<nav class="navbar">
+  <div class="nav-container">
+    <div class = 'nav-left'>
+
+      <div class="logo">
+        <a href="/" aria-label="Bet Props home">&lt;Bet Props&gt;</a>
+      </div>
+      <button type="button" class="nav-search-toggle" id="nav-search-toggle" aria-controls="nav-player-search" aria-expanded="false" aria-label="Search NHL players">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+        Search
+      </button>
+      <button type="button" class="nav-burger" id="nav-burger" aria-controls="nav-mobile-panel" aria-expanded="false" aria-label="Open menu" style="display: none;">
+        <span class="nav-burger__bar"></span>
+        <span class="nav-burger__bar"></span>
+        <span class="nav-burger__bar"></span>
+      </button>
+      <div class="nav-links">
+        
+<a href="/Nhl/model-record/">Model track record</a>
+<a href="/Nhl/guides/">Prop guides</a>
+<a href="/blog/">Blog</a>
+<a href="/about/">About</a>
+
+      </div>
+    </div>
+    <div class="nav-player-search" id="nav-player-search">
+      <label class="sr-only" for="player-search">Search NHL players</label>
+      <input id="player-search" type="search" placeholder="Search players..." autocomplete="off"
+             data-icon-src="/static/img/NHL.1965cba78d75.png"
+             data-endpoint="/player-autocomplete/">
+    </div>
+    <div class="search-login" id="nav-mobile-panel" style="position: relative;">
+      
+        <!-- Not logged in: show Login/Register link -->
+        <a href="/login/">Login</a>
+        <a href="/signup/">Register</a>
+      
+    </div>
+  </div>
+</nav>
+
+  <nav class="secondary-navbar">
+    <div class="secondary-nav-links">
+      <div class="nav-links secondary-links">
+      <a href="/Nhl/matchups/">Matchups</a>
+      <a href="/Nhl/lineups/">Lineups</a>
+      <a href="/Nhl/results/">Results</a>
+      <a href="/Nhl/odds">Odds</a>
+      <a href="/Nhl/players/">Players</a>
+      <a href="/Nhl/teams">Teams</a>
+      </div>
+    </div>
+  </nav>
+
+
+    <main id="content" class="page-wrap">
+    
+    
+    
+  
+  <section class="odds-tool-head">
+    <div class="odds-tool-head__bar">
+      <div class="odds-format-setting">
+        <span class="odds-format-setting__label" id="odds-format-label">Odds</span>
+        <div data-odds-format-switch aria-labelledby="odds-format-label"></div>
+      </div>
+      <div class="auto-refresh-bar">
+        <label class="auto-refresh-toggle">
+          <input type="checkbox" id="auto-refresh-toggle">
+          <span class="auto-refresh-toggle__track"><span class="auto-refresh-toggle__thumb"></span></span>
+          <span class="auto-refresh-toggle__label">Auto-refresh every 60s</span>
+        </label>
+        <span class="auto-refresh-status" id="auto-refresh-status">Off</span>
+      </div>
+    </div>
+    <div class="odds-tool-head__main">
+      <div class="odds-tool-head__title">
+        <h1>Compare odds</h1>
+        <p class="odds-tool-head__lede">Compare NHL player props and match odds across sportsbooks, with the best price on each line marked. Premium adds available fair odds and model edges.</p>
+      </div>
+      <nav class="odds-screen-switch" aria-label="Odds views">
+        <a class="odds-screen-switch__option is-active" data-screen-link href="/Nhl/odds" aria-current="page" title="Every book, side by side">
+          <span class="odds-screen-switch__radio" aria-hidden="true"></span>Compare odds</a>
+        <a class="odds-screen-switch__option" data-screen-link href="/Nhl/book" title="One book, with its price movement">
+          <span class="odds-screen-switch__radio" aria-hidden="true"></span>Price history</a>
+      </nav>
+    </div>
+    
+      <noscript>
+        <ul class="odds-noscript-matchups">
+          
+            <li>Ottawa Senators @ Nashville Predators</li>
+          
+            <li>Carolina Hurricanes @ New York Rangers</li>
+          
+            <li>Columbus Blue Jackets @ Pittsburgh Penguins</li>
+          
+            <li>Philadelphia Flyers @ Toronto Maple Leafs</li>
+          
+            <li>Chicago Blackhawks @ Winnipeg Jets</li>
+          
+            <li>Montreal Canadiens @ Utah Mammoth</li>
+          
+            <li>Calgary Flames @ Detroit Red Wings</li>
+          
+            <li>Florida Panthers @ New York Islanders</li>
+          
+            <li>Vancouver Canucks @ Washington Capitals</li>
+          
+            <li>San Jose Sharks @ New Jersey Devils</li>
+          
+            <li>Colorado Avalanche @ Boston Bruins</li>
+          
+            <li>Buffalo Sabres @ Edmonton Oilers</li>
+          
+            <li>Dallas Stars @ Seattle Kraken</li>
+          
+            <li>Minnesota Wild @ Anaheim Ducks</li>
+          
+            <li>Vegas Golden Knights @ Los Angeles Kings</li>
+          
+            <li>Tampa Bay Lightning @ Montreal Canadiens</li>
+          
+            <li>Pittsburgh Penguins @ St. Louis Blues</li>
+          
+            <li>Winnipeg Jets @ Utah Mammoth</li>
+          
+            <li>Florida Panthers @ Toronto Maple Leafs</li>
+          
+            <li>New Jersey Devils @ Ottawa Senators</li>
+          
+            <li>Colorado Avalanche @ Detroit Red Wings</li>
+          
+            <li>San Jose Sharks @ New York Rangers</li>
+          
+            <li>Columbus Blue Jackets @ Carolina Hurricanes</li>
+          
+            <li>New York Islanders @ Philadelphia Flyers</li>
+          
+            <li>Chicago Blackhawks @ Nashville Predators</li>
+          
+            <li>Buffalo Sabres @ Calgary Flames</li>
+          
+            <li>Washington Capitals @ Edmonton Oilers</li>
+          
+            <li>Dallas Stars @ Seattle Kraken</li>
+          
+            <li>Utah Mammoth @ Vegas Golden Knights</li>
+          
+            <li>Minnesota Wild @ Los Angeles Kings</li>
+          
+            <li>San Jose Sharks @ New York Islanders</li>
+          
+            <li>Chicago Blackhawks @ St. Louis Blues</li>
+          
+            <li>Buffalo Sabres @ Vancouver Canucks</li>
+          
+            <li>Seattle Kraken @ Anaheim Ducks</li>
+          
+            <li>Detroit Red Wings @ Boston Bruins</li>
+          
+            <li>Florida Panthers @ Montreal Canadiens</li>
+          
+            <li>Columbus Blue Jackets @ Nashville Predators</li>
+          
+            <li>New Jersey Devils @ Pittsburgh Penguins</li>
+          
+            <li>Washington Capitals @ Calgary Flames</li>
+          
+            <li>Tampa Bay Lightning @ Ottawa Senators</li>
+          
+            <li>Colorado Avalanche @ New York Rangers</li>
+          
+            <li>Toronto Maple Leafs @ Carolina Hurricanes</li>
+          
+            <li>Winnipeg Jets @ Vegas Golden Knights</li>
+          
+            <li>Philadelphia Flyers @ Minnesota Wild</li>
+          
+            <li>Utah Mammoth @ Los Angeles Kings</li>
+          
+            <li>Dallas Stars @ Vancouver Canucks</li>
+          
+            <li>San Jose Sharks @ Pittsburgh Penguins</li>
+          
+            <li>Nashville Predators @ St. Louis Blues</li>
+          
+            <li>Ottawa Senators @ Montreal Canadiens</li>
+          
+            <li>Edmonton Oilers @ Chicago Blackhawks</li>
+          
+            <li>Winnipeg Jets @ Anaheim Ducks</li>
+          
+            <li>Buffalo Sabres @ Seattle Kraken</li>
+          
+            <li>Colorado Avalanche @ New York Islanders</li>
+          
+            <li>Columbus Blue Jackets @ Tampa Bay Lightning</li>
+          
+            <li>New Jersey Devils @ New York Rangers</li>
+          
+            <li>Washington Capitals @ Vancouver Canucks</li>
+          
+            <li>Vegas Golden Knights @ Montreal Canadiens</li>
+          
+            <li>Anaheim Ducks @ Ottawa Senators</li>
+          
+            <li>Boston Bruins @ Florida Panthers</li>
+          
+            <li>Chicago Blackhawks @ Pittsburgh Penguins</li>
+          
+            <li>New York Rangers @ Carolina Hurricanes</li>
+          
+            <li>Colorado Avalanche @ St. Louis Blues</li>
+          
+            <li>Philadelphia Flyers @ Winnipeg Jets</li>
+          
+            <li>Nashville Predators @ Calgary Flames</li>
+          
+            <li>Edmonton Oilers @ Minnesota Wild</li>
+          
+            <li>Seattle Kraken @ San Jose Sharks</li>
+          
+        </ul>
+      </noscript>
+    
+  </section>
+
+  <div class="odds-workspace">
+    
+    
+      
+
+  <aside class="premium-gate premium-gate--inline" aria-label="Full odds board access">
+
+
+  <div class="premium-gate__inner">
+    <div class="premium-gate__copy">
+      
+        <p class="premium-gate__lead">
+          <span class="premium-gate__flag">Premium</span>
+          
+            <span data-odds-access-note>Preview up to three players per match when props are available.</span> Premium opens fair odds and the full board.
+          
+        </p>
+        <p class="premium-gate__note">A free account covers today's slate and this season's stats.</p>
+      
+    </div>
+
+    <p class="premium-gate__actions">
+      
+        <a rel="nofollow" class="premium-gate__cta plausible-event-name=Signup+Click plausible-event-source=premium-gate"
+           href="/signup/?next=/Nhl/odds">Create free account</a>
+        <a class="premium-gate__link" href="/login/?next=/Nhl/odds">Log in</a>
+      
+    </p>
+  </div>
+
+
+  </aside>
+
+
+    
+    
+    <div class="odds-panel odds-book-controls" role="group" aria-labelledby="odds-book-controls-label">
+      <div class="odds-panel__bar">
+        <p class="odds-panel__title" id="odds-book-controls-label">Add / remove books from table</p>
+        
+        <span class="odds-preference-status" id="bookmaker-save-status" role="status"><a class="plausible-event-name=Login+Click plausible-event-source=odds-save" href="/login/?next=/Nhl/odds">Log in</a> to save your books</span>
+        
+        <span class="odds-book-controls__count" id="bookmaker-count"></span><button type="button" id="show-all-bookies">Show all</button>
+        
+        <label class="odds-empty-books" title="Keep a column for every chosen book, even one with no odds in this game">
+          <input type="checkbox" id="show-empty-books"> Show books with no odds
+        </label>
+      </div>
+      <div class="odds-bookie-strip" id="bookmaker-options"></div>
+    </div>
+    
+
+    
+    
+    <div class="pre-load" id="match-rail">
+      <button type="button" class="match-rail-nav match-rail-nav--prev" data-rail-step="-1" aria-label="Earlier games" hidden>&#8249;</button>
+      <div class="match-selector-container" id="match-selector"></div>
+      <button type="button" class="match-rail-nav match-rail-nav--next" data-rail-step="1" aria-label="Later games" hidden>&#8250;</button>
+    </div>
+
+    <div class="odds-section-head">
+      <h2 class="odds-section-title" id="odds-fixture-heading">Match markets</h2>
+      <a class="odds-lineup-link" id="match-lineup-link" href="/Nhl/matchups/" hidden>Matchup, lineups &amp; starting goalies</a>
+    </div>
+    <div class="odds-quote-status"><span id="quote-status" role="status"></span><button type="button" id="quotes-refresh">Refresh prices</button></div>
+    <p class="odds-board-note">
+      Early season: our model needs games to go on. We aim to have fair odds
+      for every team once each has played five games.
+    </p>
+    
+    <p class="exchange-fee-note" id="exchange-fee-note" hidden>
+      <span aria-hidden="true">*</span> <strong>Kalshi and Polymarket</strong> show the market
+      price. They usually add a fee when you buy at that price instead of placing your own
+      limit order (acting as a market maker), so what you actually get is a little lower.
+    </p>
+    
+    <div class="match-odds-board" id="match-odds-board"></div>
+    
+
+    <div class="odds-section-head" id="player-props">
+      <h2 class="odds-section-title">Player props</h2>
+    </div>
+    
+    <div class="model-legend">
+      <ul class="model-legend__keys">
+        <li><span class="model-legend__swatch model-legend__swatch--best" aria-hidden="true"></span> Best price</li>
+        <li><span class="model-legend__ramp" aria-hidden="true"><span class="model-legend__swatch model-legend__swatch--value-1"></span><span class="model-legend__swatch model-legend__swatch--value-2"></span><span class="model-legend__swatch model-legend__swatch--value-3"></span></span> Value vs fair: 3% · 6% · 10%+</li>
+        <li><span class="model-legend__swatch model-legend__swatch--tentative" aria-hidden="true"></span> Tentative value</li>
+        <li><span class="model-flag-btn model-flag-btn--disagree" aria-hidden="true">⚑</span> Possible lineup change: wait for the lineup</li>
+        <li><span class="model-symbol model-symbol--confirmed" aria-hidden="true">●</span> Confirmed lineup</li>
+        <li><span class="model-symbol model-symbol--projected" aria-hidden="true">○</span> Projected lineup</li>
+      </ul>
+    <details class="model-info" id="model-methodology">
+      <summary>What do Fair O/U and the symbols mean?</summary>
+      <div class="model-info__body">
+        
+        <p>
+          <span class="model-legend__swatch model-legend__swatch--best" aria-hidden="true"></span>
+          <strong>Best price</strong> — the highest odds on that side of the
+          line among the bookmakers you have on the table. It moves when you
+          add or remove a book.
+        </p>
+        
+        <p>
+          <strong>Payout</strong> — the return percentage implied by both sides
+          of the same line. It uses the best available price on
+          each side among the selected bookmakers. A dash means
+          a price is missing on one side.
+        </p>
+        <p>
+          <strong>Fair O/U</strong> — the odds our model implies for the over
+          and the under, before any bookmaker margin. Switch the odds format
+          to <em>Implied</em> to read them as probabilities. These are our own
+          numbers, not a bookmaker's price.
+        </p>
+        <p>
+          <span class="model-legend__ramp" aria-hidden="true"><span class="model-legend__swatch model-legend__swatch--value-1"></span><span class="model-legend__swatch model-legend__swatch--value-2"></span><span class="model-legend__swatch model-legend__swatch--value-3"></span></span>
+          <strong>Value</strong> — the bookmaker’s price is longer than our
+          fair price. The figure under it is the expected return at that price
+          if our projection is right: <em>price ÷ fair − 1</em>. Shading
+          deepens at 3%, 6% and 10%. It is measured against the price you see,
+          so it updates with the odds. We mark every bookmaker on every line,
+          including the alternative lines inside each row. Hover a marked
+          price for the numbers behind it.
+        </p>
+        <p>
+          <span class="model-legend__swatch model-legend__swatch--tentative" aria-hidden="true"></span>
+          <strong>Tentative value</strong> — the same shading under a white
+          hatch: the gap is real, but the price rests on something we could
+          not check yet — a lineup or starter that is only projected, too few
+          games to judge the player, or a changed role. Open the player's flag
+          for the reason.
+        </p>
+        <p>
+          <span class="model-flag-btn model-flag-btn--disagree" aria-hidden="true">⚑</span>
+          <span class="model-flag-btn model-flag-btn--warn" aria-hidden="true">⚑</span>
+          <span class="model-flag-btn model-flag-btn--info" aria-hidden="true">i</span>
+          <strong>Flags</strong> sit beside a player's name; tap one to see
+          why. A <strong>big orange flag</strong> means a possible lineup change:
+          our model and the market's own probability are 12 points or more
+          apart, and a gap that big usually means a lineup or role change our
+          model has not caught yet (a player moved up a line or onto the power
+          play, a scratch, an injury). The price and its value are still shown,
+          even above a 25% edge, but marked tentative: wait until the lineup is
+          confirmed close to faceoff before taking it. An
+          <strong>amber ⚑</strong> — limited data, a new team, a power-play or
+          penalty-kill change, a big shift in ice time — keeps his value
+          tentative. <strong>i</strong> is worth knowing but changes nothing,
+          like a move up or down a line. A price more than 25% above our fair
+          odds is left unmarked: that is far more often a stale quote or a
+          different line than real value.
+          Team shot totals are flagged early in the season, until both teams
+          have ten games.
+        </p>
+        <p>
+          <span class="model-symbol model-symbol--confirmed" aria-hidden="true">●</span>
+          <strong>Confirmed</strong> — the team has confirmed this lineup, or
+          the goalie is confirmed as the starter.
+          <span class="model-symbol model-symbol--projected" aria-hidden="true">○</span>
+          <strong>Projected</strong> — the expected lineup only, which can still
+          change before puck drop.
+        </p>
+        <p>
+          Fair odds are shown in both lineup states. A ○ row means the lineup
+          is still projected and can change before puck drop — check the
+          <a id="model-lineup-link" href="/Nhl/matchups/">lineup</a> before you act on it. Saves,
+          player shots on goal and team and total shots are priced. These are
+          model-derived odds for you to judge, not tips.
+        </p>
+        <p class="model-info__stamp" id="model-info-stamp"></p>
+      </div>
+    </details>
+    <p class="model-legend__note">
+      Early season: our model needs games to go on. We aim to have fair odds
+      for every team once each has played five games.
+    </p>
+    </div>
+
+    
+    <div class="odds-panel odds-market-panel">
+      <div class="odds-panel__bar">
+        <p class="odds-panel__title" id="odds-market-label">Select market</p>
+      </div>
+      <div class="odds-filter-container" id="filter-container" role="group" aria-labelledby="odds-market-label">
+        <button type="button" class="filter-btn active" data-type="shots_on_goal" aria-pressed="true">Shots on goal</button>
+        <button type="button" class="filter-btn" data-type="assists" aria-pressed="false">Assists</button>
+        <button type="button" class="filter-btn" data-type="goals" aria-pressed="false">Goals</button>
+        <button type="button" class="filter-btn" data-type="points" aria-pressed="false">Points</button>
+        <button type="button" class="filter-btn" data-type="pp_points" aria-pressed="false">PP points</button>
+        <button type="button" class="filter-btn" data-type="saves" aria-pressed="false">Saves</button>
+      </div>
+    </div>
+
+    
+    <div class="player-odds-scroll">
+      <div class="table-header" id="table-header"></div>
+      <div id="heavy-content">
+        <div id="heavy-loader" class="spinner"></div>
+        <div id="player-rows" style="display: none;"></div>
+      </div>
+    </div>
+    
+    <template id="locked-rows-gate">
+      <div class="locked-rows__card" role="group" aria-label="More players locked">
+        <p class="locked-rows__count" data-locked-count></p>
+        
+          <p class="locked-rows__lead">Log in to see more, or go Premium for every player and price.</p>
+          <p class="locked-rows__actions">
+            <a class="premium-gate__cta plausible-event-name=Login+Click plausible-event-source=odds-locked-rows" href="/login/?next=/Nhl/odds">Log in</a>
+            <a rel="nofollow" class="premium-gate__link plausible-event-name=Signup+Click plausible-event-source=odds-locked-rows" href="/signup/?next=/Nhl/odds">Create free account</a>
+          </p>
+        
+      </div>
+    </template>
+
+    <p class="odds-tool-footnote">
+      New to a market? Read the
+      <a href="/Nhl/guides/shots-on-goal/">shots</a>,
+      <a href="/Nhl/guides/goal-scorer/">goal scorer</a>,
+      <a href="/Nhl/guides/assists-points/">points</a> or
+      <a href="/Nhl/guides/goalie-saves/">goalie saves</a> guide.
+    </p>
+  </div>
+
+  
+  <script id="odds-fixtures-data" type="application/json">[{"id": 180496, "teams": "Ottawa Senators @ Nashville Predators", "home_acro": "NSH", "away_acro": "OTT", "game_id": 1011261, "game_type": 2, "players": null, "start_utc": "2026-11-30T18:00:00Z", "api_token": "180496:1xXqcx:Bjt8ioU3QtF9IWMeXiQP5FYyyJxNzS5ACcJdfO3gODg", "lineup_url": "/Nhl/games/1011261/"}, {"id": 180497, "teams": "Carolina Hurricanes @ New York Rangers", "home_acro": "NYR", "away_acro": "CAR", "game_id": 1011262, "game_type": 2, "players": null, "start_utc": "2026-12-01T00:00:00Z", "api_token": "180497:1xXqcx:7Q_6MmDLQ6aBChu_hGUOCJxUlFjwP7NhKku0P8xqxhM", "lineup_url": "/Nhl/games/1011262/"}, {"id": 180498, "teams": "Columbus Blue Jackets @ Pittsburgh Penguins", "home_acro": "PIT", "away_acro": "CBJ", "game_id": 1011263, "game_type": 2, "players": null, "start_utc": "2026-12-01T00:00:00Z", "api_token": "180498:1xXqcx:fv_Ea_zaGo5JrdEAw4yu7N8QMFlq490EzbHla3Gmyfw", "lineup_url": "/Nhl/games/1011263/"}, {"id": 180499, "teams": "Philadelphia Flyers @ Toronto Maple Leafs", "home_acro": "TOR", "away_acro": "PHI", "game_id": 1011264, "game_type": 2, "players": null, "start_utc": "2026-12-01T00:30:00Z", "api_token": "180499:1xXqcx:p1_XB050xdCwhqeHOBFYUV4DnI5QFAmT-p6SuGXVCik", "lineup_url": "/Nhl/games/1011264/"}, {"id": 180500, "teams": "Chicago Blackhawks @ Winnipeg Jets", "home_acro": "WPG", "away_acro": "CHI", "game_id": 1011265, "game_type": 2, "players": null, "start_utc": "2026-12-01T00:30:00Z", "api_token": "180500:1xXqcx:OmDrVHtoSux5ak9mHAWHh5s8Ef63q0a44Wuq3bX2Bo8", "lineup_url": "/Nhl/games/1011265/"}, {"id": 180501, "teams": "Montreal Canadiens @ Utah Mammoth", "home_acro": "UTA", "away_acro": "MTL", "game_id": 1011266, "game_type": 2, "players": null, "start_utc": "2026-12-01T02:30:00Z", "api_token": "180501:1xXqcx:3TdyO5OvTb9csBv4cwU7eqDCex4DQwyRthI6WtL2FA4", "lineup_url": "/Nhl/games/1011266/"}, {"id": 180502, "teams": "Calgary Flames @ Detroit Red Wings", "home_acro": "DET", "away_acro": "CGY", "game_id": 1011267, "game_type": 2, "players": null, "start_utc": "2026-12-02T00:00:00Z", "api_token": "180502:1xXqcx:iQv2-gEFtNkmqnSdD6RNHApG6bNjWMkqMqjj89KAwVU", "lineup_url": "/Nhl/games/1011267/"}, {"id": 180504, "teams": "Florida Panthers @ New York Islanders", "home_acro": "NYI", "away_acro": "FLA", "game_id": 1011269, "game_type": 2, "players": null, "start_utc": "2026-12-02T00:00:00Z", "api_token": "180504:1xXqcx:11E7eVbOxjIVAc8BtA-XwBc7J4vZ_Gi1laPkB03CIFc", "lineup_url": "/Nhl/games/1011269/"}, {"id": 180505, "teams": "Vancouver Canucks @ Washington Capitals", "home_acro": "WSH", "away_acro": "VAN", "game_id": 1011270, "game_type": 2, "players": null, "start_utc": "2026-12-02T00:00:00Z", "api_token": "180505:1xXqcx:iRWO_PrZLylX3wlcAZThARQg724Aw8V8vuEonF2bv30", "lineup_url": "/Nhl/games/1011270/"}, {"id": 180503, "teams": "San Jose Sharks @ New Jersey Devils", "home_acro": "NJD", "away_acro": "SJS", "game_id": 1011268, "game_type": 2, "players": null, "start_utc": "2026-12-02T00:30:00Z", "api_token": "180503:1xXqcx:mBbnVtwewYi3Wn2AS-ixJAmXP2T6sojCHb6mNhBBptQ", "lineup_url": "/Nhl/games/1011268/"}, {"id": 180506, "teams": "Colorado Avalanche @ Boston Bruins", "home_acro": "BOS", "away_acro": "COL", "game_id": 1011271, "game_type": 2, "players": null, "start_utc": "2026-12-02T01:00:00Z", "api_token": "180506:1xXqcx:FM4-jiZx5_4KFp-xBTB-1ewerYau8zBZRbJSuj1PMt4", "lineup_url": "/Nhl/games/1011271/"}, {"id": 180507, "teams": "Buffalo Sabres @ Edmonton Oilers", "home_acro": "EDM", "away_acro": "BUF", "game_id": 1011272, "game_type": 2, "players": null, "start_utc": "2026-12-02T01:00:00Z", "api_token": "180507:1xXqcx:-YO-A9K-S9eJEy78cvLS541PbS72l4oOpvc0HV3INi4", "lineup_url": "/Nhl/games/1011272/"}, {"id": 180508, "teams": "Dallas Stars @ Seattle Kraken", "home_acro": "SEA", "away_acro": "DAL", "game_id": 1011273, "game_type": 2, "players": null, "start_utc": "2026-12-02T02:40:00Z", "api_token": "180508:1xXqcx:7n96HBVrVfr_oFBnAUmzufCfVpCquAFLEjj7HLOZeFc", "lineup_url": "/Nhl/games/1011273/"}, {"id": 180509, "teams": "Minnesota Wild @ Anaheim Ducks", "home_acro": "ANA", "away_acro": "MIN", "game_id": 1011274, "game_type": 2, "players": null, "start_utc": "2026-12-02T03:00:00Z", "api_token": "180509:1xXqcx:dAx9KbMMIA17YVmHRa8WtM3JJ4zz0AsOhguh4Jp7nG8", "lineup_url": "/Nhl/games/1011274/"}, {"id": 180510, "teams": "Vegas Golden Knights @ Los Angeles Kings", "home_acro": "LAK", "away_acro": "VGK", "game_id": 1011275, "game_type": 2, "players": null, "start_utc": "2026-12-02T03:00:00Z", "api_token": "180510:1xXqcx:d1mxpeC5mIEOxj7cJT0T917EJOeublTz2_WXvSGJYVg", "lineup_url": "/Nhl/games/1011275/"}, {"id": 180511, "teams": "Tampa Bay Lightning @ Montreal Canadiens", "home_acro": "MTL", "away_acro": "TBL", "game_id": 1011276, "game_type": 2, "players": null, "start_utc": "2026-12-03T00:30:00Z", "api_token": "180511:1xXqcx:WeCHjqpEjeK01ocpUrunLepeHWHUuwKYKA-SHXCg8Ik", "lineup_url": "/Nhl/games/1011276/"}, {"id": 180512, "teams": "Pittsburgh Penguins @ St. Louis Blues", "home_acro": "STL", "away_acro": "PIT", "game_id": 1011277, "game_type": 2, "players": null, "start_utc": "2026-12-03T01:00:00Z", "api_token": "180512:1xXqcx:aFvGvw363mLI5M7P0DSnl_N7xLYGmIh71QWOBbGGAWM", "lineup_url": "/Nhl/games/1011277/"}, {"id": 180513, "teams": "Winnipeg Jets @ Utah Mammoth", "home_acro": "UTA", "away_acro": "WPG", "game_id": 1011278, "game_type": 2, "players": null, "start_utc": "2026-12-03T02:30:00Z", "api_token": "180513:1xXqcx:6Zx0eqtV6AQP0sR3xtxYKPMr7BA8TNbopKG7dyc6B0c", "lineup_url": "/Nhl/games/1011278/"}, {"id": 180514, "teams": "Florida Panthers @ Toronto Maple Leafs", "home_acro": "TOR", "away_acro": "FLA", "game_id": 1011279, "game_type": 2, "players": null, "start_utc": "2026-12-04T00:00:00Z", "api_token": "180514:1xXqcx:UNuOZ3uKiK7iHZUubqKani71miKJZionLQUtEq7dvdw", "lineup_url": "/Nhl/games/1011279/"}, {"id": 180515, "teams": "New Jersey Devils @ Ottawa Senators", "home_acro": "OTT", "away_acro": "NJD", "game_id": 1011280, "game_type": 2, "players": null, "start_utc": "2026-12-04T00:00:00Z", "api_token": "180515:1xXqcx:SFeeJtXOn5uuOQHYTzXIb2-NIdynhJRnC3xV1RHDUVM", "lineup_url": "/Nhl/games/1011280/"}, {"id": 180516, "teams": "Colorado Avalanche @ Detroit Red Wings", "home_acro": "DET", "away_acro": "COL", "game_id": 1011281, "game_type": 2, "players": null, "start_utc": "2026-12-04T00:00:00Z", "api_token": "180516:1xXqcx:yoI4X0ZwdPRpm3e4Vo8mvAC_1jejYwPdF12kq56hMJY", "lineup_url": "/Nhl/games/1011281/"}, {"id": 180517, "teams": "San Jose Sharks @ New York Rangers", "home_acro": "NYR", "away_acro": "SJS", "game_id": 1011282, "game_type": 2, "players": null, "start_utc": "2026-12-04T00:00:00Z", "api_token": "180517:1xXqcx:zswvQtNjb8iiw2ovuPYqUJFpp-0NnPehflJ-vQ6npZQ", "lineup_url": "/Nhl/games/1011282/"}, {"id": 180519, "teams": "Columbus Blue Jackets @ Carolina Hurricanes", "home_acro": "CAR", "away_acro": "CBJ", "game_id": 1011284, "game_type": 2, "players": null, "start_utc": "2026-12-04T00:00:00Z", "api_token": "180519:1xXqcx:vwv37vHy4jkRmUPdKCzC57gDJppC7pzNh4InvOYqds8", "lineup_url": "/Nhl/games/1011284/"}, {"id": 180518, "teams": "New York Islanders @ Philadelphia Flyers", "home_acro": "PHI", "away_acro": "NYI", "game_id": 1011283, "game_type": 2, "players": null, "start_utc": "2026-12-04T00:30:00Z", "api_token": "180518:1xXqcx:JEgYVSOa24DFvgXxWwnPA1in7t3JhqYmEuFoAueJjf0", "lineup_url": "/Nhl/games/1011283/"}, {"id": 180520, "teams": "Chicago Blackhawks @ Nashville Predators", "home_acro": "NSH", "away_acro": "CHI", "game_id": 1011285, "game_type": 2, "players": null, "start_utc": "2026-12-04T01:00:00Z", "api_token": "180520:1xXqcx:rt07HEMw3SGTRV-frr3ZnbJ6QSfoZlYpYMv_zL3-YGI", "lineup_url": "/Nhl/games/1011285/"}, {"id": 180521, "teams": "Buffalo Sabres @ Calgary Flames", "home_acro": "CGY", "away_acro": "BUF", "game_id": 1011286, "game_type": 2, "players": null, "start_utc": "2026-12-04T01:00:00Z", "api_token": "180521:1xXqcx:rWbT0QKBJ2aObT7U632Awkce6B9rYefA9-c29VVH2Tg", "lineup_url": "/Nhl/games/1011286/"}, {"id": 180522, "teams": "Washington Capitals @ Edmonton Oilers", "home_acro": "EDM", "away_acro": "WSH", "game_id": 1011287, "game_type": 2, "players": null, "start_utc": "2026-12-04T01:00:00Z", "api_token": "180522:1xXqcx:xymbOzBoeAAZ0RoNTjd__VStG234ibiHVoitgq4-SXU", "lineup_url": "/Nhl/games/1011287/"}, {"id": 180523, "teams": "Dallas Stars @ Seattle Kraken", "home_acro": "SEA", "away_acro": "DAL", "game_id": 1011288, "game_type": 2, "players": null, "start_utc": "2026-12-04T03:00:00Z", "api_token": "180523:1xXqcx:FQpB2h2aFOwV3pn9bg-vxbfrvrlQEshRhJpENldgR5U", "lineup_url": "/Nhl/games/1011288/"}, {"id": 180524, "teams": "Utah Mammoth @ Vegas Golden Knights", "home_acro": "VGK", "away_acro": "UTA", "game_id": 1011289, "game_type": 2, "players": null, "start_utc": "2026-12-04T03:00:00Z", "api_token": "180524:1xXqcx:vv5EOTsNWUZPz__aperLoEmVKMXrpRTAGrsyRh5uybI", "lineup_url": "/Nhl/games/1011289/"}, {"id": 180525, "teams": "Minnesota Wild @ Los Angeles Kings", "home_acro": "LAK", "away_acro": "MIN", "game_id": 1011290, "game_type": 2, "players": null, "start_utc": "2026-12-04T03:00:00Z", "api_token": "180525:1xXqcx:p_9969wh06DB0xZE36CzzuYTsa4FuokoFAY_CZqojpM", "lineup_url": "/Nhl/games/1011290/"}, {"id": 180526, "teams": "San Jose Sharks @ New York Islanders", "home_acro": "NYI", "away_acro": "SJS", "game_id": 1011291, "game_type": 2, "players": null, "start_utc": "2026-12-05T00:00:00Z", "api_token": "180526:1xXqcx:ccShyhHL4mROa275JqHO7KTecBGTiVF8ripmwiC65fI", "lineup_url": "/Nhl/games/1011291/"}, {"id": 180527, "teams": "Chicago Blackhawks @ St. Louis Blues", "home_acro": "STL", "away_acro": "CHI", "game_id": 1011292, "game_type": 2, "players": null, "start_utc": "2026-12-05T01:00:00Z", "api_token": "180527:1xXqcx:-hZ0-bSU7f_E9IrlpoVWwpLh7YzOneBZD8tZ1QQSsHQ", "lineup_url": "/Nhl/games/1011292/"}, {"id": 180528, "teams": "Buffalo Sabres @ Vancouver Canucks", "home_acro": "VAN", "away_acro": "BUF", "game_id": 1011293, "game_type": 2, "players": null, "start_utc": "2026-12-05T02:00:00Z", "api_token": "180528:1xXqcx:slJpWTQnKEUBvrTvV6RhaY1WM-wzXgPKNvEbi-FKKm4", "lineup_url": "/Nhl/games/1011293/"}, {"id": 180529, "teams": "Seattle Kraken @ Anaheim Ducks", "home_acro": "ANA", "away_acro": "SEA", "game_id": 1011294, "game_type": 2, "players": null, "start_utc": "2026-12-05T03:00:00Z", "api_token": "180529:1xXqcx:ZUqOLbFCR7VSIFynoszUgBsT2EzU6etKi7QCAMNeUbo", "lineup_url": "/Nhl/games/1011294/"}, {"id": 180530, "teams": "Detroit Red Wings @ Boston Bruins", "home_acro": "BOS", "away_acro": "DET", "game_id": 1011295, "game_type": 2, "players": null, "start_utc": "2026-12-05T18:00:00Z", "api_token": "180530:1xXqcx:UBBx__lLZZdpOT5CbSTlApZOaT4ltpzCZbAnvcqE2yQ", "lineup_url": "/Nhl/games/1011295/"}, {"id": 180531, "teams": "Florida Panthers @ Montreal Canadiens", "home_acro": "MTL", "away_acro": "FLA", "game_id": 1011296, "game_type": 2, "players": null, "start_utc": "2026-12-05T18:00:00Z", "api_token": "180531:1xXqcx:1WsKiE8WEc4f5SrAqwq4sVTndgtMSdmR1pW3rdgJ-Ig", "lineup_url": "/Nhl/games/1011296/"}, {"id": 180532, "teams": "Columbus Blue Jackets @ Nashville Predators", "home_acro": "NSH", "away_acro": "CBJ", "game_id": 1011297, "game_type": 2, "players": null, "start_utc": "2026-12-05T19:00:00Z", "api_token": "180532:1xXqcx:L8PCL-4uJGWpqSkSSp97JTpZpJgIw4orMtRKrVOERKI", "lineup_url": "/Nhl/games/1011297/"}, {"id": 180533, "teams": "New Jersey Devils @ Pittsburgh Penguins", "home_acro": "PIT", "away_acro": "NJD", "game_id": 1011298, "game_type": 2, "players": null, "start_utc": "2026-12-05T20:00:00Z", "api_token": "180533:1xXqcx:_RXVlCnc4PpeNlRH8jw1xHF2vZxbG9NTUlngVgBHbqY", "lineup_url": "/Nhl/games/1011298/"}, {"id": 180534, "teams": "Washington Capitals @ Calgary Flames", "home_acro": "CGY", "away_acro": "WSH", "game_id": 1011299, "game_type": 2, "players": null, "start_utc": "2026-12-05T20:30:00Z", "api_token": "180534:1xXqcx:NW720sNAbiY9-QsWLNArvRswMbOnsVwdkFk3tFjHsvk", "lineup_url": "/Nhl/games/1011299/"}, {"id": 180535, "teams": "Tampa Bay Lightning @ Ottawa Senators", "home_acro": "OTT", "away_acro": "TBL", "game_id": 1011300, "game_type": 2, "players": null, "start_utc": "2026-12-06T00:00:00Z", "api_token": "180535:1xXqcx:LZcNy4556VNdRdsrGXYWGOSVWVI8vcask1cCSXdQrwQ", "lineup_url": "/Nhl/games/1011300/"}, {"id": 180536, "teams": "Colorado Avalanche @ New York Rangers", "home_acro": "NYR", "away_acro": "COL", "game_id": 1011301, "game_type": 2, "players": null, "start_utc": "2026-12-06T00:00:00Z", "api_token": "180536:1xXqcx:HCwh-cCpIvgaFm8FXZCUcjrYjkhkH6-hVg4O7p42MTU", "lineup_url": "/Nhl/games/1011301/"}, {"id": 180537, "teams": "Toronto Maple Leafs @ Carolina Hurricanes", "home_acro": "CAR", "away_acro": "TOR", "game_id": 1011302, "game_type": 2, "players": null, "start_utc": "2026-12-06T00:00:00Z", "api_token": "180537:1xXqcx:0Mgx6OUPoFqEaX7FWjI2OExloWX74M2-0--TysLwrDY", "lineup_url": "/Nhl/games/1011302/"}, {"id": 180538, "teams": "Winnipeg Jets @ Vegas Golden Knights", "home_acro": "VGK", "away_acro": "WPG", "game_id": 1011303, "game_type": 2, "players": null, "start_utc": "2026-12-06T00:00:00Z", "api_token": "180538:1xXqcx:zLsCkxmoFzFmhSPgcbdoKlkP26gExJMvODyAGg3hXEE", "lineup_url": "/Nhl/games/1011303/"}, {"id": 180539, "teams": "Philadelphia Flyers @ Minnesota Wild", "home_acro": "MIN", "away_acro": "PHI", "game_id": 1011304, "game_type": 2, "players": null, "start_utc": "2026-12-06T01:00:00Z", "api_token": "180539:1xXqcx:H47iv3iq0UUnpWWjEW217GmguUpKEQZVnvM83Dq3ijQ", "lineup_url": "/Nhl/games/1011304/"}, {"id": 180540, "teams": "Utah Mammoth @ Los Angeles Kings", "home_acro": "LAK", "away_acro": "UTA", "game_id": 1011305, "game_type": 2, "players": null, "start_utc": "2026-12-06T03:00:00Z", "api_token": "180540:1xXqcx:JR-ACTWakHii_-uL5ARqyAnzvzatzJ4WFZSh-F8vrLw", "lineup_url": "/Nhl/games/1011305/"}, {"id": 180541, "teams": "Dallas Stars @ Vancouver Canucks", "home_acro": "VAN", "away_acro": "DAL", "game_id": 1011306, "game_type": 2, "players": null, "start_utc": "2026-12-06T03:00:00Z", "api_token": "180541:1xXqcx:ION-SCzNO3iHZMQzBpl11FREYASLo8-BiBjdisMozoY", "lineup_url": "/Nhl/games/1011306/"}, {"id": 180542, "teams": "San Jose Sharks @ Pittsburgh Penguins", "home_acro": "PIT", "away_acro": "SJS", "game_id": 1011307, "game_type": 2, "players": null, "start_utc": "2026-12-06T20:00:00Z", "api_token": "180542:1xXqcx:w0SHpMQ49UiL_o-4ruiNLl_7R45I9X-rDcDa6UKdVmE", "lineup_url": "/Nhl/games/1011307/"}, {"id": 180543, "teams": "Nashville Predators @ St. Louis Blues", "home_acro": "STL", "away_acro": "NSH", "game_id": 1011308, "game_type": 2, "players": null, "start_utc": "2026-12-06T22:00:00Z", "api_token": "180543:1xXqcx:F6q4MQnSXp7HySV5zQGbm95Sc7JTKIF_IwWtVJp1SkM", "lineup_url": "/Nhl/games/1011308/"}, {"id": 180544, "teams": "Ottawa Senators @ Montreal Canadiens", "home_acro": "MTL", "away_acro": "OTT", "game_id": 1011309, "game_type": 2, "players": null, "start_utc": "2026-12-07T00:00:00Z", "api_token": "180544:1xXqcx:HiK4PGAHoZYozrh13CMp9xdsSKDyAUULhVdoNiRoLkM", "lineup_url": "/Nhl/games/1011309/"}, {"id": 180545, "teams": "Edmonton Oilers @ Chicago Blackhawks", "home_acro": "CHI", "away_acro": "EDM", "game_id": 1011310, "game_type": 2, "players": null, "start_utc": "2026-12-07T00:00:00Z", "api_token": "180545:1xXqcx:vS3fyyMb1Wwd7qwp3rjlZUVt1afZBvO880ANKM2zDwI", "lineup_url": "/Nhl/games/1011310/"}, {"id": 180546, "teams": "Winnipeg Jets @ Anaheim Ducks", "home_acro": "ANA", "away_acro": "WPG", "game_id": 1011311, "game_type": 2, "players": null, "start_utc": "2026-12-07T01:00:00Z", "api_token": "180546:1xXqcx:AO_nAFps9rwwBmV9_kNwBIB6UoRLxw3FfkKFs4_uuHY", "lineup_url": "/Nhl/games/1011311/"}, {"id": 180547, "teams": "Buffalo Sabres @ Seattle Kraken", "home_acro": "SEA", "away_acro": "BUF", "game_id": 1011312, "game_type": 2, "players": null, "start_utc": "2026-12-07T01:00:00Z", "api_token": "180547:1xXqcx:rLmGMNa3emY6XTArquoqmCJOfbMa7QYJjYwmMkmgLLs", "lineup_url": "/Nhl/games/1011312/"}, {"id": 180548, "teams": "Colorado Avalanche @ New York Islanders", "home_acro": "NYI", "away_acro": "COL", "game_id": 1011313, "game_type": 2, "players": null, "start_utc": "2026-12-07T18:00:00Z", "api_token": "180548:1xXqcx:Xa7BfjrLHaENZiKvOpbvLDev1AHTnWnihHb313eMoFg", "lineup_url": "/Nhl/games/1011313/"}, {"id": 180549, "teams": "Columbus Blue Jackets @ Tampa Bay Lightning", "home_acro": "TBL", "away_acro": "CBJ", "game_id": 1011314, "game_type": 2, "players": null, "start_utc": "2026-12-08T00:00:00Z", "api_token": "180549:1xXqcx:0Jrzc8MUMgtiiCTYNBkG_DvvNQGg8xBGje-Ech-QMLE", "lineup_url": "/Nhl/games/1011314/"}, {"id": 180550, "teams": "New Jersey Devils @ New York Rangers", "home_acro": "NYR", "away_acro": "NJD", "game_id": 1011315, "game_type": 2, "players": null, "start_utc": "2026-12-08T00:00:00Z", "api_token": "180550:1xXqcx:r3v6ahZbW7LTbf17hSpvIKtpkDVyGD8Iyc61rslYH-c", "lineup_url": "/Nhl/games/1011315/"}, {"id": 180551, "teams": "Washington Capitals @ Vancouver Canucks", "home_acro": "VAN", "away_acro": "WSH", "game_id": 1011316, "game_type": 2, "players": null, "start_utc": "2026-12-08T02:00:00Z", "api_token": "180551:1xXqcx:yltqY2dg3igZ3gsp2rCKZoV3eRkeWGHR6IIhG9d3AfU", "lineup_url": "/Nhl/games/1011316/"}, {"id": 180552, "teams": "Vegas Golden Knights @ Montreal Canadiens", "home_acro": "MTL", "away_acro": "VGK", "game_id": 1011317, "game_type": 2, "players": null, "start_utc": "2026-12-09T00:00:00Z", "api_token": "180552:1xXqcx:y2wJmc_javJUQSZjoDsoiQqKfDQfrNfkeQicNSIoCG8", "lineup_url": "/Nhl/games/1011317/"}, {"id": 180553, "teams": "Anaheim Ducks @ Ottawa Senators", "home_acro": "OTT", "away_acro": "ANA", "game_id": 1011318, "game_type": 2, "players": null, "start_utc": "2026-12-09T00:00:00Z", "api_token": "180553:1xXqcx:iW2EAStEMBITQ8BnDKhM9i7Un7M0MR0MGLPQUI124eQ", "lineup_url": "/Nhl/games/1011318/"}, {"id": 180554, "teams": "Boston Bruins @ Florida Panthers", "home_acro": "FLA", "away_acro": "BOS", "game_id": 1011319, "game_type": 2, "players": null, "start_utc": "2026-12-09T00:00:00Z", "api_token": "180554:1xXqcx:dVNKh3AswrvFIfymkWrjNsOdoxWJLwhguqtviOHMadA", "lineup_url": "/Nhl/games/1011319/"}, {"id": 180555, "teams": "Chicago Blackhawks @ Pittsburgh Penguins", "home_acro": "PIT", "away_acro": "CHI", "game_id": 1011320, "game_type": 2, "players": null, "start_utc": "2026-12-09T00:00:00Z", "api_token": "180555:1xXqcx:8uizYoqk8Ilzob4jTrWpSbGSnEWyW-25vfEJGWgOoHQ", "lineup_url": "/Nhl/games/1011320/"}, {"id": 180556, "teams": "New York Rangers @ Carolina Hurricanes", "home_acro": "CAR", "away_acro": "NYR", "game_id": 1011321, "game_type": 2, "players": null, "start_utc": "2026-12-09T00:00:00Z", "api_token": "180556:1xXqcx:DmykCnz5n2GTeEKKDDNP4NXoiK8N_EYjjYLGbLJQ8rs", "lineup_url": "/Nhl/games/1011321/"}, {"id": 180557, "teams": "Colorado Avalanche @ St. Louis Blues", "home_acro": "STL", "away_acro": "COL", "game_id": 1011322, "game_type": 2, "players": null, "start_utc": "2026-12-09T01:00:00Z", "api_token": "180557:1xXqcx:YQHdgp0AGQEigMptQgps52zPfARYJ-ciZ9DsuNR6N20", "lineup_url": "/Nhl/games/1011322/"}, {"id": 180558, "teams": "Philadelphia Flyers @ Winnipeg Jets", "home_acro": "WPG", "away_acro": "PHI", "game_id": 1011323, "game_type": 2, "players": null, "start_utc": "2026-12-09T01:00:00Z", "api_token": "180558:1xXqcx:9SP1upnVZtxsDiV74BrN3-9BsbT4iAE96sV_e10yfyA", "lineup_url": "/Nhl/games/1011323/"}, {"id": 180559, "teams": "Nashville Predators @ Calgary Flames", "home_acro": "CGY", "away_acro": "NSH", "game_id": 1011324, "game_type": 2, "players": null, "start_utc": "2026-12-09T01:00:00Z", "api_token": "180559:1xXqcx:IYuwO1m7jfV-857av5p9KHQCiA4gzpGqeH2bq-3zJA0", "lineup_url": "/Nhl/games/1011324/"}, {"id": 180560, "teams": "Edmonton Oilers @ Minnesota Wild", "home_acro": "MIN", "away_acro": "EDM", "game_id": 1011325, "game_type": 2, "players": null, "start_utc": "2026-12-09T02:00:00Z", "api_token": "180560:1xXqcx:vMP83M8tmjQI-yh4idYVwUHuxhp9sxYnAcHVXSjS9U8", "lineup_url": "/Nhl/games/1011325/"}, {"id": 180561, "teams": "Seattle Kraken @ San Jose Sharks", "home_acro": "SJS", "away_acro": "SEA", "game_id": 1011326, "game_type": 2, "players": null, "start_utc": "2026-12-09T03:00:00Z", "api_token": "180561:1xXqcx:nmiAmMqoaI9XmLq4VcPsE1LoJZCNThlEIB0Wc-jHbqM", "lineup_url": "/Nhl/games/1011326/"}]</script>
+  <script>
+    /* Where a locked "Fair O/U" cell sends the visitor. A signed-out visitor
+       cannot buy anything yet, and during the launch promo an account is the
+       whole price — so they get the signup, not the pricing table. */
+    const UNLOCK_URL = "/signup/?next=/Nhl/odds";
+    const UNLOCK_TITLE = "Fair odds and value highlighting are part of a subscription";
+
+    /* ─── Bookie registry ─────────────────────────────────────── */
+    const BOOKIES = [
+      { id: 'pinnacle', label: 'Pinnacle', logo: "/static/img/bookies/pinnacle.319bfdb2acca.svg" },
+      { id: 'bet365',   label: 'Bet365',   logo: "/static/img/bookies/bet365.4056fb31ba65.svg" },
+      { id: 'bethard',  label: 'Bethard',  logo: "/static/img/bookies/bethard.7c09d035d5de.svg" },
+      { id: 'fanduel',  label: 'FanDuel',  logo: "/static/img/bookies/fanduel.979391a0e364.svg" },
+      { id: 'betsson',  label: 'Betsson',  logo: "/static/img/bookies/betsson.1fadce0d1293.svg" },
+      { id: 'unibet',   label: 'Unibet',   logo: "/static/img/bookies/unibet.ea81fbf6f176.svg" },
+      { id: 'betmgm',   label: 'BetMGM',   logo: "/static/img/bookies/betmgm.0a051ea766e8.svg" },
+      { id: 'draftkings', label: 'DraftKings', logo: "/static/img/bookies/draftkings.ccb93cdcd442.svg" },
+      /* Prediction-market exchanges. No player props have been observed from
+         either so far, so they are kept off the prop table rather than given
+         a column of em dashes. This is a statement about the data we have,
+         not about what they will ever list — drop `exchange` from a venue
+         and its prop column comes back. Nothing on the page tells a reader
+         these venues have no props, so nothing has to be retracted. */
+      { id: 'kalshi',     label: 'Kalshi',     logo: "/static/img/bookies/kalshi.26e7b8f4c9e9.svg",     exchange: true },
+      { id: 'polymarket', label: 'Polymarket', logo: "/static/img/bookies/polymarket.a4cdbbf7d26c.svg", exchange: true },
+    ];
+    const BOOK_SCREEN = false;
+    const BOOK_PREFERENCES_KEY = 'nhlOddsBookmakers:v1';
+    /* Saving a book selection is an account feature. Signed out, choices
+       last for the visit: nothing is written, and nothing an earlier
+       signed-in visit left in this browser is read back either. */
+    const CAN_SAVE_BOOKS = false;
+    let savedBooks = {};
+    if (CAN_SAVE_BOOKS) {
+      try { savedBooks = JSON.parse(localStorage.getItem(BOOK_PREFERENCES_KEY)) || {}; } catch (e) {}
+    }
+    const knownIds = new Set(BOOKIES.map(b => b.id));
+    let comparisonBookIds = Array.isArray(savedBooks.comparison)
+      ? [...new Set(savedBooks.comparison.filter(id => knownIds.has(id)))] : [...knownIds];
+    if (!comparisonBookIds.length) comparisonBookIds = [...knownIds];
+    let selectedBookId = knownIds.has(savedBooks.book) ? savedBooks.book : BOOKIES[0].id;
+    let chooseInitialBook = BOOK_SCREEN && !knownIds.has(savedBooks.book);
+    // Off by default: the board shows only books that price this game.
+    let showEmptyBooks = savedBooks.showEmpty === true;
+    let visibleBookies = [];
+    let PROP_BOOKIES = [];
+
+    function updateVisibleBookies() {
+      visibleBookies = BOOKIES.filter(b => BOOK_SCREEN ? b.id === selectedBookId : comparisonBookIds.includes(b.id));
+      PROP_BOOKIES = visibleBookies.filter(b => !b.exchange);
+      document.documentElement.style.setProperty('--bookie-count', PROP_BOOKIES.length);
+      document.documentElement.style.setProperty('--match-bookie-count', visibleBookies.length);
+      document.documentElement.style.setProperty('--book-choice-count', BOOKIES.length);
+      if (BOOK_SCREEN) {
+
+        document.querySelectorAll('#selected-bookie input').forEach(input => {
+          input.checked = input.value === selectedBookId;
+        });
+      } else {
+        document.getElementById('bookmaker-count').textContent = `${visibleBookies.length} of ${BOOKIES.length} on`;
+        document.getElementById('show-all-bookies').hidden = visibleBookies.length === BOOKIES.length;
+        document.querySelectorAll('#bookmaker-options input').forEach(input => {
+          input.checked = comparisonBookIds.includes(input.value);
+          input.disabled = input.checked && comparisonBookIds.length === 1;
+          input.parentElement.title = input.disabled
+            ? 'At least one bookmaker has to stay on the board'
+            : input.parentElement.dataset.title;
+        });
+      }
+    }
+    function saveBookPreferences() {
+      if (!CAN_SAVE_BOOKS) return;
+      const status = document.getElementById('bookmaker-save-status');
+      try {
+        localStorage.setItem(BOOK_PREFERENCES_KEY, JSON.stringify({comparison: comparisonBookIds, book: selectedBookId, showEmpty: showEmptyBooks}));
+        status.textContent = 'Saved in this browser';
+      } catch (e) {
+        status.textContent = 'Choices apply for this visit; browser storage is unavailable';
+      }
+    }
+    function applyBookPreferences() {
+      updateVisibleBookies();
+      saveBookPreferences();
+      renderTableHeader();
+      initHeaderSorting();
+      render();
+    }
+    function initBookControls() {
+      if (BOOK_SCREEN && !knownIds.has(savedBooks.book)) {
+        const prices = getSelectedMatch()?.moneyline?.by_bookie || {};
+        selectedBookId = BOOKIES.find(book => Object.values(prices[book.id] || {}).some(v => Number(v) > 1))?.id || selectedBookId;
+      }
+      const options = document.getElementById(BOOK_SCREEN ? 'selected-bookie' : 'bookmaker-options');
+      BOOKIES.forEach(book => {
+        const label = document.createElement('label');
+        label.className = 'odds-bookie-choice';
+        label.dataset.title = book.label + (book.exchange ? ' · Match markets only' : '');
+        label.title = label.dataset.title;
+        const input = document.createElement('input');
+        input.type = BOOK_SCREEN ? 'radio' : 'checkbox';
+        input.name = BOOK_SCREEN ? 'selected-bookie' : 'comparison-bookies';
+        input.value = book.id;
+        input.setAttribute('aria-label', book.label);
+        input.addEventListener('change', () => {
+          chooseInitialBook = false;
+          if (BOOK_SCREEN) selectedBookId = book.id;
+          else comparisonBookIds = input.checked ? [...comparisonBookIds, book.id] : comparisonBookIds.filter(id => id !== book.id);
+          applyBookPreferences();
+        });
+        const face = document.createElement('span');
+        face.className = 'odds-bookie-choice__face';
+        const logo = document.createElement('img');
+        logo.src = book.logo;
+        logo.alt = '';
+        logo.width = 84;
+        logo.height = 28;
+        // A checkbox on the comparison screen, a radio on the book screen:
+        // the glyph says how many can be on before anyone clicks.
+        const mark = document.createElement('span');
+        mark.className = 'odds-bookie-choice__mark' + (BOOK_SCREEN ? ' is-radio' : '');
+        mark.setAttribute('aria-hidden', 'true');
+        face.append(mark, logo);
+        label.append(input, face);
+        options.append(label);
+      });
+      document.getElementById('show-all-bookies')?.addEventListener('click', () => {
+        comparisonBookIds = [...knownIds];
+        applyBookPreferences();
+      });
+      const emptyBooks = document.getElementById('show-empty-books');
+      if (emptyBooks) {
+        emptyBooks.checked = showEmptyBooks;
+        emptyBooks.addEventListener('change', () => {
+          showEmptyBooks = emptyBooks.checked;
+          applyBookPreferences();
+        });
+      }
+      updateVisibleBookies();
+    }
+
+    const HTML_ESCAPE_LOOKUP = {
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      '"': '&quot;',
+      "'": '&#x27;',
+      '`': '&#x60;',
+    };
+    function esc(value) {
+      return String(value ?? '').replace(/[&<>"'`]/g, ch => HTML_ESCAPE_LOOKUP[ch]);
+    }
+    function safeTeamAcro(value) {
+      const acro = String(value ?? '').trim().toUpperCase();
+      return /^[A-Z0-9]{1,8}$/.test(acro) ? acro : '';
+    }
+    /* Faceoff in the reader's own time zone, same wording as the site-wide
+       <time data-fmt> formatter. The board spans several nights, so the
+       weekday comes along. */
+    function faceoffLabel(match, withDate) {
+      const d = new Date(match?.start_utc || '');
+      if (isNaN(d.getTime())) return '';
+      const opts = { weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false };
+      if (withDate) { opts.day = 'numeric'; opts.month = 'short'; }
+      return new Intl.DateTimeFormat(undefined, opts).format(d)
+        .replace(/, (?=\d{1,2}[:.]\d{2})/, ' · ');
+    }
+    // ESPN keys four teams differently from the NHL and 404s on the NHL
+    // spelling, so translate before building the URL. Table comes from the
+    // server (proccess_data.ESPN_LOGO_ACRONYMS) to stay in step with the
+    // server-rendered pages.
+    const ESPN_LOGO_ACRONYMS = {"VEG": "vgk", "UTA": "utah", "LAK": "la", "SJS": "sj", "SEA": "sea", "NJD": "nj", "TBL": "tb"};
+    function teamLogoUrl(acro) {
+      const safe = safeTeamAcro(acro);
+      if (!safe) return '';
+      const slug = ESPN_LOGO_ACRONYMS[safe] || safe;
+      return `https://a.espncdn.com/combiner/i?img=/i/teamlogos/nhl/500/scoreboard/${encodeURIComponent(slug)}.png&w=40&h=40`;
+    }
+    function apiTokenForMatch(matchId) {
+      const match = matchesData.find(m => String(m.id) === String(matchId));
+      return match?.api_token || '';
+    }
+    function apiUrlForMatch(matchId, { details = true } = {}) {
+      const token = apiTokenForMatch(matchId);
+      if (!token) return '';
+      const params = new URLSearchParams({ match_id: String(matchId), token, details: details ? '1' : '0' });
+      return `/api/nhl_odds/?${params.toString()}`;
+    }
+
+    /* ─── Auto-refresh state ──────────────────────────────────── */
+    const AUTO_REFRESH_MS = 60_000;
+    const AUTO_REFRESH_STORAGE_KEY = 'nhlOddsAutoRefresh';
+    const autoRefresh = {
+      enabled: false,
+      intervalId: null,
+      lastTick: null,
+      prevValues: new Map(),  // key -> last numeric value seen
+      direction: new Map(),   // key -> 'up' | 'down'
+      inFlight: false,
+    };
+
+    function valueKey(matchId, scope, ...parts) {
+      return [matchId, scope, ...parts].join('|');
+    }
+    /* The colour follows the price (green: it got longer), the glyph follows
+       the number on screen — which in implied mode falls as the price drifts. */
+    function dirArrow(key) {
+      if (!BOOK_SCREEN) return '';
+      const d = autoRefresh.direction.get(key);
+      if (d !== 'up' && d !== 'down') return '';
+      const shown = OddsFormat.direction(d);
+      const noun = OddsFormat.get() === 'percent' ? 'Implied chance' : 'Odds';
+      return `<span class="odds-arrow ${d}" aria-label="${noun} ${shown}">${shown === 'up' ? '▲' : '▼'}</span>`;
+    }
+    function collectMatchValues(match) {
+      const out = new Map();
+      if (!match) return out;
+      const mid = match.id;
+      const markets = [
+        ['moneyline',  ['home', 'away']],
+        ['total_shots',['over', 'under']],
+        ['home_shots', ['over', 'under']],
+        ['away_shots', ['over', 'under']],
+      ];
+      for (const [name, sides] of markets) {
+        const mkt = match[name];
+        if (!mkt || !mkt.by_bookie) continue;
+        for (const b of BOOKIES) {
+          const cell = mkt.by_bookie[b.id] || {};
+          for (const side of sides) {
+            const v = parseFloat(cell[side]);
+            if (!isNaN(v)) out.set(valueKey(mid, 'm', name, b.id, side), v);
+          }
+        }
+      }
+      if (Array.isArray(match.players)) {
+        for (const p of match.players) {
+          const pk = p.api_id ?? p.name;
+          const props = p.props || {};
+          for (const propType of Object.keys(props)) {
+            const pd = props[propType];
+            if (!pd || !pd.by_bookie) continue;
+            for (const b of PROP_BOOKIES) {
+              const cell = pd.by_bookie[b.id] || {};
+              for (const side of ['over', 'under']) {
+                const v = parseFloat(cell[side]);
+                if (!isNaN(v)) out.set(valueKey(mid, 'p', pk, propType, b.id, side), v);
+              }
+            }
+          }
+        }
+      }
+      return out;
+    }
+    function seedBaseline(match) {
+      const snap = collectMatchValues(match);
+      snap.forEach((v, k) => autoRefresh.prevValues.set(k, v));
+    }
+    function diffSnapshot(newValues) {
+      newValues.forEach((newVal, key) => {
+        const oldVal = autoRefresh.prevValues.get(key);
+        if (oldVal === undefined) return;
+        if (newVal > oldVal)      autoRefresh.direction.set(key, 'up');
+        else if (newVal < oldVal) autoRefresh.direction.set(key, 'down');
+      });
+      newValues.forEach((v, k) => autoRefresh.prevValues.set(k, v));
+    }
+
+    /* ─── Page state ──────────────────────────────────────────── */
+    let matchesData = JSON.parse(document.getElementById('odds-fixtures-data').textContent);
+    const oddsLoadError = "";
+    const playerStatsEnabled = "false" === 'true';
+    const MATCH_CACHE_TTL_MS = 20_000;
+    const loadedMatchIds = new Set(
+      matchesData.filter(m => Array.isArray(m.players)).map(m => String(m.id))
+    );
+    const loadedMatchTimestamps = new Map(
+      Array.from(loadedMatchIds).map(id => [id, Date.now()])
+    );
+    const pendingMatchRequests = new Map();
+    const matchLoadErrors = new Map();
+    const enrichedMatchIds = new Set();
+    const pendingMatchDetails = new Map();
+    const matchDetailsErrors = new Map();
+    const matchPriceGenerations = new Map();
+    const matchSourceTimes = new Map();
+    let matchRailSignature = '';
+    let selectedMatchIndex = 0;
+    let selectedPropType = 'shots_on_goal';
+    let selectedSort = 'line';
+
+    /* Sort marks. Every sortable head shows a faint pair of carets so it
+       reads as clickable; the column the table is sorted by gets one solid
+       caret pointing the way the rows run. */
+    const sortIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="8" height="12" viewBox="0 0 8 12" fill="currentColor"><path d="M4 1 7.5 5h-7zM4 11 .5 7h7z"/></svg>`;
+    const sortIconActive = `<svg xmlns="http://www.w3.org/2000/svg" width="8" height="12" viewBox="0 0 8 12" fill="currentColor"><path d="M4 10 .5 5h7z"/></svg>`;
+
+    const matchIdParam = "180496";
+    if (matchIdParam) {
+      const idx = matchesData.findIndex(m => m.id == matchIdParam);
+      if (idx !== -1) selectedMatchIndex = idx;
+    }
+
+    /* ─── DOM refs ────────────────────────────────────────────── */
+    const matchSelectorEl = document.getElementById('match-selector');
+    const matchRailEl = document.getElementById('match-rail');
+    const matchOddsBoardEl = document.getElementById('match-odds-board');
+    const filterContainerEl = document.getElementById('filter-container');
+    const playerRowsEl = document.getElementById('player-rows');
+    const heavyLoaderEl = document.getElementById('heavy-loader');
+    const tableHeaderEl = document.getElementById('table-header');
+    const moneylineHistory = BOOK_SCREEN
+      ? new MatchMovement(document.getElementById('moneyline-history'), BOOKIES,
+          {fixedBookie: true, onData: () => paintMovement()})
+      : null;
+    const propHistory = BOOK_SCREEN
+      ? new PropMovement("/api/nhl-prop-history/", {onData: () => paintPropMovement()})
+      : null;
+
+    /* Board row key → the market name the history table uses. The board calls
+       the team totals home_shots/away_shots; the scrapers write
+       home_total_shots/away_total_shots. */
+    const HISTORY_MARKET_BY_ROW = {
+      moneyline: 'moneyline',
+      total_shots: 'total_shots',
+      home_shots: 'home_total_shots',
+      away_shots: 'away_total_shots',
+    };
+
+    /* Read the chart by pointer or keyboard. The stops come precomputed from
+       the panel, so this only finds the nearest one, rings the marks it
+       covers and shows its prices and timestamp beside them. */
+    function wireMovementHover(cell, spark) {
+      const svg = cell.querySelector('svg');
+      const cursor = cell.querySelector('.mob-spark__cursor');
+      const tip = cell.querySelector('.mob-move__tip');
+      const hits = [...cell.querySelectorAll('.mob-spark__hit')];
+      if (!svg || !cursor || !tip || !spark.stops.length) return;
+      let index = -1;
+
+      const show = (i) => {
+        index = Math.max(0, Math.min(spark.stops.length - 1, i));
+        const stop = spark.stops[index];
+        cursor.setAttribute('x1', stop.x);
+        cursor.setAttribute('x2', stop.x);
+        cursor.classList.remove('is-idle');
+        hits.forEach(hit => {
+          const mark = stop.marks.find(m => hit.classList.contains(`mob-spark__hit--${m.cls}`));
+          hit.classList.toggle('is-idle', !mark);
+          if (mark) { hit.setAttribute('cx', stop.x); hit.setAttribute('cy', mark.y); }
+        });
+        tip.innerHTML = `<span class="mob-move__tip-time">${esc(stop.time)}</span>`
+          + stop.rows.map(r =>
+              `<span class="mob-move__tip-row">`
+              + `<span class="mob-move__tip-key mob-move__tip-key--${esc(r.cls)}">${esc(r.label)}</span>`
+              + `<span class="mob-move__tip-val">${esc(r.value)}</span></span>`).join('');
+        tip.hidden = false;
+        // Follow the point, but never hang off the end of the cell.
+        const fraction = stop.x / spark.width;
+        tip.style.left = `${Math.min(Math.max(fraction * 100, 0), 100)}%`;
+        tip.classList.toggle('is-flipped', fraction > 0.6);
+      };
+
+      const clear = () => {
+        index = -1;
+        cursor.classList.add('is-idle');
+        hits.forEach(hit => hit.classList.add('is-idle'));
+        tip.hidden = true;
+      };
+
+      svg.addEventListener('pointermove', ev => {
+        const rect = svg.getBoundingClientRect();
+        if (!rect.width) return;
+        const x = ((ev.clientX - rect.left) / rect.width) * spark.width;
+        let nearest = 0;
+        spark.stops.forEach((stop, i) => {
+          if (Math.abs(stop.x - x) < Math.abs(spark.stops[nearest].x - x)) nearest = i;
+        });
+        show(nearest);
+      });
+      svg.addEventListener('pointerleave', clear);
+      svg.addEventListener('blur', clear);
+      svg.addEventListener('keydown', ev => {
+        if (!['ArrowLeft', 'ArrowRight'].includes(ev.key)) return;
+        ev.preventDefault();
+        show((index < 0 ? spark.stops.length - 1 : index) + (ev.key === 'ArrowRight' ? 1 : -1));
+      });
+    }
+
+    /* Fills the board's movement column from whatever the panel has loaded.
+       It patches the cells in place rather than re-rendering the board, so
+       history arriving late cannot loop back into another fetch. */
+    function paintMovement() {
+      if (!BOOK_SCREEN || !moneylineHistory) return;
+      matchOddsBoardEl.querySelectorAll('[data-move-market]').forEach(cell => {
+        // Never rebuild the chart someone is reading. Auto-refresh repaints
+        // the board every 60s, and rewriting the cell mid-hover would drop
+        // the tooltip and the rings out from under the pointer.
+        if (cell.matches(':hover') || cell.contains(document.activeElement)) return;
+        const key = cell.dataset.moveMarket;
+        // Drawn at the cell's own width so the scatter's marks stay round,
+        // and short enough that a market's two rows stay table rows.
+        const spark = key
+          ? moneylineHistory.spark(key, {width: cell.clientWidth - 20, height: 46})
+          : null;
+        if (!spark) {
+          cell.innerHTML = '<span class="mob-move__none">No recorded movement yet</span>';
+          return;
+        }
+        fillMovementCell(cell, spark);
+      });
+    }
+
+    /* One movement cell: the chart, its tooltip and the read-out under it,
+       the same for a match market and a prop row. Where a prop's line has
+       moved, the read-out says so in place of the time span: the price
+       beside it belongs to the new line, not to the one the chart opened on. */
+    function fillMovementCell(cell, spark) {
+      // 'wave' is back where it opened after moving — a different fact from
+      // never having moved, and the one the flat dash used to hide.
+      const arrow = {up: '▲', down: '▼', wave: '↕', flat: '—'}[OddsFormat.direction(spark.direction)];
+      const move = spark.lineMove;
+      const read = move
+        ? `<span class="mob-move__read mob-move__read--line" title="${esc(`Line moved ${move.at}`)}">Line ${esc(move.from)} → ${esc(move.to)}</span>`
+        : `<span class="mob-move__read" data-rest="${esc(spark.span)}">${esc(spark.span)}</span>`;
+      cell.innerHTML = `${spark.svg}
+        <span class="mob-move__tip" role="status" hidden></span>
+        <span class="mob-move__foot">
+          <span class="mob-move__delta mob-move__delta--${esc(spark.direction)}">
+            <span class="mob-move__label">${esc(spark.label)}</span>
+            <span class="mob-move__now">${esc(spark.current)}</span>
+            <span class="mob-move__arrow" aria-hidden="true">${arrow}</span>
+            ${spark.direction === 'up' || spark.direction === 'down'
+              ? `<span class="mob-move__open">${esc(spark.opening)}</span>` : ''}
+          </span>
+          ${read}
+        </span>`;
+      wireMovementHover(cell, spark);
+    }
+
+    /* The prop table's movement column. The rows are rebuilt on every render,
+       so this runs after each one, and again when the history arrives. */
+    function paintPropMovement() {
+      if (!BOOK_SCREEN || !propHistory) return;
+      playerRowsEl.querySelectorAll('[data-prop-move]').forEach(cell => {
+        if (cell.matches(':hover') || cell.contains(document.activeElement)) return;
+        if (!propHistory.ready) {
+          // Still loading, or failed with nothing earlier to show.
+          cell.innerHTML = propHistory.error ? `<span class="mob-move__none">${esc(propHistory.error)}</span>` : '';
+          return;
+        }
+        let ids = [];
+        try { ids = JSON.parse(cell.dataset.propIds || '[]'); } catch (e) {}
+        const spark = propHistory.spark(ids, cell.dataset.propMove, {width: cell.clientWidth - 20, height: 36});
+        if (!spark) {
+          cell.innerHTML = '<span class="mob-move__none">No recorded movement yet</span>';
+          return;
+        }
+        fillMovementCell(cell, spark);
+      });
+    }
+
+    /* ─── Helpers ─────────────────────────────────────────────── */
+    function getSelectedMatch() { return matchesData[selectedMatchIndex]; }
+    function isMatchLoaded(m) { return Array.isArray(m?.players); }
+    function showPlayerLoader() {
+      heavyLoaderEl.classList.add('spinner');
+      heavyLoaderEl.textContent = '';
+      heavyLoaderEl.style.display = 'block';
+      playerRowsEl.style.display = 'none';
+    }
+    function showPlayerRows() {
+      heavyLoaderEl.style.display = 'none';
+      playerRowsEl.style.display = 'block';
+    }
+    function showPlayerLoadError(message) {
+      heavyLoaderEl.classList.remove('spinner');
+      heavyLoaderEl.textContent = message;
+      heavyLoaderEl.style.display = 'block';
+      playerRowsEl.style.display = 'none';
+    }
+    function mergeMatchData(loadedMatch) {
+      const i = matchesData.findIndex(m => String(m.id) === String(loadedMatch.id));
+      if (i !== -1) matchesData[i] = { ...matchesData[i], ...loadedMatch };
+    }
+    function markMatchLoaded(matchId, remainingSeconds) {
+      const matchIdKey = String(matchId);
+      loadedMatchIds.add(matchIdKey);
+      const remaining = Number.isFinite(remainingSeconds)
+        ? Math.max(0, Math.min(MATCH_CACHE_TTL_MS, remainingSeconds * 1000)) : MATCH_CACHE_TTL_MS;
+      loadedMatchTimestamps.set(matchIdKey, Date.now() - (MATCH_CACHE_TTL_MS - remaining));
+    }
+    function isMatchCacheFresh(matchId) {
+      const loadedAt = loadedMatchTimestamps.get(String(matchId));
+      return !!loadedAt && (Date.now() - loadedAt) < MATCH_CACHE_TTL_MS;
+    }
+    function fmt(odds) {
+      return (odds === null || odds === undefined || odds === 'no data') ? '—' : odds;
+    }
+    /* Every price cell goes through here, in the reader's chosen format
+       (static/js/odds-format.js). The page load carries 2.1 and the odds API
+       "2.100" for the same price, so formatting is done here rather than
+       trusted to whichever payload drew the cell. The data underneath stays
+       decimal: best prices, edges and arrows never see the format. */
+    function price(odds) {
+      return OddsFormat.format(odds);
+    }
+
+    /* Player, Line, Fair O/U and Payout on both screens:
+       the columns before the per-bookmaker block. Named once because the
+       grid template, the header sub-row span and the alt-line spacer cells
+       all have to agree on it. */
+    const SHOW_PAYOUT = true;
+    const SHOW_BEST = !BOOK_SCREEN;
+    const FIXED_COL_COUNT = 3 + (SHOW_PAYOUT ? 1 : 0) + (SHOW_BEST ? 1 : 0);
+
+    /* Payout for a two-way market, off the best price available on each side:
+       the same number the prop rows have always shown, shared so the match
+       board and the prop table cannot drift apart on it. */
+    function twoWayPayout(bestA, bestB) {
+      return (bestA > 0 && bestB > 0)
+        ? (100 / (1 / bestA + 1 / bestB)).toFixed(2)
+        : '—';
+    }
+    function bestPairCell(a, b, extraClass = '') {
+      return `<div class="cell odds-col best-col ${extraClass}">`
+        + `<span class="best-pair">${esc(price(a))}</span>`
+        + `<span class="best-pair">${esc(price(b))}</span></div>`;
+    }
+
+    /* ─── Render: dynamic table header ────────────────────────── */
+    function renderTableHeader() {
+      tableHeaderEl.hidden = PROP_BOOKIES.length === 0;
+      let html = `
+        <div class="header-cell player-col" data-sort="player" role="button" tabindex="0" aria-pressed="false">
+          <span class="header-text">Player</span><span class="filter-icon" aria-hidden="true"></span>
+        </div>
+        <div class="header-cell line-col" data-sort="line" role="button" tabindex="0" aria-pressed="false">
+          <span class="header-text">Line</span><span class="filter-icon" aria-hidden="true"></span>
+        </div>
+        <div class="header-cell line-col model-col" title="The odds our projection implies, before bookmaker margin">
+          <span class="header-text">Fair O/U</span>
+        </div>
+      `;
+      if (SHOW_PAYOUT) {
+        html += `<div class="header-cell line-col payout-col" data-sort="payout" role="button" tabindex="0" aria-pressed="false" title="${BOOK_SCREEN ? 'Return percentage from this book’s over and under prices on the same line' : 'Return percentage from the best over and under prices on the same line'}">
+          <span class="header-text">Payout</span><span class="filter-icon" aria-hidden="true"></span>
+        </div>`;
+      }
+      if (SHOW_BEST) {
+        html += `<div class="header-cell odds-col best-col">
+          <span class="header-text">Best</span>
+        </div>`;
+      }
+      PROP_BOOKIES.forEach(b => {
+        html += `<div class="header-cell odds-col bookie-head" title="${esc(b.label)}">
+          <img src="${esc(b.logo)}" alt="${esc(b.label)}" class="bookie-logo">
+          ${BOOK_SCREEN ? '<span class="bookie-head__sides">Over / Under</span>' : ''}
+        </div>`;
+      });
+      if (BOOK_SCREEN) html += `<div class="header-cell prop-move-head">Movement</div>`;
+      /* One price-order label for the whole book block instead of the same two
+         words under every logo. It is a second grid row in the same grid, so
+         it stays aligned to the columns it describes. The book screen has one
+         book, so the label goes inside its header cell instead. */
+      if (PROP_BOOKIES.length && !BOOK_SCREEN) {
+        // Best is quoted in the same order as the books, so the label spans it too.
+        const priced = PROP_BOOKIES.length + (SHOW_BEST ? 1 : 0);
+        html += `<div class="header-sub" style="grid-column: span ${FIXED_COL_COUNT + PROP_BOOKIES.length - priced}"></div>
+          <div class="header-sub header-sub--books" style="grid-column: span ${priced}">Over / Under</div>`;
+      }
+      tableHeaderEl.innerHTML = html;
+    }
+
+    /* ─── Render: match selector ──────────────────────────────── */
+    function updateMatchRail() {
+      const el = matchSelectorEl;
+      const canPrev = el.scrollLeft > 1;
+      const canNext = el.scrollLeft + el.clientWidth < el.scrollWidth - 1;
+      matchRailEl.classList.toggle('can-scroll-prev', canPrev);
+      matchRailEl.classList.toggle('can-scroll-next', canNext);
+      matchRailEl.querySelector('.match-rail-nav--prev').hidden = !canPrev;
+      matchRailEl.querySelector('.match-rail-nav--next').hidden = !canNext;
+    }
+    matchRailEl.querySelectorAll('[data-rail-step]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const step = Number(btn.dataset.railStep) * Math.max(matchSelectorEl.clientWidth * 0.8, 160);
+        matchSelectorEl.scrollBy({ left: step, behavior: 'smooth' });
+      });
+    });
+    matchSelectorEl.addEventListener('scroll', updateMatchRail, { passive: true });
+    if ('ResizeObserver' in window) new ResizeObserver(updateMatchRail).observe(matchSelectorEl);
+    else window.addEventListener('resize', updateMatchRail);
+
+    function renderMatches() {
+      const signature = matchesData.map(match => match.id).join(',');
+      // Keep the existing buttons and scroll position when only prices or
+      // selections change.
+      if (signature === matchRailSignature && matchSelectorEl.childElementCount) {
+        matchSelectorEl.querySelectorAll('[data-match-index]').forEach(button => {
+          const active = Number(button.dataset.matchIndex) === selectedMatchIndex;
+          button.classList.toggle('active', active);
+          button.setAttribute('aria-pressed', String(active));
+        });
+        updateMatchRail();
+        return;
+      }
+      matchRailSignature = signature;
+      const fragment = document.createDocumentFragment();
+      matchesData.forEach((m, idx) => {
+        const div = document.createElement('button');
+        div.type = 'button';
+        div.className = 'match-selector-item' + (idx === selectedMatchIndex ? ' active' : '');
+        div.dataset.matchIndex = idx;
+        div.setAttribute('aria-pressed', String(idx === selectedMatchIndex));
+        const away = safeTeamAcro(m.away_acro);
+        const home = safeTeamAcro(m.home_acro);
+        const faceoff = faceoffLabel(m);
+        const timeHtml = faceoff
+          ? `<time class="match-selector-time" datetime="${esc(m.start_utc)}">${esc(faceoff)}</time>` : '';
+        if (away && home) {
+          div.innerHTML = `
+            <img class="match-selector-logo" src="${esc(teamLogoUrl(away))}" alt="${esc(away)}" width="28" height="28" loading="lazy" decoding="async">
+            <span class="match-selector-acro">${esc(away)}</span>
+            <span class="match-selector-at">@</span>
+            <span class="match-selector-acro">${esc(home)}</span>
+            <img class="match-selector-logo" src="${esc(teamLogoUrl(home))}" alt="${esc(home)}" width="28" height="28" loading="lazy" decoding="async">
+            ${timeHtml}
+          `;
+        } else {
+          div.innerHTML = `<span>${esc(m.teams)}</span>${timeHtml}`;
+        }
+        fragment.appendChild(div);
+      });
+      matchSelectorEl.replaceChildren(fragment);
+      const selectedButton = matchSelectorEl.querySelector('.active');
+      matchSelectorEl.scrollLeft = selectedButton ? selectedButton.offsetLeft - matchSelectorEl.offsetLeft : 0;
+      updateMatchRail();
+    }
+    matchSelectorEl.addEventListener('click', event => {
+      const button = event.target.closest('[data-match-index]');
+      if (!button || !matchSelectorEl.contains(button)) return;
+      selectedMatchIndex = Number(button.dataset.matchIndex);
+      const match = getSelectedMatch();
+      matchLoadErrors.delete(String(match.id));
+      const nextUrl = new URL(window.location.href);
+      nextUrl.searchParams.set('o_id', match.id);
+      window.history.replaceState({}, '', nextUrl);
+      window.bpTrack?.('Odds Match Selected', { match: match.teams });
+      render();
+    });
+
+    /* ─── Render: per-bookie match-odds matrix ────────────────── */
+    function bestNum(values) {
+      const nums = values.map(sanitize).filter(v => v > 0);
+      return nums.length ? Math.max(...nums) : null;
+    }
+    function isBest(value, best) {
+      const v = parseFloat(value);
+      return best !== null && !isNaN(v) && v === best;
+    }
+
+    /**
+     * Build one row of the board.
+     * sides: array of {key, label} (e.g. moneyline → [{key:'home', label:'Home ML'}, {key:'away', label:'Away ML'}])
+     */
+    /* The venues that actually price something in the fixture on screen. Set
+       by renderMatchOddsBoard before it builds any row: the prediction markets
+       quote a moneyline and nothing else, so carrying every selected venue
+       into every market meant columns of em dashes as the normal case. */
+    let boardBookies = [];
+
+    /* One market is a block of two rows, one per side — the Data Golf
+       matchup layout. Each price gets a cell of its own, lined up under its
+       book and beside the side it prices, so "which number is the away
+       price" is read off the row instead of off a legend. Market, payout and
+       the movement chart belong to the market as a whole and span both rows;
+       grid auto-placement flows the second row round them. */
+    function renderMatchOddsRow(marketLabel, marketKey, market, sides, lineLabel, matchId) {
+      if (!market) return '';
+      const by = market.by_bookie || {};
+      const bests = sides.map(s => bestNum(boardBookies.map(b => (by[b.id] || {})[s.key])));
+      const moveMarket = HISTORY_MARKET_BY_ROW[marketKey] || '';
+      const model = market.model || null;
+      const modelLine = modelLineByNumber(model, market.line);
+      const concerns = modelConcerns(model, modelLine);
+      const fairOf = key => modelLine && modelLine[`fair_${key}_decimal`];
+      const flag = flagMarker(model);
+
+      let group = `<div class="mob-group">
+        <div class="mob-market">
+          <span class="mob-market__name">${esc(marketLabel)}${flag.button}</span>
+          ${lineLabel ? `<span class="mob-market__line">${esc(lineLabel)}</span>` : ''}
+          ${flag.note}
+        </div>`;
+      sides.forEach((s, i) => {
+        const first = i === 0 ? ' is-first' : '';
+        group += `<div class="mob-side${first}">${s.logo
+          ? `<img src="${esc(s.logo)}" alt="" class="mob-side__logo">` : ''}${esc(s.label)}</div>`;
+        if (model && model.premium_locked && !modelLine) {
+          if (i === 0) group += `<div class="mob-cell mob-fair mob-fair--span"><a class="model-locked" href="${UNLOCK_URL}" title="${UNLOCK_TITLE}">Unlock</a></div>`;
+        } else {
+          const fair = fairOf(s.key);
+          const tentative = fair && concerns.length;
+          group += `<div class="mob-cell mob-fair${first}"><span class="model-fair${tentative ? ' model-fair--tentative' : ''}"${
+            tentative ? ` title="${esc(`Tentative: ${concerns.join('; ')}`)}"` : ''}>${fair ? esc(price(fair)) : '—'}</span></div>`;
+        }
+        if (i === 0 && SHOW_PAYOUT) {
+          const payout = twoWayPayout(bests[0], bests[1]);
+          group += `<div class="mob-cell mob-payout">${payout === '—' ? '—' : `${esc(payout)}%`}</div>`;
+        }
+        if (SHOW_BEST) {
+          group += `<div class="mob-cell mob-best${first}"><span class="mob-odd">${esc(price(bests[i]))}</span></div>`;
+        }
+        boardBookies.forEach(b => {
+          const v = (by[b.id] || {})[s.key];
+          const cls = isBest(v, bests[i]) ? ' best' : '';
+          const arrow = dirArrow(valueKey(matchId, 'm', marketKey, b.id, s.key));
+          const mark = valueMark(v, modelLine, s.key, concerns);
+          group += `<div class="mob-cell${first}">${valueWrap(`<span class="mob-odd${cls}">${esc(price(v))}${arrow}</span>`, mark)}</div>`;
+        });
+        /* The movement column. Rendered empty and filled by paintMovement
+           once the panel has its data, so the board never waits on the
+           history request to draw its prices. */
+        if (i === 0 && BOOK_SCREEN) {
+          group += `<div class="mob-cell mob-move" data-move-market="${esc(moveMarket)}"></div>`;
+        }
+      });
+      return group + `</div>`;
+    }
+
+    function renderMatchOddsBoard() {
+      const m = matchesData[selectedMatchIndex];
+      moneylineHistory?.setMatch(isMatchLoaded(m) ? m : null, selectedBookId);
+      const away = safeTeamAcro(m?.away_acro);
+      const home = safeTeamAcro(m?.home_acro);
+      const faceoff = faceoffLabel(m, true);
+      document.getElementById('odds-fixture-heading').innerHTML = m
+        ? `Match markets <span class="odds-section-title__fixture">${esc(away || 'Away')} @ ${esc(home || 'Home')}</span>${faceoff
+          ? ` <time class="odds-section-title__time" datetime="${esc(m.start_utc)}">${esc(faceoff)}</time>` : ''}` : 'Match markets';
+      const lineupLink = document.getElementById('match-lineup-link');
+      lineupLink.hidden = !m?.lineup_url;
+      lineupLink.href = m?.lineup_url || "/Nhl/matchups/";
+      document.getElementById('model-lineup-link').href = lineupLink.href;
+      const feeNote = document.getElementById('exchange-fee-note');
+      if (!m) { matchOddsBoardEl.innerHTML = ''; feeNote.hidden = true; return; }
+      if (!isMatchLoaded(m)) {
+        matchOddsBoardEl.innerHTML = '<p class="odds-empty-state">Loading match prices…</p>';
+        feeNote.hidden = true;
+        return;
+      }
+
+      const boardMarkets = [m.moneyline, m.total_shots, m.home_shots, m.away_shots].filter(Boolean);
+      // A book with no price in this game is dropped unless the reader asked
+      // to see every chosen book (#show-empty-books); then it keeps its
+      // column and its cells read as dashes.
+      boardBookies = showEmptyBooks && !BOOK_SCREEN ? visibleBookies : visibleBookies.filter(b => boardMarkets.some(
+        market => Object.values((market.by_bookie || {})[b.id] || {}).some(v => Number(v) > 1)));
+      matchOddsBoardEl.style.setProperty('--match-bookie-count', Math.max(boardBookies.length, 1));
+      feeNote.hidden = !boardBookies.some(b => b.exchange);
+
+      let header = `<div class="mob-group mob-group--head">
+        <div class="mob-market mob-head">Market</div>
+        <div class="mob-side mob-head"></div>
+        <div class="mob-cell mob-head" title="The odds our projection implies, before bookmaker margin">Fair</div>`;
+      if (SHOW_PAYOUT) header += `<div class="mob-cell mob-head" title="${BOOK_SCREEN ? 'Return percentage from this book’s prices on both sides' : 'Return percentage from the best price on each side'}">Payout</div>`;
+      if (SHOW_BEST) header += `<div class="mob-cell mob-head">Best</div>`;
+      boardBookies.forEach(b => {
+        // Exchanges carry the asterisk that points at #exchange-fee-note.
+        const title = b.exchange ? `${b.label} · market price, before fees` : b.label;
+        const fee = b.exchange ? '<span class="mob-head__fee" aria-hidden="true">*</span>' : '';
+        header += `<div class="mob-cell mob-head" title="${esc(title)}"><img src="${esc(b.logo)}" alt="${esc(b.label)}" class="bookie-logo">${fee}</div>`;
+      });
+      if (BOOK_SCREEN) header += `<div class="mob-cell mob-head mob-move-head">Movement</div>`;
+      header += `</div>`;
+
+      const lineOf = market => market && market.line !== 'no data' && market.line != null
+        ? `Line ${fmt(market.line)}` : '';
+      const overUnder = [{key:'over', label:'Over'}, {key:'under', label:'Under'}];
+      const rows = [
+        renderMatchOddsRow('Moneyline', 'moneyline', m.moneyline,
+          [{key:'away', label: away || 'Away', logo: teamLogoUrl(away)},
+           {key:'home', label: home || 'Home', logo: teamLogoUrl(home)}],
+          '', m.id),
+        renderMatchOddsRow('Total shots', 'total_shots', m.total_shots, overUnder, lineOf(m.total_shots), m.id),
+        renderMatchOddsRow(`${home || 'Home'} shots`, 'home_shots', m.home_shots, overUnder, lineOf(m.home_shots), m.id),
+        renderMatchOddsRow(`${away || 'Away'} shots`, 'away_shots', m.away_shots, overUnder, lineOf(m.away_shots), m.id),
+      ].filter(Boolean).join('');
+
+      // Rows always exist — the board lists the markets it tracks whether or
+      // not they are priced. With no venue pricing anything there is nothing
+      // to put in them, and a grid of dashes with no columns is worse than
+      // saying so.
+      matchOddsBoardEl.innerHTML = rows && boardBookies.length
+        ? `<div class="mob-table">${header}${rows}</div>`
+        : '<p class="odds-empty-state">No match prices available for the selected bookmakers in this game yet.</p>';
+
+      if (BOOK_SCREEN) paintMovement();
+    }
+
+    /* ─── Compute odds for a player prop row ──────────────────── */
+    // Filter out scrape-junk values for the "best" calculation. The floor is
+    // what matters: one-sided markets store their missing under as 1.0 or 0.0.
+    // The ceiling only catches absurd values — long-shot lines are real and
+    // routinely far above 15 (goals 2.5 reaches 351 at FanDuel, first goal
+    // 126), and a lower cap silently hands "best" to a worse book.
+    const SANE_MIN = 1.0;
+    const SANE_MAX = 1001.0;
+    function sanitize(v) {
+      const n = parseFloat(v);
+      return (Number.isFinite(n) && n > SANE_MIN && n <= SANE_MAX) ? n : 0;
+    }
+    function computeOdds(propData) {
+      const by = propData.by_bookie || {};
+      const overs  = PROP_BOOKIES.map(b => sanitize((by[b.id] || {}).over));
+      const unders = PROP_BOOKIES.map(b => sanitize((by[b.id] || {}).under));
+      const bestOver  = Math.max(0, ...overs);
+      const bestUnder = Math.max(0, ...unders);
+      const payout = twoWayPayout(bestOver, bestUnder);
+      const line = parseFloat(propData.line) || 0;
+      return { bestOver, bestUnder, payout, line };
+    }
+
+    /* ─── Render: player rows ─────────────────────────────────── */
+    // Track which (matchId|playerKey|propType) rows are expanded so the
+    // open state survives a re-render (filter change, sort, etc.).
+    const expandedRowKeys = new Set();
+    function playerRowKey(matchId, player, propType) {
+      const pk = player.api_id ?? player.name;
+      return `${matchId}|${pk}|${propType}`;
+    }
+
+    function bestOnLine(lineData) {
+      const by = lineData.by_bookie || {};
+      const overs  = PROP_BOOKIES.map(b => sanitize((by[b.id] || {}).over));
+      const unders = PROP_BOOKIES.map(b => sanitize((by[b.id] || {}).under));
+      return { bestOver: Math.max(0, ...overs), bestUnder: Math.max(0, ...unders) };
+    }
+
+    /* On the book screen the row is one book's market, so it shows that
+       book's own main line — the one it prices closest to even money, the
+       lower line on a tie — rather than the line most books agree on. It is
+       the rule the movement chart follows (pages/odds_history._headline), so
+       the line on the row is always the line the chart ends on. */
+    function bookHeadline(lines) {
+      const distance = line => {
+        const prices = Object.values(line.by_bookie?.[selectedBookId] || {})
+          .map(parseFloat).filter(Number.isFinite);
+        return prices.length ? Math.min(...prices.map(v => Math.abs(v - 2))) : Infinity;
+      };
+      return [...lines].sort((a, b) =>
+        distance(a) - distance(b) || parseFloat(a.line) - parseFloat(b.line))[0];
+    }
+
+    function visiblePropData(prop) {
+      if (!prop) return null;
+      const hasPrice = line => PROP_BOOKIES.some(book =>
+        Object.values(line.by_bookie?.[book.id] || {}).some(value => sanitize(value) > 0));
+      const lines = (Array.isArray(prop.all_lines) ? prop.all_lines : []).filter(hasPrice);
+      const primary = BOOK_SCREEN ? bookHeadline(lines) : (hasPrice(prop) ? prop : lines[0]);
+      return primary ? {...prop, ...primary, model: prop.model, all_lines: lines} : null;
+    }
+
+    function renderAltLinesPanel(propData, primaryLine) {
+      const lines = Array.isArray(propData.all_lines) ? propData.all_lines : [];
+      const alt = lines.filter(l => parseFloat(l.line) !== parseFloat(primaryLine));
+      if (alt.length === 0) {
+        return `<div class="alt-lines-empty">No alternative lines for this market.</div>`;
+      }
+      // No header row: alt rows share the main table's grid, so each value
+      // already sits under the column header that names it.
+      let html = `<div class="alt-lines-table">`;
+
+      alt.forEach(lineData => {
+        const { bestOver, bestUnder } = bestOnLine(lineData);
+        const payout = twoWayPayout(bestOver, bestUnder);
+        const by = lineData.by_bookie || {};
+        // Value often sits on an alternative line at a single book, so every
+        // line is compared against the model, not just the headline one.
+        const altModelLine = modelLineByNumber(propData.model, lineData.line);
+        const altConcerns = modelConcerns(propData.model, altModelLine);
+        let cells = '';
+        PROP_BOOKIES.forEach(b => {
+          const cell = by[b.id] || {};
+          const overCls  = parseFloat(cell.over)  === bestOver  && bestOver  > 0 ? 'best' : '';
+          const underCls = parseFloat(cell.under) === bestUnder && bestUnder > 0 ? 'best' : '';
+          const overMark  = valueMark(cell.over,  altModelLine, 'over',  altConcerns);
+          const underMark = valueMark(cell.under, altModelLine, 'under', altConcerns);
+          cells += `<div class="alt-bookie-col">
+            ${valueWrap(`<div class="over-odds ${overCls}">${esc(price(cell.over))}</div>`, overMark)}
+            ${valueWrap(`<div class="under-odds ${underCls}">${esc(price(cell.under))}</div>`, underMark)}
+          </div>`;
+        });
+        html += `<div class="alt-row">
+          <div class="alt-spacer-col"></div>
+          <div class="alt-line-col">${esc(lineData.line ?? '—')}</div>
+          <div class="alt-line-col alt-model-col">${esc(fairText(altModelLine))}</div>
+          ${SHOW_PAYOUT ? `<div class="alt-line-col payout-col">${payout === '—' ? '—' : `${esc(payout)}%`}</div>` : ''}
+          ${SHOW_BEST ? `<div class="alt-spacer-col alt-best-col">
+            <span class="best-pair">${esc(price(bestOver))}</span>
+            <span class="best-pair">${esc(price(bestUnder))}</span>
+          </div>` : ''}
+          ${cells}
+          ${BOOK_SCREEN ? '<div class="alt-spacer-col"></div>' : ''}
+        </div>`;
+      });
+      html += `</div>`;
+      return html;
+    }
+
+    /* ─── Model prices and value ──────────────────────────────
+       The payload is assembled upstream; nothing here recomputes a
+       probability. Value is read the way Data Golf reads it — the price on
+       the screen against our fair price, as expected return:
+
+           EV = offered / fair − 1
+
+       i.e. what a unit staked at that price returns on average if the model
+       is right. It is measured against the live quote the cell is showing,
+       never an archived comparison, so it cannot describe a price that has
+       since moved. (Until 2026-10-15 the board tinted the publisher's
+       model-minus-devigged-market gap, which ignores the book's margin and
+       marked prices below fair as value.)
+
+       Shading is graded by EV (3%, 6%, 10%+). A price is firm only when its
+       lineup or starter is confirmed and no blocking flag — limited data,
+       changed role — is raised; value on any other price keeps its band
+       colour but is hatched, the reasons in the row's flag note.
+
+       A model far from the market's own no-vig probability is flagged by the
+       server (PREDICTION_OUTLIER_GAP in pages/views.py): the prices and value
+       stay, a blocking 'model_market_disagree' flag makes the value tentative
+       and draws the big orange flag: wait for the lineup. */
+    const MODEL_SYMBOLS = { confirmed: '●', projected: '○' };
+    const VALUE_MIN_EV = 0.03;          // closer than this is inside the model's own error
+    const VALUE_STRONG_EV = 0.10;
+    const VALUE_GOOD_EV = 0.06;
+    const VALUE_MAX_EV = 0.25;          // beyond this a stale quote or a model miss is likelier than a gift,
+                                        // so it is not marked at all; the home card's value board uses the same cap
+
+
+    function modelState(model) {
+      if (!model) return '';
+      if (model.pricing_status) return model.pricing_status === 'firm' ? 'confirmed' : 'projected';
+      if (model.lineup_status) return model.lineup_status === 'confirmed' ? 'confirmed' : 'projected';
+      return 'projected';
+    }
+
+    /* The model's row for one specific line. A book quoting a line we did not
+       price gets no value mark rather than a mismatched one. */
+    function modelLineByNumber(model, line) {
+      if (!model || !Array.isArray(model.lines)) return null;
+      const target = parseFloat(line);
+      return model.lines.find(l => parseFloat(l.line) === target) || null;
+    }
+
+    function modelLineFor(propData) {
+      return modelLineByNumber(propData && propData.model, propData && propData.line);
+    }
+
+    function fairText(modelLine) {
+      return (modelLine && modelLine.fair_over_decimal)
+        ? `${price(modelLine.fair_over_decimal)} / ${price(modelLine.fair_under_decimal)}`
+        : '—';
+    }
+
+    function flagText(flag) {
+      return flag.detail ? `${flag.label} (${flag.detail})` : flag.label;
+    }
+
+    /* Why a price is not firm, in the words the flag note uses. Empty = firm. */
+    function modelConcerns(model, modelLine) {
+      if (!model) return [];
+      const flags = Array.isArray(model.flags) ? model.flags : [];
+      const reasons = flags.filter(f => f.blocking).map(flagText);
+      const status = (modelLine && modelLine.pricing_status) || model.pricing_status;
+      if (status && status !== 'firm' && !reasons.length) reasons.push('Price is indicative');
+      return reasons;
+    }
+
+    const pct = p => `${Math.round(p * 100)}%`;
+
+    const LINEUP_FLAG_LABEL = 'Possible lineup change';
+    function disagreeText(flag, model) {
+      const lead = flag.model_over != null
+        ? `Possible lineup change: our model (${pct(flag.model_over)} on the over) and the market (${pct(flag.market_over)}) are ${Math.round(Math.abs(flag.model_over - flag.market_over) * 100)} points apart.`
+        : 'Possible lineup change: our model and the market are 12 points or more apart.';
+      const roles = (model && Array.isArray(model.flags) ? model.flags : [])
+        .filter(f => /^(ann_|usage_|team_change|position_change)/.test(f.kind || ''))
+        .map(flagText);
+      const seen = roles.length ? ` Already announced: ${roles.join('; ')}.` : '';
+      return `${lead} A gap this big usually means a lineup or role change our model has not caught yet.${seen} Wait for the confirmed lineup close to faceoff before taking this price.`;
+    }
+
+    /* Value mark for one bookmaker price: classes, the EV label and why. */
+    const NO_VALUE = { cls: '', label: '', title: '' };
+    function valueMark(offered, modelLine, side, concerns) {
+      const fair = modelLine && modelLine[`fair_${side}_decimal`];
+      const o = sanitize(offered), f = parseFloat(fair);
+      if (!(o > 0) || !(f > 1)) return NO_VALUE;
+      const ev = o / f - 1;
+      if (ev < VALUE_MIN_EV) return NO_VALUE;
+      const pct = `+${(ev * 100).toFixed(1)}%`;
+      const against = `${pct} expected return at ${price(o)} against our fair ${price(f)}`;
+      // A gap this large is more often a stale quote, a different line or a
+      // model miss than value. Printing "+50%" on it read as a tip, so it is
+      // left unmarked: a plain price, like any other. Except under the
+      // possible-lineup-change flag, which already says why the gap is big:
+      // there the number is shown, tentative (owner decision, 2026-10-26).
+      const lineupFlag = concerns.includes(LINEUP_FLAG_LABEL);
+      if (ev > VALUE_MAX_EV && !lineupFlag) return NO_VALUE;
+      const band = ev >= VALUE_STRONG_EV ? 3 : ev >= VALUE_GOOD_EV ? 2 : 1;
+      if (concerns.length) {
+        return { cls: ` value value--${band} value--tentative`, label: pct,
+                 title: `${against}. Tentative: ${concerns.join('; ')}.` };
+      }
+      return { cls: ` value value--${band}`, label: pct, title: `${against}.` };
+    }
+
+    function valueWrap(inner, mark) {
+      return `<div class="model-edge-wrap${mark.cls}"${mark.title ? ` title="${esc(mark.title)}"` : ''}>${inner}${
+        mark.label ? `<span class="value-ev">${esc(mark.label)}</span>` : ''}</div>`;
+    }
+
+    /* One small marker per row instead of a tag per flag: a big orange flag
+       when model and market disagree (wait for the lineup), ⚑ for anything
+       else that keeps value tentative, i for notes that do not. Tapping it opens the reasons
+       under the name, so it works on a phone, where a title tooltip never
+       shows. Lineup state stays with the ○/● symbol. */
+    function flagMarker(model) {
+      const flags = (model && Array.isArray(model.flags) ? model.flags : []).filter(f => f.tag);
+      const notes = [];
+      flags.forEach(f => notes.push(f.kind === 'model_market_disagree'
+        ? { text: disagreeText(f, model), level: 'disagree' }
+        : { text: flagText(f), level: f.blocking ? 'warn' : 'info' }));
+      if (!notes.length) return { button: '', note: '' };
+      const level = notes.some(n => n.level === 'disagree') ? 'disagree'
+        : notes.some(n => n.level === 'warn') ? 'warn' : 'info';
+      const glyph = { disagree: '⚑', warn: '⚑', info: 'i' }[level];
+      const summary = notes.map(n => n.text).join('; ');
+      return {
+        button: `<button type="button" class="model-flag-btn model-flag-btn--${level}" data-flag-toggle
+          aria-expanded="false" title="${esc(summary)}" aria-label="${esc(`Notes: ${summary}`)}">${glyph}</button>`,
+        note: `<ul class="model-note" hidden>${notes.map(n =>
+          `<li class="model-note__item model-note__item--${n.level}">${esc(n.text)}</li>`).join('')}</ul>`,
+      };
+    }
+
+    // One listener for every row's flag marker, wherever the board re-renders it.
+    document.addEventListener('click', (ev) => {
+      const button = ev.target.closest('[data-flag-toggle]');
+      if (!button) return;
+      const note = button.closest('.player-id__text, .mob-market, .player-col')?.querySelector('.model-note');
+      if (!note) return;
+      note.hidden = !note.hidden;
+      button.setAttribute('aria-expanded', String(!note.hidden));
+    });
+
+    function fairCell(model, modelLine, concerns) {
+      if (modelLine && modelLine.fair_over_decimal) {
+        const tentative = concerns.length ? ' model-fair--tentative' : '';
+        const title = concerns.length ? ` title="${esc(`Tentative: ${concerns.join('; ')}`)}"` : '';
+        return `<span class="model-fair${tentative}"${title}>${esc(fairText(modelLine))}</span>`;
+      }
+      if (model && model.premium_locked) {
+        return `<a class="model-locked" href="${UNLOCK_URL}" title="${UNLOCK_TITLE}">Unlock</a>`;
+      }
+      return '<span class="model-fair">—</span>';
+    }
+
+    function modelStatusBadge(model) {
+      const state = modelState(model);
+      if (!state) return '';
+      const label = state === 'confirmed' ? 'Confirmed lineup' : 'Projected lineup';
+      return `<span class="model-symbol model-symbol--${state}" title="${esc(label)}"
+        role="img" aria-label="${esc(label)}">${MODEL_SYMBOLS[state]}</span>`;
+    }
+
+    /* Who the row is, at a glance, in the site's player vocabulary: the round
+       headshot of the lineup sheets, then the name, then the spotlight's meta
+       line — team logo, sweater number, position. All of it comes from the
+       roster match in Nhl_odds_api; a player it could not place keeps the
+       plain name. The headshot falls back to last season's and then the
+       league's silhouette (see the error handler on the rows). */
+    const MUG_SILHOUETTE = 'https://assets.nhle.com/mugs/nhl/default-skater.png';
+    function playerIdentity(player, teamLogo, name, flag = { button: '', note: '' }) {
+      const number = player.jersey_number != null && player.jersey_number !== ''
+        ? `<span aria-label="Jersey number ${esc(player.jersey_number)}">#${esc(player.jersey_number)}</span>` : '';
+      const position = player.position ? `<span class="player-id__pos">${esc(player.position)}</span>` : '';
+      if (!player.mug && !number && !position) return `${teamLogo}${name}${flag.button}${flag.note}`;
+      const mug = player.mug
+        ? `<img class="player-mug" src="${esc(player.mug)}" data-fallback-src="${esc(player.mug_prev || '')}"
+            alt="" width="30" height="30" loading="lazy" decoding="async">`
+        : '';
+      return `<span class="player-id">${mug}
+        <span class="player-id__text">
+          <span class="player-id__name" title="${esc(player.name)}">${name}${flag.button}</span>
+          <span class="player-id__meta">${teamLogo}${number}${position}</span>
+          ${flag.note}
+        </span>
+      </span>`;
+    }
+
+    const chevronSvg = `<svg class="row-chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg>`;
+
+    function updateModelStatus() {
+      const match = getSelectedMatch();
+      const key = String(match?.id || '');
+      const stamp = document.getElementById('model-info-stamp');
+      if (!stamp) return;
+      if (pendingMatchDetails.has(key)) stamp.textContent = 'Player and model information loading…';
+      else if (matchDetailsErrors.has(key)) stamp.textContent = 'Player and model information unavailable. Refresh prices to try again.';
+      else stamp.textContent = match?.prediction_updated_at
+        ? `Model data last updated ${new Date(match.prediction_updated_at).toLocaleString()}` : '';
+    }
+    function renderPlayerRows() {
+      playerRowsEl.innerHTML = '';
+      const m = getSelectedMatch();
+      // Stamp when the model data behind this board was last refreshed, so a
+      // stale slate is visible rather than silently old.
+      updateModelStatus();
+      if (!m || !isMatchLoaded(m)) return;
+
+      const keyFor = (p) => visiblePropData(selectedPropType === 'shots_on_goal' ? p.props['skott'] : p.props[selectedPropType]);
+
+      const sortedPlayers = m.players
+        .map(player => {
+          const propData = keyFor(player);
+          return propData ? {player, propData, odds: computeOdds(propData)} : null;
+        })
+        .filter(Boolean)
+        .sort((a, b) => {
+          if (selectedSort === 'player') return a.player.name.localeCompare(b.player.name);
+          if (selectedSort === 'line')   return b.odds.line - a.odds.line;
+          if (selectedSort === 'payout') return parseFloat(b.odds.payout) - parseFloat(a.odds.payout);
+          return 0;
+        });
+
+      const lockedCount = PROP_BOOKIES.length
+        ? Number((m.locked_players || {})[selectedPropType === 'shots_on_goal' ? 'skott' : selectedPropType]) || 0
+        : 0;
+
+      const accessNote = document.querySelector('[data-odds-access-note]');
+      if (accessNote) {
+        accessNote.textContent = sortedPlayers.length
+          ? `You're seeing ${sortedPlayers.length} player${sortedPlayers.length === 1 ? '' : 's'} for this selection.`
+          : 'No player props are available for this selection yet.';
+      }
+      if (sortedPlayers.length === 0 && lockedCount > 0) {
+        playerRowsEl.appendChild(renderLockedRows(lockedCount));
+        return;
+      }
+      if (sortedPlayers.length === 0) {
+        playerRowsEl.innerHTML = PROP_BOOKIES.length
+          ? '<p class="odds-empty-state">No player odds from the selected bookmakers in this market yet. Props usually appear closer to puck drop. <a href="/Nhl/players/">Explore player stats while you wait →</a></p>'
+          : '<p class="odds-empty-state">The selected venues price match markets only. Add a sportsbook above to see player props.</p>';
+        return;
+      }
+
+      const fragment = document.createDocumentFragment();
+      sortedPlayers.forEach(({player, propData, odds}) => {
+        const by = propData.by_bookie || {};
+        const playerAcro = safeTeamAcro(player.team_acronym);
+        const teamLogo = playerAcro
+          ? `<img src="${esc(teamLogoUrl(playerAcro))}" alt="${esc(playerAcro)}" class="player-team_small" />`
+          : '';
+        const playerName = playerStatsEnabled && player.api_id
+          ? `<a href="./player_stats?p_id=${encodeURIComponent(player.api_id)}" class="player-link">${esc(player.name)}</a>`
+          : `<span class="player-link">${esc(player.name)}</span>`;
+        const statsIcon = playerStatsEnabled && player.api_id
+          ? `<a href="./player_stats?p_id=${encodeURIComponent(player.api_id)}">
+              <img src="/static/img/symbols/statistics_nhl.511f1f3680ee.png" alt="NHL Statistics Icon" class="statistics-icon" />
+            </a>` : '';
+
+        const propKey = selectedPropType === 'shots_on_goal' ? 'skott' : selectedPropType;
+        const pk = player.api_id ?? player.name;
+        const overCell  = (v, key) => `<div class="over-odds  ${parseFloat(v) === odds.bestOver  && odds.bestOver  > 0 ? 'best' : ''}">${esc(price(v))}${dirArrow(key)}</div>`;
+        const underCell = (v, key) => `<div class="under-odds ${parseFloat(v) === odds.bestUnder && odds.bestUnder > 0 ? 'best' : ''}">${esc(price(v))}${dirArrow(key)}</div>`;
+
+        const modelLine = modelLineFor(propData);
+        const concerns = modelConcerns(propData.model, modelLine);
+
+        let bookieCells = '';
+        PROP_BOOKIES.forEach(b => {
+          const cell = by[b.id] || {};
+          const overKey  = valueKey(m.id, 'p', pk, propKey, b.id, 'over');
+          const underKey = valueKey(m.id, 'p', pk, propKey, b.id, 'under');
+          bookieCells += `<div class="cell odds-col">
+            ${valueWrap(overCell(cell.over, overKey), valueMark(cell.over, modelLine, 'over', concerns))}
+            ${valueWrap(underCell(cell.under, underKey), valueMark(cell.under, modelLine, 'under', concerns))}
+          </div>`;
+        });
+
+        const altLines = Array.isArray(propData.all_lines) ? propData.all_lines : [];
+        const altCount = altLines.filter(l => parseFloat(l.line) !== parseFloat(propData.line)).length;
+        const hasAlt = altCount > 0;
+        const rowKey = playerRowKey(m.id, player, selectedPropType);
+        const isOpen = hasAlt && expandedRowKeys.has(rowKey);
+
+        const wrapper = document.createElement('div');
+        wrapper.className = 'player-row-group' + (isOpen ? ' open' : '') + (hasAlt ? ' has-alt' : '');
+        wrapper.dataset.rowKey = rowKey;
+        wrapper.dataset.alternativesReady = String(isOpen);
+
+        wrapper.innerHTML = `
+          <div class="table-row ${hasAlt ? 'expandable' : ''}" role="${hasAlt ? 'button' : ''}" ${hasAlt ? 'tabindex="0"' : ''} aria-expanded="${isOpen}">
+            <div class="cell player-col">
+              ${hasAlt ? chevronSvg : ''}${playerIdentity(player, teamLogo, `${modelStatusBadge(propData.model)}${playerName}`, flagMarker(propData.model))}${statsIcon}
+            </div>
+            <div class="cell line-col">
+              <span class="line-value">${esc(propData.line ?? '—')}</span>
+              ${hasAlt ? `<span class="alt-line-badge" title="${esc(altCount)} alternative line${altCount === 1 ? '' : 's'}">+${esc(altCount)}</span>` : ''}
+            </div>
+            <div class="cell line-col model-col">
+              ${fairCell(propData.model, modelLine, concerns)}
+            </div>
+            ${SHOW_PAYOUT ? `<div class="cell line-col payout-col">${odds.payout === '—' ? '—' : `${esc(odds.payout)}%`}</div>` : ''}
+            ${SHOW_BEST ? bestPairCell(odds.bestOver, odds.bestUnder) : ''}
+            ${bookieCells}
+            ${BOOK_SCREEN ? `<div class="cell prop-move" data-prop-move="${esc(propKey)}"
+              data-prop-ids="${esc(JSON.stringify(player.odds_player_ids || []))}"></div>` : ''}
+          </div>
+          ${hasAlt ? `<div class="alt-lines-panel" aria-hidden="${!isOpen}"><div class="alt-lines-inner">${isOpen ? renderAltLinesPanel(propData, propData.line) : ''}</div></div>` : ''}
+        `;
+
+        if (hasAlt) {
+          const headerRow = wrapper.querySelector('.table-row.expandable');
+          const toggle = (ev) => {
+            // Don't trigger when clicking the player link / stats icon / flag
+            if (ev.target.closest('a, [data-flag-toggle]')) return;
+            const nowOpen = !wrapper.classList.contains('open');
+            if (nowOpen && wrapper.dataset.alternativesReady !== 'true') {
+              wrapper.querySelector('.alt-lines-inner').innerHTML = renderAltLinesPanel(propData, propData.line);
+              wrapper.dataset.alternativesReady = 'true';
+            }
+            wrapper.classList.toggle('open', nowOpen);
+            headerRow.setAttribute('aria-expanded', nowOpen);
+            const panel = wrapper.querySelector('.alt-lines-panel');
+            if (panel) panel.setAttribute('aria-hidden', !nowOpen);
+            if (nowOpen) expandedRowKeys.add(rowKey); else expandedRowKeys.delete(rowKey);
+          };
+          headerRow.addEventListener('click', toggle);
+          headerRow.addEventListener('keydown', (ev) => {
+            if (ev.target.closest('[data-flag-toggle]')) return;   // the button handles its own keys
+            if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); toggle(ev); }
+          });
+        }
+
+        fragment.appendChild(wrapper);
+      });
+      playerRowsEl.appendChild(fragment);
+      if (lockedCount > 0) playerRowsEl.appendChild(renderLockedRows(lockedCount));
+      propHistory?.load(m, selectedBookId);
+      paintPropMovement();
+    }
+
+    /* Data Golf's locked table: the rows a tier does not get are drawn,
+       blurred, with the way in over them — so the board reads as longer
+       than the preview rather than ending as if it were complete. Every
+       value here is invented; the real rows never reach the browser. */
+    const LOCKED_GHOST_ROWS = 5;
+    const GHOST_PRICES = [[1.85, 1.95], [2.10, 1.72], [1.66, 2.22], [2.45, 1.55], [1.91, 1.89]];
+    function renderLockedRows(count) {
+      const block = document.createElement('div');
+      block.className = 'locked-rows';
+      const ghost = document.createElement('div');
+      ghost.className = 'locked-rows__ghost';
+      ghost.setAttribute('aria-hidden', 'true');
+      ghost.inert = true;
+      let rows = '';
+      for (let i = 0; i < LOCKED_GHOST_ROWS; i++) {
+        const [o, u] = GHOST_PRICES[i % GHOST_PRICES.length];
+        let books = '';
+        PROP_BOOKIES.forEach((b, j) => {
+          const shift = ((i + j) % 3) * 0.05;
+          books += `<div class="cell odds-col"><div class="over-odds">${esc(price(o + shift))}</div>`
+            + `<div class="under-odds">${esc(price(u - shift))}</div></div>`;
+        });
+        rows += `<div class="player-row-group"><div class="table-row">
+          <div class="cell player-col"><span class="locked-rows__mug"></span><span class="player-link">Player name</span></div>
+          <div class="cell line-col"><span class="line-value">${i % 2 ? '2.5' : '1.5'}</span></div>
+          <div class="cell line-col model-col"><span class="model-fair">${esc(price(o - 0.04))} / ${esc(price(u + 0.04))}</span></div>
+          ${SHOW_PAYOUT ? `<div class="cell line-col payout-col">${(93.1 + i * 0.4).toFixed(1)}%</div>` : ''}
+          ${SHOW_BEST ? bestPairCell(o + 0.1, u + 0.1) : ''}
+          ${books}
+          ${BOOK_SCREEN ? '<div class="cell prop-move"></div>' : ''}
+        </div></div>`;
+      }
+      ghost.innerHTML = rows;
+
+      const gate = document.createElement('div');
+      gate.className = 'locked-rows__gate';
+      gate.appendChild(document.getElementById('locked-rows-gate').content.cloneNode(true));
+      gate.querySelector('[data-locked-count]').textContent =
+        `${count} more player${count === 1 ? '' : 's'} in this market`;
+
+      block.append(ghost, gate);
+      return block;
+    }
+
+    /* ─── Header sorting + filter buttons ─────────────────────── */
+    function initHeaderSorting() {
+      const activateSort = (cell) => {
+        selectedSort = cell.getAttribute('data-sort');
+        renderPlayerRows();
+        updateHeaderIcons();
+      };
+      tableHeaderEl.querySelectorAll('.header-cell[data-sort]').forEach(cell => {
+        cell.addEventListener('click', () => activateSort(cell));
+        cell.addEventListener('keydown', (ev) => {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault();
+            activateSort(cell);
+          }
+        });
+      });
+    }
+    function updateHeaderIcons() {
+      tableHeaderEl.querySelectorAll('.header-cell[data-sort]').forEach(cell => {
+        const sortType = cell.getAttribute('data-sort');
+        const iconSpan = cell.querySelector('.filter-icon');
+        const sorted = sortType === selectedSort;
+        if (iconSpan) iconSpan.innerHTML = sorted ? sortIconActive : sortIcon;
+        cell.classList.toggle('is-sorted', sorted);
+        cell.setAttribute('aria-pressed', sorted ? 'true' : 'false');
+      });
+    }
+    // Headshots: this season's, then last season's, then the silhouette.
+    // Delegated because the rows are rebuilt on every render; `error` does
+    // not bubble, so it is caught on the way down.
+    playerRowsEl.addEventListener('error', ev => {
+      const img = ev.target;
+      if (!(img instanceof HTMLImageElement) || !img.classList.contains('player-mug')) return;
+      if (img.dataset.fallbackSrc && !img.dataset.usedFallback) {
+        img.dataset.usedFallback = '1';
+        img.src = img.dataset.fallbackSrc;
+      } else if (img.src !== MUG_SILHOUETTE) {
+        img.src = MUG_SILHOUETTE;
+      }
+    }, true);
+
+    function initFilters() {
+      const buttons = filterContainerEl.querySelectorAll('.filter-btn');
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedPropType = btn.getAttribute('data-type');
+          buttons.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
+          btn.classList.add('active');
+          btn.setAttribute('aria-pressed', 'true');
+          renderPlayerRows();
+          const match = getSelectedMatch();
+          if (match && !isMatchCacheFresh(match.id)) loadMatchData(match.id);
+          window.bpTrack?.('Odds Market Selected', { market: selectedPropType });
+        });
+      });
+    }
+
+    /* ─── Main render ─────────────────────────────────────────── */
+    function render() {
+      document.querySelectorAll('[data-screen-link]').forEach(link => {
+        const url = new URL(link.href);
+        const match = getSelectedMatch();
+        if (match) url.searchParams.set('o_id', match.id);
+        link.href = url.toString();
+      });
+      if (matchesData.length === 0) {
+        showPlayerRows();
+        const message = oddsLoadError || "No matches available";
+        matchSelectorEl.innerHTML = `<p class="odds-empty-state">${esc(message)}</p>`;
+        updateMatchRail();
+        matchOddsBoardEl.innerHTML = oddsLoadError ? "" : '<p class="odds-empty-state">No match odds available.</p>';
+        playerRowsEl.innerHTML = oddsLoadError ? "" : '<p class="odds-empty-state">No player odds available.</p>';
+        return;
+      }
+      renderMatches();
+      renderMatchOddsBoard();
+      renderPlayerRows();
+      updateHeaderIcons();
+
+      const selectedMatch = getSelectedMatch();
+      if (selectedMatch) {
+        const error = matchLoadErrors.get(String(selectedMatch.id));
+        if (!isMatchLoaded(selectedMatch)) {
+          if (error) showPlayerLoadError(error);
+          else { showPlayerLoader(); loadMatchData(selectedMatch.id); }
+        } else {
+          // Keep the loaded table visible while a stale selection refreshes,
+          // including when the optional recurring timer is switched off.
+          showPlayerRows();
+          if (!error && !isMatchCacheFresh(selectedMatch.id)) loadMatchData(selectedMatch.id);
+          const key = String(selectedMatch.id);
+          // Optional identity/model work follows the visible quote table.
+          if (!error && !enrichedMatchIds.has(key) && !matchDetailsErrors.has(key) && matchSourceTimes.has(key)) {
+            loadMatchDetails(key, matchPriceGenerations.get(key), matchSourceTimes.get(key));
+          }
+        }
+      }
+      updateQuoteStatus();
+    }
+
+    function updateQuoteStatus() {
+      const match = getSelectedMatch();
+      const key = String(match?.id || '');
+      const status = document.getElementById('quote-status');
+      const refresh = document.getElementById('quotes-refresh');
+      refresh.disabled = !match || pendingMatchRequests.has(key);
+      if (!match) { status.textContent = ''; return; }
+      const loadedAt = loadedMatchTimestamps.get(key);
+      const age = loadedAt ? Math.max(0, Math.floor((Date.now() - loadedAt) / 1000)) : null;
+      const ageText = age === null ? '' : `Prices loaded ${age}s ago`;
+      if (matchLoadErrors.has(key)) status.textContent = `${matchLoadErrors.get(key)}${ageText ? ` · ${ageText}` : ''}`;
+      else if (pendingMatchRequests.has(key)) status.textContent = ageText ? `${ageText} · Refreshing…` : 'Loading prices…';
+      else status.textContent = `${ageText}${age !== null && !isMatchCacheFresh(key) ? ' · Refresh for latest' : ''}`;
+    }
+    document.getElementById('quotes-refresh').addEventListener('click', () => {
+      const match = getSelectedMatch();
+      if (match) loadMatchData(match.id, { force: true });
+    });
+
+    function loadMatchData(matchId, { force = false } = {}) {
+      const matchIdKey = String(matchId);
+      if (!matchIdKey) return Promise.resolve(null);
+      if (pendingMatchRequests.has(matchIdKey)) return pendingMatchRequests.get(matchIdKey);
+      if (!force && isMatchCacheFresh(matchIdKey)) return Promise.resolve(null);
+      matchLoadErrors.delete(matchIdKey);
+      const task = (async () => {
+        try {
+          const wantsDetails = enrichedMatchIds.has(matchIdKey);
+          const apiUrl = apiUrlForMatch(matchIdKey, { details: wantsDetails });
+          if (!apiUrl) throw new Error('Reload the odds page to refresh access.');
+          const response = await fetch(apiUrl, {
+            credentials: 'same-origin',
+            headers: { 'X-Requested-With': 'XMLHttpRequest' },
+          });
+          if (!response.ok) throw new Error(response.status === 403
+            ? 'Reload the odds page to refresh access.' : 'Could not refresh prices. Try again.');
+          const data = await response.json();
+          if (!Array.isArray(data.match_data)) throw new Error('Could not load prices. Try again.');
+          const loadedMatch = data.match_data.find(match => String(match.id) === matchIdKey);
+          if (data.match_data.length && !loadedMatch) throw new Error('Could not load prices. Try again.');
+          const previouslyLoaded = loadedMatchIds.has(matchIdKey);
+          // A started/removed game must clear its earlier quotes as well as
+          // its players, so an empty response cannot preserve stale markets.
+          const merged = loadedMatch || {id: matchIdKey, players: [], moneyline: null, total_shots: null, home_shots: null, away_shots: null, locked_players: {}};
+          mergeMatchData(merged);
+          markMatchLoaded(matchIdKey, data.cache_seconds);
+          const generation = (matchPriceGenerations.get(matchIdKey) || 0) + 1;
+          matchPriceGenerations.set(matchIdKey, generation);
+          matchSourceTimes.set(matchIdKey, data.source_at);
+          matchDetailsErrors.delete(matchIdKey);
+          if (loadedMatch && data.details_loaded === false) enrichedMatchIds.delete(matchIdKey);
+          else enrichedMatchIds.add(matchIdKey);
+          if (loadedMatch && !previouslyLoaded) window.bpTrack?.('Odds Board Activated', {match_id: matchIdKey});
+          if (autoRefresh.enabled && loadedMatch) {
+            if (previouslyLoaded) diffSnapshot(collectMatchValues(loadedMatch));
+            else seedBaseline(loadedMatch);
+          }
+          const selected = getSelectedMatch();
+          if (selected && String(selected.id) === matchIdKey) {
+            if (chooseInitialBook) {
+              const prices = merged.moneyline?.by_bookie || {};
+              selectedBookId = BOOKIES.find(book => Object.values(prices[book.id] || {}).some(value => Number(value) > 1))?.id || selectedBookId;
+              chooseInitialBook = false;
+              updateVisibleBookies();
+              renderTableHeader();
+              initHeaderSorting();
+            }
+            if (autoRefresh.enabled) autoRefresh.lastTick = Date.now();
+            render();
+          }
+          return merged;
+        } catch (error) {
+          matchLoadErrors.set(matchIdKey, error.message);
+          const selected = getSelectedMatch();
+          if (selected && String(selected.id) === matchIdKey && !isMatchLoaded(selected)) {
+            showPlayerLoadError(error.message);
+            matchOddsBoardEl.innerHTML = `<p class="odds-empty-state">${esc(error.message)}</p>`;
+          }
+          return null;
+        } finally {
+          pendingMatchRequests.delete(matchIdKey);
+          updateQuoteStatus();
+          updateAutoRefreshUi();
+        }
+      })();
+      pendingMatchRequests.set(matchIdKey, task);
+      updateQuoteStatus();
+      return task;
+    }
+
+    function loadMatchDetails(matchIdKey, generation, sourceAt) {
+      const current = pendingMatchDetails.get(matchIdKey);
+      if (current?.generation === generation) return current.promise;
+      const entry = {generation, promise: null};
+      entry.promise = (async () => {
+        try {
+          const response = await fetch(apiUrlForMatch(matchIdKey), {
+            credentials: 'same-origin', headers: {'X-Requested-With': 'XMLHttpRequest'},
+          });
+          if (!response.ok) throw new Error('Optional information unavailable.');
+          const data = await response.json();
+          const details = Array.isArray(data.match_data)
+            ? data.match_data.find(match => String(match.id) === matchIdKey) : null;
+          if (!details || data.details_loaded === false) throw new Error('Optional information unavailable.');
+          if (matchPriceGenerations.get(matchIdKey) !== generation) return;
+          if (data.source_at !== sourceAt || matchSourceTimes.get(matchIdKey) !== sourceAt) {
+            throw new Error('Price snapshot changed while optional information loaded.');
+          }
+          // The snapshot and request generation must match before merging;
+          // delayed details can never replace quotes from a later refresh.
+          mergeMatchData(details);
+          enrichedMatchIds.add(matchIdKey);
+          matchDetailsErrors.delete(matchIdKey);
+          const selected = getSelectedMatch();
+          // Fair prices for the match markets arrive with the details too.
+          if (selected && String(selected.id) === matchIdKey) { renderMatchOddsBoard(); renderPlayerRows(); }
+        } catch (error) {
+          if (matchPriceGenerations.get(matchIdKey) === generation) matchDetailsErrors.set(matchIdKey, error.message);
+        } finally {
+          if (pendingMatchDetails.get(matchIdKey) === entry) pendingMatchDetails.delete(matchIdKey);
+          updateModelStatus();
+        }
+      })();
+      pendingMatchDetails.set(matchIdKey, entry);
+      updateModelStatus();
+      return entry.promise;
+    }
+
+    /* ─── Auto-refresh: tick + toggle wiring ──────────────────── */
+    async function autoRefreshTick() {
+      if (!autoRefresh.enabled || autoRefresh.inFlight) return;
+      const m = getSelectedMatch();
+      if (!m) return;
+      autoRefresh.inFlight = true;
+      try {
+        await loadMatchData(m.id, { force: true });
+      } finally {
+        autoRefresh.inFlight = false;
+        updateAutoRefreshUi();
+      }
+    }
+
+    function startAutoRefreshTimer() {
+      stopAutoRefreshTimer();
+      if (!autoRefresh.enabled) return;
+      if (document.visibilityState === 'hidden') return;
+      autoRefresh.intervalId = setInterval(autoRefreshTick, AUTO_REFRESH_MS);
+    }
+    function stopAutoRefreshTimer() {
+      if (autoRefresh.intervalId !== null) {
+        clearInterval(autoRefresh.intervalId);
+        autoRefresh.intervalId = null;
+      }
+    }
+    function setAutoRefreshEnabled(on) {
+      autoRefresh.enabled = !!on;
+      try { localStorage.setItem(AUTO_REFRESH_STORAGE_KEY, on ? '1' : '0'); } catch (e) {}
+      if (autoRefresh.enabled) {
+        seedBaseline(getSelectedMatch());
+        startAutoRefreshTimer();
+        autoRefreshTick();
+      } else {
+        stopAutoRefreshTimer();
+      }
+      updateAutoRefreshUi();
+    }
+    function updateAutoRefreshUi() {
+      const chk = document.getElementById('auto-refresh-toggle');
+      const el  = document.getElementById('auto-refresh-status');
+      if (chk) chk.checked = autoRefresh.enabled;
+      if (!el) return;
+      if (!autoRefresh.enabled) { el.textContent = 'Off'; return; }
+      if (document.visibilityState === 'hidden') { el.textContent = 'On · paused (tab hidden)'; return; }
+      if (!autoRefresh.lastTick) { el.textContent = 'On · awaiting first refresh'; return; }
+      const ago = Math.floor((Date.now() - autoRefresh.lastTick) / 1000);
+      el.textContent = `On · updated ${ago}s ago`;
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden') stopAutoRefreshTimer();
+      else {
+        startAutoRefreshTimer();
+        const match = getSelectedMatch();
+        if (match && !isMatchCacheFresh(match.id)) loadMatchData(match.id);
+      }
+      updateAutoRefreshUi();
+      updateQuoteStatus();
+    });
+
+    // Redraw everything that printed a price, the same way auto-refresh
+    // does. The board repaints its own movement column; the history panel
+    // formats its axis separately, so it is redrawn too.
+    document.addEventListener('odds-format:change', () => {
+      renderMatchOddsBoard();
+      renderPlayerRows();
+      if (moneylineHistory?.periodData) moneylineHistory.draw(moneylineHistory.periodData);
+    });
+
+    if (BOOK_SCREEN) {
+      let repaint;
+      window.addEventListener('resize', () => {
+        clearTimeout(repaint);
+        repaint = setTimeout(paintMovement, 150);
+      });
+    }
+
+    // The board and its data are already parsed. Render now so the first
+    // paint contains the controls and tables, rather than inserting them
+    // after unrelated deferred scripts finish loading.
+    (function() {
+      window.OddsFormat.init();
+      initBookControls();
+      renderTableHeader();
+      initFilters();
+      initHeaderSorting();
+      render();
+
+      // Auto-refresh wiring (off by default — opt-in to save DB load during soft launch).
+      const stored = (() => { try { return localStorage.getItem(AUTO_REFRESH_STORAGE_KEY); } catch (e) { return null; } })();
+      const startEnabled = stored === '1';
+      const chk = document.getElementById('auto-refresh-toggle');
+      if (chk) chk.addEventListener('change', (e) => setAutoRefreshEnabled(e.target.checked));
+      setAutoRefreshEnabled(startEnabled);
+      // Keep "updated Xs ago" label fresh.
+      setInterval(() => { updateAutoRefreshUi(); updateQuoteStatus(); }, 5000);
+
+      // Match data is fetched only when the user opens a match. This avoids
+      // exposing the full board through one eager burst of API calls.
+    })();
+  </script>
+
+
+    </main>
+
+    <div id="bp-feedback-launcher" hidden>
+        <button type="button" id="bp-feedback-btn" aria-haspopup="dialog" aria-controls="bp-feedback-modal">
+            <span aria-hidden="true">💬</span> <span class="bp-feedback-label">Feedback</span>
+        </button>
+        <button type="button" id="bp-feedback-dismiss" aria-label="Hide feedback button">×</button>
+    </div>
+    <div id="bp-feedback-modal" role="dialog" aria-modal="true" aria-labelledby="bp-feedback-title" hidden>
+        <div class="bp-feedback-backdrop" data-close></div>
+        <div class="bp-feedback-card">
+            <button type="button" class="bp-feedback-close" data-close aria-label="Close">×</button>
+            <h2 id="bp-feedback-title">Help shape BetProps</h2>
+            <p class="bp-feedback-lead">We're in soft launch — tell us which bookie to add next, or anything that's missing or broken.</p>
+            <form id="bp-feedback-form" data-endpoint="/feedback/submit/">
+                <label for="bp-feedback-bookie">Bookie you'd like us to add</label>
+                <input type="text" id="bp-feedback-bookie" name="bookie" maxlength="200" placeholder="e.g. LeoVegas, DraftKings…">
+                <label for="bp-feedback-message">Anything else?</label>
+                <textarea id="bp-feedback-message" name="message" rows="4" maxlength="4000" placeholder="Bugs, features, prop types you want to see…"></textarea>
+                <div class="bp-feedback-actions">
+                    <button type="submit" class="bp-feedback-submit">Send feedback</button>
+                </div>
+                <p class="bp-feedback-status" hidden></p>
+            </form>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-row">
+      <div class="footer-column">
+        <h2>BetProps</h2>
+        <ul class="footer-links">
+          <li><a href="/about/">About us</a></li>
+          <li><a href="/data-info/">How the data works</a></li>
+          <li><a href="/faq/">Frequently asked questions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h2>Resources</h2>
+        <ul class="footer-links">
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/site-updates/">Site updates</a></li>
+          <li><a href="/">NHL desk</a></li>
+          <li><a href="/Nhl/guides/">NHL prop guides</a></li>
+          <li><a href="/subscriptions-pricing/">Pricing</a></li>
+          <li><a href="/contact/">Contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h2>Legal</h2>
+        <ul class="footer-links">
+          <li><a href="/terms_condition/">Terms &amp; conditions</a></li>
+          <li><a href="/privacy/">Privacy policy</a></li>
+          <li><a href="/cookies/">Cookie policy</a></li>
+          <li><a href="/subscriptions/withdraw/">Withdraw from subscription</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom-row">
+      <p class="footer-note">
+        BetProps is an analytics and odds-comparison tool. Please bet responsibly and only where online betting is legal for you.
+      </p>
+      <p class="footer-copyright">&copy; 2026 BetProps. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+    <script src="/static/js/site-chrome.bc0ffde9aa61.js" defer></script>
+    <script src="/static/js/research-ui.7e1c98658b11.js" defer></script>
+    
+</body>
+</html>

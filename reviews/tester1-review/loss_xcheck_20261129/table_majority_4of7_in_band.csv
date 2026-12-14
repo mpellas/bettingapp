@@ -1,0 +1,86 @@
+universe,split,level,side,timing,n,wins,losses,wl,win_pct,units,baseline_win_pct,win_pct_minus_baseline,wilson_lo,wilson_hi,loss_share,win_share,loss_share_minus_win_share,p_worse_than_baseline,p_two_sided,flag_materially_worse,note
+majority_4of7_in_band,overall,all,all,baseline,500,241,259,241-259,0.482,-34.47,0.482,0.0,0.4385,0.5258,1.0,1.0,0.0,0.5181,1.0,False,no material difference vs baseline
+majority_4of7_in_band,home_away,away,all,pregame,248,132,116,132-116,0.5323,5.45,0.482,0.0503,0.4701,0.5934,0.4479,0.5477,-0.0998,0.9502,0.1271,False,no material difference vs baseline
+majority_4of7_in_band,home_away,home,all,pregame,252,109,143,109-143,0.4325,-39.93,0.482,-0.0495,0.3728,0.4943,0.5521,0.4523,0.0998,0.0655,0.1302,False,no material difference vs baseline
+majority_4of7_in_band,home_away,away,OVER,pregame,141,65,76,65-76,0.461,-15.83,0.482,-0.021,0.3808,0.5432,0.5135,0.5118,0.0017,0.3395,0.6737,False,no material difference vs baseline
+majority_4of7_in_band,home_away,home,OVER,pregame,134,62,72,62-72,0.4627,-13.7,0.482,-0.0193,0.3805,0.547,0.4865,0.4882,-0.0017,0.3595,0.6666,False,no material difference vs baseline
+majority_4of7_in_band,home_away,away,UNDER,pregame,107,67,40,67-40,0.6262,21.28,0.482,0.1442,0.5316,0.712,0.3604,0.5877,-0.2274,0.999,0.0035,False,materially better than baseline (not a loss cluster)
+majority_4of7_in_band,home_away,home,UNDER,pregame,118,47,71,47-71,0.3983,-26.22,0.482,-0.0837,0.3145,0.4885,0.6396,0.4123,0.2274,0.0416,0.0797,True,materially worse than baseline
+majority_4of7_in_band,back_to_back,both_b2b,all,pregame,41,22,19,22-19,0.5366,0.83,0.482,0.0546,0.3875,0.6794,0.0734,0.0913,-0.0179,0.8039,0.5336,False,no material difference vs baseline
+majority_4of7_in_band,back_to_back,neither_b2b,all,pregame,411,197,214,197-214,0.4793,-29.26,0.482,-0.0027,0.4314,0.5276,0.8263,0.8174,0.0088,0.4765,0.9214,False,no material difference vs baseline
+majority_4of7_in_band,back_to_back,opp_b2b,all,pregame,26,11,15,11-15,0.4231,-5.65,0.482,-0.0589,0.2554,0.6105,0.0579,0.0456,0.0123,0.3439,0.5639,False,too small (n<30) to tell from luck
+majority_4of7_in_band,back_to_back,team_b2b,all,pregame,22,11,11,11-11,0.5,-0.39,0.482,0.018,0.3072,0.6928,0.0425,0.0456,-0.0032,0.6492,1.0,False,too small (n<30) to tell from luck
+majority_4of7_in_band,back_to_back,both_b2b,OVER,pregame,16,8,8,8-8,0.5,-1.36,0.482,0.018,0.28,0.72,0.0541,0.063,-0.0089,0.6536,1.0,False,too small (n<30) to tell from luck
+majority_4of7_in_band,back_to_back,neither_b2b,OVER,pregame,231,107,124,107-124,0.4632,-23.34,0.482,-0.0188,0.4,0.5276,0.8378,0.8425,-0.0047,0.3067,0.5986,False,no material difference vs baseline
+majority_4of7_in_band,back_to_back,opp_b2b,OVER,pregame,16,7,9,7-9,0.4375,-2.59,0.482,-0.0445,0.231,0.6682,0.0608,0.0551,0.0057,0.4592,0.8056,False,too small (n<30) to tell from luck
+majority_4of7_in_band,back_to_back,team_b2b,OVER,pregame,12,5,7,5-7,0.4167,-2.24,0.482,-0.0653,0.1933,0.6805,0.0473,0.0394,0.0079,0.4367,0.7762,False,too small (n<30) to tell from luck
+majority_4of7_in_band,back_to_back,both_b2b,UNDER,pregame,25,14,11,14-11,0.56,2.18,0.482,0.078,0.3707,0.7333,0.0991,0.1228,-0.0237,0.8366,0.5492,False,too small (n<30) to tell from luck
+majority_4of7_in_band,back_to_back,neither_b2b,UNDER,pregame,180,90,90,90-90,0.5,-5.92,0.482,0.018,0.4277,0.5723,0.8108,0.7895,0.0213,0.7117,0.6548,False,no material difference vs baseline
+majority_4of7_in_band,back_to_back,opp_b2b,UNDER,pregame,10,4,6,4-6,0.4,-3.06,0.482,-0.082,0.1682,0.6873,0.0541,0.0351,0.019,0.422,0.7555,False,too small (n<30) to tell from luck
+majority_4of7_in_band,back_to_back,team_b2b,UNDER,pregame,10,6,4,6-4,0.6,1.85,0.482,0.118,0.3127,0.8318,0.036,0.0526,-0.0166,0.8561,0.5365,False,too small (n<30) to tell from luck
+majority_4of7_in_band,puck_drop_pt,4pm,all,pregame,259,124,135,124-135,0.4788,-18.62,0.482,-0.0032,0.4187,0.5395,0.5212,0.5145,0.0067,0.4835,0.9504,False,no material difference vs baseline
+majority_4of7_in_band,puck_drop_pt,5_6pm,all,pregame,115,54,61,54-61,0.4696,-10.37,0.482,-0.0124,0.3808,0.5603,0.2355,0.2241,0.0115,0.4316,0.8521,False,no material difference vs baseline
+majority_4of7_in_band,puck_drop_pt,7pm_plus,all,pregame,61,33,28,33-28,0.541,-0.72,0.482,0.059,0.4172,0.6599,0.1081,0.1369,-0.0288,0.8531,0.3723,False,no material difference vs baseline
+majority_4of7_in_band,puck_drop_pt,early_afternoon,all,pregame,65,30,35,30-35,0.4615,-4.76,0.482,-0.0205,0.3459,0.5815,0.1351,0.1245,0.0107,0.419,0.8044,False,no material difference vs baseline
+majority_4of7_in_band,puck_drop_pt,4pm,OVER,pregame,149,70,79,70-79,0.4698,-13.1,0.482,-0.0122,0.3914,0.5497,0.5338,0.5512,-0.0174,0.4149,0.8059,False,no material difference vs baseline
+majority_4of7_in_band,puck_drop_pt,5_6pm,OVER,pregame,55,26,29,26-29,0.4727,-4.81,0.482,-0.0093,0.3469,0.6021,0.1959,0.2047,-0.0088,0.4996,1.0,False,no material difference vs baseline
+majority_4of7_in_band,puck_drop_pt,7pm_plus,OVER,pregame,33,16,17,16-17,0.4848,-3.36,0.482,0.0028,0.325,0.6478,0.1149,0.126,-0.0111,0.5826,1.0,False,no material difference vs baseline
+majority_4of7_in_band,puck_drop_pt,early_afternoon,OVER,pregame,38,15,23,15-23,0.3947,-8.26,0.482,-0.0873,0.256,0.5528,0.1554,0.1181,0.0373,0.1805,0.3311,False,no material difference vs baseline
+majority_4of7_in_band,puck_drop_pt,4pm,UNDER,pregame,110,54,56,54-56,0.4909,-5.52,0.482,0.0089,0.3994,0.5831,0.5045,0.4737,0.0308,0.6115,0.924,False,no material difference vs baseline
+majority_4of7_in_band,puck_drop_pt,5_6pm,UNDER,pregame,60,28,32,28-32,0.4667,-5.56,0.482,-0.0153,0.3463,0.5911,0.2883,0.2456,0.0427,0.4575,0.8974,False,no material difference vs baseline
+majority_4of7_in_band,puck_drop_pt,7pm_plus,UNDER,pregame,28,17,11,17-11,0.6071,2.64,0.482,0.1251,0.4241,0.7643,0.0991,0.1491,-0.05,0.9354,0.1921,False,too small (n<30) to tell from luck
+majority_4of7_in_band,puck_drop_pt,early_afternoon,UNDER,pregame,27,15,12,15-12,0.5556,3.5,0.482,0.0736,0.3731,0.7241,0.1081,0.1316,-0.0235,0.8308,0.45,False,too small (n<30) to tell from luck
+majority_4of7_in_band,opp_shot_suppression,opp_average,all,pregame,141,65,76,65-76,0.461,-15.23,0.482,-0.021,0.3808,0.5432,0.2934,0.2697,0.0237,0.3395,0.6737,False,no material difference vs baseline
+majority_4of7_in_band,opp_shot_suppression,opp_leaky,all,pregame,178,85,93,85-93,0.4775,-14.07,0.482,-0.0045,0.4054,0.5506,0.3591,0.3527,0.0064,0.4827,0.9403,False,no material difference vs baseline
+majority_4of7_in_band,opp_shot_suppression,opp_stingy,all,pregame,181,91,90,91-90,0.5028,-5.18,0.482,0.0208,0.4306,0.5748,0.3475,0.3776,-0.0301,0.7369,0.6029,False,no material difference vs baseline
+majority_4of7_in_band,opp_shot_suppression,opp_average,OVER,pregame,87,37,50,37-50,0.4253,-15.07,0.482,-0.0567,0.3267,0.5302,0.3378,0.2913,0.0465,0.1708,0.3344,False,no material difference vs baseline
+majority_4of7_in_band,opp_shot_suppression,opp_leaky,OVER,pregame,91,41,50,41-50,0.4505,-12.83,0.482,-0.0315,0.3524,0.5527,0.3378,0.3228,0.015,0.3106,0.6004,False,no material difference vs baseline
+majority_4of7_in_band,opp_shot_suppression,opp_stingy,OVER,pregame,97,49,48,49-48,0.5052,-1.63,0.482,0.0232,0.4074,0.6025,0.3243,0.3858,-0.0615,0.7117,0.685,False,no material difference vs baseline
+majority_4of7_in_band,opp_shot_suppression,opp_average,UNDER,pregame,54,28,26,28-26,0.5185,-0.15,0.482,0.0365,0.3885,0.6461,0.2342,0.2456,-0.0114,0.7497,0.6833,False,no material difference vs baseline
+majority_4of7_in_band,opp_shot_suppression,opp_leaky,UNDER,pregame,87,44,43,44-43,0.5057,-1.24,0.482,0.0237,0.4027,0.6083,0.3874,0.386,0.0014,0.7092,0.6693,False,no material difference vs baseline
+majority_4of7_in_band,opp_shot_suppression,opp_stingy,UNDER,pregame,84,42,42,42-42,0.5,-3.55,0.482,0.018,0.3954,0.6046,0.3784,0.3684,0.01,0.67,0.7448,False,no material difference vs baseline
+majority_4of7_in_band,pregame_total,total_6.0_6.5,all,pregame_if_local_line,156,69,87,69-87,0.4423,-24.46,0.482,-0.0397,0.3667,0.5207,0.3359,0.2863,0.0496,0.1809,0.337,False,no material difference vs baseline
+majority_4of7_in_band,pregame_total,total_le_5.5,all,pregame_if_local_line,42,21,21,21-21,0.5,-1.02,0.482,0.018,0.3553,0.6447,0.0811,0.0871,-0.0061,0.6513,0.8778,False,no material difference vs baseline
+majority_4of7_in_band,pregame_total,total_unavailable,all,pregame_if_local_line,302,151,151,151-151,0.5,-8.99,0.482,0.018,0.444,0.556,0.583,0.6266,-0.0435,0.753,0.5648,False,no material difference vs baseline
+majority_4of7_in_band,pregame_total,total_6.0_6.5,OVER,pregame_if_local_line,89,32,57,32-57,0.3596,-29.05,0.482,-0.1224,0.2676,0.4631,0.3851,0.252,0.1332,0.0132,0.0254,True,materially worse than baseline
+majority_4of7_in_band,pregame_total,total_le_5.5,OVER,pregame_if_local_line,15,8,7,8-7,0.5333,0.55,0.482,0.0513,0.3012,0.7519,0.0473,0.063,-0.0157,0.744,0.7984,False,too small (n<30) to tell from luck
+majority_4of7_in_band,pregame_total,total_unavailable,OVER,pregame_if_local_line,171,87,84,87-84,0.5088,-1.04,0.482,0.0268,0.4345,0.5827,0.5676,0.685,-0.1175,0.7815,0.492,False,no material difference vs baseline
+majority_4of7_in_band,pregame_total,total_6.0_6.5,UNDER,pregame_if_local_line,67,37,30,37-30,0.5522,4.59,0.482,0.0702,0.4336,0.6652,0.2703,0.3246,-0.0543,0.8985,0.2723,False,no material difference vs baseline
+majority_4of7_in_band,pregame_total,total_le_5.5,UNDER,pregame_if_local_line,27,13,14,13-14,0.4815,-1.57,0.482,-0.0005,0.3074,0.6601,0.1261,0.114,0.0121,0.5749,1.0,False,too small (n<30) to tell from luck
+majority_4of7_in_band,pregame_total,total_unavailable,UNDER,pregame_if_local_line,131,64,67,64-67,0.4885,-7.96,0.482,0.0065,0.4045,0.5732,0.6036,0.5614,0.0422,0.5942,0.9304,False,no material difference vs baseline
+majority_4of7_in_band,pregame_spread,line_unavailable,all,pregame_if_local_line,302,151,151,151-151,0.5,-8.99,0.482,0.018,0.444,0.556,0.583,0.6266,-0.0435,0.753,0.5648,False,no material difference vs baseline
+majority_4of7_in_band,pregame_spread,team_favorite,all,pregame_if_local_line,99,45,54,45-54,0.4545,-12.38,0.482,-0.0275,0.36,0.5525,0.2085,0.1867,0.0218,0.3282,0.6159,False,no material difference vs baseline
+majority_4of7_in_band,pregame_spread,team_underdog,all,pregame_if_local_line,99,45,54,45-54,0.4545,-13.1,0.482,-0.0275,0.36,0.5525,0.2085,0.1867,0.0218,0.3282,0.6159,False,no material difference vs baseline
+majority_4of7_in_band,pregame_spread,line_unavailable,OVER,pregame_if_local_line,171,87,84,87-84,0.5088,-1.04,0.482,0.0268,0.4345,0.5827,0.5676,0.685,-0.1175,0.7815,0.492,False,no material difference vs baseline
+majority_4of7_in_band,pregame_spread,team_favorite,OVER,pregame_if_local_line,53,22,31,22-31,0.4151,-11.1,0.482,-0.0669,0.2926,0.5491,0.2095,0.1732,0.0362,0.2015,0.34,False,no material difference vs baseline
+majority_4of7_in_band,pregame_spread,team_underdog,OVER,pregame_if_local_line,51,18,33,18-33,0.3529,-17.4,0.482,-0.1291,0.2363,0.4901,0.223,0.1417,0.0812,0.0433,0.0694,True,materially worse than baseline
+majority_4of7_in_band,pregame_spread,line_unavailable,UNDER,pregame_if_local_line,131,64,67,64-67,0.4885,-7.96,0.482,0.0065,0.4045,0.5732,0.6036,0.5614,0.0422,0.5942,0.9304,False,no material difference vs baseline
+majority_4of7_in_band,pregame_spread,team_favorite,UNDER,pregame_if_local_line,46,23,23,23-23,0.5,-1.29,0.482,0.018,0.3612,0.6388,0.2072,0.2018,0.0055,0.6527,0.883,False,no material difference vs baseline
+majority_4of7_in_band,pregame_spread,team_underdog,UNDER,pregame_if_local_line,48,27,21,27-21,0.5625,4.3,0.482,0.0805,0.4227,0.693,0.1892,0.2368,-0.0477,0.8963,0.3123,False,no material difference vs baseline
+majority_4of7_in_band,blowout_3plus,blowout,all,descriptive_postgame,146,63,83,63-83,0.4315,-26.44,0.482,-0.0505,0.3539,0.5126,0.3205,0.2614,0.0591,0.1274,0.2463,False,no material difference vs baseline
+majority_4of7_in_band,blowout_3plus,not_blowout,all,descriptive_postgame,354,178,176,178-176,0.5028,-8.04,0.482,0.0208,0.451,0.5546,0.6795,0.7386,-0.0591,0.7988,0.4566,False,no material difference vs baseline
+majority_4of7_in_band,blowout_3plus,blowout,OVER,descriptive_postgame,84,30,54,30-54,0.3571,-26.48,0.482,-0.1249,0.263,0.4638,0.3649,0.2362,0.1286,0.0141,0.0221,True,materially worse than baseline
+majority_4of7_in_band,blowout_3plus,not_blowout,OVER,descriptive_postgame,191,97,94,97-94,0.5079,-3.05,0.482,0.0259,0.4375,0.5779,0.6351,0.7638,-0.1286,0.7846,0.5147,False,no material difference vs baseline
+majority_4of7_in_band,blowout_3plus,blowout,UNDER,descriptive_postgame,62,33,29,33-29,0.5323,0.04,0.482,0.0503,0.4098,0.6509,0.2613,0.2895,-0.0282,0.821,0.448,False,no material difference vs baseline
+majority_4of7_in_band,blowout_3plus,not_blowout,UNDER,descriptive_postgame,163,81,82,81-82,0.4969,-4.99,0.482,0.0149,0.4211,0.5729,0.7387,0.7105,0.0282,0.6774,0.754,False,no material difference vs baseline
+majority_4of7_in_band,final_margin,blowout_3plus,all,descriptive_postgame,146,63,83,63-83,0.4315,-26.44,0.482,-0.0505,0.3539,0.5126,0.3205,0.2614,0.0591,0.1274,0.2463,False,no material difference vs baseline
+majority_4of7_in_band,final_margin,margin_1,all,descriptive_postgame,239,125,114,125-114,0.523,3.92,0.482,0.041,0.4598,0.5855,0.4402,0.5187,-0.0785,0.9088,0.2188,False,no material difference vs baseline
+majority_4of7_in_band,final_margin,margin_2,all,descriptive_postgame,115,53,62,53-62,0.4609,-11.96,0.482,-0.0211,0.3725,0.5518,0.2394,0.2199,0.0195,0.3598,0.7092,False,no material difference vs baseline
+majority_4of7_in_band,final_margin,blowout_3plus,OVER,descriptive_postgame,84,30,54,30-54,0.3571,-26.48,0.482,-0.1249,0.263,0.4638,0.3649,0.2362,0.1286,0.0141,0.0221,True,materially worse than baseline
+majority_4of7_in_band,final_margin,margin_1,OVER,descriptive_postgame,132,70,62,70-62,0.5303,3.71,0.482,0.0483,0.4455,0.6134,0.4189,0.5512,-0.1323,0.8845,0.296,False,no material difference vs baseline
+majority_4of7_in_band,final_margin,margin_2,OVER,descriptive_postgame,59,27,32,27-32,0.4576,-6.76,0.482,-0.0244,0.337,0.5834,0.2162,0.2126,0.0036,0.4042,0.7948,False,no material difference vs baseline
+majority_4of7_in_band,final_margin,blowout_3plus,UNDER,descriptive_postgame,62,33,29,33-29,0.5323,0.04,0.482,0.0503,0.4098,0.6509,0.2613,0.2895,-0.0282,0.821,0.448,False,no material difference vs baseline
+majority_4of7_in_band,final_margin,margin_1,UNDER,descriptive_postgame,107,55,52,55-52,0.514,0.21,0.482,0.032,0.4205,0.6066,0.4685,0.4825,-0.014,0.7763,0.5619,False,no material difference vs baseline
+majority_4of7_in_band,final_margin,margin_2,UNDER,descriptive_postgame,56,26,30,26-30,0.4643,-5.2,0.482,-0.0177,0.3402,0.593,0.2703,0.2281,0.0422,0.4484,0.8938,False,no material difference vs baseline
+majority_4of7_in_band,empty_net,had_empty_net,all,descriptive_postgame,180,77,103,77-103,0.4278,-32.57,0.482,-0.0542,0.3578,0.5008,0.3977,0.3195,0.0782,0.0834,0.1565,False,no material difference vs baseline
+majority_4of7_in_band,empty_net,no_empty_net,all,descriptive_postgame,320,164,156,164-156,0.5125,-1.9,0.482,0.0305,0.4579,0.5668,0.6023,0.6805,-0.0782,0.8745,0.288,False,no material difference vs baseline
+majority_4of7_in_band,empty_net,had_empty_net,OVER,descriptive_postgame,100,38,62,38-62,0.38,-26.44,0.482,-0.102,0.291,0.4779,0.4189,0.2992,0.1197,0.0256,0.0452,True,materially worse than baseline
+majority_4of7_in_band,empty_net,no_empty_net,OVER,descriptive_postgame,175,89,86,89-86,0.5086,-3.09,0.482,0.0266,0.4351,0.5817,0.5811,0.7008,-0.1197,0.7821,0.4967,False,no material difference vs baseline
+majority_4of7_in_band,empty_net,had_empty_net,UNDER,descriptive_postgame,80,39,41,39-41,0.4875,-6.13,0.482,0.0055,0.3811,0.5951,0.3694,0.3421,0.0273,0.5837,1.0,False,no material difference vs baseline
+majority_4of7_in_band,empty_net,no_empty_net,UNDER,descriptive_postgame,145,75,70,75-70,0.5172,1.19,0.482,0.0352,0.4365,0.5971,0.6306,0.6579,-0.0273,0.8244,0.407,False,no material difference vs baseline
+majority_4of7_in_band,overtime,regulation,all,descriptive_postgame,383,181,202,181-202,0.4726,-34.29,0.482,-0.0094,0.4231,0.5226,0.7799,0.751,0.0289,0.3756,0.7207,False,no material difference vs baseline
+majority_4of7_in_band,overtime,went_OT_or_SO,all,descriptive_postgame,117,60,57,60-57,0.5128,-0.19,0.482,0.0308,0.4233,0.6015,0.2201,0.249,-0.0289,0.7764,0.5185,False,no material difference vs baseline
+majority_4of7_in_band,overtime,regulation,OVER,descriptive_postgame,210,93,117,93-117,0.4429,-31.05,0.482,-0.0391,0.3773,0.5105,0.7905,0.7323,0.0583,0.1431,0.2696,False,no material difference vs baseline
+majority_4of7_in_band,overtime,went_OT_or_SO,OVER,descriptive_postgame,65,34,31,34-31,0.5231,1.52,0.482,0.0411,0.4038,0.6398,0.2095,0.2677,-0.0583,0.7844,0.5364,False,no material difference vs baseline
+majority_4of7_in_band,overtime,regulation,UNDER,descriptive_postgame,173,88,85,88-85,0.5087,-3.24,0.482,0.0267,0.4348,0.5822,0.7658,0.7719,-0.0062,0.7818,0.4943,False,no material difference vs baseline
+majority_4of7_in_band,overtime,went_OT_or_SO,UNDER,descriptive_postgame,52,26,26,26-26,0.5,-1.71,0.482,0.018,0.3689,0.6311,0.2342,0.2281,0.0062,0.6552,0.8898,False,no material difference vs baseline

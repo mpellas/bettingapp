@@ -1,0 +1,21 @@
+Goalie snapshot at 2026-12-13 07:05:15 PT
+Dates: 2026-12-13, 2026-12-14
+Rows appended: 36  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261213_070515PT
+
+dailyfaceoff: 18 rows  confirmed=0  unconfirmed/blank-status=18  empty-goalie=0
+    Unconfirmed: 18
+gamedaytweets: 18 rows  confirmed=0  unconfirmed/blank-status=0  empty-goalie=0
+    Guess: starter: 9
+    Guess: back to back: 6
+    Guess: alternating: 3
+
+Example rows:
+  2026-12-13 BOS dailyfaceoff   Michael DiPietro     Unconfirmed        src=-  lead=- min
+  2026-12-13 BOS gamedaytweets  Michael DiPietro     Guess: back to back src=-  lead=- min
+  2026-12-13 CAR dailyfaceoff   Pyotr Kochetkov      Unconfirmed        src=-  lead=- min
+  2026-12-13 CAR gamedaytweets  Pyotr Kochetkov      Guess: alternating src=-  lead=- min
+  2026-12-13 CBJ dailyfaceoff   Jet Greaves          Unconfirmed        src=-  lead=- min
+  2026-12-13 CBJ gamedaytweets  Jet Greaves          Guess: back to back src=-  lead=- min
+  2026-12-13 NYR dailyfaceoff   Dylan Garand         Unconfirmed        src=-  lead=- min
+  2026-12-13 NYR gamedaytweets  Dylan Garand         Guess: alternating src=-  lead=- min

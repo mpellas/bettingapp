@@ -1,0 +1,8 @@
+[2026-11-30 12:08:03 PT] window pass 20261130 tag 1208 (dry_run=0 fliff=1)
+[2026-11-30 12:08:03 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-11-30T00:57:10+00:00)
+[2026-11-30 12:08:03 PT] STEP predict: python3 predict.py 20261130 --window-only --hhmm 1208
+window check at 12:08 PT
+  no unscored D snapshots for this slate
+NO_WINDOW_GAMES
+[2026-11-30 12:08:08 PT] NO_WINDOW_GAMES (predict exit 3), stopping

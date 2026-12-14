@@ -296,6 +296,24 @@ def main(dates):
         print(((_r.stdout or '').strip().splitlines() or [f'shadow models: no output (rc={_r.returncode})'])[0])
     except Exception as _se:
         print(f'shadow models skipped: {_se}')
+    # Puckline forward paper grading (added 2026-12-04): after grade_shadow so it can append to shadow/last_run.txt.
+    try:
+        import subprocess
+        _py=os.path.join(ROOT,'.venv','bin','python')
+        _r=subprocess.run([_py if os.path.exists(_py) else sys.executable, os.path.join(ROOT,'models_extra','puckline','grade.py')],
+                          capture_output=True,text=True,timeout=60,cwd=ROOT)
+        print(((_r.stdout or '').strip().splitlines() or [f'puckline forward: no output (rc={_r.returncode})'])[0])
+    except Exception as _pe:
+        print(f'puckline forward grading skipped: {_pe}')
+    # Pregame total-saves paper grading (added 2026-12-05): after grade_shadow and the puckline step so it can append to shadow/last_run.txt.
+    try:
+        import subprocess
+        _py=os.path.join(ROOT,'.venv','bin','python')
+        _r=subprocess.run([_py if os.path.exists(_py) else sys.executable, os.path.join(ROOT,'models_extra','saves_pregame','grade.py')],
+                          capture_output=True,text=True,timeout=60,cwd=ROOT)
+        print(((_r.stdout or '').strip().splitlines() or [f'saves pregame: no output (rc={_r.returncode})'])[0])
+    except Exception as _sp:
+        print(f'saves pregame grading skipped: {_sp}')
 if __name__=='__main__':
     ds=sys.argv[1:] or sorted(os.path.basename(os.path.dirname(p.rstrip('/'))) for p in glob.glob(os.path.join(ROOT,'captures','2*','extra/')))
     main(ds)

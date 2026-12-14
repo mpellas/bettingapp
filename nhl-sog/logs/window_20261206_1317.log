@@ -1,0 +1,114 @@
+[2026-12-06 13:17:28 PT] window pass 20261206 tag 1317 (dry_run=0 fliff=1)
+[2026-12-06 13:17:28 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-11-30T00:57:10+00:00)
+[2026-12-06 13:17:28 PT] STEP predict: python3 predict.py 20261206 --window-only --hhmm 1317
+kept unchanged (already scored by an earlier pass): San Jose Sharks at Pittsburgh Penguins
+window check at 13:17 PT
+  Ottawa Senators at Montreal Canadiens: IN WINDOW (163 min to drop, D snapshot 177 min out)
+  Edmonton Oilers at Chicago Blackhawks: IN WINDOW (163 min to drop, D snapshot 177 min out)
+picks/20261206_D.csv merged: 2 game(s) written, 1 game(s) kept byte-identical
+picks/20261206_D_1317.csv 29 lines; 0 with blended EV>0
+             player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+      Claude Giroux   1.5 +100  -135    0.465 1.656         0.485   -0.067    -0.071     F_top6           1.041               
+       Dylan Larkin   2.5 +110  -150    0.442 2.846         0.529   -0.062    -0.078 F_top6+PP1           0.932               
+      Thomas Chabot   1.5 +110  -150    0.442 1.769         0.519   -0.063    -0.077          D           0.958               
+        Nick Suzuki   2.5 +140  -190    0.389 2.451         0.437   -0.061    -0.071 F_top6+PP1           0.932               
+    Drake Batherson   1.5 -165  +120    0.578 2.203         0.632   -0.067    -0.078 F_top6+PP1           1.035               
+        Noah Dobson   1.5 -120  -110    0.510 2.184         0.628   -0.054    -0.076          D           0.928               
+       Dylan Cozens   2.5 +140  -195    0.387 2.210         0.377   -0.073    -0.071 F_top6+PP1           1.035               
+      Cole Caufield   2.5 -120  -115    0.505 2.768         0.512   -0.074    -0.075 F_top6+PP1           0.932               
+        Shane Pinto   1.5 -155  +115    0.566 1.910         0.558   -0.069    -0.067 F_top6+PP1           1.035               
+  Fabian Zetterlund   1.5 -120  -110    0.510 1.678         0.492   -0.066    -0.063      F_3rd           0.998               
+        Tim Stutzle   1.5 -155  +115    0.566 2.089         0.605   -0.065    -0.072 F_top6+PP1           1.035               
+     Jake Sanderson   1.5 -145  +105    0.548 1.918         0.561   -0.073    -0.075      D+PP1           0.993               
+        Ridly Greig   1.5 -135  +100    0.535 1.633         0.478   -0.074    -0.064     F_top6           1.041               
+   Juraj Slafkovsky   1.5 -140  +105    0.545 1.776         0.521   -0.068    -0.064     F_top6           0.927               
+        Lane Hutson   1.5 -135  +100    0.535 1.920         0.561   -0.067    -0.072      D+PP1           0.933               
+       Ivan Demidov   1.5 -170  +125    0.586 1.932         0.564   -0.071    -0.066 F_top6+PP1           0.932               
+Ryan Nugent-Hopkins   1.5 -175  +130    0.594 2.097         0.607   -0.065    -0.068 F_top6+PP1           1.061               
+     Tyler Bertuzzi   1.5 -145  +110    0.554 1.609         0.471   -0.071    -0.055 F_top6+PP1           0.980               
+     Leon Draisaitl   3.5 +110  -145    0.446 3.388         0.433   -0.065    -0.063 F_top6+PP1           1.061               
+    Kasperi Kapanen   1.5 -125  -110    0.515 1.485         0.432   -0.081    -0.066 F_top6+PP1           1.061               
+        Ryan Donato   1.5 -115  -115    0.500 1.765         0.518   -0.064    -0.067      F_3rd           0.921               
+     Connor McDavid   3.5 +125  -165    0.416 3.066         0.366   -0.069    -0.059 F_top6+PP1           1.061               
+      Evan Bouchard   2.5 +100  -135    0.465 2.592         0.471   -0.069    -0.070      D+PP1           1.053               
+   Vasily Podkolzin   1.5 -170  +125    0.586 1.777         0.521   -0.074    -0.062     F_top6           1.063               
+        Colton Dach   1.5 +100  -140    0.462 1.338         0.383   -0.085    -0.070      F_3rd           1.000               
+        Frank Nazar   1.5 -185  +135    0.604 1.948         0.569   -0.072    -0.065 F_top6+PP1           0.980               
+         Sam Rinzel   1.5 -145  +105    0.548 1.712         0.502   -0.078    -0.069      D+PP1           0.960               
+    Roman Kantserov   1.5 -145  +105    0.548 1.687         0.495   -0.078    -0.068 F_top6+PP1           0.980               
+     Anton Frondell   1.5 -145  +105    0.548 1.908         0.558   -0.073    -0.075 F_top6+PP1           0.980               
+[2026-12-06 13:17:34 PT] STEP challenger: python3 challenger/predict_challenger.py 20261206 --window-only --picks picks/20261206_D_1317.csv
+/workspace/nhl-sog/challenger/shadow/20261206_D_3386583f18.csv merged: 2 game(s) written, 1 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261206_D_3386583f18_1317.csv 29 lines; skipped []  
+[2026-12-06 13:17:41 PT] STEP shop_gate: python3 shop_gate.py 20261206 D_1317
+picks/20261206_D_1317_GATE.csv 29 lines; 0 vetoed; 0 leans; 29 pass veto; 0 DK-listable
+Empty DataFrame
+Columns: [player, game, line, slot, ev_base, ev_now, pp_base, pp_now, pick, shop_veto]
+Index: []
+role_change: {'demotion': 4, 'promotion': 3}
+           player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                   role_reason
+    Claude Giroux   1.5     F_top6     f3    pp2   NaN            True            False   lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+      Shane Pinto   1.5 F_top6+PP1     f2    pp2   NaN            True            False         lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f2/pp2)
+Fabian Zetterlund   1.5      F_3rd     f1    NaN   NaN           False             True                                       role changed (promotion: history F_3rd, today f1/no_pp)
+      Tim Stutzle   1.5 F_top6+PP1     f1    pp2   NaN            True            False         lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f1/pp2)
+      Ridly Greig   1.5     F_top6     f3    NaN   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/no_pp)
+      Ryan Donato   1.5      F_3rd     f2    pp2   NaN           False             True                                         role changed (promotion: history F_3rd, today f2/pp2)
+      Colton Dach   1.5      F_3rd     f2    pp2   NaN           False             True                                         role changed (promotion: history F_3rd, today f2/pp2)
+[2026-12-06 13:17:43 PT] STEP recent_form: python3 recent_form.py picks/20261206_D_1317.csv
+                 player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0         Claude Giroux   1.5    0.465      1.707          0.509              True           0.491              False
+1          Dylan Larkin   2.5    0.442      2.860          0.545              True           0.455              False
+2         Thomas Chabot   1.5    0.442      1.392          0.406             False           0.594               True
+3           Nick Suzuki   2.5    0.389      2.544          0.467              True           0.533              False
+4       Drake Batherson   1.5    0.578      1.789          0.534             False           0.466               True
+5           Noah Dobson   1.5    0.510      2.111          0.623              True           0.377              False
+6          Dylan Cozens   2.5    0.387      1.951          0.310             False           0.690               True
+7         Cole Caufield   2.5    0.505      1.831          0.278             False           0.722               True
+8           Shane Pinto   1.5    0.566      2.210          0.648              True           0.352              False
+9     Fabian Zetterlund   1.5    0.510      2.126          0.627              True           0.373              False
+10          Tim Stutzle   1.5    0.566      1.480          0.435             False           0.565               True
+11       Jake Sanderson   1.5    0.548      1.368          0.397             False           0.603               True
+12          Ridly Greig   1.5    0.535      2.734          0.757              True           0.243              False
+13     Juraj Slafkovsky   1.5    0.545      1.593          0.473             False           0.527               True
+14          Lane Hutson   1.5    0.535      2.041          0.605              True           0.395              False
+15         Ivan Demidov   1.5    0.586      2.279          0.664              True           0.336              False
+16  Ryan Nugent-Hopkins   1.5    0.594      1.681          0.501             False           0.499               True
+17       Tyler Bertuzzi   1.5    0.554      2.089          0.617              True           0.383              False
+18       Leon Draisaitl   3.5    0.446      3.313          0.423             False           0.577               True
+19      Kasperi Kapanen   1.5    0.515      1.333          0.385             False           0.615               True
+20          Ryan Donato   1.5    0.500      1.275          0.364             False           0.636               True
+21       Connor McDavid   3.5    0.416      2.539          0.251             False           0.749               True
+22        Evan Bouchard   2.5    0.465      2.109          0.353             False           0.647               True
+23     Vasily Podkolzin   1.5    0.586      1.823          0.544             False           0.456               True
+24          Colton Dach   1.5    0.462      1.417          0.414             False           0.586               True
+25          Frank Nazar   1.5    0.604      1.710          0.510             False           0.490               True
+26           Sam Rinzel   1.5    0.548      1.980          0.588              True           0.412              False
+27      Roman Kantserov   1.5    0.548      1.831          0.546             False           0.454               True
+28       Anton Frondell   1.5    0.548      1.534          0.453             False           0.547               True
+[2026-12-06 13:17:43 PT] STEP build_sheet: python3 build_sheet.py picks/20261206_D_1317.csv picks/20261206_D_1317_GATE.csv sheets/20261206_D_1317_picks.xlsx --post picks/20261206_1317_post.txt
+post text -> picks/20261206_1317_post.txt
+             player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+2      Dylan Larkin   OVER   2.5            124    0.529    0.443     0.545  Fliff check     
+39  Kasperi Kapanen  UNDER   1.5            105    0.568    0.485     0.615  Fliff check     
+43   Connor McDavid  UNDER   3.5           -141    0.634    0.584     0.749  Fliff check     
+status
+Skipped        55
+Fliff check     3
+[2026-12-06 13:17:55 PT] STEP fliff_prices: python3 fliff_prices.py 20261206 picks/20261206_1317_post.txt
+Fliff prices, NHL shots on goal, 20261206 (1:17 PM PT):
+- Dylan Larkin OVER 2.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Kasperi Kapanen UNDER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Connor McDavid UNDER 3.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+Credits: 3 of 10 used today; 431 remaining on the account.  csv -> ./fliff_prices/20261206_1317.csv
+[2026-12-06 13:17:57 PT] DONE: picks picks/20261206_D_1317.csv, gate picks/20261206_D_1317_GATE.csv, sheet sheets/20261206_D_1317_picks.xlsx, post picks/20261206_1317_post.txt
+[2026-12-06 16:23:19 PT] window pass 20261206 tag 1317 (dry_run=1 fliff=1)
+[2026-12-06 16:23:19 PT] STEP verify_freeze: python3 verify_freeze.py
+[2026-12-06 16:23:19 PT] STEP predict: python3 predict.py 20261206 --window-only --hhmm 1317
+[2026-12-06 16:23:19 PT] STEP challenger: python3 challenger/predict_challenger.py 20261206 --window-only --picks picks/20261206_D_1317.csv
+[2026-12-06 16:23:20 PT] STEP shop_gate: python3 shop_gate.py 20261206 D_1317
+[2026-12-06 16:23:20 PT] STEP recent_form: python3 recent_form.py picks/20261206_D_1317.csv
+[2026-12-06 16:23:20 PT] STEP build_sheet: python3 build_sheet.py picks/20261206_D_1317.csv picks/20261206_D_1317_GATE.csv sheets/20261206_D_1317_picks.xlsx --post picks/20261206_1317_post.txt
+[2026-12-06 16:23:20 PT] STEP fliff_prices: python3 fliff_prices.py 20261206 picks/20261206_1317_post.txt
+[2026-12-06 16:23:20 PT] STEP majority_flags: python3 majority/majority_flags.py 20261206 1317
+[2026-12-06 16:23:20 PT] DONE: picks picks/20261206_D_1317.csv, gate picks/20261206_D_1317_GATE.csv, sheet sheets/20261206_D_1317_picks.xlsx, post picks/20261206_1317_post.txt

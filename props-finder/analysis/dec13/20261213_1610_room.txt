@@ -1,0 +1,20 @@
+NFL props pass started 4:18 PM PT.
+**NO BETS** - NFL Sunday night, Buffalo Bills @ Green Bay Packers, kickoff 5:20 PM PT. Paper only.
+Pull raw/20261214T0019 (3 credits, cap 12; 352 left). build_nov01_v2 vs pregame_20261213T205939Z.csv: 0 PASS of 68 DK/Fliff sides (best EV -3.15%, James Cook (BUF) OVER 6.5 receiving yards, DK -111, not in model universe). No side reached +2 points of EV.
+Inactives: nfl-props snapshot 4:02 PM PT (captured 77 min before kickoff) and ESPN summary pulled ~4:20 PM PT. Out: GB Skyy Moore, MarShawn Lloyd, Benjamin St-Juste, Donovan Jennings, Jager Burton, Aaron Banks; BUF Greg Rousseau, Landon Jackson, Jalon Kilgore, Skyler Bell, Jude Bowry; BUF Joshua Palmer, Ar'maj Reed-Adams, Zane Durant on IR. No questionable listed. None of the 16 prop players in this pull is on the out list. No card sides to drop.
+PrizePicks: builder still joins the Nov 1 legs file, so its PP rows are not tonight's game. Fresh pickem.py on this raw pull: 19 PP standard props, best blended side 53.6% (Savion Williams (GB) OVER 13.5 receiving yards, Buffalo Bills @ Green Bay Packers, 5:20 PM PT), below every entry-type break-even (lowest 54.2%). Qualifying legs: none.
+Shadow (paper, never picks): 9 modelled DK/Fliff sides (8 DK, 1 Fliff), shadow_modelled_20261213_1610.csv sha1 051d069eb6ace1960d88d8bb1e922df1380bea06.
+
+NFL Spread Picks (paper only, informational, not official bets)
+None qualified for Buffalo Bills @ Green Bay Packers, 5:20 PM PT (below edge floor; D locked). Forward graded count: 13 of the 100-side bar (6-7).
+
+Majority pass (5 of 7 or better) - NFL week 14, 5:20 PM PT kickoff group (1 games). Paper only; the 7 tests are display only, membership uses the 7 only.
+No side passed 5 of 7.
+Official card in this group: 0 DraftKings side(s).
+At 4 of 7: 0 sides (logged only, not listed). Scored DraftKings sides by agrees_n: 0:5, 1:14, 2:17, 3:6, 4:0, 5:0, 6:0, 7:0; 42 scored.
+Signals always 7. Sides with data per signal (of 42 scored DK sides): champ 18, usage 42, opp 42, injury 42, script 42, move 42, weather 42. Extra tests: hit 42, books 32, pace 42, rest 42.
+2 rows could not be scored (missing ids/market/team); they are in the CSV with agrees_n blank.
+Sources: all_sides_v2_20261214T0019_evidence.csv (pull 2026-12-14 00:19Z).
+
+4 of 7 - NFL week 14, 5:20 PM PT kickoff group (1 game). Paper only; informational, not bets.
+No side at 4 of 7 (checked wk14_1720_sides.csv: 0 rows with agrees_n exactly 4 across DK, Fliff and PrizePicks; highest agrees_n is 3).
