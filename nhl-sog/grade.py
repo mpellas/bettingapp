@@ -6,19 +6,13 @@ from scipy import stats,optimize
 date=sys.argv[1]; iso=f'{date[:4]}-{date[4:6]}-{date[6:]}'
 P=pd.read_csv(f'picks/{date}_D.csv'); k=json.load(open(f"models/model_{P.model_hash.iloc[0]}.json"))['k']
 def summary_rows(iso):
-    """All skater-summary rows for one date. The API caps at 100 rows per call and ignores limit=-1 (Nov 19, 2026), which
-    left players past row 100 graded VOID_dnp. Pages with a stable sort until a short page, so a missing 'total' can't truncate."""
-    d,start=[],0
-    while True:
-        for t in range(4):
-            try:
-                j=requests.get('https://api.nhle.com/stats/rest/en/skater/summary',params={'isAggregate':'false','isGame':'true','start':start,'limit':100,'sort':'[{"property":"gameId","direction":"ASC"},{"property":"playerId","direction":"ASC"}]','cayenneExp':f'gameDate="{iso}" and gameTypeId=2'},timeout=60).json(); break
-            except Exception:
-                if t==3: raise
-                time.sleep(3)
-        page=j['data']; d+=page; start+=100
-        if len(page)<100 or ('total' in j and start>=j['total']): return d
-        if start>=5000: raise SystemExit(f'stats API paging for {iso} passed 5000 rows; refusing to grade')
+    """Skater rows for one date. 2026-12-18: api.nhle.com/stats/rest/en/skater/summary returns HTTP 400 "Unsupported request"
+    (since ~Dec 15), so rows come from data/s2026.pkl as rebuilt by fetch.py (api-web boxscore + play-by-play + NHL TOI
+    reports; matched the stats feed on all 19,079 rows through Dec 13 apart from later NHL stat corrections). Run fetch.py
+    first. Only completed games are in the file, so a game with no rows stays PENDING_no_box."""
+    s=pd.read_pickle('data/s2026.pkl')
+    s=s[s.gameDate.astype(str).str[:10]==iso]
+    return s[['playerId','gameId','shots']].to_dict('records')
 r=summary_rows(iso)
 box={(x['playerId'],x['gameId']):x['shots'] for x in r}
 GAMES_WITH_BOX={x['gameId'] for x in r}  # a game with no box rows yet is PENDING, not DNP
