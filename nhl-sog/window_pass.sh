@@ -42,6 +42,8 @@ run predict 1 $PY predict.py "$DATE" --window-only --hhmm "$T"; need "$P"
 run challenger 0 $PY challenger/predict_challenger.py "$DATE" --window-only --picks "$P"
 # 2026-12-18 (user-approved, paper): challenger v5 (shrink + team strength, challenger_v5/PREREG.md) logs P(over) for this pass. Non-fatal; never changes picks.
 run challenger_v5 0 $PY challenger_v5/score_v5.py "$DATE" "$T"
+# 2026-12-18 (user-approved, paper): challenger v6 (v5-B + opponent blocks, 25/75 DK blend; challenger_v6/PREREG.md). Non-fatal; never changes picks.
+run challenger_v6 0 $PY challenger_v6/score_v6.py "$DATE" "$T"
 run shop_gate 1 $PY shop_gate.py "$DATE" "D_$T"; need "$G"
 run recent_form 1 $PY recent_form.py "$P"
 run build_sheet 1 $PY build_sheet.py "$P" "$G" "$S" --post "$POST"; need "$S"
