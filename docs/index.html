@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NHL shots-on-goal model: paper results</title>
+<style>
+:root{
+  color-scheme:light;
+  --page:#f9f9f9; --surface:#ffffff; --ink:#191919; --ink2:#666666; --grid:#e7e7e7; --axis:#c2c2c2; --ring:rgba(11,11,11,0.10);
+  --s1:#257de0; --s2:#f47230; --pos:#257de0; --neg:#ec4647; --track:#efefef;
+}
+@media (prefers-color-scheme: dark){
+  :root{ color-scheme:dark;
+    --page:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c; --grid:#303030; --axis:#474747; --ring:rgba(255,255,255,0.10);
+    --s1:#338ced; --s2:#e76624; --pos:#338ced; --neg:#eb6263; --track:#383838; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:16px 14px 40px}
+h1{font-size:21px;margin:4px 0 2px;font-weight:650}
+h2{font-size:16px;margin:0 0 2px;font-weight:620}
+.sub{color:var(--ink2);font-size:13px;margin:0 0 10px}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:14px 14px 10px;margin:12px 0}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 4px}
+@media (max-width:560px){.tiles{grid-template-columns:1fr}}
+.tile{background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:12px 14px}
+.tile .label{color:var(--ink2);font-size:13px}
+.tile .value{font-size:26px;font-weight:620;margin:2px 0}
+.tile .meta{color:var(--ink2);font-size:12.5px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--ink2);margin:6px 0 2px}
+.key{display:inline-flex;align-items:center;gap:6px}
+.key i{display:inline-block;width:14px;height:3px;border-radius:2px}
+.key b{display:inline-block;width:10px;height:10px;border-radius:2px}
+.key u{display:inline-block;width:9px;height:9px;border-radius:50%;text-decoration:none}
+.chart{position:relative;width:100%}
+.chart svg{display:block;width:100%;overflow:visible}
+.tick{fill:var(--ink2);font-size:11px;font-variant-numeric:tabular-nums}
+.tip{position:fixed;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--ring);border-radius:8px;padding:7px 9px;font-size:12.5px;
+     box-shadow:0 4px 14px rgba(0,0,0,.12);z-index:10;display:none;min-width:120px}
+.tip .row{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.tip .row strong{font-variant-numeric:tabular-nums}
+.tip .head{color:var(--ink2);margin-bottom:3px}
+details{margin:6px 0 2px;font-size:13px}
+summary{cursor:pointer;color:var(--ink2)}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:6px}
+th,td{padding:6px 6px;border-bottom:1px solid var(--grid);text-align:right;font-variant-numeric:tabular-nums;vertical-align:top}
+td:not(:first-child),th:not(:first-child){white-space:nowrap}
+td .s{display:block;color:var(--ink2);font-size:11.5px}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--ink2);font-weight:550}
+.scroll{overflow-x:auto}
+.meter{height:8px;background:var(--track);border-radius:4px;overflow:hidden;margin:4px 0 8px}
+.meter span{display:block;height:100%;background:var(--s1);border-radius:0 4px 4px 0}
+.test{margin:10px 0 14px}
+.test .name{font-weight:600;font-size:14px}
+.small{font-size:12.5px;color:var(--ink2)}
+footer{color:var(--ink2);font-size:12.5px;margin-top:18px}
+footer p{margin:6px 0}
+</style>
+</head>
+<body>
+<main>
+  <h1>NHL shots-on-goal model</h1>
+  <p class="sub" id="sub">Paper results only, no real money.</p>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="card">
+    <h2>Running units</h2>
+    <p class="sub">Cumulative profit at the posted price, 1 unit risked per side. "In band" means priced −150 or better.</p>
+    <div class="legend" id="cumLegend"></div>
+    <div class="chart" id="cum"></div>
+    <details><summary>Table</summary><div class="scroll" id="cumTable"></div></details>
+  </section>
+
+  <section class="card">
+    <h2>Units by day: 5+ of 7, in band</h2>
+    <p class="sub">Each column is one slate. Blue is a winning day, red a losing day.</p>
+    <div class="chart" id="daily"></div>
+    <details><summary>Table</summary><div class="scroll" id="dailyTable"></div></details>
+  </section>
+
+  <section class="card">
+    <h2>Breakdown</h2>
+    <p class="sub">Under each ROI is its 95% range (game-clustered bootstrap). A range that crosses 0% can't yet be told apart from break-even.</p>
+    <div class="scroll" id="breakdown"></div>
+  </section>
+
+  <section class="card">
+    <h2 id="latestTitle">Latest slate</h2>
+    <p class="sub">5+ of 7 sides, in band.</p>
+    <div class="scroll" id="latest"></div>
+  </section>
+
+  <section class="card">
+    <h2>Calibration: does P(over) come true?</h2>
+    <p class="sub" id="calSub"></p>
+    <div class="legend" id="calLegend"></div>
+    <div class="chart" id="cal"></div>
+    <details><summary>Table</summary><div class="scroll" id="calTable"></div></details>
+  </section>
+
+  <section class="card">
+    <h2>Paper tests in progress</h2>
+    <p class="sub">Locked before their windows start. Log loss difference per line: negative means the first is better. Interim numbers are report only.</p>
+    <div id="tests"></div>
+  </section>
+
+  <footer id="foot"></footer>
+</main>
+<div class="tip" id="tip"></div>
+<script>
+(function(){
+const NS='http://www.w3.org/2000/svg';
+const $=id=>document.getElementById(id);
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const el=(tag,attrs,parent)=>{const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;};
+const h=(tag,text,parent,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;if(parent)parent.appendChild(e);return e;};
+const u=x=>(x>=0?'+':'−')+Math.abs(x).toFixed(1)+'u';
+const pct=x=>x==null?'n/a':(x>=0?'+':'−')+Math.abs(x*100).toFixed(1)+'%';
+const pct0=x=>x==null?'n/a':(x>=0?'+':'−')+Math.abs(x*100).toFixed(0)+'%';
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const md=s=>{const p=s.split('-');return MON[+p[1]-1]+' '+(+p[2]);};
+const tip=$('tip');
+function showTip(evt,head,rows){
+  tip.replaceChildren(); h('div',head,tip,'head');
+  rows.forEach(r=>{const d=h('div',null,tip,'row'); if(r.color){const k=h('span',null,d);k.style.cssText=`display:inline-block;width:${r.shape==='dot'?9:12}px;height:${r.shape==='dot'?9:3}px;border-radius:${r.shape==='dot'?'50%':'2px'};background:${r.color}`;}
+    h('strong',r.value,d); if(r.label)h('span',r.label,d);});
+  tip.style.display='block';
+  const x=evt.clientX,y=evt.clientY,w=tip.offsetWidth,hh=tip.offsetHeight;
+  tip.style.left=Math.max(6,Math.min(window.innerWidth-w-6,x+12))+'px';
+  tip.style.top=(y-hh-12<6?y+16:y-hh-12)+'px';
+}
+const hideTip=()=>{tip.style.display='none';};
+function niceTicks(lo,hi,n){
+  if(lo===hi){lo-=1;hi+=1;} const span=hi-lo, step0=span/n, mag=Math.pow(10,Math.floor(Math.log10(step0)));
+  const step=[1,2,2.5,5,10].map(m=>m*mag).find(s=>span/s<=n)||10*mag;
+  const t=[], top=Math.ceil(hi/step-1e-9)*step; for(let v=Math.floor(lo/step+1e-9)*step; v<=top+1e-9; v+=step) t.push(+v.toFixed(6)); return t;
+}
+function table(container,head,rows){
+  const t=h('table',null,container), tr=h('tr',null,h('thead',null,t)); head.forEach(x=>h('th',x,tr));
+  const tb=h('tbody',null,t); rows.forEach(r=>{const row=h('tr',null,tb); r.forEach(c=>{if(c&&typeof c==='object'){const td=h('td',c.main,row); h('span',c.sub,td,'s');} else h('td',c,row);});});
+}
+
+function lineChart(box,dates,series){
+  box.replaceChildren(); const W=box.clientWidth||600, H=250, m={l:44,r:12,t:14,b:26}, iw=W-m.l-m.r, ih=H-m.t-m.b;
+  const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,height:H,role:'img','aria-label':'Cumulative units over time'},box);
+  const all=series.flatMap(s=>s.values).concat([0]); const ticks=niceTicks(Math.min(...all),Math.max(...all),5);
+  const y0=ticks[0], y1=ticks[ticks.length-1], X=i=>m.l+(dates.length<2?iw/2:i*iw/(dates.length-1)), Y=v=>m.t+ih-(v-y0)/(y1-y0)*ih;
+  ticks.forEach(v=>{el('line',{x1:m.l,x2:W-m.r,y1:Y(v),y2:Y(v),stroke:v===0?css('--axis'):css('--grid'),'stroke-width':1},svg);
+    const t=el('text',{x:m.l-6,y:Y(v)+4,'text-anchor':'end',class:'tick'},svg); t.textContent=(v>0?'+':'')+v;});
+  const step=Math.max(1,Math.ceil(dates.length/5)); let lastX=-1e9;
+  dates.forEach((d,i)=>{if(i%step===0&&X(i)-lastX>=48&&X(i)<=W-m.r-20){const t=el('text',{x:X(i),y:H-6,'text-anchor':'middle',class:'tick'},svg);t.textContent=md(d);lastX=X(i);}});
+  series.forEach(s=>{el('path',{d:s.values.map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+','+Y(v).toFixed(1)).join(''),fill:'none',stroke:s.color,'stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round'},svg);
+    const i=s.values.length-1; el('circle',{cx:X(i),cy:Y(s.values[i]),r:4,fill:s.color,stroke:css('--surface'),'stroke-width':2},svg);});
+  const cross=el('line',{y1:m.t,y2:m.t+ih,stroke:css('--axis'),'stroke-width':1,visibility:'hidden'},svg);
+  const dots=series.map(s=>el('circle',{r:4,fill:s.color,stroke:css('--surface'),'stroke-width':2,visibility:'hidden'},svg));
+  const hit=el('rect',{x:m.l,y:0,width:iw,height:H,fill:'transparent'},svg); hit.style.touchAction='pan-y';
+  const move=e=>{const r=svg.getBoundingClientRect(), px=(e.clientX-r.left)*W/r.width; const i=Math.max(0,Math.min(dates.length-1,Math.round((px-m.l)/iw*(dates.length-1))));
+    cross.setAttribute('x1',X(i));cross.setAttribute('x2',X(i));cross.setAttribute('visibility','visible');
+    dots.forEach((d,k)=>{d.setAttribute('cx',X(i));d.setAttribute('cy',Y(series[k].values[i]));d.setAttribute('visibility','visible');});
+    showTip(e,md(dates[i]),series.map(s=>({color:s.color,value:u(s.values[i]),label:s.name})));};
+  const leave=()=>{cross.setAttribute('visibility','hidden');dots.forEach(d=>d.setAttribute('visibility','hidden'));hideTip();};
+  hit.addEventListener('pointermove',move); hit.addEventListener('pointerdown',move); hit.addEventListener('pointerleave',leave);
+}
+
+function columnChart(box,rows){
+  box.replaceChildren(); const W=box.clientWidth||600, H=220, m={l:40,r:8,t:10,b:26}, iw=W-m.l-m.r, ih=H-m.t-m.b;
+  const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,height:H,role:'img','aria-label':'Units by day'},box);
+  const vals=rows.map(r=>r.units).concat([0]); const ticks=niceTicks(Math.min(...vals),Math.max(...vals),4);
+  const y0=ticks[0], y1=ticks[ticks.length-1], Y=v=>m.t+ih-(v-y0)/(y1-y0)*ih, band=iw/rows.length, bw=Math.max(2,Math.min(24,band-2));
+  ticks.forEach(v=>{el('line',{x1:m.l,x2:W-m.r,y1:Y(v),y2:Y(v),stroke:css('--grid'),'stroke-width':1},svg);
+    const t=el('text',{x:m.l-6,y:Y(v)+4,'text-anchor':'end',class:'tick'},svg); t.textContent=(v>0?'+':'')+v;});
+  const step=Math.max(1,Math.ceil(rows.length/5));
+  rows.forEach((r,i)=>{const cx=m.l+band*i+band/2, top=Y(Math.max(0,r.units)), bot=Y(Math.min(0,r.units)), hgt=Math.max(1,bot-top), rad=Math.min(4,hgt,bw/2);
+    const pos=r.units>=0, x=cx-bw/2, color=pos?css('--pos'):css('--neg');
+    const d=pos?`M${x},${bot}V${top+rad}Q${x},${top} ${x+rad},${top}H${x+bw-rad}Q${x+bw},${top} ${x+bw},${top+rad}V${bot}Z`
+               :`M${x},${top}V${bot-rad}Q${x},${bot} ${x+rad},${bot}H${x+bw-rad}Q${x+bw},${bot} ${x+bw},${bot-rad}V${top}Z`;
+    el('path',{d,fill:color},svg);
+    if(i%step===0){const t=el('text',{x:cx,y:H-6,'text-anchor':'middle',class:'tick'},svg);t.textContent=md(r.date);}
+    const hit=el('rect',{x:m.l+band*i,y:m.t,width:band,height:ih,fill:'transparent'},svg); hit.style.touchAction='pan-y';
+    const show=e=>showTip(e,md(r.date),[{color,value:u(r.units),label:`${r.w}-${r.l}`}]);
+    hit.addEventListener('pointermove',show); hit.addEventListener('pointerdown',show); hit.addEventListener('pointerleave',hideTip);});
+  el('line',{x1:m.l,x2:W-m.r,y1:Y(0),y2:Y(0),stroke:css('--axis'),'stroke-width':1},svg);
+}
+
+function calChart(box,points,names,colors){
+  box.replaceChildren(); const W=box.clientWidth||600, H=Math.min(320,Math.max(240,W*0.6)), m={l:44,r:12,t:10,b:34}, iw=W-m.l-m.r, ih=H-m.t-m.b;
+  const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,height:H,role:'img','aria-label':'Predicted versus actual over rate'},box);
+  const lo=0.1, hi=0.8, X=v=>m.l+(v-lo)/(hi-lo)*iw, Y=v=>m.t+ih-(v-lo)/(hi-lo)*ih;
+  [0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8].forEach(v=>{el('line',{x1:m.l,x2:W-m.r,y1:Y(v),y2:Y(v),stroke:css('--grid'),'stroke-width':1},svg);
+    const t=el('text',{x:m.l-6,y:Y(v)+4,'text-anchor':'end',class:'tick'},svg); t.textContent=Math.round(v*100)+'%';
+    const t2=el('text',{x:X(v),y:H-18,'text-anchor':'middle',class:'tick'},svg); t2.textContent=Math.round(v*100)+'%';});
+  const xl=el('text',{x:m.l+iw/2,y:H-2,'text-anchor':'middle',class:'tick'},svg); xl.textContent='Predicted P(over)';
+  el('line',{x1:X(lo),y1:Y(lo),x2:X(hi),y2:Y(hi),stroke:css('--ink2'),'stroke-width':1.5,'stroke-dasharray':'6 4'},svg);
+  const rl=el('text',{x:X(0.72)+6,y:Y(0.72)+4,'text-anchor':'start',class:'tick'},svg); rl.textContent='Perfect';
+  names.forEach((nm,k)=>{const P=points.filter(p=>p.series===nm);
+    el('path',{d:P.map((p,i)=>(i?'L':'M')+X(p.pred).toFixed(1)+','+Y(p.actual).toFixed(1)).join(''),fill:'none',stroke:colors[k],'stroke-width':2,'stroke-opacity':0.35},svg);
+    P.forEach(p=>{el('circle',{cx:X(p.pred),cy:Y(p.actual),r:4.5,fill:colors[k],stroke:css('--surface'),'stroke-width':2},svg);
+      const hit=el('circle',{cx:X(p.pred),cy:Y(p.actual),r:12,fill:'transparent'},svg);
+      const show=e=>showTip(e,`${nm}, predicted ${p.bin}`,[{color:colors[k],shape:'dot',value:Math.round(p.actual*1000)/10+'%',label:`actual vs ${Math.round(p.pred*1000)/10}% predicted · ${p.n} lines`}]);
+      hit.addEventListener('pointermove',show); hit.addEventListener('pointerdown',show); hit.addEventListener('pointerleave',hideTip);});});
+}
+
+function legend(box,items){box.replaceChildren(); items.forEach(it=>{const s=h('span',null,box,'key'); const k=h(it.shape||'i',null,s); k.style.background=it.color; h('span',it.name,s);});}
+
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(D=>{
+  $('sub').textContent=`Paper results only, no real money. Updated ${D.updated}. Majority list ${md(D.majority_from)} to ${md(D.majority_through)}.`;
+  const tiles=[['5+ of 7, in band',D.tiles.main],['Last 7 days, 5+ in band',D.tiles.last7],['4 of 7, in band',D.tiles.four]];
+  tiles.forEach(([lab,t])=>{const c=h('div',null,$('tiles'),'tile'); h('div',lab,c,'label'); h('div',u(t.units),c,'value');
+    h('div',`${t.w}-${t.l} · ROI ${pct(t.roi)}`,c,'meta'); h('div',`95% range ${pct0(t.roi_lo)} to ${pct0(t.roi_hi)}`,c,'meta');});
+  const names=Object.keys(D.cumulative.series), cols=[css('--s1'),css('--s2')];
+  const series=names.map((n,i)=>({name:n,color:cols[i],values:D.cumulative.series[n]}));
+  legend($('cumLegend'),series.map(s=>({name:s.name,color:s.color})));
+  table($('cumTable'),['Date',...names],D.cumulative.dates.map((d,i)=>[md(d),...names.map(n=>u(D.cumulative.series[n][i]))]));
+  table($('dailyTable'),['Date','W-L','Units'],D.daily.map(r=>[md(r.date),`${r.w}-${r.l}`,u(r.units)]));
+  table($('breakdown'),['Group','W-L','Units','ROI'],D.breakdown.map(b=>[b.label,`${b.w}-${b.l}`,u(b.units),{main:pct(b.roi),sub:b.roi_lo==null?'range n/a':`${pct0(b.roi_lo)} to ${pct0(b.roi_hi)}`}]));
+  $('latestTitle').textContent=`Latest slate: ${md(D.latest_date)}`;
+  if(D.latest.length) table($('latest'),['Player','Side','Price','Shots','Result'],D.latest.map(r=>[{main:r.player,sub:r.game.replace(/ at /,' @ ')},`${r.side} ${r.line}`,r.price==null?'':(r.price>0?'+':'')+r.price,r.actual==null?'':r.actual,r.units==null?r.result:`${r.result} ${u(r.units)}`]));
+  else h('p','No 5+ sides on this slate.',$('latest'),'small');
+  const C=D.calibration;
+  $('calSub').textContent=`${C.lines.toLocaleString()} graded lines, ${md(C.from_date)} to ${md(C.to_date)}. Log loss (lower is better): model ${C.logloss_model.toFixed(4)}, DraftKings ${C.logloss_dk.toFixed(4)}. Overs hit ${(C.over_rate*100).toFixed(1)}%.`;
+  const cn=['Model','DraftKings no-vig'], cc=[css('--s1'),css('--s2')];
+  legend($('calLegend'),cn.map((n,i)=>({name:n,color:cc[i],shape:'u'})));
+  table($('calTable'),['Series','Predicted','Actual','Lines'],C.points.map(p=>[p.series,(p.pred*100).toFixed(1)+'%',(p.actual*100).toFixed(1)+'%',p.n]));
+  D.tests.forEach(t=>{const c=h('div',null,$('tests'),'test'); h('div',t.name,c,'name');
+    const prog=Math.min(1,Math.min(t.lines/t.target_lines,t.games/t.target_games));
+    h('div',`${t.lines.toLocaleString()} of ${t.target_lines.toLocaleString()} lines · ${t.games} of ${t.target_games} games · started ${md(t.start)} · ends by ${md(t.end)}`,c,'small');
+    const mt=h('div',null,c,'meter'); const sp=h('span',null,mt); sp.style.width=(prog*100).toFixed(1)+'%';
+    if(!t.lines) h('div','No graded lines yet.',c,'small');
+    (t.comparisons||[]).forEach(x=>h('div',`${x.label}: ${x.diff>=0?'+':'−'}${Math.abs(x.diff).toFixed(4)} (95% range ${x.lo==null?'n/a':x.lo.toFixed(4)} to ${x.hi==null?'n/a':x.hi.toFixed(4)})`,c,'small'));});
+  const f=$('foot');
+  [`Live model: LightGBM ${D.model.champion}, frozen. ${D.model.live_note}`,
+   'Majority list: sides where at least 4 of the 7 evidence tests agree. "5+ of 7" is the main rule. Units: 1 unit risked per side at the posted Fliff price when captured, otherwise the DraftKings list price.',
+   'Calibration uses the model\'s P(over) at the DraftKings line before puck drop, graded against official NHL box scores.',
+   'Built from the graded files in this repository each morning. Nothing here is betting advice.'].forEach(s=>h('p',s,f));
+  const draw=()=>{lineChart($('cum'),D.cumulative.dates,series); columnChart($('daily'),D.daily); calChart($('cal'),C.points,cn,cc);};
+  draw(); let rt; window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(draw,150);});
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>location.reload());
+}).catch(e=>{h('p','Could not load data.json: '+e,$('tiles'),'small');});
+})();
+</script>
+</body>
+</html>
