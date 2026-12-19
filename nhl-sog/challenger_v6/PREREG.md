@@ -52,3 +52,6 @@ Each comparison is the mean per-line log loss difference on the same lines, with
 - Promoting anything means a new champion recipe, which needs yinzerduck's approval and goes through `prereg/RETRAIN_PLAN_2026-27.md`.
 - The betting bar is unchanged.
 - No changes mid-window; a bug gets a dated amendment here.
+
+## Amendment 2026-12-18 8:50 PM PT (live model change; scoring rules unchanged)
+yinzerduck approved putting opponent blocking into the live model (`blocks_adj.py`, `models/blocks_adj.json`). From Dec 19 the pass file's `mu` is the blocking-adjusted live mean and the frozen LightGBM mean moves to `mu_raw`. The scorer now reads `mu_raw` when present (`getattr(r, 'mu_raw', r.mu)`), so "champion" here still means the frozen LightGBM c3ab760178 exactly as preregistered. Checked on the Dec 18 slate: p_champ and p_b identical to the logged values on all 113 matching lines. FROZEN.sha1 re-pinned for the scorer change only.

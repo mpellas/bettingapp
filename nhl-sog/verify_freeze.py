@@ -21,6 +21,7 @@ LOG = os.path.join(HERE, 'logs', 'freeze_verify.log')
 PINNED = [
     # champion SOG model and the code that builds its inputs and predictions
     'features.py', 'model.py', 'predict.py', 'freeze.py', 'models/CURRENT', 'models/model_*.txt', 'models/model_*.json',
+    'blocks_adj.py', 'models/blocks_adj.json',   # live opponent-blocking adjustment (user-approved 2026-12-18)
     # challenger
     'challenger/CHALLENGER', 'challenger/cfeatures.py', 'challenger/common.py', 'challenger/predict_challenger.py',
     'challenger/models/model_*.txt', 'challenger/models/model_*.json',

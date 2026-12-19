@@ -1,0 +1,10 @@
+{
+ "d": -0.0255,
+ "blk_mean": 13.934,
+ "blk_sd": 1.509,
+ "window_games": 20,
+ "min_games": 5,
+ "data": "data/team_blocks_2026.csv",
+ "fit": "Poisson MLE of shots ~ mu_raw * exp(d * z) on the champion's 5,201 logged player-games 20261017-20261217 (one line per player-game); game-clustered 95% range -0.0451 to -0.0038. blk_mean and blk_sd are challenger v6's (same fit rows).",
+ "approved": "yinzerduck 2026-12-18 8:22 PM PT: put opponent blocking into the live model"
+}

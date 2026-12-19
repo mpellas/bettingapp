@@ -30,7 +30,7 @@ for ev, g in P.groupby('event'):
     for r in g.itertuples():
         t = teams.get(norm(r.player)); wp = team_win_p(gl, t) if (t and gl) else float('nan')
         rows.append(dict(slate=DATE, list_id=f'{DATE}_{HHMM}', event=ev, gameId=r.gameId, nhl_id=r.nhl_id, player=r.player,
-                         line=r.line, nv_over=r.nv_over, mu_champ=r.mu, team=t, team_win_p=wp, start_utc=start,
+                         line=r.line, nv_over=r.nv_over, mu_champ=getattr(r, 'mu_raw', r.mu), team=t, team_win_p=wp, start_utc=start,
                          scored_utc=now.isoformat()))
 R = pd.DataFrame(rows)
 mu_a, mu_b = apply_v5(R.mu_champ, R.team_win_p, cfg)

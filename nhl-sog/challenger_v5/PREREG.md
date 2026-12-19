@@ -50,3 +50,6 @@ There was no drift: actual/predicted was 1.007 overall, and every month's range 
   - Promoting B or A would mean a new champion recipe. That needs yinzerduck's approval and goes through the retrain plan's process (`prereg/RETRAIN_PLAN_2026-27.md`), as a challenger rather than a retrain.
   - Nothing here changes the betting bar, which is about 100 forward graded in-band sides judged at the real price.
 - **No changes mid-window.** If a bug is found, it gets a dated amendment here, and lines scored before the fix are reported separately.
+
+## Amendment 2026-12-18 8:50 PM PT (live model change; scoring rules unchanged)
+yinzerduck approved putting opponent blocking into the live model (`blocks_adj.py`, `models/blocks_adj.json`). From Dec 19 the pass file's `mu` is the blocking-adjusted live mean and the frozen LightGBM mean moves to `mu_raw`. The scorer now reads `mu_raw` when present (`getattr(r, 'mu_raw', r.mu)`), so "champion" here still means the frozen LightGBM c3ab760178 exactly as preregistered. Checked on the Dec 18 slate: p_champ and p_b identical to the logged values on all 113 matching lines. FROZEN.sha1 re-pinned for the scorer change only.

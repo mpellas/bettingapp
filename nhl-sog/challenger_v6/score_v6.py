@@ -26,7 +26,7 @@ for ev, g in P.groupby('event'):
         opp = away if t == home else (home if t == away else None)
         ob = blocks_r20(NAME2AB.get(opp), iso, B) if opp in NAME2AB else float('nan')
         rows.append(dict(slate=DATE, list_id=f'{DATE}_{HHMM}', event=ev, gameId=r.gameId, nhl_id=r.nhl_id, player=r.player, line=r.line,
-                         nv_over=r.nv_over, mu_champ=r.mu, team=t, opp=opp, team_win_p=wp, opp_blk_r20=ob, start_utc=start, scored_utc=now.isoformat()))
+                         nv_over=r.nv_over, mu_champ=getattr(r, 'mu_raw', r.mu), team=t, opp=opp, team_win_p=wp, opp_blk_r20=ob, start_utc=start, scored_utc=now.isoformat()))
 R = pd.DataFrame(rows)
 _, mu_b = apply_v5(R.mu_champ, R.team_win_p, cfg); R['mu_b'] = mu_b; R['mu_v6'] = apply_v6(mu_b, R.opp_blk_r20, cfg)
 R['p_champ'] = p_over(R.mu_champ, R.line, cfg['k']); R['p_b'] = p_over(R.mu_b, R.line, cfg['k']); R['p_v6'] = p_over(R.mu_v6, R.line, cfg['k'])

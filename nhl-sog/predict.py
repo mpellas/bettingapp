@@ -1,4 +1,4 @@
-"""Score D-snapshot DK SOG lines with the frozen model; blend 0.95*books no-vig + 0.05*model; flag sides with blended EV>0.
+"""Score D-snapshot DK SOG lines with the frozen model (times the live opponent-blocking adjustment since 2026-12-19, blocks_adj.py); blend 0.95*books no-vig + 0.05*model; flag sides with blended EV>0.
 Usage: python3 predict.py YYYYMMDD [TAG=D] [--out PATH] [--window-only] [--hhmm HHMM] [--now ISO] [--rescore]
   default      -> picks/<date>_<TAG>.csv. If that file already exists, rows of games it already holds (scored and posted by an
                   earlier pass) are kept byte-identical; only games not yet in it are scored and appended (2026-10-17), so a
@@ -66,6 +66,10 @@ if not rows:
 syn=pd.DataFrame(rows).drop_duplicates(['playerId','gameId'])
 X=feats(pd.concat([hist,syn],ignore_index=True)); X=X[X.gameId.isin(syn.gameId)&X.shots.isna()].set_index('playerId')
 L=pd.DataFrame(lines); L['mu']=m.predict(X.loc[L.nhl_id,meta['features']])
+# 2026-12-18 (user-approved, live): opponent shot-blocking adjustment (blocks_adj.py, models/blocks_adj.json). mu_raw = frozen LightGBM
+# mean (what challengers v5/v6 read); mu = mu_raw*exp(d*z) feeds p_model_over, the sheet and every test downstream.
+import blocks_adj as BA
+L['mu_raw']=L.mu; L['opp_blk_r20']=BA.opp_blocks(list(X.loc[L.nhl_id,'opponentTeamAbbrev']),iso); L['mu']=BA.adjust(L.mu_raw,L.opp_blk_r20)
 for c in ['n_prior','toi_r5','toi_r30','pptoi_r5','pptoi_r30','opp_sa_r20','sog60_r10']: L[c]=X.loc[L.nhl_id,c].values
 lg_sa=hist.groupby(['gameId','opponentTeamAbbrev']).shots.sum().tail(3000).mean(); L['opp_sa_vs_lg']=L.opp_sa_r20-lg_sa
 last10={pid:hist[hist.playerId==pid].shots.tail(10).values for pid in L.nhl_id.unique()}
