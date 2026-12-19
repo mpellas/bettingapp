@@ -82,12 +82,16 @@ tests = [test('Challenger v5: shrink + team strength', 'challenger_v5', '2026-12
          test('Challenger v6: v5 + opponent blocking', 'challenger_v6', '2026-12-19T12:00:00+00:00', dict(v6='p_v6', c='p_champ', b='p_b', bl='p_blend', dk='nv_over'),
               ('v6', 'c', 'v6 minus raw model'), [('v6', 'b', 'v6 minus v5 (blocking)'), ('bl', 'dk', '25/75 blend minus DraftKings')])]
 
+ptj = os.path.join('points_test', 'forward_summary.json')
+tests.append(json.load(open(ptj)) if os.path.exists(ptj) else dict(name='Assists/points test: market + defense, player model', start='2026-12-19', target_lines=6000,
+             target_games=200, end='2027-01-31', lines=0, games=0))
 now = dt.datetime.now(dt.timezone.utc).astimezone(dt.timezone(dt.timedelta(hours=-8)))
 data = dict(updated=now.strftime('%Y-%m-%d %H:%M PT'), majority_through=iso(last), majority_from=iso(dates[0]),
             tiles=dict(main=record(main, 'main'), four=record(four, 'four'), last7=record(main[main.date >= wk], 'last7')),
             cumulative=dict(dates=[iso(d) for d in dates], series=cum), daily=daily, breakdown=breakdown, latest_date=iso(last), latest=latest_rows,
             calibration=calib, tests=tests,
-            model=dict(champion='c3ab760178', live_note='Opponent shot-blocking adjustment live from Dec 19, 2026 (d = -0.0255 per SD).'))
+            model=dict(champion='c3ab760178', live_note='Opponent shot-blocking adjustment live from Dec 19, 2026 (d = -0.0255 per SD).',
+                       credit='Opponent expected goals in the assists/points test: MoneyPuck.com.'))
 os.makedirs(os.path.dirname(OUT), exist_ok=True); json.dump(data, open(OUT, 'w'), separators=(',', ':'))
 print(f"docs/data.json: majority {data['majority_from']} to {data['majority_through']}, main {data['tiles']['main']['w']}-{data['tiles']['main']['l']} "
       f"{data['tiles']['main']['units']:+.1f}u; calibration {calib['lines']} lines; tests " + ', '.join(f"{t['lines']} lines" for t in tests))

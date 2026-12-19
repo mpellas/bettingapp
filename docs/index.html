@@ -229,12 +229,14 @@ fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(D=>{
     h('div',`${t.lines.toLocaleString()} of ${t.target_lines.toLocaleString()} lines · ${t.games} of ${t.target_games} games · started ${md(t.start)} · ends by ${md(t.end)}`,c,'small');
     const mt=h('div',null,c,'meter'); const sp=h('span',null,mt); sp.style.width=(prog*100).toFixed(1)+'%';
     if(!t.lines) h('div','No graded lines yet.',c,'small');
-    (t.comparisons||[]).forEach(x=>h('div',`${x.label}: ${x.diff>=0?'+':'−'}${Math.abs(x.diff).toFixed(4)} (95% range ${x.lo==null?'n/a':x.lo.toFixed(4)} to ${x.hi==null?'n/a':x.hi.toFixed(4)})`,c,'small'));});
+    (t.comparisons||[]).forEach(x=>h('div',`${x.label}: ${x.diff>=0?'+':'−'}${Math.abs(x.diff).toFixed(4)} (95% range ${x.lo==null?'n/a':x.lo.toFixed(4)} to ${x.hi==null?'n/a':x.hi.toFixed(4)})`,c,'small'));
+    if(t.paper_bets&&t.paper_bets.n) h('div',`Paper bets: ${t.paper_bets.w}-${t.paper_bets.n-t.paper_bets.w}, ${u(t.paper_bets.units)}${t.paper_bets.roi==null?'':`, ROI ${pct(t.paper_bets.roi)} (95% range ${pct0(t.paper_bets.lo)} to ${pct0(t.paper_bets.hi)})`}`,c,'small');});
   const f=$('foot');
   [`Live model: LightGBM ${D.model.champion}, frozen. ${D.model.live_note}`,
    'Majority list: sides where at least 4 of the 7 evidence tests agree. "5+ of 7" is the main rule. Units: 1 unit risked per side at the posted Fliff price when captured, otherwise the DraftKings list price.',
    'Calibration uses the model\'s P(over) at the DraftKings line before puck drop, graded against official NHL box scores.',
-   'Built from the graded files in this repository each morning. Nothing here is betting advice.'].forEach(s=>h('p',s,f));
+   D.model.credit||'',
+   'Built from the graded files in this repository each morning. Nothing here is betting advice.'].filter(Boolean).forEach(s=>h('p',s,f));
   const draw=()=>{lineChart($('cum'),D.cumulative.dates,series); columnChart($('daily'),D.daily); calChart($('cal'),C.points,cn,cc);};
   draw(); let rt; window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(draw,150);});
   window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>location.reload());
