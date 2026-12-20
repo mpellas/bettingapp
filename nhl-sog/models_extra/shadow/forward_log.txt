@@ -417,3 +417,45 @@ Traceback (most recent call last):
   File "/usr/local/lib/python3.13/site-packages/pandas/io/common.py", line 939, in get_handle
     handle = open(handle, ioargs.mode)
 FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/bettingapp/nhl-sog/models_extra/data/skater_points_2026.pkl'
+
+==== 2026-12-20T13:33:27+00:00 forward scoring
+Traceback (most recent call last):
+  File "/home/claude/bettingapp/nhl-sog/models_extra/grade_shadow.py", line 226, in run
+    data_through = refresh_forward(dt.date.today())
+  File "/home/claude/bettingapp/nhl-sog/models_extra/grade_shadow.py", line 62, in refresh_forward
+    cur = pd.read_pickle(fp) if os.path.exists(fp) else pd.read_pickle(os.path.join(DATA, seed))
+                                                        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/pandas/io/pickle.py", line 220, in read_pickle
+    with get_handle(
+         ~~~~~~~~~~^
+        filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handles:
+    ^
+  File "/usr/local/lib/python3.13/site-packages/pandas/io/common.py", line 939, in get_handle
+    handle = open(handle, ioargs.mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/bettingapp/nhl-sog/models_extra/data/skater_points_2026.pkl'
+
+==== 2026-12-20T13:33:32+00:00 forward scoring
+Traceback (most recent call last):
+  File "/home/claude/bettingapp/nhl-sog/models_extra/grade_shadow.py", line 226, in run
+    data_through = refresh_forward(dt.date.today())
+  File "/home/claude/bettingapp/nhl-sog/models_extra/grade_shadow.py", line 62, in refresh_forward
+    cur = pd.read_pickle(fp) if os.path.exists(fp) else pd.read_pickle(os.path.join(DATA, seed))
+                                                        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/pandas/io/pickle.py", line 220, in read_pickle
+    with get_handle(
+         ~~~~~~~~~~^
+        filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handles:
+    ^
+  File "/usr/local/lib/python3.13/site-packages/pandas/io/common.py", line 939, in get_handle
+    handle = open(handle, ioargs.mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/bettingapp/nhl-sog/models_extra/data/skater_points_2026.pkl'

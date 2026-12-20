@@ -1,0 +1,100 @@
+[2026-12-19 15:48:47 PT] window pass 20261219 tag 1548 (dry_run=0 fliff=1)
+[2026-12-19 15:48:47 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (56 files, lock written 2026-12-19T04:25:46+00:00)
+[2026-12-19 15:48:47 PT] STEP predict: python3 predict.py 20261219 --window-only --hhmm 1548
+kept unchanged (already scored by an earlier pass): Boston Bruins at New Jersey Devils; Calgary Flames at Florida Panthers; Utah Mammoth at Edmonton Oilers; Tampa Bay Lightning at Toronto Maple Leafs; St. Louis Blues at Washington Capitals; Los Angeles Kings at Columbus Blue Jackets; Montreal Canadiens at Minnesota Wild; Dallas Stars at Winnipeg Jets
+window check at 15:48 PT
+  San Jose Sharks at Vancouver Canucks: IN WINDOW (191 min to drop, D snapshot 191 min out)
+picks/20261219_D.csv merged: 1 game(s) written, 8 game(s) kept byte-identical
+picks/20261219_D_1548.csv 18 lines; 0 with blended EV>0
+              player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+       Tyler Toffoli   1.5 -160  +120    0.575 2.041         0.593   -0.064    -0.067  F_3rd+PP1           1.088     UNDER     
+        Jacob Trouba   1.5 +120  -165    0.422 1.614         0.472   -0.066    -0.076          D           1.008               
+       Darnell Nurse   1.5 +100  -140    0.462 1.527         0.445   -0.079    -0.075          D           1.008               
+  Alexander Wennberg   1.5 +105  -145    0.452 1.562         0.456   -0.073    -0.074 F_top6+PP1           1.059               
+        Brock Boeser   2.5 +115  -155    0.434 2.498         0.449   -0.066    -0.069 F_top6+PP1           1.076               
+        Filip Hronek   1.5 -150  +110    0.558 2.027         0.589   -0.068    -0.074      D+PP1           1.048               
+     Mason Marchment   1.5 -125  -110    0.515 1.922         0.562   -0.069    -0.078     F_top6           1.053               
+  Michael Kesselring   1.5 -105  -130    0.475 1.370         0.394   -0.080    -0.065          D           1.008               
+     Kiefer Sherwood   1.5 -135  +100    0.535 1.829         0.536   -0.069    -0.070     F_top6           1.053               
+      Linus Karlsson   1.5 -150  +110    0.558 1.765         0.518   -0.074    -0.067      F_3rd           1.062               
+         Marco Rossi   1.5 -145  +110    0.554 1.853         0.543   -0.065    -0.062 F_top6+PP1           1.076               
+       Drew O'Connor   1.5 -165  +125    0.584 1.883         0.551   -0.065    -0.059     F_top6           1.090     UNDER     
+Jonathan Lekkerimaki   1.5 -155  +115    0.566 1.811         0.531   -0.071    -0.064 F_top6+PP1           1.076               
+         Liam Ohgren   2.5 +120  -160    0.425 2.032         0.331   -0.076    -0.058 F_top6+PP1           1.076               
+          Will Smith   2.5 +125  -170    0.414 2.349         0.412   -0.069    -0.069 F_top6+PP1           1.059               
+        Luca Cagnoni   1.5 -105  -125    0.480 1.518         0.442   -0.067    -0.060      D+PP1           1.036               
+   Macklin Celebrini   3.5 -115  -120    0.495 3.312         0.417   -0.082    -0.067 F_top6+PP1           1.059               
+       Ivar Stenberg   1.5 -165  +125    0.584 1.858         0.544   -0.066    -0.058 F_top6+PP1           1.059               
+[2026-12-19 15:48:52 PT] STEP challenger: python3 challenger/predict_challenger.py 20261219 --window-only --picks picks/20261219_D_1548.csv
+/home/claude/bettingapp/nhl-sog/challenger/shadow/20261219_D_3386583f18.csv merged: 1 game(s) written, 8 kept byte-identical
+/home/claude/bettingapp/nhl-sog/challenger/shadow/20261219_D_3386583f18_1548.csv 18 lines; skipped []  ; STALE INPUTS
+[2026-12-19 15:48:59 PT] STEP challenger_v5: python3 challenger_v5/score_v5.py 20261219 1548
+challenger v5 20261219_1548: 18 new lines, 1 games; moneyline found for 18; all before puck drop: True
+[2026-12-19 15:48:59 PT] STEP challenger_v6: python3 challenger_v6/score_v6.py 20261219 1548
+challenger v6 20261219_1548: 18 new lines, 1 games; moneyline 18, opp blocks 18; all before puck drop: True
+[2026-12-19 15:49:00 PT] STEP points_test: python3 points_test/score_pt.py 20261219 1548
+points test 20261219_1548: 36 new lines (18 points, 18 assists), 1 games; opp defense 36; all before puck drop: True
+[2026-12-19 15:49:02 PT] STEP shop_gate: python3 shop_gate.py 20261219 D_1548
+picks/20261219_D_1548_GATE.csv 18 lines; 1 vetoed; 0 leans; 17 pass veto; 0 DK-listable
+       player                                 game  line      slot ev_base ev_now pp_base pp_now  pick                                                                         shop_veto
+Tyler Toffoli San Jose Sharks at Vancouver Canucks   1.5 F_3rd+PP1      f2     f2     pp2    pp2   NaN lineup: off PP1, today pp2; role changed (mixed: history F_3rd+PP1, today f2/pp2)
+role_change: {'demotion': 2, 'mixed': 1}
+         player  line      slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                 role_reason
+  Tyler Toffoli   1.5 F_3rd+PP1     f2    pp2   NaN            True             True           lineup: off PP1, today pp2; role changed (mixed: history F_3rd+PP1, today f2/pp2)
+Mason Marchment   1.5    F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+Kiefer Sherwood   1.5    F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+[2026-12-19 15:49:03 PT] STEP recent_form: python3 recent_form.py picks/20261219_D_1548.csv
+                  player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0          Tyler Toffoli   1.5    0.575      1.308          0.376             False           0.624               True
+1           Jacob Trouba   1.5    0.422      1.221          0.345             False           0.655               True
+2          Darnell Nurse   1.5    0.462      1.440          0.422             False           0.578               True
+3     Alexander Wennberg   1.5    0.452      1.964          0.584              True           0.416              False
+4           Brock Boeser   2.5    0.434      1.964          0.313             False           0.687               True
+5           Filip Hronek   1.5    0.558      2.133          0.629              True           0.371              False
+6        Mason Marchment   1.5    0.515      1.762          0.526              True           0.474              False
+7     Michael Kesselring   1.5    0.475      1.811          0.540              True           0.460              False
+8        Kiefer Sherwood   1.5    0.535      2.116          0.624              True           0.376              False
+9         Linus Karlsson   1.5    0.558      1.727          0.515             False           0.485               True
+10           Marco Rossi   1.5    0.554      1.561          0.462             False           0.538               True
+11         Drew O'Connor   1.5    0.584      2.445          0.701              True           0.299              False
+12  Jonathan Lekkerimaki   1.5    0.566      1.511          0.446             False           0.554               True
+13           Liam Ohgren   2.5    0.425      2.043          0.335             False           0.665               True
+14            Will Smith   2.5    0.414      2.732          0.514              True           0.486              False
+15          Luca Cagnoni   1.5    0.480      1.895          0.565              True           0.435              False
+16     Macklin Celebrini   3.5    0.495      2.989          0.350             False           0.650               True
+17         Ivar Stenberg   1.5    0.584      2.124          0.627              True           0.373              False
+[2026-12-19 15:49:04 PT] STEP build_sheet: python3 build_sheet.py picks/20261219_D_1548.csv picks/20261219_D_1548_GATE.csv sheets/20261219_D_1548_picks.xlsx --post picks/20261219_1548_post.txt
+post text -> picks/20261219_1548_post.txt
+               player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+27        Liam Ohgren  UNDER   2.5           -138    0.669    0.575     0.665  Fliff check     
+33  Macklin Celebrini  UNDER   3.5           -103    0.583    0.505     0.650  Fliff check     
+status
+Skipped        34
+Fliff check     2
+[2026-12-19 15:49:12 PT] STEP fliff_prices: python3 fliff_prices.py 20261219 picks/20261219_1548_post.txt
+Fliff prices, NHL shots on goal, 20261219 (3:49 PM PT):
+- Liam Ohgren UNDER 2.5: Fliff -185, worse than shop-at -138 (DK -160)
+- Macklin Celebrini UNDER 3.5: Fliff -135, worse than shop-at -103 (DK -120)
+Credits: 8 of 10 used today; 307 remaining on the account.  csv -> ./fliff_prices/20261219_1549.csv
+[2026-12-19 15:49:13 PT] STEP majority_flags: python3 majority/majority_flags.py 20261219 1548
+Majority list 20261219_1548: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from 2026-12-07.
+
+5 or more of 7: 1 sides
+- Mason Marchment (SJS) OVER 1.5, San Jose Sharks at Vancouver Canucks, 5 of 7, DK -125 [CLEAN]
+
+4 of 7 (logged only, not a lean): 8 sides
+- Filip Hronek (VAN) OVER 1.5, San Jose Sharks at Vancouver Canucks, 4 of 7, DK -150 [4 of 7: logged only, not a lean]
+- Jonathan Lekkerimaki (VAN) UNDER 1.5, San Jose Sharks at Vancouver Canucks, 4 of 7, DK +115 [flags: HOT; 4 of 7: logged only, not a lean]
+- Kiefer Sherwood (SJS) OVER 1.5, San Jose Sharks at Vancouver Canucks, 4 of 7, DK -135 [4 of 7: logged only, not a lean]
+- Liam Ohgren (VAN) OVER 2.5, San Jose Sharks at Vancouver Canucks, 4 of 7, DK +120 [flags: O25(F); 4 of 7: logged only, not a lean]
+- Luca Cagnoni (SJS) UNDER 1.5, San Jose Sharks at Vancouver Canucks, 4 of 7, DK -125 [flags: HOT, MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Macklin Celebrini (SJS) UNDER 3.5, San Jose Sharks at Vancouver Canucks, 4 of 7, DK -120 [flags: HOT; 4 of 7: logged only, not a lean]
+- Marco Rossi (VAN) OVER 1.5, San Jose Sharks at Vancouver Canucks, 4 of 7, DK -145 [4 of 7: logged only, not a lean]
+- Will Smith (SJS) OVER 2.5, San Jose Sharks at Vancouver Canucks, 4 of 7, DK +125 [flags: O25(F); 4 of 7: logged only, not a lean]
+
+[wrote /home/claude/bettingapp/nhl-sog/picks/20261219_1548_majority_flags.txt; logged to /home/claude/bettingapp/nhl-sog/majority/flags_log.csv]
+[2026-12-19 15:49:14 PT] STEP novig_post: python3 novig/novig_post.py 20261219 1548
+Novig list 20261219_1548: 5+ of 7 sides, DK -150 or better. Prices in both Novig formats: multiplier (x = dollars back per $1; HIGHER is better for you) and precise percentage (price per $1 payout; LOWER is better for you). Post = resting order at fair minus 2 pts; take any offer at fair or better; never worse than DK. UNDER 1.5 = the "fewer than 2" side; OVER 1.5 = "2+".
+- Mason Marchment OVER 1.5 (San Jose Sharks at Vancouver Canucks, 5 of 7): post at 2.02x / 49.5% | take at 1.94x / 51.5% or better | DK 1.80x / 55.6% (-125)
+[2026-12-19 15:49:14 PT] DONE: picks picks/20261219_D_1548.csv, gate picks/20261219_D_1548_GATE.csv, sheet sheets/20261219_D_1548_picks.xlsx, post picks/20261219_1548_post.txt

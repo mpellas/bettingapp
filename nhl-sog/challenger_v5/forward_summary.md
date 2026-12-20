@@ -1,19 +1,19 @@
 # Challenger v5 forward summary
 
-Graded lines 106 from 7 games (window needs 1500 lines and 100 games, or ends 20270131).
-Slates 20261218 to 20261218. Status: INTERIM, report only
+Graded lines 255 from 16 games (window needs 1500 lines and 100 games, or ends 20270131).
+Slates 20261218 to 20261219. Status: INTERIM, report only
 
 | Model | Log loss | Mean P(over) | Actual over rate |
 | --- | --- | --- | --- |
-| champion | 0.6677 | 0.473 | 0.547 |
-| A_shrink | 0.6653 | 0.480 | 0.547 |
-| B_shrink_team | 0.6678 | 0.479 | 0.547 |
-| DK_novig | 0.6730 | 0.483 | 0.547 |
+| champion | 0.6822 | 0.485 | 0.518 |
+| A_shrink | 0.6826 | 0.491 | 0.518 |
+| B_shrink_team | 0.6834 | 0.492 | 0.518 |
+| DK_novig | 0.6790 | 0.493 | 0.518 |
 
 | Comparison (negative = first is better) | Mean diff | 95% range |
 | --- | --- | --- |
-| B_shrink_team vs champion | +0.0001 | -0.0051 to +0.0062 |
-| A_shrink vs champion | -0.0024 | -0.0067 to +0.0014 |
-| B_shrink_team vs DK_novig | -0.0052 | -0.0231 to +0.0141 |
-| A_shrink vs DK_novig | -0.0077 | -0.0245 to +0.0107 |
-| champion vs DK_novig | -0.0053 | -0.0211 to +0.0144 |
+| B_shrink_team vs champion | +0.0012 | -0.0023 to +0.0053 |
+| A_shrink vs champion | +0.0005 | -0.0031 to +0.0045 |
+| B_shrink_team vs DK_novig | +0.0044 | -0.0068 to +0.0147 |
+| A_shrink vs DK_novig | +0.0036 | -0.0071 to +0.0140 |
+| champion vs DK_novig | +0.0032 | -0.0079 to +0.0142 |
