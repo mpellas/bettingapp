@@ -1,12 +1,26 @@
 # Code and process audit (current)
 
-**As of:** Dec 14, 2026, `main` at `9a880fb1`.
+**As of:** Dec 20, 2026, `main` at `2a37614f`. The Dec 20 update is an independent read-only review of the NHL side (model, blocking change, grading, majority rule, paper tests, data feeds). NFL items are carried over from Dec 14 and were not rechecked.
 
-This is the only audit file. Each new audit replaces it, and earlier versions are in git history. Audits so far: Nov 11, Nov 20, Nov 22, Nov 28, Nov 29, Dec 14.
+This is the only audit file. Each new audit replaces it, and earlier versions are in git history. Audits so far: Nov 11, Nov 20, Nov 22, Nov 28, Nov 29, Dec 14, Dec 20.
 
-Units are 1u flat at the captured price. "Range" means a game-clustered 95% bootstrap interval. Everything is paper. No real-money lists are running.
+Units are 1u flat at the captured price. "Range" means a game-clustered 95% bootstrap interval. Everything is paper except two small Novig orders on Dec 19 (off-list lines, logged privately).
 
-## Bottom line
+## Bottom line (Dec 20)
+- **The NHL plumbing is sound.**
+  - Features are point-in-time: all 149 raw model means on Dec 19 reproduce exactly, and no graded result can reach a prediction.
+  - The blocking adjustment uses the opponent's blocks on every row checked.
+  - v5, v6 and points_test score and grade what their PREREGs say. Every frozen constant refits exactly, and every hash pin matches.
+  - The majority record reproduces exactly: 5+ of 7 in band is 187-160, +9.51u, ROI +2.74% through Dec 19.
+  - 101 graded rows match live NHL box scores.
+- **The inference is weak.**
+  - 5+ of 7 in band is one cut chosen after seeing the same data. Its range is −8.0% to +13.1%.
+  - The 4-of-7 in-band group from the same machinery loses significantly: −8.0% [−13.8%, −2.6%].
+  - Closing-line value on 5+ sides is about 0 (+0.16 pts).
+  - The champion and challenger votes have the same sign 92% of the time.
+  - **Not evidence of an edge. Don't size real money on it.**
+
+## Bottom line (Dec 14, carried over)
 - **The data and code are sound.**
   - 1,125 of 1,133 champion predictions since Nov 30 reproduce from the frozen model.
   - The Dec 13 BOS@CAR graded lines match an independent box score (18 of 18).
@@ -18,6 +32,37 @@ Units are 1u flat at the captured price. "Range" means a game-clustered 95% boot
 - **NFL capture is fixed.** NHL game coverage is better since Dec 8 but not complete.
 
 ## Open items, most serious first
+
+### New on Dec 20 (NHL, independent review)
+1. **The Novig list rests on the 5+ in-band record, which shows no edge (critical).**
+   - Sources: `novig/novig_post.py`, `majority/grade_majority.py:282-286`, `site/build_site.py`.
+   - The ROI figures in `novig_post.py`'s header (+3.7% at DK prices, +11.4% at no-vig) don't reproduce on the current data.
+   - Resting orders at fair minus 2 points mostly fill when news has moved against you.
+   - Fix: keep it paper, or 1-contract size at most, until a pre-registered forward window shows the 95% range above 0.
+2. **A failed morning refresh would go unnoticed (important).**
+   - `predict.py` has no freshness check on `data/s2026.pkl`.
+   - In a simulation, a missed 3-day refresh after the manual drop moved P(over) up to 5.8 pts and flipped 13% of champion votes.
+   - The challenger's stale flag has been stuck on since Dec 18 (dead team endpoint).
+   - The sheet's fresh-data check now compares the file with itself.
+   - Fix: refuse or flag a pass when the game logs end more than 2 days before the slate.
+3. **Blocking went live before its own test could settle it (important).**
+   - The v6 test has about 15% power to confirm a −2.5%/SD effect.
+   - The adjustment already changed 32 of 330 champion votes and 2 of 24 5+ sides on Dec 19–20.
+   - "Champion c3ab760178" now names two predictors: raw before Dec 19, blocking-adjusted after.
+   - Fix: label the live predictor separately, such as c3ab760178+blk, and keep `mu_raw` for comparisons.
+4. **Pin gaps (important).**
+   - `capture.py`, `fetch.py`, `grade.py` and `window_pass.sh` aren't covered by `verify_freeze.py`.
+   - `grade.py` changed on Dec 18 to read `s2026.pkl`.
+5. **Neutral-site games (important).**
+   - `predict.py` matches games by home team only, so the Dec 20 CHI/OTT game (ESPN lists OTT as home, NHL lists CHI) was dropped.
+   - The puckline model gave home ice to ESPN's home team.
+   - Fix: match on the unordered team pair plus date.
+6. **Minor.**
+   - 40 graded actuals predate NHL corrections, and 11 of them flip the result. Regrade the last 3 days each morning.
+   - The paper-test graders don't stop at their sample-size target.
+   - v6's stated reason for the 25/75 blend weight doesn't reproduce exactly.
+
+### Carried over from Dec 14 (not rechecked)
 1. **A pinned NFL file was edited without a recorded amendment.**
    - `sidecars/spread_model/grade_shadow.py` is pinned in `prereg_2026_spread_PUBLISHED_20261124.yaml` and changed between Nov 29 and Dec 14.
    - The edit is a harmless dtype fix, but there's no note of it, and the weekly reports say no frozen hashes changed.
@@ -62,6 +107,8 @@ Units are 1u flat at the captured price. "Range" means a game-clustered 95% boot
 | Dec 6 | Rest test rebuilt after the NHL game endpoint started returning "Invalid filter" |
 | Dec 14 | NFL capture recovered: week 12 lost 14% of lines and week 13 lost 0%, after 79% and 58% in weeks 10–11 |
 | Dec 14 | NFL spread picks mostly before kickoff: 17 of 19 |
+| Dec 18 | NHL stats API skater endpoint dead (HTTP 400); `fetch.py` rebuilt from api-web plus TOI reports (validated on 19,079 rows), `grade.py` reads `s2026.pkl`, Dec 14–17 graded |
+| Dec 18–20 | Challenger v6 and the assists/points test locked before their forward windows; all pins verified on Dec 20 |
 
 ## Current results (paper)
 
@@ -70,6 +117,9 @@ Units are 1u flat at the captured price. "Range" means a game-clustered 95% boot
 | Majority list (4+ of 7), Nov 5–Dec 13 | 854-762, −79.3u, ROI −4.9% [−9.4%, −0.3%] |
 | Majority, 4 of 7 only | −78.4u |
 | Majority, 5+ of 7 in band | 156-129, +13.2u, ROI +4.6% [−7.5%, +16%] |
+| Majority, 5+ of 7 in band, through Dec 19 | 187-160, +9.5u, ROI +2.7% [−8.0%, +13.1%] |
+| Majority, 4 of 7 in band, through Dec 19 | ROI −8.0% [−13.8%, −2.6%] |
+| NFL yards props, weeks 5–13, model side at assumed −110 | 52.5% hit [49.7, 55.1]; receiving 54.8%, rushing 47.5% |
 | Champion lean, 5+ pt edge, in band, Oct 17–Nov 29 | 450-432, −25.7u |
 | Champion lean, same rule, Nov 30–Dec 13 | 121-89, +26.8u (season about break-even) |
 | Saves, pregame (from Dec 5) | 22-32, −13.1u |
