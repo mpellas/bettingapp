@@ -158,12 +158,65 @@ About 50 tests were run, so anything near p = 0.05 is probably chance.
 3. **NFL spread has no QB or injury inputs.** Its 5-point floor then selects games where the market knows more.
 4. **The puckline model treats the two teams' goals as independent.** That ignores empty-net goals.
 
+## Recommendations (Dec 20): how the NHL model gets better
+Tested on 5,477 champion player-games (Oct 17–Dec 19, 342 games), one line per player-game. Effects on shots are measured beyond the model's `mu_raw`, and effects on the over beyond DK no-vig at D. Intervals use a 400-draw game-clustered bootstrap. About 25 tests were run, so the bar is |z| ≥ 3.0. Nothing reached it.
+
+**Data: leave the features alone for now.**
+
+| Input | Effect on shots vs model | Verdict |
+| --- | --- | --- |
+| Opponent starts its backup goalie (post-game starters) | **+10.8% (+3.8 to +19.1)** after b2b and win-prob controls | Only lead; upper bound. Capture confirmed starters at D and test forward |
+| Today's PP1 / line slot / lineup changes (DailyFaceoff, D snapshot) | −1.1% / −0.3% per SD / ±2% | Nothing |
+| Linemates' shots/60 | −0.3% per SD | Nothing |
+| Opponent 5v5 or penalty-kill shot suppression, attempts, xGA (MoneyPuck) | within ±1.1% per SD | Nothing beyond `opp_sa_r20` |
+| Back-to-backs, travel of 2+ time zones | +1% to +5%, all ns | Weak |
+| DK moneyline / game total | +2.4% / −1.7% per SD, ns | Weak; v5-B tests it |
+| Arena scorer bias | −0.1% per SD; rink effects barely persist | Nothing |
+| DK line movement open to D | +0.25 pts vs D price, ns | Nothing |
+
+**Logic.**
+1. **Replace the 7-test vote with one blended probability:** `p = 0.25 × p_model_cal + 0.75 × DK no-vig`.
+   - A walk-forward model built on the seven votes is worse than DK (+0.0016 log loss).
+   - The 25/75 blend, calibrated on Oct 17–Nov 22 only, beats DK on Nov 23–Dec 19: −0.0012 [−0.0021, −0.0003].
+   - Sides it favors gain +0.22 pts of closing-line value [+0.16, +0.29]. That rises with the edge, from +0.07 (edge ≤ 2) to +0.44 (edge > 10).
+2. **Calibrate the mean:** log E[shots] = 0.11 + 0.86 × log(mu).
+   - The fit is stable across halves and improves second-half log loss by 0.0011.
+   - NB k (forward 21.6) is fine.
+   - Overs at the 3.5 line are overpriced by both the model and DK: actual 0.40 vs 0.43 / 0.46.
+3. **Price is the whole game.**
+   - DK's SOG hold is 7.4%, about 3.7 pts a side. The blend's typical edge is 0.9 pts.
+   - At DK's no-vig fair price, sides with a blend edge of at least 1 pt returned +5.9% [+1.8%, +9.7%] on 2,560 sides. Each point paid above fair costs about 2% ROI.
+   - Never bet DK's posted SOG price on this model.
+   - Fliff was worse than DK in 28 of 38 quotes.
+   - `novig_post.py` should use the blended p as fair, not DK no-vig.
+   - These are exploratory cuts (4 thresholds, 2 calibrations), so treat +5.9% as a hypothesis.
+4. **Sizing:**
+   - Flat minimum stakes until a forward test passes.
+   - Then quarter Kelly on the blended edge, capped at 1% per side, 2% per game and 5% per day.
+5. **Testing:**
+   - Make closing-line value the primary metric. About 72 sides detect +0.5 pts, while ROI needs about 2,900 bets to detect +5%.
+   - Freeze rule, code hash, price source, start date and N.
+   - Kill rule: stop if CLV's upper bound is below 0 after 150 sides.
+
+**Top 5 next steps.**
+
+| # | Step | Value | Effort |
+| --- | --- | --- | --- |
+| 1 | Pre-register "blended probability + near-fair price" as the only money rule; retire the 5-of-7 vote for money | Highest: only out-of-sample win over DK, positive CLV | Low |
+| 2 | Log every Novig quote, fill and close to measure the achievable price, and check adverse selection on resting orders | Very high: 1 pt of price ≈ 2% ROI | Medium |
+| 3 | Ship the mean recalibration plus a data-freshness guard as a newly named champion version (e.g. `c3ab760178+cal1`) | Medium | Low |
+| 4 | Capture confirmed starting goalies at D and run one pre-registered opponent-backup test (pass: lower bound > 0 after 150 backup starts) | Medium | Medium |
+| 5 | Stop feature-hunting and vote expansion. Take blocking out of the live mean until v6 ends, or keep it labeled | Medium: protects against fooling ourselves | Low |
+
+Item 5's blocking change is the owner's call. Blocking went live on Dec 18 at his request. It moves picks little, because picks weight the books at 95%, but it does change the 7-test votes.
+
 ## Retraining
 - Retraining is pre-registered in `nhl-sog/prereg/RETRAIN_PLAN_2026-27.md` (PR #3).
 - Two retrains only: data through Jan 31, 2027, and after the regular season.
 - Same recipe, trained in a scratch copy, tested forward against the champion. Nothing is retrained because of results.
 
 ## Method and scripts
+- Dec 20: the independent review re-ran the frozen fits, pins, the majority grader and 101 live box-score spot checks. It also ran the residual tests above. These were one-off pandas/numpy runs over `nhl-sog/picks/`, `graded/`, `majority/`, `data/s2026.pkl`, the challenger and points_test logs and the MoneyPuck cache, with read-only access to the repo.
 - `scripts/missing_scan.py <repo_root>` lists local imports and script names that don't resolve to a file in the repo.
 - `scripts/test_team_dedupe.py nhl-sog/models_extra/fetch_extra_stats.py` runs the team de-duplication unchanged against a mocked two-rows-per-game API.
 - Statistics are one-off pandas runs over `nhl-sog/graded/`, `nhl-sog/sheets/`, `nhl-sog/majority/graded_sides.csv`, `nhl-sog/models_extra/`, `nhl-sog/oddspapi_test/score/` and `nfl-props/data/track/`.

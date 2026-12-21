@@ -1,0 +1,198 @@
+[2026-12-20 13:00:06 PT] window pass 20261220 tag 1300 (dry_run=0 fliff=1)
+[2026-12-20 13:00:06 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (56 files, lock written 2026-12-19T04:25:46+00:00)
+[2026-12-20 13:00:06 PT] STEP predict: python3 predict.py 20261220 --window-only --hhmm 1300
+kept unchanged (already scored by an earlier pass): Dallas Stars at Winnipeg Jets; Philadelphia Flyers at Boston Bruins; Tampa Bay Lightning at Detroit Red Wings; Los Angeles Kings at Buffalo Sabres; Dallas Stars at Winnipeg Jets
+window check at 13:00 PT
+  Nashville Predators at New Jersey Devils: IN WINDOW (180 min to drop, D snapshot 180 min out)
+  New York Rangers at New York Islanders: IN WINDOW (180 min to drop, D snapshot 180 min out)
+  Anaheim Ducks at Edmonton Oilers: IN WINDOW (180 min to drop, D snapshot 180 min out)
+picks/20261220_D.csv merged: 3 game(s) written, 4 game(s) kept byte-identical
+picks/20261220_D_1300.csv 46 lines; 0 with blended EV>0
+               player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+       Steven Stamkos   2.5 +130  -175    0.406 2.317         0.404   -0.067    -0.066 F_top6+PP1           0.949               
+        Ryan O'Reilly   1.5 -120  -110    0.510 1.729         0.507   -0.065    -0.064 F_top6+PP1           0.949               
+           Roman Josi   2.5 -110  -120    0.490 2.903         0.542   -0.060    -0.070      D+PP1           0.980               
+      Dougie Hamilton   2.5 +110  -150    0.442 2.324         0.406   -0.075    -0.068          D           1.012               
+Jonathan Marchessault   1.5 -185  +135    0.604 2.302         0.654   -0.066    -0.075 F_top6+PP1           0.949               
+       Filip Forsberg   2.5 -130  -105    0.525 3.212         0.605   -0.065    -0.080 F_top6+PP1           0.949               
+         Connor Brown   1.5 -145  +105    0.548 1.699         0.498   -0.078    -0.069 F_top6+PP1           1.038               
+       Evan Rodrigues   1.5 -115  -120    0.495 1.822         0.534   -0.071    -0.078     F_top6           1.052               
+           Timo Meier   2.5 -135  +100    0.535 3.334         0.629   -0.061    -0.079 F_top6+PP1           1.038               
+        Nico Hischier   2.5 +120  -165    0.422 2.422         0.430   -0.071    -0.072 F_top6+PP1           1.038               
+         Jesper Bratt   1.5 -140  +105    0.545 1.966         0.573   -0.064    -0.069     F_top6           1.052               
+          Jack Hughes   3.5 +125  -170    0.414 3.643         0.483   -0.061    -0.075 F_top6+PP1           1.038               
+       Mavrik Bourque   1.5 -155  +115    0.566 1.797         0.527   -0.071    -0.064     F_top6           0.945               
+     Luke Evangelista   1.5 -165  +120    0.578 1.911         0.559   -0.073    -0.069     F_top6           1.052               
+          Luke Hughes   2.5 +105  -145    0.452 2.386         0.421   -0.077    -0.071      D+PP1           1.017               
+      Arseny Gritsyuk   2.5 +130  -175    0.406 2.156         0.363   -0.071    -0.063     F_top6           1.052               
+       Brayden Schenn   1.5 +100  -135    0.465 1.921         0.561   -0.060    -0.078     F_top6           0.995               
+       Mika Zibanejad   1.5 -175  +130    0.594 2.596         0.714   -0.057    -0.080 F_top6+PP1           1.031               
+          J.T. Miller   1.5 -190  +140    0.611 2.532         0.702   -0.060    -0.078 F_top6+PP1           1.031               
+            Bo Horvat   2.5 -175  +130    0.594 3.009         0.564   -0.069    -0.063 F_top6+PP1           1.000               
+        Mathew Barzal   2.5 +115  -155    0.434 2.416         0.429   -0.068    -0.068 F_top6+PP1           1.000               
+      Matias Maccelli   1.5 +105  -145    0.452 1.497         0.435   -0.075    -0.072 F_top6+PP1           1.000               
+      Pavel Dorofeyev   2.5 +105  -140    0.455 2.649         0.484   -0.063    -0.069  F_3rd+PP1           1.039               
+           Tye Kartye   1.5 -125  -110    0.515 1.876         0.549   -0.070    -0.077     F_top6           1.030               
+    Alexis Lafreniere   2.5 +125  -165    0.416 2.497         0.448   -0.059    -0.065 F_top6+PP1           1.031               
+        Emil Heineman   1.5 -120  -110    0.510 1.773         0.520   -0.064    -0.066     F_top6           0.995               
+          Will Cuylle   1.5 -170  +125    0.586 2.186         0.628   -0.066    -0.074     F_top6           1.030               
+       Gabe Perreault   1.5 -105  -125    0.480 1.908         0.558   -0.056    -0.070 F_top6+PP1           1.031               
+     Matthew Schaefer   3.5 -115  -115    0.500 3.527         0.461   -0.069    -0.062      D+PP1           1.054               
+         Alex Killorn   1.5 +100  -140    0.462 1.478         0.430   -0.080    -0.074     F_top6           0.986               
+      Mikael Granlund   1.5 -160  +115    0.570 1.881         0.550   -0.076    -0.072 F_top6+PP1           0.972               
+       Mattias Ekholm   1.5 +100  -135    0.465 1.814         0.532   -0.063    -0.075          D           0.963               
+  Ryan Nugent-Hopkins   1.5 -120  -115    0.505 1.869         0.547   -0.070    -0.078 F_top6+PP1           0.968               
+       Leon Draisaitl   2.5 -160  +115    0.570 3.253         0.613   -0.071    -0.079 F_top6+PP1           0.968               
+      Kasperi Kapanen   1.5 +130  -180    0.404 1.384         0.399   -0.073    -0.072 F_top6+PP1           0.968               
+       Connor McDavid   2.5 -130  -105    0.525 3.243         0.611   -0.064    -0.080 F_top6+PP1           0.968               
+        Ryan Poehling   1.5 +115  -155    0.434 1.390         0.401   -0.072    -0.065     F_top6           0.986               
+        Evan Bouchard   2.5 +100  -140    0.462 2.503         0.450   -0.078    -0.076      D+PP1           0.967               
+     Vasily Podkolzin   1.5 -125  -105    0.520 1.534         0.447   -0.070    -0.056     F_top6           0.963               
+      Jackson LaCombe   1.5 +145  -200    0.380 1.152         0.319   -0.077    -0.065      D+PP1           0.956               
+          Colton Dach   1.5 +110  -145    0.446 1.348         0.386   -0.070    -0.059      F_3rd           1.055               
+      Cutter Gauthier   3.5 -150  +110    0.558 3.357         0.426   -0.082    -0.057 F_top6+PP1           0.972               
+       Tristan Luneau   1.5 +110  -150    0.442 1.368         0.393   -0.076    -0.067          D           0.954               
+         Leo Carlsson   1.5 -180  +135    0.602 1.975         0.576   -0.066    -0.061 F_top6+PP1           0.972               
+     Beckett Sennecke   2.5 -120  -115    0.505 2.539         0.459   -0.079    -0.070 F_top6+PP1           0.972               
+        Stian Solberg   1.5 -125  -110    0.515 1.556         0.455   -0.079    -0.068          D           0.954               
+[2026-12-20 13:00:12 PT] STEP challenger: python3 challenger/predict_challenger.py 20261220 --window-only --picks picks/20261220_D_1300.csv
+/home/claude/bettingapp/nhl-sog/challenger/shadow/20261220_D_3386583f18.csv merged: 3 game(s) written, 4 kept byte-identical
+/home/claude/bettingapp/nhl-sog/challenger/shadow/20261220_D_3386583f18_1300.csv 46 lines; skipped []  ; STALE INPUTS
+[2026-12-20 13:00:20 PT] STEP challenger_v5: python3 challenger_v5/score_v5.py 20261220 1300
+challenger v5 20261220_1300: 46 new lines, 3 games; moneyline found for 45; all before puck drop: True
+[2026-12-20 13:00:21 PT] STEP challenger_v6: python3 challenger_v6/score_v6.py 20261220 1300
+challenger v6 20261220_1300: 46 new lines, 3 games; moneyline 45, opp blocks 45; all before puck drop: True
+[2026-12-20 13:00:22 PT] STEP points_test: python3 points_test/score_pt.py 20261220 1300
+points test 20261220_1300: 98 new lines (49 points, 49 assists), 3 games; opp defense 98; all before puck drop: True
+[2026-12-20 13:00:24 PT] STEP shop_gate: python3 shop_gate.py 20261220 D_1300
+picks/20261220_D_1300_GATE.csv 46 lines; 8 vetoed; 0 leans; 38 pass veto; 0 DK-listable
+          player                                   game  line       slot ev_base ev_now pp_base pp_now  pick                                                                                                                                               shop_veto
+  Brayden Schenn New York Rangers at New York Islanders   1.5     F_top6      f2     f2     pp2    pp2   NaN                                                                                               lineup stale >12h, disagrees with last game (not dressed)
+       Bo Horvat New York Rangers at New York Islanders   2.5 F_top6+PP1      f1     f1     pp1    pp1   NaN                                                                   dfo_dtd;gtd;espn_day-to-day;lineup stale >12h, disagrees with last game (not dressed)
+   Mathew Barzal New York Rangers at New York Islanders   2.5 F_top6+PP1      f1     f1     pp1    pp1   NaN                                                                                               lineup stale >12h, disagrees with last game (not dressed)
+ Matias Maccelli New York Rangers at New York Islanders   1.5 F_top6+PP1      f4     f4     pp1    pp1   NaN                                                                                               lineup stale >12h, disagrees with last game (not dressed)
+ Pavel Dorofeyev New York Rangers at New York Islanders   2.5  F_3rd+PP1      f2     f2     pp2    pp2   NaN dfo_dtd;gtd;lineup: off PP1, today pp2; role changed (mixed: history F_3rd+PP1, today f2/pp2);lineup stale >12h, disagrees with last game (not dressed)
+   Emil Heineman New York Rangers at New York Islanders   1.5     F_top6      f2     f2     pp2    pp2   NaN                                                                                               lineup stale >12h, disagrees with last game (not dressed)
+  Gabe Perreault New York Rangers at New York Islanders   1.5 F_top6+PP1     NaN    NaN     NaN    NaN   NaN                                                                                                                                         gate_unverified
+Matthew Schaefer New York Rangers at New York Islanders   3.5      D+PP1      d1     d1     pp2    pp2   NaN                                                                                               lineup stale >12h, disagrees with last game (not dressed)
+role_change: {'demotion': 8, 'mixed': 1, 'promotion': 1}
+               player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                     role_reason
+Jonathan Marchessault   1.5 F_top6+PP1     f3    pp1   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6+PP1, today f3/pp1)
+       Evan Rodrigues   1.5     F_top6     f3    NaN   NaN            True            False   lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/no_pp)
+         Jesper Bratt   1.5     F_top6     f3    pp2   NaN            True            False     lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+      Matias Maccelli   1.5 F_top6+PP1     f4    pp1   NaN            True            False lineup: below recent top-6, today f4; role changed (demotion: history F_top6+PP1, today f4/pp1)
+      Pavel Dorofeyev   2.5  F_3rd+PP1     f2    pp2   NaN            True             True               lineup: off PP1, today pp2; role changed (mixed: history F_3rd+PP1, today f2/pp2)
+          Will Cuylle   1.5     F_top6     f3    pp2   NaN            True            False     lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+     Matthew Schaefer   3.5      D+PP1     d1    pp2   NaN            True            False                lineup: off PP1, today pp2; role changed (demotion: history D+PP1, today d1/pp2)
+      Kasperi Kapanen   1.5 F_top6+PP1     f2    pp2   NaN            True            False           lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f2/pp2)
+        Ryan Poehling   1.5     F_top6     f3    pp2   NaN            True            False     lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+          Colton Dach   1.5      F_3rd     f2    pp2   NaN           False             True                                           role changed (promotion: history F_3rd, today f2/pp2)
+[2026-12-20 13:00:33 PT] STEP recent_form: python3 recent_form.py picks/20261220_D_1300.csv
+                   player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0          Steven Stamkos   2.5    0.406      2.314          0.408              True           0.592              False
+1           Ryan O'Reilly   1.5    0.510      1.602          0.476             False           0.524               True
+2              Roman Josi   2.5    0.490      3.403          0.661              True           0.339              False
+3         Dougie Hamilton   2.5    0.442      2.001          0.324             False           0.676               True
+4   Jonathan Marchessault   1.5    0.604      2.825          0.773              True           0.227              False
+5          Filip Forsberg   2.5    0.525      3.471          0.674              True           0.326              False
+6            Connor Brown   1.5    0.548      2.395          0.691              True           0.309              False
+7          Evan Rodrigues   1.5    0.495      1.405          0.410             False           0.590               True
+8              Timo Meier   2.5    0.535      2.138          0.361             False           0.639               True
+9           Nico Hischier   2.5    0.422      2.662          0.497              True           0.503              False
+10           Jesper Bratt   1.5    0.545      1.086          0.296             False           0.704               True
+11            Jack Hughes   3.5    0.414      3.407          0.443              True           0.557              False
+12         Mavrik Bourque   1.5    0.566      2.434          0.699              True           0.301              False
+13       Luke Evangelista   1.5    0.578      1.927          0.574             False           0.426               True
+14            Luke Hughes   2.5    0.452      3.112          0.601              True           0.399              False
+15        Arseny Gritsyuk   2.5    0.406      2.745          0.517              True           0.483              False
+16         Brayden Schenn   1.5    0.465      2.083          0.616              True           0.384              False
+17         Mika Zibanejad   1.5    0.594      2.034          0.603              True           0.397              False
+18            J.T. Miller   1.5    0.611      1.896          0.565             False           0.435               True
+19              Bo Horvat   2.5    0.594      2.477          0.450             False           0.550               True
+20          Mathew Barzal   2.5    0.434      2.303          0.405             False           0.595               True
+21        Matias Maccelli   1.5    0.452      1.223          0.346             False           0.654               True
+22        Pavel Dorofeyev   2.5    0.455      2.839          0.540              True           0.460              False
+23             Tye Kartye   1.5    0.515      2.067          0.612              True           0.388              False
+24      Alexis Lafreniere   2.5    0.416      2.814          0.534              True           0.466              False
+25          Emil Heineman   1.5    0.510      2.431          0.698              True           0.302              False
+26            Will Cuylle   1.5    0.586      2.644          0.741              True           0.259              False
+27         Gabe Perreault   1.5    0.480      1.753          0.523              True           0.477              False
+28       Matthew Schaefer   3.5    0.500      3.614          0.488             False           0.512               True
+29           Alex Killorn   1.5    0.462      1.118          0.307             False           0.693               True
+30        Mikael Granlund   1.5    0.570      1.115          0.307             False           0.693               True
+31         Mattias Ekholm   1.5    0.465      2.999          0.801              True           0.199              False
+32    Ryan Nugent-Hopkins   1.5    0.505      1.770          0.528              True           0.472              False
+33         Leon Draisaitl   2.5    0.570      3.460          0.672              True           0.328              False
+34        Kasperi Kapanen   1.5    0.404      2.103          0.621              True           0.379              False
+35         Connor McDavid   2.5    0.525      2.991          0.575              True           0.425              False
+36          Ryan Poehling   1.5    0.434      1.555          0.461              True           0.539              False
+37          Evan Bouchard   2.5    0.462      2.880          0.549              True           0.451              False
+38       Vasily Podkolzin   1.5    0.520      2.163          0.636              True           0.364              False
+39        Jackson LaCombe   1.5    0.380      0.527          0.099             False           0.901               True
+40            Colton Dach   1.5    0.446      1.243          0.353             False           0.647               True
+41        Cutter Gauthier   3.5    0.558      3.843          0.535             False           0.465               True
+42         Tristan Luneau   1.5    0.442      1.203          0.339             False           0.661               True
+43           Leo Carlsson   1.5    0.602      2.216          0.649              True           0.351              False
+44       Beckett Sennecke   2.5    0.505      3.196          0.619              True           0.381              False
+45          Stian Solberg   1.5    0.515      1.864          0.556              True           0.444              False
+[2026-12-20 13:00:34 PT] STEP build_sheet: python3 build_sheet.py picks/20261220_D_1300.csv picks/20261220_D_1300_GATE.csv sheets/20261220_D_1300_picks.xlsx --post picks/20261220_1300_post.txt
+post text -> picks/20261220_1300_post.txt
+             player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+10   Filip Forsberg   OVER   2.5           -112    0.605    0.525     0.674  Fliff check     
+22      Jack Hughes   OVER   3.5            140    0.483    0.414     0.443  Fliff check     
+62   Mattias Ekholm   OVER   1.5            114    0.532    0.465     0.801  Fliff check     
+70   Connor McDavid   OVER   2.5           -112    0.611    0.525     0.575  Fliff check     
+79  Jackson LaCombe  UNDER   1.5           -165    0.681    0.620     0.901  Fliff check     
+status
+Skipped        87
+Fliff check     5
+[2026-12-20 13:00:47 PT] STEP fliff_prices: python3 fliff_prices.py 20261220 picks/20261220_1300_post.txt
+Fliff prices, NHL shots on goal, 20261220 (1:00 PM PT):
+- Filip Forsberg OVER 2.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Jack Hughes OVER 3.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Mattias Ekholm OVER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Connor McDavid OVER 2.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Jackson LaCombe UNDER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+Credits: 6 of 10 used today; 259 remaining on the account.  csv -> ./fliff_prices/20261220_1300.csv
+[2026-12-20 13:00:48 PT] STEP majority_flags: python3 majority/majority_flags.py 20261220 1300
+Majority list 20261220_1300: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from 2026-12-07.
+
+5 or more of 7: 9 sides
+- Alex Killorn (ANA) UNDER 1.5, Anaheim Ducks at Edmonton Oilers, 5 of 7, DK -140 [flags: HOT]
+- Jack Hughes (NJD) OVER 3.5, Nashville Predators at New Jersey Devils, 5 of 7, DK +125 [flags: GAME4; CLEAN]
+- Jonathan Marchessault (NSH) OVER 1.5, Nashville Predators at New Jersey Devils, 5 of 7, DK -185 [flags: HOT, GAME4]
+- Nico Hischier (NJD) OVER 2.5, Nashville Predators at New Jersey Devils, 5 of 7, DK +120 [flags: O25(F), GAME4]
+- Timo Meier (NJD) OVER 2.5, Nashville Predators at New Jersey Devils, 5 of 7, DK -135 [flags: O25(F), MODEL_AHEAD, GAME4]
+- Alexis Lafreniere (NYR) OVER 2.5, New York Rangers at New York Islanders, 7 of 7, DK +125 [flags: O25(F), GAME4]
+- J.T. Miller (NYR) OVER 1.5, New York Rangers at New York Islanders, 6 of 7, DK -190 [flags: MODEL_AHEAD, GAME4]
+- Emil Heineman (NYI) OVER 1.5, New York Rangers at New York Islanders, 5 of 7, DK -120 [flags: HOT, GAME4]
+- Mika Zibanejad (NYR) OVER 1.5, New York Rangers at New York Islanders, 5 of 7, DK -175 [flags: HOT, MODEL_AHEAD, GAME4]
+
+4 of 7 (logged only, not a lean): 14 sides
+- Connor McDavid (EDM) OVER 2.5, Anaheim Ducks at Edmonton Oilers, 4 of 7, DK -130 [flags: O25(F); 4 of 7: logged only, not a lean]
+- Jackson LaCombe (ANA) UNDER 1.5, Anaheim Ducks at Edmonton Oilers, 4 of 7, DK -200 [flags: HOT; 4 of 7: logged only, not a lean]
+- Mattias Ekholm (EDM) OVER 1.5, Anaheim Ducks at Edmonton Oilers, 4 of 7, DK +100 [flags: HOT; 4 of 7: logged only, not a lean]
+- Mikael Granlund (ANA) UNDER 1.5, Anaheim Ducks at Edmonton Oilers, 4 of 7, DK +115 [flags: HOT; 4 of 7: logged only, not a lean]
+- Ryan Nugent-Hopkins (EDM) OVER 1.5, Anaheim Ducks at Edmonton Oilers, 4 of 7, DK -120 [4 of 7: logged only, not a lean]
+- Tristan Luneau (ANA) UNDER 1.5, Anaheim Ducks at Edmonton Oilers, 4 of 7, DK -150 [4 of 7: logged only, not a lean]
+- Evan Rodrigues (NJD) OVER 1.5, Nashville Predators at New Jersey Devils, 4 of 7, DK -115 [flags: MODEL_AHEAD, GAME4; 4 of 7: logged only, not a lean]
+- Filip Forsberg (NSH) OVER 2.5, Nashville Predators at New Jersey Devils, 4 of 7, DK -130 [flags: O25(F), HOT, GAME4; 4 of 7: logged only, not a lean]
+- Roman Josi (NSH) OVER 2.5, Nashville Predators at New Jersey Devils, 4 of 7, DK -110 [flags: O25(D), HOT, GAME4; 4 of 7: logged only, not a lean]
+- Ryan O'Reilly (NSH) UNDER 1.5, Nashville Predators at New Jersey Devils, 4 of 7, DK -110 [flags: GAME4; 4 of 7: logged only, not a lean]
+- Gabe Perreault (NYR) OVER 1.5, New York Rangers at New York Islanders, 4 of 7, DK -105 [flags: GAME4; 4 of 7: logged only, not a lean]
+- Pavel Dorofeyev (NYR) OVER 2.5, New York Rangers at New York Islanders, 4 of 7, DK +105 [flags: O25(F), HOT, GAME4; 4 of 7: logged only, not a lean]
+- Tye Kartye (NYR) OVER 1.5, New York Rangers at New York Islanders, 4 of 7, DK -125 [flags: GAME4; 4 of 7: logged only, not a lean]
+- Will Cuylle (NYR) OVER 1.5, New York Rangers at New York Islanders, 4 of 7, DK -170 [flags: HOT, GAME4; 4 of 7: logged only, not a lean]
+
+[wrote /home/claude/bettingapp/nhl-sog/picks/20261220_1300_majority_flags.txt; logged to /home/claude/bettingapp/nhl-sog/majority/flags_log.csv]
+[2026-12-20 13:00:48 PT] STEP novig_post: python3 novig/novig_post.py 20261220 1300
+Novig list 20261220_1300: 5+ of 7 sides, DK -150 or better. Prices in both Novig formats: multiplier (x = dollars back per $1; HIGHER is better for you) and precise percentage (price per $1 payout; LOWER is better for you). Post = resting order at fair minus 2 pts; take any offer at fair or better; never worse than DK. UNDER 1.5 = the "fewer than 2" side; OVER 1.5 = "2+".
+- Alex Killorn UNDER 1.5 (Anaheim Ducks at Edmonton Oilers, 5 of 7): post at 1.93x / 51.8% | take at 1.86x / 53.8% or better | DK 1.71x / 58.3% (-140)
+- Jack Hughes OVER 3.5 (Nashville Predators at New Jersey Devils, 5 of 7): post at 2.54x / 39.4% | take at 2.42x / 41.4% or better | DK 2.25x / 44.4% (+125)
+- Nico Hischier OVER 2.5 (Nashville Predators at New Jersey Devils, 5 of 7): post at 2.49x / 40.2% | take at 2.37x / 42.2% or better | DK 2.20x / 45.5% (+120)
+- Timo Meier OVER 2.5 (Nashville Predators at New Jersey Devils, 5 of 7): post at 1.94x / 51.5% | take at 1.87x / 53.5% or better | DK 1.74x / 57.4% (-135)
+- Alexis Lafreniere OVER 2.5 (New York Rangers at New York Islanders, 7 of 7): post at 2.52x / 39.6% | take at 2.40x / 41.6% or better | DK 2.25x / 44.4% (+125)
+- Emil Heineman OVER 1.5 (New York Rangers at New York Islanders, 5 of 7): post at 2.04x / 49.0% | take at 1.96x / 51.0% or better | DK 1.83x / 54.5% (-120)
+Outside band, skip: Jonathan Marchessault OVER 1.5 (DK -185); J.T. Miller OVER 1.5 (DK -190); Mika Zibanejad OVER 1.5 (DK -175)
+[2026-12-20 13:00:48 PT] DONE: picks picks/20261220_D_1300.csv, gate picks/20261220_D_1300_GATE.csv, sheet sheets/20261220_D_1300_picks.xlsx, post picks/20261220_1300_post.txt

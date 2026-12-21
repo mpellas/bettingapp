@@ -112,3 +112,17 @@ Confirmed from `data/track/2026_wk09.summary.json`, `data/track/2026_wk10.summar
 Weeks 10 and 11 each exceed the prereg kill criterion of 20% of lines voided for missing closes. Two such weeks mean "stop and fix capture." This entry records the user's decision to keep publishing lists and nightly grades while that fix is underway, and to keep weeks 9–11 out of any edge claims.
 
 - Nov 29, 2026 5:14 PM PT: refreshed data/cache/schedules.parquet from nflverse nfldata games.csv (same 7,548 rows and columns; backup schedules.parquet.bak_20261129). The stale Nov 26 cache had wrong week 12 kickoffs (LV@CLE 1:00 PM ET vs actual 8:20 PM ET; TEN@JAX; NE@LAC), which made snaplines void LV@CLE lines as kickoff_moved (found by Tester2). Data cache only; no frozen file, price or close changed.
+
+## 2026-12-20 Sun week 15: cloud session runs NFL captures, pregame and paper picks (user: "run nfl and nhl today like normal")
+- nflverse data refreshed (data_version e7d29721). Raw snapshot JSON for Dec 9-14 unpacked from the per-day archives; 16 week-15 capture rows (Dec 14 10:05 AM PT box pass) have no raw files here, so snaplines/pregame run unchanged via a wrapper that hands them a capture log limited to rows with raw files (affects only those old rows, not D/C for today).
+- 6:31 AM PT capture: 267 lines (26 pass, 79 rush, 162 rec). Pregame file pregame_20261220T143442Z (283 D lines) written at 6:34 AM as a floor; the official one follows the 6:55 D capture.
+- Schedule: D 6:55 / 10:02 / 10:22 / 2:15, C windows before 10:00, 1:05-1:25 and 5:20, price-shop 8:50 and 11:50 (Odds API, floor 250). MNF (NE@KC) not covered unless asked.
+- 2026-12-20 6:55 AM PT D capture (267 lines); 7:01 AM D-LOCK for the eight 10:00 AM games: D = 6:55:23 capture for all 8, pregame_20261220T150137Z, spread model 5 new paper picks, totals 0; catchup 0 missed.
+- 2026-12-20 8:51 AM PT NFL price-shop pass (cloud run) for the 10:00 AM games: 35 candidates analyzed, final list 0 (no blended EV>0).
+- 2026-12-20 NFL C window for the 10:00 AM games: captures 9:42, 9:47, 9:52, 9:57 AM PT (all inside the 30-min window).
+- 2026-12-20 10:02 AM PT capture (D for NYJ@ARI 1:05 PM): 102 lines.
+- 2026-12-20 10:22 AM PT D capture; 10:26 AM D-LOCK for NYJ@ARI (D 10:02), DAL@LAR and DEN@LV (D 10:22): pregame_20261220T182641Z, spread model 2 new paper picks, totals 0; catchup 0 missed.
+- 2026-12-20 11:51 AM PT NFL price-shop pass (cloud run) for the 1:05/1:25 PM games: 11 candidates, final list 0; 9 credits, 262 left.
+- 2026-12-20 NFL C window for 1:05/1:25 games: captures 12:40, 12:45, 12:50, 12:56, 1:02, 1:07, 1:12, 1:17, 1:22 PM PT.
+- 2026-12-20 2:15 PM PT D capture; 2:21 PM D-LOCK for DET@MIN (D 2:15): pregame_20261220T222133Z, spread 1 new paper pick, totals 0; catchup 0 missed.
+- 2026-12-20 SNF C window: captures 4:52, 4:57, 5:02, 5:07, 5:12 PM PT. Nothing to grade tonight (track week 15 runs after MNF).

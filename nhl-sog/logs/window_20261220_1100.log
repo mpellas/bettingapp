@@ -1,0 +1,122 @@
+[2026-12-20 11:00:31 PT] window pass 20261220 tag 1100 (dry_run=0 fliff=1)
+[2026-12-20 11:00:31 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (56 files, lock written 2026-12-19T04:25:46+00:00)
+[2026-12-20 11:00:31 PT] STEP predict: python3 predict.py 20261220 --window-only --hhmm 1100
+kept unchanged (already scored by an earlier pass): Philadelphia Flyers at Boston Bruins
+window check at 11:00 PT
+  Dallas Stars at Winnipeg Jets: D snapshot 1499 min out (>240)
+  Tampa Bay Lightning at Detroit Red Wings: IN WINDOW (179 min to drop, D snapshot 180 min out)
+  Dallas Stars at Winnipeg Jets: IN WINDOW (179 min to drop, D snapshot 180 min out)
+picks/20261220_D.csv merged: 2 game(s) written, 1 game(s) kept byte-identical
+picks/20261220_D_1100.csv 25 lines; 0 with blended EV>0
+          player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+ Nikita Kucherov   3.5 +125  -170    0.414 2.818         0.314   -0.080    -0.061 F_top6+PP1           0.959               
+   Jake Guentzel   2.5 -125  -110    0.515 2.441         0.435   -0.081    -0.066 F_top6+PP1           0.959               
+Viktor Arvidsson   2.5 +105  -145    0.452 2.490         0.447   -0.074    -0.073 F_top6+PP1           0.926               
+   Brayden Point   1.5 -190  +140    0.611 2.243         0.641   -0.065    -0.071 F_top6+PP1           0.959               
+ Anthony Cirelli   1.5 -115  -120    0.495 1.367         0.393   -0.084    -0.065     F_top6           0.971               
+  Alex DeBrincat   3.5 +125  -170    0.414 3.385         0.432   -0.067    -0.070 F_top6+PP1           0.926               
+   Moritz Seider   1.5 -190  +140    0.611 2.233         0.639   -0.065    -0.070      D+PP1           0.976               
+   Lucas Raymond   2.5 +120  -165    0.422 2.267         0.392   -0.075    -0.069 F_top6+PP1           0.926               
+   Emmitt Finnie   1.5 -140  +105    0.545 1.756         0.515   -0.069    -0.063 F_top6+PP1           0.926               
+    Sam O'Reilly   1.5 +125  -170    0.414 1.173         0.326   -0.079    -0.062  F_3rd+PP1           0.956               
+      Jamie Benn   1.5 -115  -115    0.500 1.489         0.433   -0.071    -0.059      F_3rd           1.079               
+  Mark Scheifele   1.5 -175  +130    0.594 2.084         0.603   -0.066    -0.068 F_top6+PP1           0.936               
+  Josh Morrissey   1.5 -110  -125    0.485 1.826         0.535   -0.069    -0.078      D+PP1           0.948               
+     Kyle Connor   3.5 +110  -150    0.442 3.306         0.416   -0.074    -0.069 F_top6+PP1           0.936               
+     Roope Hintz   1.5 -185  +135    0.604 1.895         0.554   -0.073    -0.064 F_top6+PP1           0.983               
+      Neal Pionk   1.5 +120  -165    0.422 1.677         0.492   -0.064    -0.077          D           0.961               
+  Miro Heiskanen   1.5 -145  +110    0.554 1.954         0.570   -0.062    -0.065      D+PP1           1.021               
+ Gabriel Vilardi   1.5 -130  -105    0.525 1.568         0.458   -0.078    -0.065 F_top6+PP1           0.936               
+ Jason Robertson   3.5 +110  -150    0.442 3.138         0.381   -0.077    -0.066 F_top6+PP1           0.983               
+   Thomas Harley   1.5 -160  +115    0.570 1.882         0.551   -0.076    -0.072          D           1.055               
+   Cole Perfetti   2.5 +135  -180    0.398 1.761         0.261   -0.080    -0.053 F_top6+PP1           0.936               
+   Dawson Mercer   1.5 -110  -125    0.485 1.605         0.470   -0.075    -0.072     F_top6           0.938               
+  Wyatt Johnston   2.5 -135  +100    0.535 2.739         0.505   -0.072    -0.066 F_top6+PP1           0.983               
+      Arttu Hyry   1.5 -135  +100    0.535 1.469         0.427   -0.079    -0.059     F_top6           0.977               
+    Viggo Bjorck   1.5 +140  -195    0.387 1.188         0.331   -0.079    -0.068     F_top6           0.938               
+[2026-12-20 11:00:36 PT] STEP challenger: python3 challenger/predict_challenger.py 20261220 --window-only --picks picks/20261220_D_1100.csv
+/home/claude/bettingapp/nhl-sog/challenger/shadow/20261220_D_3386583f18.csv merged: 2 game(s) written, 1 kept byte-identical
+/home/claude/bettingapp/nhl-sog/challenger/shadow/20261220_D_3386583f18_1100.csv 25 lines; skipped []  ; STALE INPUTS
+[2026-12-20 11:00:43 PT] STEP challenger_v5: python3 challenger_v5/score_v5.py 20261220 1100
+challenger v5 20261220_1100: 25 new lines, 2 games; moneyline found for 25; all before puck drop: True
+[2026-12-20 11:00:44 PT] STEP challenger_v6: python3 challenger_v6/score_v6.py 20261220 1100
+challenger v6 20261220_1100: 25 new lines, 2 games; moneyline 25, opp blocks 25; all before puck drop: True
+[2026-12-20 11:00:45 PT] STEP points_test: python3 points_test/score_pt.py 20261220 1100
+points test 20261220_1100: 61 new lines (31 points, 30 assists), 2 games; opp defense 61; all before puck drop: True
+[2026-12-20 11:00:47 PT] STEP shop_gate: python3 shop_gate.py 20261220 D_1100
+picks/20261220_D_1100_GATE.csv 25 lines; 0 vetoed; 0 leans; 25 pass veto; 0 DK-listable
+Empty DataFrame
+Columns: [player, game, line, slot, ev_base, ev_now, pp_base, pp_now, pick, shop_veto]
+Index: []
+role_change: {'promotion': 2, 'demotion': 1}
+       player  line      slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                 role_reason
+ Sam O'Reilly   1.5 F_3rd+PP1     f2    pp1   NaN           False             True                                   role changed (promotion: history F_3rd+PP1, today f2/pp1)
+   Jamie Benn   1.5     F_3rd     f1    pp1   NaN           False             True                                       role changed (promotion: history F_3rd, today f1/pp1)
+Dawson Mercer   1.5    F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+[2026-12-20 11:00:52 PT] STEP recent_form: python3 recent_form.py picks/20261220_D_1100.csv
+              player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0    Nikita Kucherov   3.5    0.414      3.033          0.360             False           0.640               True
+1      Jake Guentzel   2.5    0.515      2.934          0.562              True           0.438              False
+2   Viktor Arvidsson   2.5    0.452      2.601          0.482              True           0.518              False
+3      Brayden Point   1.5    0.611      2.354          0.681              True           0.319              False
+4    Anthony Cirelli   1.5    0.495      1.213          0.342             False           0.658               True
+5     Alex DeBrincat   3.5    0.414      3.675          0.501              True           0.499              False
+6      Moritz Seider   1.5    0.611      3.621          0.876              True           0.124              False
+7      Lucas Raymond   2.5    0.422      2.110          0.353             False           0.647               True
+8      Emmitt Finnie   1.5    0.545      1.651          0.491             False           0.509               True
+9       Sam O'Reilly   1.5    0.414      1.270          0.363             False           0.637               True
+10        Jamie Benn   1.5    0.500      1.604          0.476             False           0.524               True
+11    Mark Scheifele   1.5    0.594      1.969          0.586             False           0.414               True
+12    Josh Morrissey   1.5    0.485      1.285          0.368             False           0.632               True
+13       Kyle Connor   3.5    0.442      3.524          0.468              True           0.532              False
+14       Roope Hintz   1.5    0.604      1.579          0.468             False           0.532               True
+15        Neal Pionk   1.5    0.422      1.608          0.478              True           0.522              False
+16    Miro Heiskanen   1.5    0.554      2.001          0.594              True           0.406              False
+17   Gabriel Vilardi   1.5    0.525      1.180          0.330             False           0.670               True
+18   Jason Robertson   3.5    0.442      4.149          0.595              True           0.405              False
+19     Thomas Harley   1.5    0.570      2.005          0.595              True           0.405              False
+20     Cole Perfetti   2.5    0.398      2.211          0.380             False           0.620               True
+21     Dawson Mercer   1.5    0.485      0.784          0.186             False           0.814               True
+22    Wyatt Johnston   2.5    0.535      3.556          0.689              True           0.311              False
+23        Arttu Hyry   1.5    0.535      1.330          0.384             False           0.616               True
+24      Viggo Bjorck   1.5    0.387      1.399          0.408              True           0.592              False
+[2026-12-20 11:00:52 PT] STEP build_sheet: python3 build_sheet.py picks/20261220_D_1100.csv picks/20261220_D_1100_GATE.csv sheets/20261220_D_1100_picks.xlsx --post picks/20261220_1100_post.txt
+post text -> picks/20261220_1100_post.txt
+             player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+9   Anthony Cirelli  UNDER   1.5           -104    0.607    0.505     0.658  Fliff check     
+30       Neal Pionk   OVER   1.5            136    0.492    0.422     0.478  Fliff check     
+47       Arttu Hyry  UNDER   1.5            113    0.573    0.465     0.616  Fliff check     
+status
+Skipped        47
+Fliff check     3
+[2026-12-20 11:01:04 PT] STEP fliff_prices: python3 fliff_prices.py 20261220 picks/20261220_1100_post.txt
+Fliff prices, NHL shots on goal, 20261220 (11:01 AM PT):
+- Anthony Cirelli UNDER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Neal Pionk OVER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Arttu Hyry UNDER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+Credits: 3 of 10 used today; 271 remaining on the account.  csv -> ./fliff_prices/20261220_1101.csv
+[2026-12-20 11:01:05 PT] STEP majority_flags: python3 majority/majority_flags.py 20261220 1100
+Majority list 20261220_1100: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from 2026-12-07.
+
+5 or more of 7: 5 sides
+- Cole Perfetti (WPG) UNDER 2.5, Dallas Stars at Winnipeg Jets, 6 of 7, DK -180 [flags: MODEL_AHEAD]
+- Dawson Mercer (WPG) UNDER 1.5, Dallas Stars at Winnipeg Jets, 5 of 7, DK -125 [CLEAN]
+- Gabriel Vilardi (WPG) UNDER 1.5, Dallas Stars at Winnipeg Jets, 5 of 7, DK -105 [CLEAN]
+- Nikita Kucherov (TBL) UNDER 3.5, Tampa Bay Lightning at Detroit Red Wings, 6 of 7, DK -170 [CLEAN]
+- Moritz Seider (DET) OVER 1.5, Tampa Bay Lightning at Detroit Red Wings, 5 of 7, DK -190 [flags: HOT]
+
+4 of 7 (logged only, not a lean): 5 sides
+- Jamie Benn (DAL) UNDER 1.5, Dallas Stars at Winnipeg Jets, 4 of 7, DK -115 [4 of 7: logged only, not a lean]
+- Josh Morrissey (WPG) OVER 1.5, Dallas Stars at Winnipeg Jets, 4 of 7, DK -110 [flags: MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Thomas Harley (DAL) OVER 1.5, Dallas Stars at Winnipeg Jets, 4 of 7, DK -160 [flags: HOT; 4 of 7: logged only, not a lean]
+- Viggo Bjorck (WPG) UNDER 1.5, Dallas Stars at Winnipeg Jets, 4 of 7, DK -195 [4 of 7: logged only, not a lean]
+- Sam O'Reilly (TBL) OVER 1.5, Tampa Bay Lightning at Detroit Red Wings, 4 of 7, DK +125 [4 of 7: logged only, not a lean]
+
+[wrote /home/claude/bettingapp/nhl-sog/picks/20261220_1100_majority_flags.txt; logged to /home/claude/bettingapp/nhl-sog/majority/flags_log.csv]
+[2026-12-20 11:01:05 PT] STEP novig_post: python3 novig/novig_post.py 20261220 1100
+Novig list 20261220_1100: 5+ of 7 sides, DK -150 or better. Prices in both Novig formats: multiplier (x = dollars back per $1; HIGHER is better for you) and precise percentage (price per $1 payout; LOWER is better for you). Post = resting order at fair minus 2 pts; take any offer at fair or better; never worse than DK. UNDER 1.5 = the "fewer than 2" side; OVER 1.5 = "2+".
+- Dawson Mercer UNDER 1.5 (Dallas Stars at Winnipeg Jets, 5 of 7): post at 2.02x / 49.5% | take at 1.94x / 51.5% or better | DK 1.80x / 55.6% (-125)
+- Gabriel Vilardi UNDER 1.5 (Dallas Stars at Winnipeg Jets, 5 of 7): post at 2.20x / 45.5% | take at 2.10x / 47.5% or better | DK 1.95x / 51.2% (-105)
+Outside band, skip: Cole Perfetti UNDER 2.5 (DK -180); Nikita Kucherov UNDER 3.5 (DK -170); Moritz Seider OVER 1.5 (DK -190)
+[2026-12-20 11:01:06 PT] DONE: picks picks/20261220_D_1100.csv, gate picks/20261220_D_1100_GATE.csv, sheet sheets/20261220_D_1100_picks.xlsx, post picks/20261220_1100_post.txt
