@@ -27,3 +27,6 @@ venv/
 nhl-sog/points_test/data/
 # Novig fills: private (member agreement bars redistributing Novig price data; repo is public)
 nhl-sog/novig/fills.csv
+
+# Slack webhook for #nhl-cards (box only; never commit)
+nhl-sog/data/secrets/
