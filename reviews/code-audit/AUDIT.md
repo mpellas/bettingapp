@@ -1,6 +1,6 @@
 # Code and process audit (current)
 
-**As of:** Dec 20, 2026, `main` at `2a37614f`. The Dec 20 update is an independent read-only review of the NHL side (model, blocking change, grading, majority rule, paper tests, data feeds). NFL items are carried over from Dec 14 and were not rechecked.
+**As of:** Dec 21, 2026 (improvement loop added; see Recommendations). The Dec 20 update is an independent read-only review of the NHL side (model, blocking change, grading, majority rule, paper tests, data feeds). NFL items are carried over from Dec 14 and were not rechecked.
 
 This is the only audit file. Each new audit replaces it, and earlier versions are in git history. Audits so far: Nov 11, Nov 20, Nov 22, Nov 28, Nov 29, Dec 14, Dec 20.
 
@@ -209,6 +209,29 @@ Tested on 5,477 champion player-games (Oct 17–Dec 19, 342 games), one line per
 | 5 | Stop feature-hunting and vote expansion. Take blocking out of the live mean until v6 ends, or keep it labeled | Medium: protects against fooling ourselves | Low |
 
 Item 5's blocking change is the owner's call. Blocking went live on Dec 18 at his request. It moves picks little, because picks weight the books at 95%, but it does change the 7-test votes.
+
+
+### Improvement loop (Dec 21)
+- **Daily:** `nhl-sog/ops/health_check.py` posts to #nhl-cards. It is read-only and runs on the box at no cost. It covers:
+  - data freshness and locks;
+  - yesterday's grading;
+  - the 5+ in-band record and the closing-line value of those sides;
+  - drift: 14-day predicted vs actual over rate by line, warning at 3 SE;
+  - a decision queue: paper tests at their target or end date, retrain R1, and weekly flags.
+- **Weekly (Mondays, run by the health check):** `nhl-sog/ops/weekly_report.py` covers:
+  - season calibration by line, position and shooter volume;
+  - 28-day log loss, model and 25/75 blend vs DK;
+  - weekly closing-line value for 5+ in-band sides and for blend-favored sides;
+  - a fixed list of 9 candidate inputs re-tested at |z| ≥ 3;
+  - paper-test standings.
+
+  Full tables go to `nhl-sog/reports/weekly/<date>.md`.
+- **`nhl-sog/IDEAS.md`** logs every idea, with its test, result and status (28 rows so far), plus the rules for promotion.
+- **First weekly run, through Dec 19:** no flags.
+  - Closing-line value: blend-favored sides +0.22 pts (+0.16 to +0.29, n 2,177); 5+ in-band sides +0.16 (−0.01 to +0.33).
+  - 28-day log loss vs DK: blend −0.0010 (−0.0020 to 0.0000), model +0.0001.
+  - Strongest candidate: home ice, shots +5.3% (z 2.2).
+- Reviews run only when the owner asks ("run a review"), at decision points.
 
 ## Retraining
 - Retraining is pre-registered in `nhl-sog/prereg/RETRAIN_PLAN_2026-27.md` (PR #3).

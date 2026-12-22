@@ -12,8 +12,13 @@ Checks:
   3. Yesterday's grading: graded/<date>.csv statuses and the majority list's graded sides.
   4. 5+ of 7 in band: W-L, units and ROI (game-clustered 95% range), season and last 7 days.
   5. Closing-line value of 5+ sides: DK no-vig at close minus at D, in points toward the side (same line only).
-  6. Paper tests: progress and interim primary comparison (from ../docs/data.json, built by site/build_site.py)."""
-import hashlib, json, os, subprocess, sys, datetime as dt, time, urllib.request
+  6. Drift: last 14 days, mean predicted over rate (model, DK) vs actual, by line; warns at |model - actual| >= 3 SE.
+  7. Paper tests: progress and interim primary comparison (from ../docs/data.json, built by site/build_site.py;
+     counted from the forward logs if that file is missing).
+  8. Decision queue: paper tests that reached their target or end date, retrain R1 (Feb 1), and flags from the latest
+     weekly report. Anything listed waits for the owner and a review; nothing changes automatically.
+On Mondays (PT) it then runs ops/weekly_report.py for the week just ended, once (skipped if that report exists)."""
+import glob, hashlib, json, os, subprocess, sys, datetime as dt, time, urllib.request
 import numpy as np, pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); os.chdir(ROOT)
@@ -117,18 +122,71 @@ try:
 except Exception as e:
     say(False, f'Majority record check failed ({type(e).__name__}: {e})')
 
-# 6. paper tests (from the site data built this morning)
+# 6. drift: last 14 days, predicted vs actual over rate by line
+try:
+    lo14 = (pd.Timestamp(iso(day)) - pd.Timedelta(days=13)).strftime('%Y%m%d'); fr = []
+    for f in sorted(glob.glob('graded/2026[01][0-9][0-9][0-9].csv')):
+        s = os.path.basename(f)[:8]
+        if lo14 <= s <= day: fr.append(pd.read_csv(f, usecols=lambda c: c in ('line', 'p_model_over', 'nv_over', 'actual', 'status')))
+    R = pd.concat(fr); R = R[(R.status == 'OK') & R.actual.notna()]
+    lines.append('*Drift, last 14 days* (over rate %: model / DK / actual):')
+    for ln in (1.5, 2.5, 3.5):
+        x = R[R.line == ln]
+        if len(x) < 30: continue
+        a, p, k = (x.actual > x.line).mean(), x.p_model_over.mean(), x.nv_over.mean(); z = (p - a) / np.sqrt(max(a * (1 - a), 1e-6) / len(x))
+        say(abs(z) < 3, f'Line {ln}: {p * 100:.1f} / {k * 100:.1f} / {a * 100:.1f} (n {len(x)})' + (f' · model off {(p - a) * 100:+.1f} pts (z {z:+.1f})' if abs(z) >= 3 else ''))
+except Exception as e:
+    say(False, f'Drift check failed ({type(e).__name__}: {e})')
+
+# 7. paper tests (from the site data built this morning; counted from the forward logs if it is missing)
+def count_test(name, folder, start):
+    t = dict(name=name, target_lines=1500, target_games=100, end='2027-01-31', lines=0, games=0)
+    f = os.path.join(folder, 'forward_log.csv')
+    if not os.path.exists(f): return t
+    L = pd.read_csv(f, dtype={'event': str}); L = L[(L.written_before_start.astype(str) == 'True') & (pd.to_datetime(L.scored_utc, utc=True) >= pd.Timestamp(start))]
+    gr = [pd.read_csv(f'graded/{s}.csv')[['nhl_id', 'gameId', 'line', 'status']] for s in sorted(L.slate.astype(str).unique()) if os.path.exists(f'graded/{s}.csv')]
+    if not gr: return t
+    M = L.merge(pd.concat(gr).drop_duplicates(['nhl_id', 'gameId', 'line']), on=['nhl_id', 'gameId', 'line'])
+    M = M[M.status == 'OK'].drop_duplicates(['nhl_id', 'gameId', 'line'])
+    return dict(t, lines=int(len(M)), games=int(M.gameId.nunique()))
+T = None
 try:
     D = json.load(open(os.path.join(os.path.dirname(ROOT), 'docs', 'data.json')))
-    upd = D.get('updated', '')[:10]
-    say(upd >= (pd.Timestamp(iso(day)) + pd.Timedelta(days=1)).strftime('%Y-%m-%d'), f'Site data updated {D.get("updated", "?")}')
+    say(D.get('updated', '')[:10] >= (pd.Timestamp(iso(day)) + pd.Timedelta(days=1)).strftime('%Y-%m-%d'), f'Site data updated {D.get("updated", "?")}')
+    T = D.get('tests', [])
+except Exception as e:
+    say(False, f'Site data missing ({type(e).__name__}); run site/build_site.py after the graders')
+    try:
+        T = [count_test('Challenger v5', 'challenger_v5', '2026-12-18T21:00:00+00:00'), count_test('Challenger v6', 'challenger_v6', '2026-12-19T12:00:00+00:00')]
+        pj = 'points_test/forward_summary.json'
+        T.append(json.load(open(pj)) if os.path.exists(pj) else dict(name='Assists/points test', target_lines=6000, target_games=200, end='2027-01-31', lines=0, games=0))
+    except Exception:
+        T = None
+if T is not None:
     lines.append('*Paper tests:*')
-    for t in D.get('tests', []):
+    for t in T:
         c = (t.get('comparisons') or [None])[0]
         lines.append(f"\u2022 {t['name'].split(':')[0]}: {t['lines']}/{t['target_lines']} lines, {t['games']}/{t['target_games']} games"
                      + (f" \u00b7 {c['label']}: {c['diff']:+.4f} ({c['lo']:+.4f} to {c['hi']:+.4f})" if c and c.get('lo') is not None else ''))
-except Exception as e:
-    say(False, f'Paper-test summary unavailable ({type(e).__name__})')
+
+# 8. decision queue: nothing here changes the model; each item waits for the owner and a review
+today = dt.datetime.now(PT).strftime('%Y-%m-%d'); queue = []
+for t in T or []:
+    if (t['lines'] >= t['target_lines'] and t['games'] >= t['target_games']) or today > t.get('end', '9999'):
+        queue.append(f"{t['name'].split(':')[0]}: ready for a decision ({t['lines']}/{t['target_lines']} lines, {t['games']}/{t['target_games']} games)")
+if '2027-01-31' <= today <= '2027-02-07':
+    queue.append('Retrain R1: train Mon Feb 1 on games through Jan 31 (prereg/RETRAIN_PLAN_2026-27.md)')
+try:
+    W = json.load(open('reports/weekly/latest.json'))
+    if W.get('date', '') >= (pd.Timestamp(iso(day)) - pd.Timedelta(days=7)).strftime('%Y%m%d'):
+        queue += ['Weekly flag: ' + f for f in W.get('flags', [])]
+except Exception:
+    pass
+if queue:
+    lines.append('*Decision queue* (say "run a review" before anything changes):'); lines += ['\U0001f514 ' + q for q in queue]
+else:
+    nxt = sorted(((min(t['lines'] / t['target_lines'], t['games'] / t['target_games']), t['name'].split(':')[0]) for t in T or [] if t['target_lines']), reverse=True)
+    lines.append('*Decision queue:* nothing due' + (f" \u00b7 closest: {nxt[0][1]} at {nxt[0][0]:.0%}" if nxt else '') + ' \u00b7 retrain R1 Feb 1')
 
 head = f"*NHL health check \u00b7 {iso(day)}* \u00b7 " + (f'{OK} all clear' if warns == 0 else f'{WARN} {warns} warning' + ('s' if warns > 1 else ''))
 msg = '\n'.join([head] + lines)
@@ -138,12 +196,22 @@ url = os.environ.get('SLACK_WEBHOOK_URL', '').strip()
 f = os.path.join(ROOT, 'data', 'secrets', 'slack_webhook')
 if not url and os.path.exists(f): url = open(f).read().strip()
 if not url:
-    print(msg); print('health_check: no webhook URL; printed only'); sys.exit(0)
-for i in range(2):
-    try:
-        req = urllib.request.Request(url, data=json.dumps({'text': msg}).encode(), headers={'Content-Type': 'application/json'})
-        with urllib.request.urlopen(req, timeout=15) as r: print(f'health_check: posted ({r.status})'); break
-    except Exception as e:
-        time.sleep(3); err = e
+    print(msg); print('health_check: no webhook URL; printed only')
 else:
-    print(f'health_check: post failed ({type(err).__name__})')
+    err = None
+    for i in range(2):
+        try:
+            req = urllib.request.Request(url, data=json.dumps({'text': msg}).encode(), headers={'Content-Type': 'application/json'})
+            with urllib.request.urlopen(req, timeout=15) as r: print(f'health_check: posted ({r.status})'); break
+        except Exception as e:
+            time.sleep(3); err = e
+    else:
+        print(f'health_check: post failed ({type(err).__name__})')
+
+# Mondays (PT): the weekly improvement report for the week just ended, once
+if dt.datetime.now(PT).weekday() == 0 and '--no-weekly' not in sys.argv and not os.path.exists(f'reports/weekly/{day}.md'):
+    try:
+        r = subprocess.run([sys.executable, os.path.join('ops', 'weekly_report.py'), '--date', day], capture_output=True, text=True, timeout=900)
+        print((r.stdout + r.stderr).strip().splitlines()[-1] if (r.stdout + r.stderr).strip() else 'weekly_report: no output')
+    except Exception as e:
+        print(f'weekly_report failed ({type(e).__name__})')
