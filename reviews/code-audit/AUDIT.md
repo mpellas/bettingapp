@@ -165,7 +165,7 @@ Tested on 5,477 champion player-games (Oct 17–Dec 19, 342 games), one line per
 
 | Input | Effect on shots vs model | Verdict |
 | --- | --- | --- |
-| Opponent starts its backup goalie (post-game starters) | **+10.8% (+3.8 to +19.1)** after b2b and win-prob controls | Only lead; upper bound. Capture confirmed starters at D and test forward |
+| Opponent starts its backup goalie (post-game starters) | **+10.8% (+3.8 to +19.1)** after b2b and win-prob controls | Only lead; upper bound. Dec 21 re-check with backups defined from prior starts only: −0.2% (−4.4 to +4.3); weakened (`nhl-sog/IDEAS.md` row 29) |
 | Today's PP1 / line slot / lineup changes (DailyFaceoff, D snapshot) | −1.1% / −0.3% per SD / ±2% | Nothing |
 | Linemates' shots/60 | −0.3% per SD | Nothing |
 | Opponent 5v5 or penalty-kill shot suppression, attempts, xGA (MoneyPuck) | within ±1.1% per SD | Nothing beyond `opp_sa_r20` |
@@ -205,7 +205,7 @@ Tested on 5,477 champion player-games (Oct 17–Dec 19, 342 games), one line per
 | 1 | Pre-register "blended probability + near-fair price" as the only money rule; retire the 5-of-7 vote for money | Highest: only out-of-sample win over DK, positive CLV | Low |
 | 2 | Log every Novig quote, fill and close to measure the achievable price, and check adverse selection on resting orders | Very high: 1 pt of price ≈ 2% ROI | Medium |
 | 3 | Ship the mean recalibration plus a data-freshness guard as a newly named champion version (e.g. `c3ab760178+cal1`) | Medium | Low |
-| 4 | Capture confirmed starting goalies at D and run one pre-registered opponent-backup test (pass: lower bound > 0 after 150 backup starts) | Medium | Medium |
+| 4 | ~~Opponent-backup goalie test~~ Dropped Dec 21: the as-of re-check found nothing (IDEAS.md row 29) | n/a | n/a |
 | 5 | Stop feature-hunting and vote expansion. Take blocking out of the live mean until v6 ends, or keep it labeled | Medium: protects against fooling ourselves | Low |
 
 Item 5's blocking change is the owner's call. Blocking went live on Dec 18 at his request. It moves picks little, because picks weight the books at 95%, but it does change the 7-test votes.
