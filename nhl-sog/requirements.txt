@@ -10,3 +10,4 @@ pyyaml==6.0.3
 # Research only (research/team_to_player_shots/), not needed for the live pipeline and not installed on the box:
 # matplotlib
 # statsmodels
+cryptography>=42  # novig/ only (request signing); pip install cryptography

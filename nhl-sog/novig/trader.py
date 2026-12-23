@@ -80,7 +80,7 @@ def paged(c, path, query, max_pages=20):
             else: raise
         out += items_of(r); cur = next_cursor(r)
         if not cur: break
-        q['cursor'] = cur
+        q['after'] = cur  # docs: pass the previous page's `next` as `after`
     return out
 
 
