@@ -54,6 +54,7 @@ if [ $FLIFF = 1 ]; then run fliff_prices 1 $PY fliff_prices.py "$DATE" "$POST"; 
 run majority_flags 0 $PY majority/majority_flags.py "$DATE" "$T"
 # 2026-12-19 (user-requested, display only): Novig price list for the 5+ of 7 sides in band -> picks/<date>_<HHMM>_novig.txt + novig/post_log.csv. Non-fatal; no pick/gate effect.
 run novig_post 0 $PY novig/novig_post.py "$DATE" "$T"
+run novig_trader 0 $PY novig/trader.py trade "$DATE" "$T"   # Paper only; skips itself until data/secrets has a trading key
 # 2026-12-20 (user-requested, display only): post the card to Slack #nhl-cards via webhook (data/secrets/slack_webhook). Non-fatal.
 run send_cards 0 $PY ops/send_cards.py "$DATE" "$T"
 say "DONE: picks $P, gate $G, sheet $S, post $POST"
