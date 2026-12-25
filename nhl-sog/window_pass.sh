@@ -1,7 +1,7 @@
 #!/bin/bash
 # One-command NHL window pass (2026-11-29, Tester1, from audit PR #2 item 4).
 # Runs the order that used to live only in the routine prompts (NOTES.md "Window-only extra passes"):
-#   verify_freeze.py -> predict.py -> challenger/predict_challenger.py -> shop_gate.py -> recent_form.py -> build_sheet.py -> fliff_prices.py
+#   verify_freeze.py -> ops/check_freshness.py -> predict.py -> challenger/predict_challenger.py -> shop_gate.py -> recent_form.py -> build_sheet.py -> fliff_prices.py
 # Wrapper only: calls the existing scripts unchanged, never --rescore, touches no frozen file.
 # The room post (picks/<date>_<T>_room.txt) and FINAL CALL are still written by the routine from the outputs.
 #
@@ -38,6 +38,7 @@ run(){ # run NAME FATAL(1/0) CMD...
 need(){ [ $DRY = 1 ] || [ -s "$1" ] || { say "FAILED: expected output $1 missing"; exit 4; }; }
 say "window pass $DATE tag $T (dry_run=$DRY fliff=$FLIFF)"
 run verify_freeze 1 $PY verify_freeze.py   # Tester2 hash lock: exit 1 "HASH MISMATCH" stops the pass, no picks
+run freshness 1 $PY ops/check_freshness.py   # pre-flight: halt loudly if game logs / live copy / blocks are stale
 run predict 1 $PY predict.py "$DATE" --window-only --hhmm "$T"; need "$P"
 run challenger 0 $PY challenger/predict_challenger.py "$DATE" --window-only --picks "$P"
 # 2026-12-18 (user-approved, paper): challenger v5 (shrink + team strength, challenger_v5/PREREG.md) logs P(over) for this pass. Non-fatal; never changes picks.

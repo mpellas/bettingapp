@@ -78,10 +78,24 @@ def game_rows(gid,season):
                     ppTimeOnIce=int(toi[pid]['pp']),shTimeOnIce=int(toi[pid]['sh']),totalShotAttempts=int(att[pid]),season=season))
     if len(out)<30 or len({r['teamAbbrev'] for r in out})<2: raise RuntimeError(f'game {gid}: only {len(out)} skater rows')
     return out
+def fetch_game_rows_retry(gid,season,attempts=3):
+    """game_rows with up to 3 attempts; backoff 2s then 4s. Raises only if every attempt fails."""
+    last=None
+    for i in range(attempts):
+        try:
+            return game_rows(gid,season)
+        except Exception as e:
+            last=e
+            if i==attempts-1:
+                raise
+            delay=2*(2**i)  # 2s, then 4s
+            print(f'WARN retry game {gid} attempt {i+1}/{attempts} failed: {type(e).__name__}: {e}; sleeping {delay}s',flush=True)
+            time.sleep(delay)
+    raise last
 def fetch_games(gids,season):
     rows=[]
     with cf.ThreadPoolExecutor(6) as ex:
-        for r in ex.map(lambda g: game_rows(g,season),gids): rows+=r
+        for r in ex.map(lambda g: fetch_game_rows_retry(g,season),gids): rows+=r
     return rows
 out=[]
 for s,(a,b) in SEAS.items():
@@ -102,6 +116,9 @@ for s,(a,b) in SEAS.items():
     if old is not None:
         for c in COLS: new[c]=new[c].astype(old[c].dtype)
         df=pd.concat([old[~old.gameId.isin(todo)],new],ignore_index=True)
+    else:
+        df=new
+        for c,t in {'playerId':'int64','gameId':'int64','shots':'int64','timeOnIcePerGame':'float64','ppTimeOnIce':'int64','shTimeOnIce':'int64','totalShotAttempts':'int64','season':'int64'}.items(): df[c]=df[c].astype(t)
     # Invalidate shadow/edge8_band/box_cache JSONs for refreshed games so stat corrections propagate
     box_cache_dir=os.path.join('shadow','edge8_band','box_cache')
     if os.path.isdir(box_cache_dir):
@@ -110,9 +127,6 @@ for s,(a,b) in SEAS.items():
             if os.path.exists(cfp):
                 try: os.remove(cfp)
                 except OSError: pass
-    else:
-        df=new
-        for c,t in {'playerId':'int64','gameId':'int64','shots':'int64','timeOnIcePerGame':'float64','ppTimeOnIce':'int64','shTimeOnIce':'int64','totalShotAttempts':'int64','season':'int64'}.items(): df[c]=df[c].astype(t)
     df=df.sort_values(['gameId','playerId'],kind='stable').reset_index(drop=True)[COLS]
     if s==2021 and df.totalShotAttempts.isna().all() and os.path.exists('audit/attempts_2021.pkl'):  # NHL realtime report has no 2021-22 attempts; filled from play-by-play (audit/attempts_pbp.py, 2026-10-17)
         df=df.drop(columns='totalShotAttempts').merge(pd.read_pickle('audit/attempts_2021.pkl').rename(columns={'att_pbp':'totalShotAttempts'}),on=['gameId','playerId'],how='left'); df['totalShotAttempts']=df.totalShotAttempts.fillna(0).astype(int)
