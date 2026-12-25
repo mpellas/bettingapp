@@ -1,0 +1,79 @@
+[2026-12-15 14:38:04 PT] window pass 20261215 tag 1438 (dry_run=0 fliff=1)
+[2026-12-15 14:38:04 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-12-07T00:20:36+00:00)
+[2026-12-15 14:38:04 PT] STEP predict: python3 predict.py 20261215 --window-only --hhmm 1438
+kept unchanged (already scored by an earlier pass): Florida Panthers at Boston Bruins; Calgary Flames at Buffalo Sabres; Los Angeles Kings at Detroit Red Wings; New York Rangers at New Jersey Devils; Tampa Bay Lightning at Pittsburgh Penguins; Carolina Hurricanes at Columbus Blue Jackets; Winnipeg Jets at St. Louis Blues; Seattle Kraken at Nashville Predators; Toronto Maple Leafs at Minnesota Wild
+window check at 14:38 PT
+  New York Islanders at Utah Mammoth: IN WINDOW (202 min to drop, D snapshot 202 min out)
+picks/20261215_D.csv merged: 1 game(s) written, 9 game(s) kept byte-identical
+picks/20261215_D_1438.csv 14 lines; 0 with blended EV>0
+          player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+  Brayden Schenn   1.5 +105  -145    0.452 1.653         0.484   -0.070    -0.076     F_top6           0.940               
+      Anders Lee   1.5 -180  +130    0.596 1.931         0.564   -0.075    -0.068      F_3rd           1.031               
+Vincent Trocheck   1.5 -125  -110    0.515 2.296         0.653   -0.061    -0.087     F_top6           1.015               
+       Bo Horvat   2.5 -140  +105    0.545 2.757         0.509   -0.069    -0.063 F_top6+PP1           0.951               
+   Nick Schmaltz   2.5 +120  -165    0.422 2.161         0.365   -0.078    -0.067 F_top6+PP1           1.016               
+   Mathew Barzal   2.5 +140  -185    0.391 2.173         0.368   -0.065    -0.060 F_top6+PP1           0.951               
+  Clayton Keller   2.5 +105  -140    0.455 2.629         0.480   -0.064    -0.068 F_top6+PP1           1.016               
+ Simon Holmstrom   1.5 +105  -140    0.455 1.398         0.403   -0.072    -0.062     F_top6           0.940               
+ Matias Maccelli   1.5 +110  -150    0.442 1.375         0.395   -0.076    -0.067 F_top6+PP1           0.951               
+  Dylan Guenther   2.5 -115  -120    0.495 2.690         0.494   -0.074    -0.074 F_top6+PP1           1.016               
+    Logan Cooley   1.5 -165  +125    0.584 2.023         0.588   -0.062    -0.063 F_top6+PP1           1.016               
+ Dmitri Simashev   1.5 -115  -115    0.500 1.486         0.432   -0.072    -0.059      D+PP1           1.018               
+Matthew Schaefer   3.5 +120  -160    0.425 3.133         0.380   -0.070    -0.062      D+PP1           0.972               
+   Victor Eklund   1.5 +120  -160    0.425 1.368         0.393   -0.069    -0.063     F_top6           0.940               
+[2026-12-15 14:38:11 PT] STEP challenger: python3 challenger/predict_challenger.py 20261215 --window-only --picks picks/20261215_D_1438.csv
+/workspace/nhl-sog/challenger/shadow/20261215_D_3386583f18.csv merged: 1 game(s) written, 9 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261215_D_3386583f18_1438.csv 14 lines; skipped []  
+[2026-12-15 14:38:18 PT] STEP shop_gate: python3 shop_gate.py 20261215 D_1438
+picks/20261215_D_1438_GATE.csv 14 lines; 0 vetoed; 0 leans; 14 pass veto; 0 DK-listable
+Empty DataFrame
+Columns: [player, game, line, slot, ev_base, ev_now, pp_base, pp_now, pick, shop_veto]
+Index: []
+role_change: {'promotion': 2, 'demotion': 1}
+         player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                     role_reason
+     Anders Lee   1.5      F_3rd     f2    pp2   NaN           False             True                                           role changed (promotion: history F_3rd, today f2/pp2)
+Simon Holmstrom   1.5     F_top6     f1    pp1   NaN           False             True                                          role changed (promotion: history F_top6, today f1/pp1)
+Matias Maccelli   1.5 F_top6+PP1     f3    pp1   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6+PP1, today f3/pp1)
+[2026-12-15 14:38:21 PT] STEP recent_form: python3 recent_form.py picks/20261215_D_1438.csv
+              player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0     Brayden Schenn   1.5    0.452      1.495          0.440             False           0.560               True
+1         Anders Lee   1.5    0.596      1.967          0.585             False           0.415               True
+2   Vincent Trocheck   1.5    0.515      1.608          0.478             False           0.522               True
+3          Bo Horvat   2.5    0.545      2.896          0.553              True           0.447              False
+4      Nick Schmaltz   2.5    0.422      2.103          0.351             False           0.649               True
+5      Mathew Barzal   2.5    0.391      2.449          0.443              True           0.557              False
+6     Clayton Keller   2.5    0.455      2.069          0.342             False           0.658               True
+7    Simon Holmstrom   1.5    0.455      1.521          0.449             False           0.551               True
+8    Matias Maccelli   1.5    0.442      1.438          0.421             False           0.579               True
+9     Dylan Guenther   2.5    0.495      2.280          0.399             False           0.601               True
+10      Logan Cooley   1.5    0.584      2.002          0.595              True           0.405              False
+11   Dmitri Simashev   1.5    0.500      2.155          0.634              True           0.366              False
+12  Matthew Schaefer   3.5    0.425      3.094          0.374             False           0.626               True
+13     Victor Eklund   1.5    0.425      1.135          0.314             False           0.686               True
+[2026-12-15 14:38:21 PT] STEP build_sheet: python3 build_sheet.py picks/20261215_D_1438.csv picks/20261215_D_1438_GATE.csv sheets/20261215_D_1438_picks.xlsx --post picks/20261215_1438_post.txt
+post text -> picks/20261215_1438_post.txt
+          player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+9  Nick Schmaltz  UNDER   2.5           -138    0.635    0.578     0.649  Fliff check     
+status
+Skipped        27
+Fliff check     1
+[2026-12-15 14:38:27 PT] STEP fliff_prices: python3 fliff_prices.py 20261215 picks/20261215_1438_post.txt
+Fliff prices, NHL shots on goal, 20261215 (2:38 PM PT):
+- Nick Schmaltz UNDER 2.5: Fliff -185, worse than shop-at -138 (DK -165)
+Credits: 8 of 10 used today; 337 remaining on the account.  csv -> ./fliff_prices/20261215_1438.csv
+[2026-12-15 14:38:28 PT] STEP majority_flags: python3 majority/majority_flags.py 20261215 1438
+Majority list 20261215_1438: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from 2026-12-07.
+
+5 or more of 7: 1 sides
+- Victor Eklund (NYI) UNDER 1.5, New York Islanders at Utah Mammoth, 5 of 7, DK -160 [flags: HOT]
+
+4 of 7 (logged only, not a lean): 5 sides
+- Anders Lee (UTA) UNDER 1.5, New York Islanders at Utah Mammoth, 4 of 7, DK +130 [flags: HOT; 4 of 7: logged only, not a lean]
+- Dmitri Simashev (UTA) OVER 1.5, New York Islanders at Utah Mammoth, 4 of 7, DK -115 [flags: HOT; 4 of 7: logged only, not a lean]
+- Matias Maccelli (NYI) UNDER 1.5, New York Islanders at Utah Mammoth, 4 of 7, DK -150 [flags: HOT; 4 of 7: logged only, not a lean]
+- Nick Schmaltz (UTA) UNDER 2.5, New York Islanders at Utah Mammoth, 4 of 7, DK -165 [4 of 7: logged only, not a lean]
+- Simon Holmstrom (NYI) UNDER 1.5, New York Islanders at Utah Mammoth, 4 of 7, DK -140 [4 of 7: logged only, not a lean]
+
+[wrote /workspace/nhl-sog/picks/20261215_1438_majority_flags.txt; logged to /workspace/nhl-sog/majority/flags_log.csv]
+[2026-12-15 14:38:28 PT] DONE: picks picks/20261215_D_1438.csv, gate picks/20261215_D_1438_GATE.csv, sheet sheets/20261215_D_1438_picks.xlsx, post picks/20261215_1438_post.txt

@@ -4,9 +4,9 @@
  "home": "Pittsburgh Penguins",
  "away": "Seattle Kraken",
  "start_utc": "2026-12-19T00:00Z",
- "captured_utc": "2026-12-18T21:20:57.785441+00:00",
+ "captured_utc": "2026-12-18T20:56:28.234415+00:00",
  "tag": "D",
- "minutes_to_start": 159.0,
+ "minutes_to_start": 183.5,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
   {
@@ -209,11 +209,11 @@
    "player": "Ben Kindel",
    "nhl_id": 8485414,
    "line": 2.5,
-   "over": "-110",
-   "under": "-125",
+   "over": "-115",
+   "under": "-120",
    "over_open": "+110",
    "under_open": "-145",
-   "nv_over": 0.4853,
+   "nv_over": 0.4951,
    "side_method": "milestone",
    "order_matches": true
   }
@@ -584,7 +584,7 @@
    "nhl_id": 8485414,
    "line": "2.5",
    "target": 2.5,
-   "american": "-110",
+   "american": "-115",
    "american_open": "+110",
    "lastUpdated": "2026-12-18T18:15Z"
   },
@@ -595,7 +595,7 @@
    "nhl_id": 8485414,
    "line": "2.5",
    "target": 2.5,
-   "american": "-125",
+   "american": "-120",
    "american_open": "-145",
    "lastUpdated": "2026-12-18T18:15Z"
   },
@@ -804,7 +804,7 @@
    "nhl_id": 8474586,
    "line": "3+",
    "target": 3.0,
-   "american": "+200",
+   "american": "+205",
    "american_open": "-160",
    "lastUpdated": "2026-12-18T13:21Z"
   },
@@ -1211,7 +1211,7 @@
    "nhl_id": 8478438,
    "line": "3+",
    "target": 3.0,
-   "american": "+165",
+   "american": "+170",
    "american_open": "+155",
    "lastUpdated": "2026-12-18T14:05Z"
   },
@@ -1222,7 +1222,7 @@
    "nhl_id": 8478438,
    "line": "4+",
    "target": 4.0,
-   "american": "+400",
+   "american": "+425",
    "american_open": "+155",
    "lastUpdated": "2026-12-18T14:05Z"
   },
@@ -1508,7 +1508,7 @@
    "nhl_id": 8485414,
    "line": "1+",
    "target": 1.0,
-   "american": "-1400",
+   "american": "-1600",
    "american_open": "+110",
    "lastUpdated": "2026-12-18T18:15Z"
   },
@@ -1519,7 +1519,7 @@
    "nhl_id": 8485414,
    "line": "2+",
    "target": 2.0,
-   "american": "-295",
+   "american": "-310",
    "american_open": "+110",
    "lastUpdated": "2026-12-18T18:15Z"
   },
@@ -1530,7 +1530,7 @@
    "nhl_id": 8485414,
    "line": "3+",
    "target": 3.0,
-   "american": "-110",
+   "american": "-115",
    "american_open": "+110",
    "lastUpdated": "2026-12-18T18:15Z"
   },
@@ -1541,7 +1541,7 @@
    "nhl_id": 8485414,
    "line": "4+",
    "target": 4.0,
-   "american": "+215",
+   "american": "+205",
    "american_open": "+110",
    "lastUpdated": "2026-12-18T18:15Z"
   },
@@ -1552,7 +1552,7 @@
    "nhl_id": 8485414,
    "line": "5+",
    "target": 5.0,
-   "american": "+475",
+   "american": "+450",
    "american_open": "+110",
    "lastUpdated": "2026-12-18T18:15Z"
   },
@@ -1563,9 +1563,20 @@
    "nhl_id": 8485414,
    "line": "6+",
    "target": 6.0,
-   "american": "+1000",
+   "american": "+950",
    "american_open": "+110",
    "lastUpdated": "2026-12-18T18:15Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5291947",
+   "player": "Ben Kindel",
+   "nhl_id": 8485414,
+   "line": "7+",
+   "target": 7.0,
+   "american": "+2000",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-18T23:05Z"
   },
   {
    "type": "Goalkeeper Saves Milestones",
@@ -1585,7 +1596,7 @@
    "nhl_id": 8478916,
    "line": "26+",
    "target": 26.0,
-   "american": "-145",
+   "american": "-150",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -1618,7 +1629,7 @@
    "nhl_id": 8478916,
    "line": "32+",
    "target": 32.0,
-   "american": "+295",
+   "american": "+290",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -1629,7 +1640,7 @@
    "nhl_id": 8478916,
    "line": "34+",
    "target": 34.0,
-   "american": "+475",
+   "american": "+450",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },

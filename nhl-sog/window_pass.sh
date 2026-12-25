@@ -55,6 +55,10 @@ run majority_flags 0 $PY majority/majority_flags.py "$DATE" "$T"
 # 2026-12-19 (user-requested, display only): Novig price list for the 5+ of 7 sides in band -> picks/<date>_<HHMM>_novig.txt + novig/post_log.csv. Non-fatal; no pick/gate effect.
 run novig_post 0 $PY novig/novig_post.py "$DATE" "$T"
 run novig_trader 0 $PY novig/trader.py trade "$DATE" "$T"   # Paper only; skips itself until data/secrets has a trading key
-# 2026-12-20 (user-requested, display only): post the card to Slack #nhl-cards via webhook (data/secrets/slack_webhook). Non-fatal.
-run send_cards 0 $PY ops/send_cards.py "$DATE" "$T"
+# 2026-12-20 (user-requested, display only): blended probability reference (Dec 20 audit 25/75 calibrated-champion blend) -> picks/<date>_<HHMM>_blend.txt. Non-fatal; no pick/gate effect.
+run blend_ref 0 $PY blend_ref/blend_ref.py "$DATE" "$T" || true
+# 2026-12-21 (user-requested, display only): DK game total at decision time + move since open -> picks/<date>_<HHMM>_totals.txt + total_test/forward_totals.csv. Non-fatal; no pick/gate effect.
+run pass_totals 0 $PY total_test/pass_totals.py "$DATE" "$T" || true
+# 2026-12-20 (user-requested, display only): post the card to Slack #nhl-cards via webhook (SLACK_WEBHOOK_URL or data/secrets/slack_webhook). Non-fatal.
+run send_cards 0 $PY ops/send_cards.py "$DATE" "$T" || true
 say "DONE: picks $P, gate $G, sheet $S, post $POST"

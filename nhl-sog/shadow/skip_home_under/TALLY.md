@@ -1,15 +1,15 @@
 # Paper shadow: majority list minus UNDER sides of home-team players (all lines)
 
 Paper only, forward from 20261130. Majority list = 4+ of 7 on the window sheets, deduped to the earliest pass, price = posted Fliff price when captured else DK list price (same as majority/grade_majority.py). Graded from free NHL.com boxscores. Built by /workspace/nhl-sog/challenger_v3/forward_v3.py; not a rule change; goal ~100 graded sides.
-Updated 2026-12-13 23:39 PT.
+Updated 2026-12-24 23:41 PT.
 
 ## Running tally (same dates, all three lists)
 
 | list                         |   graded | W-L     |   units |   in_band_graded | in_band_W-L   |   in_band_units |   void |   pending |
 |:-----------------------------|---------:|:--------|--------:|-----------------:|:--------------|----------------:|-------:|----------:|
-| majority (baseline, 4+ of 7) |      595 | 328-267 |   -7.52 |              402 | 204-198       |           -9.71 |      2 |         0 |
-| skip_over25                  |      486 | 280-206 |    7.01 |              306 | 165-141       |            6.43 |      2 |         0 |
-| skip_home_under              |      433 | 236-197 |   -9.73 |              294 | 145-149       |          -13.99 |      2 |         0 |
+| majority (baseline, 4+ of 7) |     1163 | 616-547 |  -56.94 |              801 | 387-414       |          -55.18 |      3 |         0 |
+| skip_over25                  |      936 | 505-431 |  -47.39 |              600 | 292-308       |          -45.72 |      3 |         0 |
+| skip_home_under              |      853 | 453-400 |  -37.08 |              594 | 285-309       |          -42.48 |      3 |         0 |
 
 ## By day
 
@@ -29,3 +29,12 @@ Updated 2026-12-13 23:39 PT.
 | 20261211 |  15 |  11 |    1.59 |       -5.43 |
 | 20261212 |  36 |  33 |   -4.83 |      -10.26 |
 | 20261213 |   4 |   3 |    0.55 |       -9.71 |
+| 20261214 |  11 |  19 |   -9.9  |      -19.61 |
+| 20261215 |  36 |  37 |   -9.64 |      -29.25 |
+| 20261216 |  11 |   9 |   -0.08 |      -29.33 |
+| 20261217 |  25 |  19 |    1.22 |      -28.11 |
+| 20261218 |  33 |  18 |    9.35 |      -18.76 |
+| 20261219 |  27 |  28 |   -5.63 |      -24.39 |
+| 20261220 |  27 |  26 |   -4.07 |      -28.46 |
+| 20261221 |  10 |  13 |   -5.43 |      -33.89 |
+| 20261222 |  37 |  34 |   -3.18 |      -37.07 |

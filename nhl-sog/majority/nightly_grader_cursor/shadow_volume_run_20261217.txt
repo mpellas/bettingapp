@@ -1,0 +1,36 @@
+loading skater logs...
+  256,178 player-games, 7118 games
+trailing as-of features...
+tagging sides...
+NHL SOG volume shadow (paper only; locked 50/50 blend)
+wrote /workspace/nhl-sog/majority/shadow_volume.csv  rows=1867
+forward decided since 20261111: 1702 of 100 (0 to the pre-registered bar); 11 pending
+pre-registration sides: 154 (backfilled tags only; do not count toward the bar)
+
+Cumulative decided (recorded prices, including pre-registration)
+  agrees     631-557 (53.1%, 95% Wilson CI 50.3%–55.9%; n=1188), -96.98u
+  disagrees  336-326 (50.8%, 95% Wilson CI 47.0%–54.5%; n=662), -14.73u
+  neutral    1-0 (100.0%, 95% Wilson CI 20.7%–100.0%; n=1), +0.83u [SMALL SAMPLE]
+  n/a        3-2 (60.0%, 95% Wilson CI 23.1%–88.2%; n=5), +1.07u [SMALL SAMPLE]
+  all        971-885 (52.3%, 95% Wilson CI 50.0%–54.6%; n=1856), -109.81u
+
+Forward decided only (counts toward the 100-side bar)
+  agrees     581-509 (53.3%, 95% Wilson CI 50.3%–56.2%; n=1090), -84.66u
+  disagrees  310-296 (51.2%, 95% Wilson CI 47.2%–55.1%; n=606), -10.24u
+  neutral    1-0 (100.0%, 95% Wilson CI 20.7%–100.0%; n=1), +0.83u [SMALL SAMPLE]
+  n/a        3-2 (60.0%, 95% Wilson CI 23.1%–88.2%; n=5), +1.07u [SMALL SAMPLE]
+  all        895-807 (52.6%, 95% Wilson CI 50.2%–54.9%; n=1702), -93.00u
+
+Exposure buckets (same game, same team, same direction, including self)
+  all sides:
+    1: n=216
+    2: n=436
+    3: n=450
+    4: n=320
+    5+: n=445
+  decided:
+    1: n=215  114-101 (53.0%, 95% Wilson CI 46.4%–59.6%; n=215), -13.31u
+    2: n=431  234-197 (54.3%, 95% Wilson CI 49.6%–58.9%; n=431), -14.23u
+    3: n=448  225-223 (50.2%, 95% Wilson CI 45.6%–54.8%; n=448), -35.69u
+    4: n=317  164-153 (51.7%, 95% Wilson CI 46.2%–57.2%; n=317), -20.23u
+    5+: n=445  234-211 (52.6%, 95% Wilson CI 47.9%–57.2%; n=445), -26.34u

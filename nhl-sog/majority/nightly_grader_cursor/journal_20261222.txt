@@ -1,0 +1,19 @@
+NHL SOG nightly majority-list grader, 2026-12-22 11:45 PM PT run.
+
+grade_majority.py exit 0. Wrote 2196 rows (was 2098). New rows all dated 20261222: 98 sides, of which 27 are 5+ of 7. 0 pending.
+NHL stats API returned HTTP 400 for 20261215 through 20261222; grading still completed from other stored stats, and Dec 22 finals are present.
+Earlier 5+ change: Brandt Clarke (LAK) OVER 1.5, Dec 20, actual SOG 2 to 3, still W.
+appeared_on changed on some Dec 5 and Dec 6 rows (pass id only); results and units unchanged.
+
+shadow_volume.py exit 0. Forward decided since Nov 11: 2030.
+Forward agrees 702-603, -89.79u; disagrees 361-358, -21.99u.
+Cumulative including pre-registration: agrees 752-651, -102.12u; disagrees 387-388, -26.48u.
+Logged only; not for the room.
+
+flags_report.py exit 0.
+verify_freeze.py: ok (56 files, lock written 2026-12-19T04:25:46+00:00).
+challenger_v4 run_nightly exit 0. Graded player-lines 1505 -> 1686 (181 new).
+
+Pregame saves newly graded: 20 rows (Dec 17-18 delayed). Dec 22 pregame rows still PENDING (12 saves, 9 saves_bc).
+Shadow saves newly graded: 83 rows (43 saves, 40 saves_bc), Dec 17-21 delayed. No Dec 22 shadow saves rows.
+Room message written to majority/room_20261222.txt.

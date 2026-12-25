@@ -4,21 +4,73 @@
  "home": "Pittsburgh Penguins",
  "away": "Seattle Kraken",
  "start_utc": "2026-12-19T00:00Z",
- "captured_utc": "2026-12-18T23:48:37.627903+00:00",
+ "captured_utc": "2026-12-18T23:23:31.738313+00:00",
  "tag": "C",
- "minutes_to_start": 11.4,
+ "minutes_to_start": 36.5,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
+  {
+   "espn_id": "3114",
+   "player": "Sidney Crosby",
+   "nhl_id": 8471675,
+   "line": 2.5,
+   "over": "+115",
+   "under": "-155",
+   "over_open": "+120",
+   "under_open": "-165",
+   "nv_over": 0.4335,
+   "side_method": "order_fallback",
+   "order_matches": false
+  },
+  {
+   "espn_id": "3124",
+   "player": "Evgeni Malkin",
+   "nhl_id": 8471215,
+   "line": 2.5,
+   "over": "+120",
+   "under": "-165",
+   "over_open": "+125",
+   "under_open": "-170",
+   "nv_over": 0.422,
+   "side_method": "milestone",
+   "order_matches": true
+  },
   {
    "espn_id": "5032",
    "player": "Jordan Eberle",
    "nhl_id": 8474586,
    "line": 1.5,
-   "over": "-150",
-   "under": "+110",
+   "over": "-145",
+   "under": "+105",
    "over_open": "-160",
    "under_open": "+120",
-   "nv_over": 0.5575,
+   "nv_over": 0.5482,
+   "side_method": "order_fallback",
+   "order_matches": false
+  },
+  {
+   "espn_id": "5164",
+   "player": "Erik Karlsson",
+   "nhl_id": 8474578,
+   "line": 2.5,
+   "over": "+120",
+   "under": "-160",
+   "over_open": "-105",
+   "under_open": "-125",
+   "nv_over": 0.4248,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "2591155",
+   "player": "Bryan Rust",
+   "nhl_id": 8475810,
+   "line": 2.5,
+   "over": "+105",
+   "under": "-140",
+   "over_open": "+100",
+   "under_open": "-135",
+   "nv_over": 0.4554,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -40,11 +92,11 @@
    "player": "Jared McCann",
    "nhl_id": 8477955,
    "line": 2.5,
-   "over": "+115",
-   "under": "-155",
+   "over": "+120",
+   "under": "-165",
    "over_open": "+120",
    "under_open": "-160",
-   "nv_over": 0.4335,
+   "nv_over": 0.422,
    "side_method": "order_fallback",
    "order_matches": false
   },
@@ -54,10 +106,10 @@
    "nhl_id": 8477986,
    "line": 2.5,
    "over": "+135",
-   "under": "-185",
+   "under": "-180",
    "over_open": "+145",
    "under_open": "-200",
-   "nv_over": 0.396,
+   "nv_over": 0.3983,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -71,8 +123,21 @@
    "over_open": "-150",
    "under_open": "+110",
    "nv_over": 0.5347,
-   "side_method": "milestone",
-   "order_matches": true
+   "side_method": "order_fallback",
+   "order_matches": false
+  },
+  {
+   "espn_id": "3942061",
+   "player": "Tommy Novak",
+   "nhl_id": 8478438,
+   "line": 1.5,
+   "over": "-170",
+   "under": "+125",
+   "over_open": "-175",
+   "under_open": "+130",
+   "nv_over": 0.5862,
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "4565223",
@@ -84,8 +149,8 @@
    "over_open": "-105",
    "under_open": "-130",
    "nv_over": 0.4335,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "4781552",
@@ -97,34 +162,60 @@
    "over_open": "-190",
    "under_open": "+140",
    "nv_over": 0.5665,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "5048894",
    "player": "Bobby McMann",
    "nhl_id": 8482259,
    "line": 2.5,
-   "over": "+100",
-   "under": "-140",
+   "over": "+130",
+   "under": "-180",
    "over_open": "+135",
    "under_open": "-180",
-   "nv_over": 0.4615,
+   "nv_over": 0.4035,
    "side_method": "milestone",
    "order_matches": true
+  },
+  {
+   "espn_id": "5080158",
+   "player": "Rutger McGroarty",
+   "nhl_id": 8483487,
+   "line": 1.5,
+   "over": "-110",
+   "under": "-125",
+   "over_open": "-115",
+   "under_open": "-115",
+   "nv_over": 0.4853,
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "5149189",
    "player": "Matthew Wood",
    "nhl_id": 8484241,
    "line": 1.5,
-   "over": "+105",
-   "under": "-140",
+   "over": "+135",
+   "under": "-180",
    "over_open": "+115",
    "under_open": "-155",
-   "nv_over": 0.4554,
+   "nv_over": 0.3983,
    "side_method": "order_fallback",
    "order_matches": false
+  },
+  {
+   "espn_id": "5291947",
+   "player": "Ben Kindel",
+   "nhl_id": 8485414,
+   "line": 2.5,
+   "over": "-110",
+   "under": "-125",
+   "over_open": "+110",
+   "under_open": "-145",
+   "nv_over": 0.4853,
+   "side_method": "milestone",
+   "order_matches": true
   }
  ],
  "saves_lines": [
@@ -132,30 +223,74 @@
    "espn_id": "3942073",
    "player": "Joey Daccord",
    "nhl_id": 8478916,
-   "line": 25.5,
-   "over": "-125",
-   "under": "-105",
+   "line": 26.5,
+   "over": "-120",
+   "under": "-115",
    "over_open": "-115",
    "under_open": "-120",
-   "nv_over": 0.5203,
-   "side_method": "milestone",
-   "order_matches": true
+   "nv_over": 0.5049,
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "4576894",
    "player": "Arturs Silovs",
    "nhl_id": 8481668,
-   "line": 22.5,
-   "over": "-115",
-   "under": "-120",
+   "line": 21.5,
+   "over": "-130",
+   "under": "-105",
    "over_open": "-110",
    "under_open": "-125",
-   "nv_over": 0.4951,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "nv_over": 0.5246,
+   "side_method": "milestone",
+   "order_matches": true
   }
  ],
  "raw": [
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "3114",
+   "player": "Sidney Crosby",
+   "nhl_id": 8471675,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "+115",
+   "american_open": "+120",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "3114",
+   "player": "Sidney Crosby",
+   "nhl_id": 8471675,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-155",
+   "american_open": "-165",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "3124",
+   "player": "Evgeni Malkin",
+   "nhl_id": 8471215,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "+120",
+   "american_open": "+125",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "3124",
+   "player": "Evgeni Malkin",
+   "nhl_id": 8471215,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-165",
+   "american_open": "-170",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
   {
    "type": "Total Shots on Goal",
    "espn_id": "5032",
@@ -163,7 +298,7 @@
    "nhl_id": 8474586,
    "line": "1.5",
    "target": 1.5,
-   "american": "-150",
+   "american": "-145",
    "american_open": "-160",
    "lastUpdated": "2026-12-18T13:21Z"
   },
@@ -174,9 +309,53 @@
    "nhl_id": 8474586,
    "line": "1.5",
    "target": 1.5,
-   "american": "+110",
+   "american": "+105",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T13:21Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5164",
+   "player": "Erik Karlsson",
+   "nhl_id": 8474578,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "+120",
+   "american_open": "-105",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5164",
+   "player": "Erik Karlsson",
+   "nhl_id": 8474578,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-160",
+   "american_open": "-125",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "2591155",
+   "player": "Bryan Rust",
+   "nhl_id": 8475810,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "+105",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "2591155",
+   "player": "Bryan Rust",
+   "nhl_id": 8475810,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-140",
+   "american_open": "-135",
+   "lastUpdated": "2026-12-18T13:00Z"
   },
   {
    "type": "Total Shots on Goal",
@@ -207,7 +386,7 @@
    "nhl_id": 8477955,
    "line": "2.5",
    "target": 2.5,
-   "american": "+115",
+   "american": "+120",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T22:55Z"
   },
@@ -218,7 +397,7 @@
    "nhl_id": 8477955,
    "line": "2.5",
    "target": 2.5,
-   "american": "-155",
+   "american": "-165",
    "american_open": "-160",
    "lastUpdated": "2026-12-18T22:55Z"
   },
@@ -240,7 +419,7 @@
    "nhl_id": 8477986,
    "line": "2.5",
    "target": 2.5,
-   "american": "-185",
+   "american": "-180",
    "american_open": "-200",
    "lastUpdated": "2026-12-18T19:52Z"
   },
@@ -265,6 +444,28 @@
    "american": "+100",
    "american_open": "+110",
    "lastUpdated": "2026-12-18T13:23Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "3942061",
+   "player": "Tommy Novak",
+   "nhl_id": 8478438,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-170",
+   "american_open": "-175",
+   "lastUpdated": "2026-12-18T14:05Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "3942061",
+   "player": "Tommy Novak",
+   "nhl_id": 8478438,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "+125",
+   "american_open": "+130",
+   "lastUpdated": "2026-12-18T14:05Z"
   },
   {
    "type": "Total Shots on Goal",
@@ -317,7 +518,7 @@
    "nhl_id": 8482259,
    "line": "2.5",
    "target": 2.5,
-   "american": "+100",
+   "american": "+130",
    "american_open": "+135",
    "lastUpdated": "2026-12-18T20:08Z"
   },
@@ -328,9 +529,31 @@
    "nhl_id": 8482259,
    "line": "2.5",
    "target": 2.5,
-   "american": "-140",
+   "american": "-180",
    "american_open": "-180",
    "lastUpdated": "2026-12-18T20:08Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5080158",
+   "player": "Rutger McGroarty",
+   "nhl_id": 8483487,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-110",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-18T18:45Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5080158",
+   "player": "Rutger McGroarty",
+   "nhl_id": 8483487,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-125",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-18T18:45Z"
   },
   {
    "type": "Total Shots on Goal",
@@ -339,7 +562,7 @@
    "nhl_id": 8484241,
    "line": "1.5",
    "target": 1.5,
-   "american": "+105",
+   "american": "+135",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T13:22Z"
   },
@@ -350,40 +573,62 @@
    "nhl_id": 8484241,
    "line": "1.5",
    "target": 1.5,
-   "american": "-140",
+   "american": "-180",
    "american_open": "-155",
    "lastUpdated": "2026-12-18T13:22Z"
   },
   {
-   "type": "Total Saves",
-   "espn_id": "3942073",
-   "player": "Joey Daccord",
-   "nhl_id": 8478916,
-   "line": "25.5",
-   "target": 25.5,
+   "type": "Total Shots on Goal",
+   "espn_id": "5291947",
+   "player": "Ben Kindel",
+   "nhl_id": 8485414,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-110",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-18T18:15Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5291947",
+   "player": "Ben Kindel",
+   "nhl_id": 8485414,
+   "line": "2.5",
+   "target": 2.5,
    "american": "-125",
-   "american_open": "-115",
-   "lastUpdated": "2026-12-19T02:43Z"
+   "american_open": "-145",
+   "lastUpdated": "2026-12-18T18:15Z"
   },
   {
    "type": "Total Saves",
    "espn_id": "3942073",
    "player": "Joey Daccord",
    "nhl_id": 8478916,
-   "line": "25.5",
-   "target": 25.5,
-   "american": "-105",
+   "line": "26.5",
+   "target": 26.5,
+   "american": "-120",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-18T23:06Z"
+  },
+  {
+   "type": "Total Saves",
+   "espn_id": "3942073",
+   "player": "Joey Daccord",
+   "nhl_id": 8478916,
+   "line": "26.5",
+   "target": 26.5,
+   "american": "-115",
    "american_open": "-120",
-   "lastUpdated": "2026-12-19T02:43Z"
+   "lastUpdated": "2026-12-18T23:06Z"
   },
   {
    "type": "Total Saves",
    "espn_id": "4576894",
    "player": "Arturs Silovs",
    "nhl_id": 8481668,
-   "line": "22.5",
-   "target": 22.5,
-   "american": "-115",
+   "line": "21.5",
+   "target": 21.5,
+   "american": "-130",
    "american_open": "-110",
    "lastUpdated": "2026-12-19T02:12Z"
   },
@@ -392,11 +637,143 @@
    "espn_id": "4576894",
    "player": "Arturs Silovs",
    "nhl_id": 8481668,
-   "line": "22.5",
-   "target": 22.5,
-   "american": "-120",
+   "line": "21.5",
+   "target": 21.5,
+   "american": "-105",
    "american_open": "-125",
    "lastUpdated": "2026-12-19T02:12Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3114",
+   "player": "Sidney Crosby",
+   "nhl_id": 8471675,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-1100",
+   "american_open": "+120",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3114",
+   "player": "Sidney Crosby",
+   "nhl_id": 8471675,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-235",
+   "american_open": "+120",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3114",
+   "player": "Sidney Crosby",
+   "nhl_id": 8471675,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+120",
+   "american_open": "+120",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3114",
+   "player": "Sidney Crosby",
+   "nhl_id": 8471675,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+285",
+   "american_open": "+120",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3114",
+   "player": "Sidney Crosby",
+   "nhl_id": 8471675,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+650",
+   "american_open": "+120",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3114",
+   "player": "Sidney Crosby",
+   "nhl_id": 8471675,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+1500",
+   "american_open": "+120",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3124",
+   "player": "Evgeni Malkin",
+   "nhl_id": 8471215,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-1100",
+   "american_open": "+125",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3124",
+   "player": "Evgeni Malkin",
+   "nhl_id": 8471215,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-230",
+   "american_open": "+125",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3124",
+   "player": "Evgeni Malkin",
+   "nhl_id": 8471215,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+120",
+   "american_open": "+125",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3124",
+   "player": "Evgeni Malkin",
+   "nhl_id": 8471215,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+290",
+   "american_open": "+125",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3124",
+   "player": "Evgeni Malkin",
+   "nhl_id": 8471215,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+650",
+   "american_open": "+125",
+   "lastUpdated": "2026-12-18T13:01Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3124",
+   "player": "Evgeni Malkin",
+   "nhl_id": 8471215,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+1500",
+   "american_open": "+125",
+   "lastUpdated": "2026-12-18T13:01Z"
   },
   {
    "type": "Shots on Goal Milestones",
@@ -405,7 +782,7 @@
    "nhl_id": 8474586,
    "line": "1+",
    "target": 1.0,
-   "american": "-650",
+   "american": "-600",
    "american_open": "-160",
    "lastUpdated": "2026-12-18T13:21Z"
   },
@@ -416,7 +793,7 @@
    "nhl_id": 8474586,
    "line": "2+",
    "target": 2.0,
-   "american": "-150",
+   "american": "-140",
    "american_open": "-160",
    "lastUpdated": "2026-12-18T13:21Z"
   },
@@ -427,7 +804,7 @@
    "nhl_id": 8474586,
    "line": "3+",
    "target": 3.0,
-   "american": "+185",
+   "american": "+210",
    "american_open": "-160",
    "lastUpdated": "2026-12-18T13:21Z"
   },
@@ -438,7 +815,7 @@
    "nhl_id": 8474586,
    "line": "4+",
    "target": 4.0,
-   "american": "+475",
+   "american": "+500",
    "american_open": "-160",
    "lastUpdated": "2026-12-18T13:21Z"
   },
@@ -449,9 +826,141 @@
    "nhl_id": 8474586,
    "line": "5+",
    "target": 5.0,
-   "american": "+1300",
+   "american": "+1400",
    "american_open": "-160",
    "lastUpdated": "2026-12-18T13:21Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5164",
+   "player": "Erik Karlsson",
+   "nhl_id": 8474578,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-1100",
+   "american_open": "-105",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5164",
+   "player": "Erik Karlsson",
+   "nhl_id": 8474578,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-235",
+   "american_open": "-105",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5164",
+   "player": "Erik Karlsson",
+   "nhl_id": 8474578,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+120",
+   "american_open": "-105",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5164",
+   "player": "Erik Karlsson",
+   "nhl_id": 8474578,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+285",
+   "american_open": "-105",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5164",
+   "player": "Erik Karlsson",
+   "nhl_id": 8474578,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+650",
+   "american_open": "-105",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5164",
+   "player": "Erik Karlsson",
+   "nhl_id": 8474578,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+1500",
+   "american_open": "-105",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2591155",
+   "player": "Bryan Rust",
+   "nhl_id": 8475810,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-1200",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2591155",
+   "player": "Bryan Rust",
+   "nhl_id": 8475810,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-270",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2591155",
+   "player": "Bryan Rust",
+   "nhl_id": 8475810,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+105",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2591155",
+   "player": "Bryan Rust",
+   "nhl_id": 8475810,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+245",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2591155",
+   "player": "Bryan Rust",
+   "nhl_id": 8475810,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+550",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-18T13:00Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2591155",
+   "player": "Bryan Rust",
+   "nhl_id": 8475810,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+1200",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-18T13:00Z"
   },
   {
    "type": "Shots on Goal Milestones",
@@ -471,7 +980,7 @@
    "nhl_id": 8476905,
    "line": "2+",
    "target": 2.0,
-   "american": "+280",
+   "american": "+265",
    "american_open": "-195",
    "lastUpdated": "2026-12-18T13:21Z"
   },
@@ -493,7 +1002,7 @@
    "nhl_id": 8477955,
    "line": "1+",
    "target": 1.0,
-   "american": "-1000",
+   "american": "-900",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T22:55Z"
   },
@@ -504,7 +1013,7 @@
    "nhl_id": 8477955,
    "line": "2+",
    "target": 2.0,
-   "american": "-225",
+   "american": "-210",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T22:55Z"
   },
@@ -515,7 +1024,7 @@
    "nhl_id": 8477955,
    "line": "3+",
    "target": 3.0,
-   "american": "+120",
+   "american": "+125",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T22:55Z"
   },
@@ -526,7 +1035,7 @@
    "nhl_id": 8477955,
    "line": "4+",
    "target": 4.0,
-   "american": "+275",
+   "american": "+295",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T22:55Z"
   },
@@ -537,7 +1046,7 @@
    "nhl_id": 8477955,
    "line": "5+",
    "target": 5.0,
-   "american": "+600",
+   "american": "+650",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T22:55Z"
   },
@@ -548,7 +1057,7 @@
    "nhl_id": 8477955,
    "line": "6+",
    "target": 6.0,
-   "american": "+1300",
+   "american": "+1400",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T22:55Z"
   },
@@ -570,7 +1079,7 @@
    "nhl_id": 8477986,
    "line": "2+",
    "target": 2.0,
-   "american": "-210",
+   "american": "-205",
    "american_open": "+145",
    "lastUpdated": "2026-12-18T13:20Z"
   },
@@ -636,7 +1145,7 @@
    "nhl_id": 8478407,
    "line": "2+",
    "target": 2.0,
-   "american": "-135",
+   "american": "-130",
    "american_open": "-150",
    "lastUpdated": "2026-12-18T13:23Z"
   },
@@ -675,12 +1184,67 @@
   },
   {
    "type": "Shots on Goal Milestones",
+   "espn_id": "3942061",
+   "player": "Tommy Novak",
+   "nhl_id": 8478438,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-750",
+   "american_open": "+155",
+   "lastUpdated": "2026-12-18T14:05Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3942061",
+   "player": "Tommy Novak",
+   "nhl_id": 8478438,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-175",
+   "american_open": "+155",
+   "lastUpdated": "2026-12-18T14:05Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3942061",
+   "player": "Tommy Novak",
+   "nhl_id": 8478438,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+160",
+   "american_open": "+155",
+   "lastUpdated": "2026-12-18T14:05Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3942061",
+   "player": "Tommy Novak",
+   "nhl_id": 8478438,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+400",
+   "american_open": "+155",
+   "lastUpdated": "2026-12-18T14:05Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3942061",
+   "player": "Tommy Novak",
+   "nhl_id": 8478438,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+950",
+   "american_open": "+155",
+   "lastUpdated": "2026-12-18T14:05Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
    "espn_id": "4565223",
    "player": "Kaapo Kakko",
    "nhl_id": 8481554,
    "line": "1+",
    "target": 1.0,
-   "american": "-380",
+   "american": "-370",
    "american_open": "-105",
    "lastUpdated": "2026-12-18T13:22Z"
   },
@@ -691,7 +1255,7 @@
    "nhl_id": 8481554,
    "line": "2+",
    "target": 2.0,
-   "american": "+110",
+   "american": "+115",
    "american_open": "-105",
    "lastUpdated": "2026-12-18T13:22Z"
   },
@@ -702,7 +1266,7 @@
    "nhl_id": 8481554,
    "line": "3+",
    "target": 3.0,
-   "american": "+330",
+   "american": "+340",
    "american_open": "-105",
    "lastUpdated": "2026-12-18T13:22Z"
   },
@@ -713,7 +1277,7 @@
    "nhl_id": 8481554,
    "line": "4+",
    "target": 4.0,
-   "american": "+900",
+   "american": "+950",
    "american_open": "-105",
    "lastUpdated": "2026-12-18T13:22Z"
   },
@@ -735,7 +1299,7 @@
    "nhl_id": 8482665,
    "line": "2+",
    "target": 2.0,
-   "american": "-160",
+   "american": "-155",
    "american_open": "+155",
    "lastUpdated": "2026-12-18T13:23Z"
   },
@@ -746,7 +1310,7 @@
    "nhl_id": 8482665,
    "line": "3+",
    "target": 3.0,
-   "american": "+180",
+   "american": "+185",
    "american_open": "+155",
    "lastUpdated": "2026-12-18T13:23Z"
   },
@@ -757,7 +1321,7 @@
    "nhl_id": 8482665,
    "line": "4+",
    "target": 4.0,
-   "american": "+450",
+   "american": "+475",
    "american_open": "+155",
    "lastUpdated": "2026-12-18T13:23Z"
   },
@@ -768,7 +1332,7 @@
    "nhl_id": 8482665,
    "line": "5+",
    "target": 5.0,
-   "american": "+1100",
+   "american": "+1200",
    "american_open": "+155",
    "lastUpdated": "2026-12-18T13:23Z"
   },
@@ -779,7 +1343,7 @@
    "nhl_id": 8482259,
    "line": "1+",
    "target": 1.0,
-   "american": "-1200",
+   "american": "-900",
    "american_open": "+135",
    "lastUpdated": "2026-12-18T13:19Z"
   },
@@ -790,7 +1354,7 @@
    "nhl_id": 8482259,
    "line": "2+",
    "target": 2.0,
-   "american": "-275",
+   "american": "-205",
    "american_open": "+135",
    "lastUpdated": "2026-12-18T13:19Z"
   },
@@ -801,7 +1365,7 @@
    "nhl_id": 8482259,
    "line": "3+",
    "target": 3.0,
-   "american": "+100",
+   "american": "+130",
    "american_open": "+135",
    "lastUpdated": "2026-12-18T13:19Z"
   },
@@ -812,7 +1376,7 @@
    "nhl_id": 8482259,
    "line": "4+",
    "target": 4.0,
-   "american": "+235",
+   "american": "+320",
    "american_open": "+135",
    "lastUpdated": "2026-12-18T13:19Z"
   },
@@ -823,7 +1387,7 @@
    "nhl_id": 8482259,
    "line": "5+",
    "target": 5.0,
-   "american": "+500",
+   "american": "+750",
    "american_open": "+135",
    "lastUpdated": "2026-12-18T13:19Z"
   },
@@ -834,9 +1398,64 @@
    "nhl_id": 8482259,
    "line": "6+",
    "target": 6.0,
-   "american": "+1100",
+   "american": "+1700",
    "american_open": "+135",
    "lastUpdated": "2026-12-18T13:19Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5080158",
+   "player": "Rutger McGroarty",
+   "nhl_id": 8483487,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-450",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-18T18:45Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5080158",
+   "player": "Rutger McGroarty",
+   "nhl_id": 8483487,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-105",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-18T18:45Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5080158",
+   "player": "Rutger McGroarty",
+   "nhl_id": 8483487,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+270",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-18T18:45Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5080158",
+   "player": "Rutger McGroarty",
+   "nhl_id": 8483487,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+750",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-18T18:45Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5080158",
+   "player": "Rutger McGroarty",
+   "nhl_id": 8483487,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+1900",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-18T18:45Z"
   },
   {
    "type": "Shots on Goal Milestones",
@@ -845,7 +1464,7 @@
    "nhl_id": 8484241,
    "line": "1+",
    "target": 1.0,
-   "american": "-425",
+   "american": "-320",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T13:22Z"
   },
@@ -856,7 +1475,7 @@
    "nhl_id": 8484241,
    "line": "2+",
    "target": 2.0,
-   "american": "+100",
+   "american": "+130",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T13:22Z"
   },
@@ -867,7 +1486,7 @@
    "nhl_id": 8484241,
    "line": "3+",
    "target": 3.0,
-   "american": "+295",
+   "american": "+390",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T13:22Z"
   },
@@ -878,20 +1497,86 @@
    "nhl_id": 8484241,
    "line": "4+",
    "target": 4.0,
-   "american": "+800",
+   "american": "+1100",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T13:22Z"
   },
   {
    "type": "Shots on Goal Milestones",
-   "espn_id": "5149189",
-   "player": "Matthew Wood",
-   "nhl_id": 8484241,
+   "espn_id": "5291947",
+   "player": "Ben Kindel",
+   "nhl_id": 8485414,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-1400",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-18T18:15Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5291947",
+   "player": "Ben Kindel",
+   "nhl_id": 8485414,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-300",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-18T18:15Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5291947",
+   "player": "Ben Kindel",
+   "nhl_id": 8485414,
+   "line": "3+",
+   "target": 3.0,
+   "american": "-110",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-18T18:15Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5291947",
+   "player": "Ben Kindel",
+   "nhl_id": 8485414,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+210",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-18T18:15Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5291947",
+   "player": "Ben Kindel",
+   "nhl_id": 8485414,
    "line": "5+",
    "target": 5.0,
+   "american": "+450",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-18T18:15Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5291947",
+   "player": "Ben Kindel",
+   "nhl_id": 8485414,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+950",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-18T18:15Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5291947",
+   "player": "Ben Kindel",
+   "nhl_id": 8485414,
+   "line": "7+",
+   "target": 7.0,
    "american": "+2000",
-   "american_open": "+115",
-   "lastUpdated": "2026-12-19T02:41Z"
+   "american_open": "+110",
+   "lastUpdated": "2026-12-19T01:50Z"
   },
   {
    "type": "Goalkeeper Saves Milestones",
@@ -900,7 +1585,7 @@
    "nhl_id": 8478916,
    "line": "20+",
    "target": 20.0,
-   "american": "-800",
+   "american": "-1000",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -911,7 +1596,7 @@
    "nhl_id": 8478916,
    "line": "22+",
    "target": 22.0,
-   "american": "-390",
+   "american": "-475",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -922,7 +1607,7 @@
    "nhl_id": 8478916,
    "line": "24+",
    "target": 24.0,
-   "american": "-215",
+   "american": "-265",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -933,7 +1618,7 @@
    "nhl_id": 8478916,
    "line": "26+",
    "target": 26.0,
-   "american": "-125",
+   "american": "-150",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -944,7 +1629,7 @@
    "nhl_id": 8478916,
    "line": "28+",
    "target": 28.0,
-   "american": "+130",
+   "american": "+105",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -955,7 +1640,7 @@
    "nhl_id": 8478916,
    "line": "30+",
    "target": 30.0,
-   "american": "+215",
+   "american": "+175",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -966,7 +1651,7 @@
    "nhl_id": 8478916,
    "line": "32+",
    "target": 32.0,
-   "american": "+340",
+   "american": "+285",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -977,7 +1662,7 @@
    "nhl_id": 8478916,
    "line": "34+",
    "target": 34.0,
-   "american": "+550",
+   "american": "+450",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -988,7 +1673,7 @@
    "nhl_id": 8478916,
    "line": "36+",
    "target": 36.0,
-   "american": "+900",
+   "american": "+750",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -999,7 +1684,7 @@
    "nhl_id": 8478916,
    "line": "38+",
    "target": 38.0,
-   "american": "+1500",
+   "american": "+1200",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -1010,7 +1695,7 @@
    "nhl_id": 8478916,
    "line": "40+",
    "target": 40.0,
-   "american": "+2200",
+   "american": "+1900",
    "american_open": "+115",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -1021,7 +1706,7 @@
    "nhl_id": 8481668,
    "line": "20+",
    "target": 20.0,
-   "american": "-255",
+   "american": "-220",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -1032,7 +1717,7 @@
    "nhl_id": 8481668,
    "line": "22+",
    "target": 22.0,
-   "american": "-145",
+   "american": "-130",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -1043,7 +1728,7 @@
    "nhl_id": 8481668,
    "line": "24+",
    "target": 24.0,
-   "american": "+115",
+   "american": "+125",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -1054,7 +1739,7 @@
    "nhl_id": 8481668,
    "line": "26+",
    "target": 26.0,
-   "american": "+185",
+   "american": "+210",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -1065,7 +1750,7 @@
    "nhl_id": 8481668,
    "line": "28+",
    "target": 28.0,
-   "american": "+310",
+   "american": "+330",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -1076,7 +1761,7 @@
    "nhl_id": 8481668,
    "line": "30+",
    "target": 30.0,
-   "american": "+500",
+   "american": "+550",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -1087,7 +1772,7 @@
    "nhl_id": 8481668,
    "line": "32+",
    "target": 32.0,
-   "american": "+800",
+   "american": "+850",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -1098,7 +1783,7 @@
    "nhl_id": 8481668,
    "line": "34+",
    "target": 34.0,
-   "american": "+1300",
+   "american": "+1400",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -1109,7 +1794,7 @@
    "nhl_id": 8481668,
    "line": "36+",
    "target": 36.0,
-   "american": "+2000",
+   "american": "+2200",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T23:06Z"
   },
@@ -1120,15 +1805,15 @@
    "nhl_id": 8481668,
    "line": "38+",
    "target": 38.0,
-   "american": "+3000",
+   "american": "+3500",
    "american_open": "+120",
    "lastUpdated": "2026-12-18T23:06Z"
   }
  ],
  "lineups": {
   "Pittsburgh Penguins": {
-   "updatedAt": "2026-12-18T23:41:32.227Z",
-   "source": "@penguins",
+   "updatedAt": "2026-12-18T20:09:12.492Z",
+   "source": "Projected",
    "players": [
     {
      "name": "Tommy Novak",
@@ -1171,7 +1856,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Ville Koivunen",
+     "name": "Evgeni Malkin",
      "positionIdentifier": "rw",
      "groupIdentifier": "f2",
      "categoryIdentifier": "ev",
@@ -1179,7 +1864,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Elmer Soderblom",
+     "name": "Nicholas Robertson",
      "positionIdentifier": "lw",
      "groupIdentifier": "f3",
      "categoryIdentifier": "ev",
@@ -1195,7 +1880,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Nicholas Robertson",
+     "name": "Ville Koivunen",
      "positionIdentifier": "rw",
      "groupIdentifier": "f3",
      "categoryIdentifier": "ev",
@@ -1203,7 +1888,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Connor Dewar",
+     "name": "Elmer Soderblom",
      "positionIdentifier": "lw",
      "groupIdentifier": "f4",
      "categoryIdentifier": "ev",
@@ -1211,7 +1896,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Bill Zonnon",
+     "name": "Connor Dewar",
      "positionIdentifier": "c",
      "groupIdentifier": "f4",
      "categoryIdentifier": "ev",
@@ -1323,7 +2008,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Tommy Novak",
+     "name": "Evgeni Malkin",
      "positionIdentifier": "sk5",
      "groupIdentifier": "pp1",
      "categoryIdentifier": "pp",
@@ -1331,7 +2016,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Elmer Soderblom",
+     "name": "Rutger McGroarty",
      "positionIdentifier": "sk1",
      "groupIdentifier": "pp2",
      "categoryIdentifier": "pp",
@@ -1347,7 +2032,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Rutger McGroarty",
+     "name": "Ville Koivunen",
      "positionIdentifier": "sk3",
      "groupIdentifier": "pp2",
      "categoryIdentifier": "pp",
@@ -1363,7 +2048,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Ville Koivunen",
+     "name": "Tommy Novak",
      "positionIdentifier": "sk5",
      "groupIdentifier": "pp2",
      "categoryIdentifier": "pp",
@@ -1405,14 +2090,6 @@
     {
      "name": "Trevor van Riemsdyk",
      "positionIdentifier": "ir6",
-     "groupIdentifier": "ir",
-     "categoryIdentifier": "oi",
-     "injuryStatus": "dtd",
-     "gameTimeDecision": false
-    },
-    {
-     "name": "Evgeni Malkin",
-     "positionIdentifier": "ir7",
      "groupIdentifier": "ir",
      "categoryIdentifier": "oi",
      "injuryStatus": "dtd",
@@ -1485,16 +2162,16 @@
    ]
   },
   "Seattle Kraken": {
-   "updatedAt": "2026-12-18T23:39:51.759Z",
-   "source": "@sound_hockey",
+   "updatedAt": "2026-12-18T19:59:28.712Z",
+   "source": "Projected",
    "players": [
     {
-     "name": "Kaapo Kakko",
+     "name": "Jared McCann",
      "positionIdentifier": "lw",
      "groupIdentifier": "f1",
      "categoryIdentifier": "ev",
      "injuryStatus": null,
-     "gameTimeDecision": false
+     "gameTimeDecision": true
     },
     {
      "name": "Matty Beniers",
@@ -1513,7 +2190,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Jared McCann",
+     "name": "Bobby McMann",
      "positionIdentifier": "lw",
      "groupIdentifier": "f2",
      "categoryIdentifier": "ev",
@@ -1529,7 +2206,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Frederick Gaudreau",
+     "name": "Kaapo Kakko",
      "positionIdentifier": "rw",
      "groupIdentifier": "f2",
      "categoryIdentifier": "ev",
@@ -1561,7 +2238,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Bobby McMann",
+     "name": "Ben Meyers",
      "positionIdentifier": "lw",
      "groupIdentifier": "f4",
      "categoryIdentifier": "ev",
@@ -1569,7 +2246,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Ben Meyers",
+     "name": "Frederick Gaudreau",
      "positionIdentifier": "c",
      "groupIdentifier": "f4",
      "categoryIdentifier": "ev",
@@ -1670,7 +2347,7 @@
      "groupIdentifier": "pp1",
      "categoryIdentifier": "pp",
      "injuryStatus": null,
-     "gameTimeDecision": false
+     "gameTimeDecision": true
     },
     {
      "name": "Jagger Firkus",

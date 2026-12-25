@@ -1,0 +1,8 @@
+[2026-12-21 12:37:28 PT] window pass 20261221 tag 1237 (dry_run=0 fliff=1)
+[2026-12-21 12:37:28 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (56 files, lock written 2026-12-19T04:25:46+00:00)
+[2026-12-21 12:37:28 PT] STEP predict: python3 predict.py 20261221 --window-only --hhmm 1237
+window check at 12:37 PT
+  Washington Capitals at Toronto Maple Leafs: -97 min to drop, outside 150-210 (or <=240)
+NO_WINDOW_GAMES
+[2026-12-21 12:37:30 PT] NO_WINDOW_GAMES (predict exit 3), stopping

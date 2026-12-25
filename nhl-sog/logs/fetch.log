@@ -107,3 +107,212 @@ UnboundLocalError: cannot access local variable 'd' where it is not associated w
 2026 18467
 2026 19079
 2026 19079
+2026 19079
+2026 19079
+2026 19259
+2026 19655
+2026 19655
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/fetch.py", line 28, in <module>
+    parts.setdefault(rep,[]).extend([{k:r[k] for k in ['playerId','gameId']+cols} for r in get(rep,s,d0,d1)])
+                                                                                           ~~~^^^^^^^^^^^^^
+  File "/workspace/nhl-sog/fetch.py", line 16, in get
+    d+=j['data']; start+=100
+       ~^^^^^^^^
+KeyError: 'data'
+2026 20087 no new completed games
+2026 21023 no new completed games
+2026 21059 added 1 games
+2026 21059 no new completed games
+2026 21059 no new completed games
+2026 21059 no new completed games
+2026 21059 no new completed games
+2026 21059 no new completed games
+2026 21131 added 2 games
+2026 21131 no new completed games
+2026 21131 no new completed games
+2026 21203 added 2 games
+2026 21203 no new completed games
+2026 21203 no new completed games
+2026 21203 no new completed games
+2026 21203 no new completed games
+2026 21203 no new completed games
+2026 21203 no new completed games
+2026 21203 no new completed games
+2026 21203 no new completed games
+2026 21311 added 3 games
+2026 21383 added 2 games
+2026 21419 added 1 games
+2026 21599 added 5 games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games
+2026 21599 no new completed games

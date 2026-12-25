@@ -5,8 +5,8 @@
 
 Reads majority/wk<N>_*_sides.csv (written by sidecars/evidence/majority_list.py), grades each side whose game is FINAL against
 actual yards (ESPN box score by athlete id; nflverse weekly stats as fallback) at the logged DraftKings price, and appends new
-rows to majority/graded_sides.csv (idempotent by side key; never re-grades, never edits a graded row). A player missing from
-the box score of a final game is VOID (no action), a tie is a push. Prints tonight's (this PT date's) and cumulative records for
+rows to majority/graded_sides.csv (idempotent by side key; never re-grades, never edits a graded row). A player whose game is missing from his ESPN athlete gamelog is VOID (no action; rule changed Dec 15, 2026, user approved);
+a player who played but has no row in the stat table grades with 0 (before: voided), a tie is a push. Prints tonight's (this PT date's) and cumulative records for
 5+ of 7 and exactly 5 of 7, overall and inside the price band only (in band = DK price not worse than -150), with W-L, units and
 the average break-even. 4-of-7 sides are graded and logged but only printed with --show-4.
 The forward ledger starts at week 13 (Dec 6, 2026); earlier weeks need --ledger <scratch> (dry runs). 0 Odds API credits."""
@@ -56,6 +56,19 @@ def espn_actual(s, espn_athlete, market):
                     try: return float(dict(zip(keys, a.get('stats') or [])).get(key, 0) or 0)
                     except (TypeError, ValueError): return 0.0
     return None
+
+GAMELOG = 'https://site.web.api.espn.com/apis/common/v3/sports/football/nfl/athletes/%s/gamelog'
+
+def played_per_gamelog(espn_athlete, espn_event):
+    """VOID RULE (changed Dec 15, 2026, user approved): a side is void ONLY when the game is missing from the player's ESPN
+    athlete gamelog. True = game in gamelog (he played: settle with 0 for a stat with no row), False = missing, None = unchecked."""
+    try:
+        req = urllib.request.Request(GAMELOG % int(float(espn_athlete)), headers={'User-Agent': 'Mozilla/5.0 (majority-grader/1.0)'})
+        d = json.load(urllib.request.urlopen(req, timeout=30))
+    except Exception as e:
+        print(f'[grade] gamelog {espn_athlete} failed: {e}'); return None
+    if not isinstance(d, dict) or 'events' not in d: return None
+    return str(espn_event) in {str(x) for x in (d.get('events') or {})}
 
 def nflverse_stats(S):
     p = os.path.join(EVD, 'cache', f'stats_player_week_{S}.parquet')
@@ -108,7 +121,9 @@ def main():
             nv = nflverse_stats(S) if nv is None else nv
             m = nv[(nv.player_id == r.player_id) & (nv.week == W)] if len(nv) else nv
             if len(m): act, src = float(m[STAT[r.market]].fillna(0).iloc[0]), f'nflverse stats_player_week_{S}'
-        if act is None: res, u, src = 'V', 0.0, src + ' (player not in box score: void)'
+        if act is None and pd.notna(eid) and played_per_gamelog(eid, g['espn']):
+            act, src = 0.0, src + ' (played, no row in stat table: 0; ESPN gamelog)'
+        if act is None: res, u, src = 'V', 0.0, src + ' (player not in box score and game not in ESPN gamelog: void)'
         elif act == r.line: res, u = 'P', 0.0
         else:
             win = (act > r.line) if r.side == 'OVER' else (act < r.line); res, u = ('W', payout(r.dk_price)) if win else ('L', -1.0)

@@ -1,0 +1,33 @@
+NFL props pass started 8:58 AM PT.
+**NO BETS** - NFL Christmas Day, Green Bay Packers @ Chicago Bears, kickoff 10:00 AM PT. Paper only.
+Pull raw/20261225T1659 (3 credits, cap 12; 224 left). build_nov01_v2 vs pregame_20261225T165902Z.csv: 0 PASS of 80 DK/Fliff sides (best EV -4.13%, Caleb Williams (CHI) OVER 21.5 rushing yards, Green Bay Packers @ Chicago Bears, 10:00 AM PT, DK -109, not in model universe). No side reached +2 points of EV.
+Inactives: ESPN summary and ESPN injuries pulled ~8:59 AM PT (no nfl-props inactives snapshot for this game was on disk). Out: CHI Salvon Ahmed, Case Keenum, Jordan van den Berg; GB Kaleb Johnson, Travis Glover, Donovan Jennings, Jager Burton. Injured reserve: CHI Zavier Scott, Elijah Hicks; GB Collin Oliver. No questionable listed. ESPN league injuries also lists earlier Out designations not on the game summary: CHI Buddy Johnson, Clark Phillips III, Kyler Gordon; GB Kamal Hadden, Brandon Cisse; and additional injured reserve CHI Coby Bryant; GB Karl Brooks, Tucker Kraft, Josh Whyle. None of the out or injured-reserve players has a yards prop in this pull. No card sides to drop.
+PrizePicks: builder still joins the Nov 1 legs file, so its PP rows are not this game. Fresh pickem.py on this raw pull: 18 PP standard props. Mark Redman (GB) OVER 0.5 receiving yards, Green Bay Packers @ Chicago Bears, 10:00 AM PT, cleared the 3-pick power and 4/5/6-flex break-evens on the book blend (56.6%), but he is not in the model universe, so the model gate fails. Luther Burden III (CHI) UNDER 1.5 rushing yards, Green Bay Packers @ Chicago Bears, 10:00 AM PT, cleared the 3-pick power and 4/5/6-flex break-evens on the book blend (57.5%), but he is not in the model universe, so the model gate fails. Chris Brooks (GB) UNDER 7.5 rushing yards, Green Bay Packers @ Chicago Bears, 10:00 AM PT, cleared the 5/6-flex break-evens on the book blend (54.3%), but he is not in the model universe, so the model gate fails. Qualifying card legs: none.
+Shadow (paper, never picks): 8 modelled DK/Fliff sides (5 DK, 3 Fliff), shadow_modelled_20261225_0859.csv sha1 f70e75df41f234accbb98ce0c0ce14d3bb1b4c89.
+
+NFL Spread Picks
+None qualified. Green Bay Packers @ Chicago Bears, kickoff 10:00 AM PT, was below the spread edge floor. Forward graded count: 28 of the 100-side bar (13-15-0).
+
+Majority pass (5 of 7 or better) - NFL week 16, 10:00 AM PT kickoff group (6 games). Paper only; the 7 tests are display only, membership uses the 7 only.
+The script labels this group 6 games because stale Nov 1 PrizePicks rows joined by the builder carry other week-16 game ids. Displayed list is filtered to Green Bay Packers @ Chicago Bears only.
+No side passed 5 of 7.
+Official card in this group: 0 DraftKings side(s).
+At 4 of 7: 6 sides (logged only, not listed). Scored DraftKings sides by agrees_n: 0:5, 1:11, 2:17, 3:5, 4:6, 5:0, 6:0, 7:0; 44 scored.
+Signals always 7. Sides with data per signal (of 44 scored DK sides): champ 17, usage 44, opp 44, injury 44, script 44, move 44, weather 44. Extra tests: hit 44, books 26, pace 44, rest 44.
+19 rows could not be scored (missing ids/market/team); they are in the CSV with agrees_n blank.
+Sources: all_sides_v2_20261225T1659_evidence.csv (pull 2026-12-25 16:59Z).
+
+4 of 7 - NFL week 16, 10:00 AM PT kickoff group. Green Bay Packers @ Chicago Bears only. Paper only; informational, not bets.
+1. Colston Loveland (CHI), Green Bay Packers @ Chicago Bears 10:00 AM PT, UNDER 27.5 receiving yards: 4 of 7 (7 of 7 had data); 4 of 11 with extra tests (11 of 11 had data). DK -115, in band; not on the official card: EV -6.04% < 2; model 46.8% < 55.0%.
+2. Jonnu Smith (GB), Green Bay Packers @ Chicago Bears 10:00 AM PT, UNDER 15.5 receiving yards: 4 of 7 (6 of 7 had data); 5 of 11 with extra tests (10 of 11 had data). DK -108, in band; not on the official card: 0 sharp book(s) at line; EV -5.65% < 2; not in model universe.
+3. Jordan Love (GB), Green Bay Packers @ Chicago Bears 10:00 AM PT, OVER 6.5 rushing yards: 4 of 7 (6 of 7 had data); 4 of 11 with extra tests (9 of 11 had data). DK -107, in band; not on the official card: EV -4.19% < 2; not in model universe.
+4. Josh Jacobs (GB), Green Bay Packers @ Chicago Bears 10:00 AM PT, OVER 57.5 rushing yards: 4 of 7 (6 of 7 had data); 4 of 11 with extra tests (10 of 11 had data). DK -115, in band; not on the official card: 0 sharp book(s) at line; EV -5.56% < 2; line harder than model line_D for this side.
+5. Kyle Monangai (CHI), Green Bay Packers @ Chicago Bears 10:00 AM PT, OVER 47.5 rushing yards: 4 of 7 (7 of 7 had data); 5 of 11 with extra tests (11 of 11 had data). DK -115, in band; not on the official card: 0 sharp book(s) at line; EV -4.63% < 2; model 50.5% < 55.0%.
+6. Mark Redman (GB), Green Bay Packers @ Chicago Bears 10:00 AM PT, UNDER 0.5 receiving yards: 4 of 7 (6 of 7 had data); 5 of 11 with extra tests (9 of 11 had data). DK -116, in band; not on the official card: 0 sharp book(s) at line; EV -5.01% < 2; not in model universe.
+7. Colston Loveland (CHI), Green Bay Packers @ Chicago Bears 10:00 AM PT, UNDER 28.5 receiving yards: 4 of 7 (7 of 7 had data); 4 of 11 with extra tests (11 of 11 had data). Fliff -120, no DK price at that line, band n/a (not DK); not on the official card: no books at exact line; 0 sharp book(s) at line; EV -8.33% < 2; model 46.8% < 55.0%.
+8. Jonnu Smith (GB), Green Bay Packers @ Chicago Bears 10:00 AM PT, UNDER 14.5 receiving yards: 4 of 7 (6 of 7 had data); 5 of 11 with extra tests (10 of 11 had data). Fliff -125, no DK price at that line, band n/a (not DK); not on the official card: 0 sharp book(s) at line; EV -11.99% < 2; not in model universe.
+9. Josh Jacobs (GB), Green Bay Packers @ Chicago Bears 10:00 AM PT, OVER 56.5 rushing yards: 4 of 7 (6 of 7 had data); 4 of 11 with extra tests (10 of 11 had data). Fliff -120, no DK price at that line, band n/a (not DK); not on the official card: no books at exact line; 0 sharp book(s) at line; EV -9.17% < 2; line harder than model line_D for this side.
+10. Kyle Monangai (CHI), Green Bay Packers @ Chicago Bears 10:00 AM PT, OVER 46.5 rushing yards: 4 of 7 (7 of 7 had data); 5 of 11 with extra tests (11 of 11 had data). Fliff -120, no DK price at that line, band n/a (not DK); not on the official card: 0 sharp book(s) at line; EV -8.61% < 2; model 50.5% < 55.0%.
+
+Tester hold: about 10 minutes, then FINAL CALL. Majority lists are informational and never change the official card.
+Note: for this 8:50 AM PT pass, the weekday final-call routine does not start until noon PT, so FINAL CALL should be posted once both testers confirm in the Betting App room.

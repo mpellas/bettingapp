@@ -115,8 +115,12 @@ def parse_box(summary: dict) -> tuple[dict, dict, dict]:
         meta["scores"][ab] = c.get("score")
         meta["teams"][c.get("homeAway", "")] = ab
     players = (summary.get("boxscore") or {}).get("players") or []
+    meta["any_category"] = {}  # (team, norm name) -> espn athlete id, any stat category (returns, defense, ...)
     for t in players:
         ab = ABMAP.get(t["team"]["abbreviation"], t["team"]["abbreviation"])
+        for s in t.get("statistics") or []:
+            for a in s.get("athletes") or []:
+                meta["any_category"][(ab, norm(a["athlete"]["displayName"]))] = str(a["athlete"].get("id"))
         for s in t.get("statistics") or []:
             mk = MARKET_KEY.get(s.get("name"))
             if not mk:
@@ -318,6 +322,63 @@ def write_notes(path: str, paragraph: str, dry: bool):
         f.write(text if text.startswith("- ") else "- " + text)
 
 
+GAMELOG_URL = "https://site.web.api.espn.com/apis/common/v3/sports/football/nfl/athletes/%s/gamelog"
+_roster_cache: dict = {}
+
+
+def espn_team_slug(ab: str) -> str:
+    return {"WAS": "wsh", "LA": "lar"}.get(ab, ab.lower())
+
+
+def resolve_athlete_id(team: str, player: str):
+    """ESPN athlete id from the team roster by normalized name (None if not found or ambiguous)."""
+    slug = espn_team_slug(team)
+    if slug not in _roster_cache:
+        try:
+            _roster_cache[slug] = http_json(f"https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/{slug}/roster")
+        except Exception as e:
+            print(f"WARN roster {slug}: {e}", file=sys.stderr)
+            _roster_cache[slug] = {}
+    p = norm(player)
+    hits = [a["id"] for g in (_roster_cache[slug].get("athletes") or []) for a in (g.get("items") or []) if norm(a.get("displayName", "")) == p]
+    if len(set(hits)) != 1:  # nickname fallback (Mike/Michael): same last name and first initial, unique on the roster
+        hits = [a["id"] for g in (_roster_cache[slug].get("athletes") or []) for a in (g.get("items") or [])
+                if norm(a.get("displayName", "")).split()[-1:] == p.split()[-1:] and norm(a.get("displayName", ""))[:1] == p[:1]]
+    return str(hits[0]) if len(set(hits)) == 1 else None
+
+
+def played_per_gamelog(athlete_id, event_id):
+    """VOID RULE (changed Dec 15, 2026, user approved): void only when the game is missing from the player's ESPN athlete
+    gamelog. True = game in gamelog (he played; settle with 0 for a stat with no row), False = missing (did not play),
+    None = could not check (keep void and flag)."""
+    try:
+        d = http_json(GAMELOG_URL % athlete_id)
+    except Exception as e:
+        print(f"WARN gamelog {athlete_id}: {e}", file=sys.stderr)
+        return None
+    if not isinstance(d, dict) or "events" not in d:
+        return None
+    return str(event_id) in {str(x) for x in (d.get("events") or {})}
+
+
+def void_or_zero(meta: dict, team: str, player: str, event_id: str):
+    """Player has no row in the market's stat table. Returns (played: bool|None, how)."""
+    n = norm(player)
+    team = ABMAP.get(team, team)
+    anyc = meta.get("any_category") or {}
+    aid = anyc.get((team, n))
+    if aid is None:
+        c = [v for (tm, nm), v in anyc.items() if tm == team and (nm.replace(" ", "") == n.replace(" ", "") or (nm.split()[-1] == n.split()[-1] and nm[0] == n[0]))]
+        aid = c[0] if len(set(c)) == 1 else None
+    if aid is not None:
+        return True, "in box score (other stat category)"
+    aid = resolve_athlete_id(team, player)
+    if aid is None:
+        return None, "athlete id not resolved"
+    pl = played_per_gamelog(aid, event_id)
+    return pl, "ESPN gamelog"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--analysis-root", default="/workspace/props-finder/analysis")
@@ -439,7 +500,12 @@ def main():
                 line = float(r["line"])
                 pr = float(r["price"])
                 if k is None:
-                    res, act = "void", ""
+                    pl, how = void_or_zero(meta, r["team"], r["player"], eid)
+                    if pl:
+                        act = 0.0  # played, no row in this stat table -> 0
+                        res = "push" if act == line else ("win" if (act > line) == (r["side"] == "Over") else "loss")
+                    else:
+                        res, act = "void", ""
                 else:
                     act = box[k].get(r["market"], 0.0)
                     if act == line:

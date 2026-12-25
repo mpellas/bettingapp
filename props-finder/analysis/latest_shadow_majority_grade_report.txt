@@ -1,177 +1,44 @@
 SHADOW MODEL-LED GRADING (paper only, no gates changed)
-Graded this run: dec13/shadow_modelled_20261213_0900.csv, dec13/shadow_modelled_20261213_1610.csv (109 sides).
-Finals: KC 20 @ CIN 30 final; CHI 29 @ MIA 23 final; IND 27 @ PHI 0 final; LAC 41 @ LV 18 final; DEN 24 @ NYJ 22 final; HOU 19 @ WAS 22 final; LA 12 @ SF 27 final; TEN 24 @ DET 31 final; TB 33 @ BAL 32 final; NO 35 @ CAR 52 final; NYG 10 @ SEA 38 final; ATL 13 @ CLE 27 final; BUF 40 @ GB 37 final
-Sources: ESPN box score 401873119, ESPN box score 401873111, ESPN box score 401873114, ESPN box score 401873118, ESPN box score 401873112, ESPN box score 401873113, ESPN box score 401873120, ESPN box score 401873117, ESPN box score 401873116, ESPN box score 401873115, ESPN box score 401873121, ESPN box score 401873110, ESPN box score 401873122
+Graded this run: dec24/shadow_modelled_20261224_1617.csv (6 sides).
+Finals: HOU 17 @ PHI 13 final
+Sources: ESPN box score 401873140
 
 Sides graded this run:
-Patrick Mahomes (KC), Kansas City Chiefs @ Cincinnati Bengals, pass yards Under 265.5 @ DK -112, model 62.3%, actual 243 yards, W
-Josh Downs (KC), Kansas City Chiefs @ Cincinnati Bengals, rec yards Under 51.5 @ DK -114, model 68.9%, actual 17 yards, W
-Travis Kelce (KC), Kansas City Chiefs @ Cincinnati Bengals, rec yards Under 48.5 @ DK -112, model 58.6%, actual 100 yards, L
-Xavier Worthy (KC), Kansas City Chiefs @ Cincinnati Bengals, rec yards Over 19.5 @ DK -116, model 63.3%, actual 0 yards, L
-Emmett Johnson (KC), Kansas City Chiefs @ Cincinnati Bengals, rec yards Over 17.5 @ DK -108, model 56.6%, actual 0 yards, L
-Andrei Iosivas (CIN), Kansas City Chiefs @ Cincinnati Bengals, rec yards Over 16.5 @ DK -111, model 62.8%, actual not in box score, void
-Ken Walker (KC), Kansas City Chiefs @ Cincinnati Bengals, rush yards Under 83.5 @ DK -113, model 59.5%, actual 59 yards, W
-Emmett Johnson (KC), Kansas City Chiefs @ Cincinnati Bengals, rush yards Over 10.5 @ DK -117, model 83.7%, actual 4 yards, L
-Xavier Worthy (KC), Kansas City Chiefs @ Cincinnati Bengals, rec yards Over 20.5 @ Fliff -115, model 63.3%, actual 0 yards, L
-Andrei Iosivas (CIN), Kansas City Chiefs @ Cincinnati Bengals, rec yards Over 17.5 @ Fliff -125, model 62.8%, actual not in box score, void
-Emmett Johnson (KC), Kansas City Chiefs @ Cincinnati Bengals, rec yards Over 16.5 @ Fliff -115, model 56.6%, actual 0 yards, L
-Caleb Williams (CHI), Chicago Bears @ Miami Dolphins, pass yards Over 225.5 @ DK -113, model 57.3%, actual 222 yards, L
-Kalif Raymond (CHI), Chicago Bears @ Miami Dolphins, rec yards Over 19.5 @ DK -112, model 57.0%, actual 55 yards, W
-Luther Burden (CHI), Chicago Bears @ Miami Dolphins, rec yards Under 56.5 @ Fliff -120, model 63.6%, actual 61 yards, L
-Anthony Richardson (IND), Indianapolis Colts @ Philadelphia Eagles, pass yards Over 170.5 @ DK -113, model 58.1%, actual 210 yards, W
-Anthony Gould (IND), Indianapolis Colts @ Philadelphia Eagles, rec yards Under 18.5 @ DK -108, model 62.1%, actual 24 yards, L
-Fernando Mendoza (LV), Los Angeles Chargers @ Las Vegas Raiders, pass yards Under 210.5 @ DK -111, model 56.3%, actual 211 yards, L
-Justin Herbert (LAC), Los Angeles Chargers @ Las Vegas Raiders, pass yards Under 207.5 @ DK -111, model 57.8%, actual 272 yards, L
-Brock Bowers (LV), Los Angeles Chargers @ Las Vegas Raiders, rec yards Under 65.5 @ DK -114, model 61.6%, actual 55 yards, W
-Ladd Mcconkey (LAC), Los Angeles Chargers @ Las Vegas Raiders, rec yards Under 57.5 @ DK -114, model 64.5%, actual 60 yards, L
-Tre Tucker (LV), Los Angeles Chargers @ Las Vegas Raiders, rec yards Over 30.5 @ DK -113, model 55.2%, actual 87 yards, W
-Ashton Jeanty (LV), Los Angeles Chargers @ Las Vegas Raiders, rec yards Over 25.5 @ DK -116, model 58.9%, actual 29 yards, W
-Mike Mayer (LV), Los Angeles Chargers @ Las Vegas Raiders, rec yards Over 24.5 @ DK -109, model 61.8%, actual 27 yards, W
-Quentin Johnston (LAC), Los Angeles Chargers @ Las Vegas Raiders, rec yards Over 21.5 @ DK -110, model 57.6%, actual 136 yards, W
-Jack Bech (LV), Los Angeles Chargers @ Las Vegas Raiders, rec yards Over 12.5 @ DK -116, model 59.2%, actual 54 yards, W
-Omarion Hampton (LAC), Los Angeles Chargers @ Las Vegas Raiders, rush yards Under 71.5 @ DK -114, model 61.9%, actual 52 yards, W
-Ashton Jeanty (LV), Los Angeles Chargers @ Las Vegas Raiders, rush yards Over 43.5 @ DK -112, model 62.8%, actual 54 yards, W
-Mike Washington (LV), Los Angeles Chargers @ Las Vegas Raiders, rush yards Over 29.5 @ DK -110, model 60.3%, actual 58 yards, W
-Jack Bech (LV), Los Angeles Chargers @ Las Vegas Raiders, rec yards Over 11.5 @ Fliff -125, model 59.2%, actual 54 yards, W
-Mike Mayer (LV), Los Angeles Chargers @ Las Vegas Raiders, rec yards Over 23.5 @ Fliff -120, model 61.8%, actual 27 yards, W
-Tre Tucker (LV), Los Angeles Chargers @ Las Vegas Raiders, rec yards Over 29.5 @ Fliff -120, model 55.2%, actual 87 yards, W
-Omar Cooper (NYJ), Denver Broncos @ New York Jets, rec yards Under 34.5 @ DK -114, model 63.1%, actual 19 yards, W
-Adonai Mitchell (NYJ), Denver Broncos @ New York Jets, rec yards Over 28.5 @ DK -113, model 56.5%, actual 1 yards, L
-Rj Harvey (DEN), Denver Broncos @ New York Jets, rec yards Under 24.5 @ DK -109, model 57.5%, actual 66 yards, L
-Mason Taylor (NYJ), Denver Broncos @ New York Jets, rec yards Over 19.5 @ DK -114, model 59.2%, actual 54 yards, W
-Evan Engram (DEN), Denver Broncos @ New York Jets, rec yards Under 19.5 @ DK -112, model 59.7%, actual 27 yards, L
-Breece Hall (NYJ), Denver Broncos @ New York Jets, rec yards Under 16.5 @ DK -115, model 56.0%, actual 15 yards, W
-Rj Harvey (DEN), Denver Broncos @ New York Jets, rush yards Over 15.5 @ DK -109, model 57.8%, actual 15 yards, L
-Braelon Allen (NYJ), Denver Broncos @ New York Jets, rush yards Over 41.5 @ Fliff -120, model 61.7%, actual 62 yards, W
-Mason Taylor (NYJ), Denver Broncos @ New York Jets, rec yards Over 18.5 @ Fliff -115, model 59.2%, actual 54 yards, W
-Jayden Daniels (WAS), Houston Texans @ Washington Commanders, pass yards Under 232.5 @ DK -111, model 62.9%, actual 79 yards, W
-Nico Collins (HOU), Houston Texans @ Washington Commanders, rec yards Under 62.5 @ DK -114, model 55.3%, actual 83 yards, L
-Stefon Diggs (WAS), Houston Texans @ Washington Commanders, rec yards Under 52.5 @ DK -114, model 65.6%, actual 48 yards, W
-Chig Okonkwo (WAS), Houston Texans @ Washington Commanders, rec yards Under 40.5 @ DK -114, model 62.6%, actual 12 yards, W
-Treylon Burks (WAS), Houston Texans @ Washington Commanders, rec yards Under 34.5 @ DK -114, model 58.9%, actual 0 yards, W
-Jacory Croskey Merritt (WAS), Houston Texans @ Washington Commanders, rush yards Under 48.5 @ DK -110, model 64.8%, actual 130 yards, L
-Jawhar Jordan (HOU), Houston Texans @ Washington Commanders, rush yards Under 22.5 @ DK -113, model 55.2%, actual 29 yards, L
-Chig Okonkwo (WAS), Houston Texans @ Washington Commanders, rec yards Under 39.5 @ Fliff -120, model 62.6%, actual 12 yards, W
-Treylon Burks (WAS), Houston Texans @ Washington Commanders, rec yards Under 33.5 @ Fliff -125, model 58.9%, actual 0 yards, W
-Matt Stafford (LA), Los Angeles Rams @ San Francisco 49ers, pass yards Over 206.5 @ DK -113, model 63.4%, actual 236 yards, W
-Konata Mumpfield (LA), Los Angeles Rams @ San Francisco 49ers, rec yards Under 47.5 @ DK -111, model 71.4%, actual 47 yards, W
-Keenan Allen (SF), Los Angeles Rams @ San Francisco 49ers, rec yards Over 30.5 @ DK -110, model 59.9%, actual 29 yards, L
-Tyler Higbee (LA), Los Angeles Rams @ San Francisco 49ers, rec yards Under 28.5 @ DK -109, model 55.5%, actual 37 yards, L
-Deebo Samuel (SF), Los Angeles Rams @ San Francisco 49ers, rec yards Over 27.5 @ DK -116, model 56.7%, actual 80 yards, W
-Jordan Watkins (SF), Los Angeles Rams @ San Francisco 49ers, rec yards Over 9.5 @ DK -113, model 69.3%, actual not in box score, void
-Blake Corum (LA), Los Angeles Rams @ San Francisco 49ers, rush yards Under 78.5 @ DK -113, model 72.8%, actual 93 yards, L
-Kyren Williams (LA), Los Angeles Rams @ San Francisco 49ers, rush yards Over 23.5 @ DK -115, model 67.3%, actual 35 yards, W
-Deebo Samuel (SF), Los Angeles Rams @ San Francisco 49ers, rush yards Over 11.5 @ DK -113, model 63.5%, actual 2 yards, L
-Konata Mumpfield (LA), Los Angeles Rams @ San Francisco 49ers, rec yards Under 49.5 @ Fliff -120, model 71.4%, actual 47 yards, W
-Deebo Samuel (SF), Los Angeles Rams @ San Francisco 49ers, rush yards Over 10.5 @ Fliff -125, model 63.5%, actual 2 yards, L
-Christian Mccaffrey (SF), Los Angeles Rams @ San Francisco 49ers, rush yards Under 55.5 @ Fliff -120, model 58.6%, actual 69 yards, L
-Kyren Williams (LA), Los Angeles Rams @ San Francisco 49ers, rush yards Over 22.5 @ Fliff -125, model 67.3%, actual 35 yards, W
-Matt Stafford (LA), Los Angeles Rams @ San Francisco 49ers, pass yards Over 203.5 @ Fliff -120, model 63.4%, actual 236 yards, W
-Jordan Watkins (SF), Los Angeles Rams @ San Francisco 49ers, rec yards Over 8.5 @ Fliff -125, model 69.3%, actual not in box score, void
-Carnell Tate (TEN), Tennessee Titans @ Detroit Lions, rec yards Under 81.5 @ DK -111, model 60.3%, actual 112 yards, L
-Jameson Williams (DET), Tennessee Titans @ Detroit Lions, rec yards Under 63.5 @ DK -111, model 59.1%, actual 132 yards, L
-Elic Ayomanor (TEN), Tennessee Titans @ Detroit Lions, rec yards Under 31.5 @ DK -111, model 56.3%, actual 38 yards, L
-Carnell Tate (TEN), Tennessee Titans @ Detroit Lions, rec yards Under 78.5 @ Fliff -120, model 60.3%, actual 112 yards, L
-Jameson Williams (DET), Tennessee Titans @ Detroit Lions, rec yards Under 62.5 @ Fliff -120, model 59.1%, actual 132 yards, L
-Tony Pollard (TEN), Tennessee Titans @ Detroit Lions, rush yards Under 65.5 @ Fliff -120, model 57.3%, actual 62 yards, W
-Ted Hurst (TB), Tampa Bay Buccaneers @ Baltimore Ravens, rec yards Under 36.5 @ DK -115, model 60.2%, actual 75 yards, L
-Cade Otton (TB), Tampa Bay Buccaneers @ Baltimore Ravens, rec yards Over 26.5 @ DK -115, model 56.8%, actual 65 yards, W
-Mark Andrews (BAL), Tampa Bay Buccaneers @ Baltimore Ravens, rec yards Under 25.5 @ DK -113, model 55.8%, actual 19 yards, W
-Devontez Walker (BAL), Tampa Bay Buccaneers @ Baltimore Ravens, rec yards Under 13.5 @ DK -112, model 58.1%, actual 13 yards, W
-Justice Hill (BAL), Tampa Bay Buccaneers @ Baltimore Ravens, rush yards Over 18.5 @ DK -113, model 56.4%, actual 84 yards, W
-Ted Hurst (TB), Tampa Bay Buccaneers @ Baltimore Ravens, rec yards Under 33.5 @ Fliff -120, model 60.2%, actual 75 yards, L
-Justice Hill (BAL), Tampa Bay Buccaneers @ Baltimore Ravens, rush yards Over 19.5 @ Fliff -115, model 56.4%, actual 84 yards, W
-Chris Olave (NO), New Orleans Saints @ Carolina Panthers, rec yards Under 64.5 @ DK -114, model 56.2%, actual 146 yards, L
-Jalen Coker (CAR), New Orleans Saints @ Carolina Panthers, rec yards Under 50.5 @ DK -111, model 55.6%, actual 90 yards, L
-Devaughn Vele (NO), New Orleans Saints @ Carolina Panthers, rec yards Over 29.5 @ DK -115, model 59.1%, actual 31 yards, W
-Chuba Hubbard (CAR), New Orleans Saints @ Carolina Panthers, rush yards Over 84.5 @ DK -111, model 55.6%, actual 174 yards, W
-Audric Estime (NO), New Orleans Saints @ Carolina Panthers, rush yards Over 38.5 @ DK -110, model 57.3%, actual 8 yards, L
-Audric Estime (NO), New Orleans Saints @ Carolina Panthers, rush yards Over 37.5 @ Fliff -120, model 57.3%, actual 8 yards, L
-Bryce Young (CAR), New Orleans Saints @ Carolina Panthers, pass yards Under 250.5 @ Fliff -120, model 55.2%, actual 312 yards, L
-Spencer Rattler (NO), New Orleans Saints @ Carolina Panthers, pass yards Under 190.5 @ Fliff -120, model 59.4%, actual 327 yards, L
-Jalen Coker (CAR), New Orleans Saints @ Carolina Panthers, rec yards Under 49.5 @ Fliff -120, model 55.6%, actual 90 yards, L
-Malik Nabers (NYG), New York Giants @ Seattle Seahawks, rec yards Under 61.5 @ DK -112, model 57.9%, actual 66 yards, L
-Malachi Fields (NYG), New York Giants @ Seattle Seahawks, rec yards Over 30.5 @ DK -110, model 59.6%, actual 0 yards, L
-AJ Barner (SEA), New York Giants @ Seattle Seahawks, rec yards Over 22.5 @ DK -114, model 57.9%, actual 10 yards, L
-Zach Charbonnet (SEA), New York Giants @ Seattle Seahawks, rush yards Under 75.5 @ DK -113, model 73.3%, actual 65 yards, W
-Cam Skattebo (NYG), New York Giants @ Seattle Seahawks, rush yards Over 33.5 @ DK -117, model 58.8%, actual 45 yards, W
-Emanuel Wilson (SEA), New York Giants @ Seattle Seahawks, rush yards Over 25.5 @ DK -110, model 83.6%, actual 72 yards, W
-Rashid Shaheed (SEA), New York Giants @ Seattle Seahawks, rec yards Over 18.5 @ Fliff -120, model 55.7%, actual 17 yards, L
-Emanuel Wilson (SEA), New York Giants @ Seattle Seahawks, rush yards Over 24.5 @ Fliff -125, model 83.6%, actual 72 yards, W
-Cooper Kupp (SEA), New York Giants @ Seattle Seahawks, rec yards Over 20.5 @ Fliff -120, model 56.4%, actual 2 yards, L
-Bijan Robinson (ATL), Atlanta Falcons @ Cleveland Browns, rec yards Under 31.5 @ DK -114, model 62.1%, actual 23 yards, W
-Jerry Jeudy (CLE), Atlanta Falcons @ Cleveland Browns, rec yards Over 14.5 @ DK -112, model 70.6%, actual 15 yards, W
-Jerry Jeudy (CLE), Atlanta Falcons @ Cleveland Browns, rec yards Over 13.5 @ Fliff -120, model 70.6%, actual 15 yards, W
-Kyle Pitts (ATL), Atlanta Falcons @ Cleveland Browns, rec yards Over 21.5 @ Fliff -125, model 60.4%, actual 28 yards, W
-Harold Fannin (CLE), Atlanta Falcons @ Cleveland Browns, rec yards Over 41.5 @ Fliff -120, model 62.3%, actual 45 yards, W
-Jordan Love (GB), Buffalo Bills @ Green Bay Packers, pass yards Under 268.5 @ DK -112, model 56.7%, actual 282 yards, L
-Josh Allen (BUF), Buffalo Bills @ Green Bay Packers, pass yards Under 226.5 @ DK -113, model 60.1%, actual 256 yards, L
-Christian Watson (GB), Buffalo Bills @ Green Bay Packers, rec yards Under 76.5 @ DK -114, model 66.3%, actual 48 yards, W
-DJ Moore (BUF), Buffalo Bills @ Green Bay Packers, rec yards Under 52.5 @ DK -112, model 61.5%, actual 98 yards, L
-Ty Johnson (BUF), Buffalo Bills @ Green Bay Packers, rec yards Under 15.5 @ DK -115, model 58.3%, actual 0 yards, W
-Keon Coleman (BUF), Buffalo Bills @ Green Bay Packers, rec yards Over 14.5 @ DK -115, model 57.8%, actual 15 yards, W
-James Cook (BUF), Buffalo Bills @ Green Bay Packers, rush yards Under 95.5 @ DK -111, model 59.3%, actual 96 yards, L
-Kaleb Johnson (GB), Buffalo Bills @ Green Bay Packers, rush yards Over 6.5 @ DK -117, model 77.6%, actual not in box score, void
-DJ Moore (BUF), Buffalo Bills @ Green Bay Packers, rec yards Under 51.5 @ Fliff -120, model 61.5%, actual 98 yards, L
+C J Stroud (HOU), Houston Texans @ Philadelphia Eagles, pass yards Over 214.5 @ DK -112, model 65.6%, actual 114 yards, L
+Dallas Goedert (PHI), Houston Texans @ Philadelphia Eagles, rec yards Under 26.5 @ DK -109, model 60.4%, actual 39 yards, L
+Tank Bigsby (PHI), Houston Texans @ Philadelphia Eagles, rush yards Under 56.5 @ DK -114, model 87.0%, actual 69 yards, L
+Woody Marks (HOU), Houston Texans @ Philadelphia Eagles, rush yards Under 53.5 @ DK -114, model 68.8%, actual 68 yards, L
+Tank Bigsby (PHI), Houston Texans @ Philadelphia Eagles, rush yards Under 55.5 @ Fliff -120, model 87.0%, actual 69 yards, L
+Woody Marks (HOU), Houston Texans @ Philadelphia Eagles, rush yards Under 52.5 @ Fliff -120, model 68.8%, actual 68 yards, L
 
-Tonight: 55-49, 5 void, -1.32u, 52.9% vs 53.5% avg break-even (104 action sides) (1u risk per side at the logged price).
-Tonight deduped (DK preferred): 43-40, 3 void, -2.26u, 51.8% vs 53.2% avg break-even (83 action sides).
-By market: pass 5-7 -2.60u, rec 35-31 -0.73u, rush 15-11 +2.00u.
-By over/under: Over 33-17 +11.50u, Under 22-32 -12.82u.
-By model probability bucket: 55-60 26-32 -9.43u, 60-65 17-15 -0.25u, 65+ 12-2 +8.36u.
-Cumulative (Nov 1-2, 9, 26-27, 29-30, Dec 6-7, 10, 13): 243-234, 15 void, -23.25u, 50.9% vs 53.5% avg break-even (477 action sides).
-Cumulative deduped (DK preferred): 172-170, 10 void, -18.41u, 50.3% vs 53.1% avg break-even (342 action sides).
-Cumulative by market: pass 32-29 -1.24u, rec 148-132 -3.97u, rush 63-73 -18.05u.
-Cumulative by over/under: Over 123-93 +13.27u, Under 120-141 -36.53u.
-Cumulative by model probability bucket: 55-60 127-125 -15.08u, 60-65 60-68 -15.83u, 65+ 56-41 +7.66u.
+Tonight: 0-6, 0 void, -6.00u, 0.0% vs 53.4% avg break-even (6 action sides) (1u risk per side at the logged price).
+Tonight deduped (DK preferred): 0-4, 0 void, -4.00u, 0.0% vs 52.9% avg break-even (4 action sides).
+By market: pass 0-1 -1.00u, rec 0-1 -1.00u, rush 0-4 -4.00u.
+By over/under: Over 0-1 -1.00u, Under 0-5 -5.00u.
+By model probability bucket: 60-65 0-1 -1.00u, 65+ 0-5 -5.00u.
+Cumulative (Nov 1-2, 9, 26-27, 29-30, Dec 6-7, 10, 13-14, 17, 21, 24): 259-270, 0 void, -45.43u, 49.0% vs 53.5% avg break-even (529 action sides).
+Cumulative deduped (DK preferred): 186-196, 0 void, -32.19u, 48.7% vs 53.1% avg break-even (382 action sides).
+Cumulative by market: pass 33-34 -5.34u, rec 160-150 -11.72u, rush 66-86 -28.37u.
+Cumulative by over/under: Over 130-117 -4.75u, Under 129-153 -40.68u.
+Cumulative by model probability bucket: 55-60 139-134 -13.74u, 60-65 62-75 -21.05u, 65+ 58-61 -10.64u.
 Official card that day: NO BETS (0-0).
-The sample is still small for any rule change until about 100 graded action sides, which is the bar; this is 477. No gates changed.
+The sample is still small for any rule change until about 100 graded action sides, which is the bar; this is 529. No gates changed.
 
 NFL MAJORITY PASS
-Newly graded this run: 35 sides (forward ledger starts week 13).
+Newly graded this run: 5 sides (forward ledger starts week 13).
 5+ of 7:
-Kyle Pitts (ATL), Atlanta Falcons @ Cleveland Browns, rec yards Under 23.5 @ DK -112 (in band), 5 of 7 / 5 of 11 with extras, actual 28 yards, L
-Caleb Douglas (MIA), Chicago Bears @ Miami Dolphins, rec yards Under 47.5 @ DK -110 (in band), 5 of 7 / 6 of 11 with extras, actual 34 yards, W
-Greg Dulcich (MIA), Chicago Bears @ Miami Dolphins, rec yards Under 25.5 @ DK -111 (in band), 5 of 7 / 6 of 11 with extras, actual 34 yards, L
-Kyle Monangai (CHI), Chicago Bears @ Miami Dolphins, rush yards Over 76.5 @ DK -114 (in band), 5 of 7 / 6 of 11 with extras, actual 82 yards, W
-Salvon Ahmed (CHI), Chicago Bears @ Miami Dolphins, rush yards Over 28.5 @ DK -116 (in band), 5 of 7 / 5 of 11 with extras, actual 15 yards, L
-Chuba Hubbard (CAR), New Orleans Saints @ Carolina Panthers, rush yards Over 84.5 @ DK -111 (in band), 5 of 7 / 5 of 11 with extras, actual 174 yards, W
-Jalen Coker (CAR), New Orleans Saints @ Carolina Panthers, rec yards Over 50.5 @ DK -113 (in band), 5 of 7 / 5 of 11 with extras, actual 90 yards, W
-Mitchell Evans (CAR), New Orleans Saints @ Carolina Panthers, rec yards Over 16.5 @ DK -113 (in band), 5 of 7 / 6 of 11 with extras, actual 9 yards, L
-Isaiah Likely (NYG), New York Giants @ Seattle Seahawks, rec yards Under 44.5 @ DK -111 (in band), 5 of 7 / 5 of 11 with extras, actual 66 yards, L
+Dallas Goedert (PHI), Houston Texans @ Philadelphia Eagles, rec yards Under 26.5 @ DK -109 (in band), 5 of 7 / 6 of 11 with extras, actual 39 yards, L
+Devonta Smith (PHI), Houston Texans @ Philadelphia Eagles, rec yards Under 56.5 @ DK -111 (in band), 5 of 7 / 6 of 11 with extras, actual 44 yards, W
+Tanner Mckee (PHI), Houston Texans @ Philadelphia Eagles, pass yards Under 168.5 @ DK -111 (in band), 6 of 7 / 7 of 11 with extras, actual 119 yards, W
 4 of 7:
-Andy Dalton (ATL), Atlanta Falcons @ Cleveland Browns, pass yards Under 171.5 @ DK -112 (in band), 4 of 7 / 4 of 11 with extras, actual 250 yards, L
-Bijan Robinson (ATL), Atlanta Falcons @ Cleveland Browns, rec yards Under 31.5 @ DK -114 (in band), 4 of 7 / 4 of 11 with extras, actual 23 yards, W
-Drake London (ATL), Atlanta Falcons @ Cleveland Browns, rec yards Under 58.5 @ DK -114 (in band), 4 of 7 / 4 of 11 with extras, actual 126 yards, L
-Jerry Jeudy (CLE), Atlanta Falcons @ Cleveland Browns, rec yards Over 14.5 @ DK -112 (in band), 4 of 7 / 6 of 11 with extras, actual 15 yards, W
-Raheim Sanders (CLE), Atlanta Falcons @ Cleveland Browns, rush yards Over 31.5 @ DK -116 (in band), 4 of 7 / 4 of 11 with extras, actual 107 yards, W
-Zachariah Branch (ATL), Atlanta Falcons @ Cleveland Browns, rec yards Under 9.5 @ DK -118 (in band), 4 of 7 / 4 of 11 with extras, actual 22 yards, L
-Chris Bell (MIA), Chicago Bears @ Miami Dolphins, rec yards Under 18.5 @ DK -113 (in band), 4 of 7 / 5 of 11 with extras, actual 36 yards, L
-Jaylen Wright (MIA), Chicago Bears @ Miami Dolphins, rush yards Over 29.5 @ DK -110 (in band), 4 of 7 / 4 of 11 with extras, actual 21 yards, L
-Kyle Mccord (MIA), Chicago Bears @ Miami Dolphins, pass yards Under 159.5 @ DK -113 (in band), 4 of 7 / 5 of 11 with extras, actual 315 yards, L
-Kyle Monangai (CHI), Chicago Bears @ Miami Dolphins, rec yards Over 9.5 @ DK -113 (in band), 4 of 7 / 5 of 11 with extras, actual 10 yards, W
-Sam Roush (CHI), Chicago Bears @ Miami Dolphins, rec yards Over 10.5 @ DK -117 (in band), 4 of 7 / 5 of 11 with extras, actual 28 yards, W
-Marlin Klein (HOU), Houston Texans @ Washington Commanders, rec yards Over 13.5 @ DK -107 (in band), 4 of 7 / 5 of 11 with extras, actual 3 yards, L
-Josh Downs (KC), Kansas City Chiefs @ Cincinnati Bengals, rec yards Under 51.5 @ DK -114 (in band), 4 of 7 / 6 of 11 with extras, actual 17 yards, W
-Rashee Rice (KC), Kansas City Chiefs @ Cincinnati Bengals, rec yards Under 44.5 @ DK -111 (in band), 4 of 7 / 4 of 11 with extras, actual 25 yards, W
-Travis Kelce (KC), Kansas City Chiefs @ Cincinnati Bengals, rec yards Over 48.5 @ DK -112 (in band), 4 of 7 / 6 of 11 with extras, actual 100 yards, W
-Omarion Hampton (LAC), Los Angeles Chargers @ Las Vegas Raiders, rush yards Over 71.5 @ DK -110 (in band), 4 of 7 / 4 of 11 with extras, actual 52 yards, L
-Kyren Williams (LA), Los Angeles Rams @ San Francisco 49ers, rush yards Under 23.5 @ DK -109 (in band), 4 of 7 / 4 of 11 with extras, actual 35 yards, L
-Tetairoa Mcmillan (CAR), New Orleans Saints @ Carolina Panthers, rec yards Over 71.5 @ DK -110 (in band), 4 of 7 / 4 of 11 with extras, actual 71 yards, L
-Tommy Tremble (CAR), New Orleans Saints @ Carolina Panthers, rec yards Over 25.5 @ DK -114 (in band), 4 of 7 / 4 of 11 with extras, actual 87 yards, W
-Emanuel Wilson (SEA), New York Giants @ Seattle Seahawks, rush yards Over 25.5 @ DK -110 (in band), 4 of 7 / 5 of 11 with extras, actual 72 yards, W
-J.J. Mccarthy (NYG), New York Giants @ Seattle Seahawks, pass yards Under 188.5 @ DK -112 (in band), 4 of 7 / 4 of 11 with extras, actual 166 yards, W
-Malachi Fields (NYG), New York Giants @ Seattle Seahawks, rec yards Under 30.5 @ DK -114 (in band), 4 of 7 / 4 of 11 with extras, actual 0 yards, W
-Malik Nabers (NYG), New York Giants @ Seattle Seahawks, rec yards Under 61.5 @ DK -112 (in band), 4 of 7 / 4 of 11 with extras, actual 66 yards, L
-Sam Darnold (SEA), New York Giants @ Seattle Seahawks, rush yards Over 8.5 @ DK -108 (in band), 4 of 7 / 4 of 11 with extras, actual not in box score, void
-Zach Charbonnet (SEA), New York Giants @ Seattle Seahawks, rush yards Over 75.5 @ DK -111 (in band), 4 of 7 / 4 of 11 with extras, actual 65 yards, L
-Sam Laporta (DET), Tennessee Titans @ Detroit Lions, rec yards Over 44.5 @ DK -111 (in band), 4 of 7 / 4 of 11 with extras, actual 28 yards, L
+Woody Marks (HOU), Houston Texans @ Philadelphia Eagles, rush yards Over 53.5 @ DK -110 (in band), 4 of 7 / 6 of 11 with extras, actual 68 yards, W
+Xavier Hutchinson (HOU), Houston Texans @ Philadelphia Eagles, rec yards Over 35.5 @ DK -115 (in band), 4 of 7 / 5 of 11 with extras, actual 5 yards, L
 Tonight's record (graded this PT date):
-  5+ of 7: all prices 4-5, 0 void, -1.43u, 44.4% vs 52.9% avg break-even (9 action sides); inside the band only 4-5, 0 void, -1.43u, 44.4% vs 52.9% avg break-even (9 action sides)
-  exactly 5 of 7: all prices 4-5, 0 void, -1.43u, 44.4% vs 52.9% avg break-even (9 action sides); inside the band only 4-5, 0 void, -1.43u, 44.4% vs 52.9% avg break-even (9 action sides)
-  exactly 4 of 7: all prices 12-13, 1 void, -2.40u, 48.0% vs 52.9% avg break-even (25 action sides); inside the band only 12-13, 1 void, -2.40u, 48.0% vs 52.9% avg break-even (25 action sides)
+  5+ of 7: all prices 2-1, 0 void, +0.80u, 66.7% vs 52.5% avg break-even (3 action sides); inside the band only 2-1, 0 void, +0.80u, 66.7% vs 52.5% avg break-even (3 action sides)
+  exactly 5 of 7: all prices 1-1, 0 void, -0.10u, 50.0% vs 52.4% avg break-even (2 action sides); inside the band only 1-1, 0 void, -0.10u, 50.0% vs 52.4% avg break-even (2 action sides)
+  exactly 4 of 7: all prices 1-1, 0 void, -0.09u, 50.0% vs 52.9% avg break-even (2 action sides); inside the band only 1-1, 0 void, -0.09u, 50.0% vs 52.9% avg break-even (2 action sides)
 Cumulative forward record (week 13+):
-  5+ of 7: all prices 10-15, 0 void, -6.08u, 40.0% vs 52.9% avg break-even (25 action sides); inside the band only 10-15, 0 void, -6.08u, 40.0% vs 52.9% avg break-even (25 action sides)
-  exactly 5 of 7: all prices 8-14, 0 void, -6.85u, 36.4% vs 52.9% avg break-even (22 action sides); inside the band only 8-14, 0 void, -6.85u, 36.4% vs 52.9% avg break-even (22 action sides)
-  exactly 4 of 7: all prices 23-31, 3 void, -10.68u, 42.6% vs 52.9% avg break-even (54 action sides); inside the band only 23-31, 3 void, -10.68u, 42.6% vs 52.9% avg break-even (54 action sides)
+  5+ of 7: all prices 13-18, 0 void, -6.42u, 41.9% vs 52.9% avg break-even (31 action sides); inside the band only 13-18, 0 void, -6.42u, 41.9% vs 52.9% avg break-even (31 action sides)
+  exactly 5 of 7: all prices 10-17, 0 void, -8.09u, 37.0% vs 52.9% avg break-even (27 action sides); inside the band only 10-17, 0 void, -8.09u, 37.0% vs 52.9% avg break-even (27 action sides)
+  exactly 4 of 7: all prices 29-39, 0 void, -13.30u, 42.6% vs 52.9% avg break-even (68 action sides); inside the band only 29-39, 0 void, -13.30u, 42.6% vs 52.9% avg break-even (68 action sides)
 Paper only; majority sides stay off the real card unless they clear every gate. Voids/pushes excluded from W-L.

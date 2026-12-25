@@ -9,7 +9,8 @@ Card contents (phone-sized):
   - bets from picks/<DATE>_<HHMM>_post.txt (or "No bets")
   - Novig list: the 5+ of 7 sides priced -150 or better (novig/post_log.csv), with the Novig market name
     (OVER 2.5 = 3+ Yes, UNDER 1.5 = 2+ No), post price and take price in precise % (lower is better) and DK
-  - 5+ of 7 sides outside the band, one line"""
+  - 5+ of 7 sides outside the band, one line
+  - game totals (reference only): picks/<DATE>_<HHMM>_totals.txt lines, if present (added 2026-12-21)"""
 import json, math, os, sys, time, urllib.request
 import pandas as pd
 
@@ -54,16 +55,30 @@ def card():
     L = pd.read_csv(lf) if os.path.exists(lf) else pd.DataFrame()
     L = L[L.list_id == lid] if len(L) else L
     band = L[L.in_band.astype(str) == 'True'] if len(L) else L
+    def is_o15(r):
+        return DATE >= '20261223' and str(r.side).upper() == 'OVER' and abs(float(r.line) - 1.5) < 1e-6
+
     if len(band):
         out.append('*Novig (precise %, lower is better):*')
-        for r in band.itertuples():
+        band_rows = sorted(list(band.itertuples()), key=lambda r: (0 if is_o15(r) else 1))
+        for r in band_rows:
+            hl = ' \u00b7 *\u2605 O1.5*' if is_o15(r) else ''
             out.append(f'\u2022 *{short(r.player)}* {r.side[0]}{r.line:g} = {market(r.side, r.line)} \u00b7 post {r.post_p * 100:.1f}% \u00b7 '
-                       f'take \u2264{r.fair_p * 100:.1f}% \u00b7 DK {fmt_am(r.dk)} ({r.agrees_n}/7)')
+                       f'take \u2264{r.fair_p * 100:.1f}% \u00b7 DK {fmt_am(r.dk)} ({r.agrees_n}/7){hl}')
     else:
         out.append('*Novig:* no 5+ of 7 sides in band')
     skip = L[L.in_band.astype(str) != 'True'] if len(L) else L
     if len(skip):
-        out.append('Outside band: ' + ', '.join(f'{short(r.player)} {r.side[0]}{r.line:g} ({fmt_am(r.dk)})' for r in skip.itertuples()))
+        out.append('Outside band: ' + ', '.join(
+            f"{short(r.player)} {r.side[0]}{r.line:g} ({fmt_am(r.dk)}){' [O1.5]' if is_o15(r) else ''}"
+            for r in skip.itertuples()))
+    # 2026-12-21 (user-requested, display only): DK game total + move since open from total_test/pass_totals.py.
+    tf = os.path.join(ROOT, 'picks', f'{lid}_totals.txt')
+    if os.path.exists(tf):
+        tl = [l.strip() for l in open(tf).read().splitlines() if l.strip().startswith('- ')]
+        if tl:
+            out.append('*Game totals (DK market ref, not bets):*')
+            out += ['\u2022 ' + l[2:].split(' [')[0] for l in tl]
     return '\n'.join(out)
 
 

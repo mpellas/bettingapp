@@ -1,0 +1,9 @@
+[2026-12-21 14:35:57 PT] window pass 20261221 tag 1435 (dry_run=0 fliff=1)
+[2026-12-21 14:35:57 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (56 files, lock written 2026-12-19T04:25:46+00:00)
+[2026-12-21 14:35:57 PT] STEP predict: python3 predict.py 20261221 --window-only --hhmm 1435
+kept unchanged (already scored by an earlier pass): St. Louis Blues at Florida Panthers; Columbus Blue Jackets at Philadelphia Flyers
+window check at 14:35 PT
+  Washington Capitals at Toronto Maple Leafs: -216 min to drop, outside 150-210 (or <=240)
+NO_WINDOW_GAMES
+[2026-12-21 14:35:59 PT] NO_WINDOW_GAMES (predict exit 3), stopping

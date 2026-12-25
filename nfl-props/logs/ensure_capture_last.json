@@ -1,319 +1,140 @@
 {
- "captured_at_utc": "2026-12-14T05:58:45+00:00",
- "captured_at_pt": "2026-12-13T21:58:45-08:00",
- "dir": "data/snapshots/2026-12-13",
- "events": [
-  {
-   "event_id": "401873123",
-   "name": "PIT @ JAX",
-   "week": 14,
-   "kickoff_pt": "2026-12-14T17:15-08:00",
-   "providers": {
-    "100": {
-     "status": "ok",
-     "n_items": 1673,
-     "lines_by_market": {
-      "pass_yds": 2,
-      "rush_yds": 5,
-      "rec_yds": 13
-     },
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873124",
-   "name": "SF @ LAC",
-   "week": 15,
-   "kickoff_pt": "2026-12-17T17:15-08:00",
-   "providers": {
-    "100": {
-     "status": "ok",
-     "n_items": 758,
-     "lines_by_market": {
-      "pass_yds": 2,
-      "rush_yds": 6,
-      "rec_yds": 8
-     },
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873125",
-   "name": "SEA @ PHI",
-   "week": 15,
-   "kickoff_pt": "2026-12-19T14:00-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873126",
-   "name": "CHI @ BUF",
-   "week": 15,
-   "kickoff_pt": "2026-12-19T17:20-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873133",
-   "name": "MIA @ GB",
-   "week": 15,
-   "kickoff_pt": "2026-12-20T10:00-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873131",
-   "name": "IND @ TEN",
-   "week": 15,
-   "kickoff_pt": "2026-12-20T10:00-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873130",
-   "name": "CLE @ NYG",
-   "week": 15,
-   "kickoff_pt": "2026-12-20T10:00-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873128",
-   "name": "BAL @ PIT",
-   "week": 15,
-   "kickoff_pt": "2026-12-20T10:00-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873134",
-   "name": "NO @ TB",
-   "week": 15,
-   "kickoff_pt": "2026-12-20T10:00-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873127",
-   "name": "ATL @ WSH",
-   "week": 15,
-   "kickoff_pt": "2026-12-20T10:00-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873129",
-   "name": "CIN @ CAR",
-   "week": 15,
-   "kickoff_pt": "2026-12-20T10:00-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873132",
-   "name": "JAX @ HOU",
-   "week": 15,
-   "kickoff_pt": "2026-12-20T10:00-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873135",
-   "name": "NYJ @ ARI",
-   "week": 15,
-   "kickoff_pt": "2026-12-20T13:05-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873137",
-   "name": "DEN @ LV",
-   "week": 15,
-   "kickoff_pt": "2026-12-20T13:25-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873136",
-   "name": "DAL @ LAR",
-   "week": 15,
-   "kickoff_pt": "2026-12-20T13:25-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873138",
-   "name": "DET @ MIN",
-   "week": 15,
-   "kickoff_pt": "2026-12-20T17:20-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  },
-  {
-   "event_id": "401873139",
-   "name": "NE @ KC",
-   "week": 15,
-   "kickoff_pt": "2026-12-21T17:15-08:00",
-   "providers": {
-    "100": {
-     "status": "no propBets (HTTP 404)",
-     "n_items": 0,
-     "lines_by_market": {},
-     "n_with_prices": 0
-    }
-   }
-  }
- ],
+ "captured_at_utc": "2026-12-25T16:58:39+00:00",
+ "captured_at_pt": "2026-12-25T08:58:39-08:00",
+ "dir": "data/snapshots/2026-12-25",
+ "events": [],
  "skipped": [
   {
-   "event_id": "401873109",
+   "event_id": "401873141",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873142",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873143",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873140",
    "reason": "state=post, kickoff passed"
   },
   {
-   "event_id": "401873119",
-   "reason": "state=post, kickoff passed"
+   "event_id": "401873145",
+   "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873110",
-   "reason": "state=post, kickoff passed"
+   "event_id": "401873147",
+   "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873117",
-   "reason": "state=post, kickoff passed"
+   "event_id": "401873146",
+   "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873111",
-   "reason": "state=post, kickoff passed"
+   "event_id": "401873150",
+   "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873112",
-   "reason": "state=post, kickoff passed"
+   "event_id": "401873148",
+   "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873114",
-   "reason": "state=post, kickoff passed"
+   "event_id": "401873151",
+   "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873113",
-   "reason": "state=post, kickoff passed"
+   "event_id": "401873144",
+   "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873115",
-   "reason": "state=post, kickoff passed"
+   "event_id": "401873149",
+   "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873116",
-   "reason": "state=post, kickoff passed"
+   "event_id": "401873152",
+   "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873118",
-   "reason": "state=post, kickoff passed"
+   "event_id": "401873153",
+   "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873120",
-   "reason": "state=post, kickoff passed"
+   "event_id": "401873154",
+   "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873121",
-   "reason": "state=post, kickoff passed"
+   "event_id": "401873155",
+   "reason": "captured < 9 min ago"
   },
   {
-   "event_id": "401873122",
-   "reason": "state=post, kickoff passed"
+   "event_id": "401873156",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873160",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873158",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873164",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873162",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873165",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873166",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873161",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873163",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873159",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873167",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873168",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873169",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873170",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873157",
+   "reason": "captured < 9 min ago"
+  },
+  {
+   "event_id": "401873171",
+   "reason": "captured < 9 min ago"
   }
  ],
- "manifest_sha256": "c0c3df1bdeada5cf64e8eb1f09aedd2e83074531179610571f07e5934927eadb",
- "total_lines_by_market": {
-  "pass_yds": 4,
-  "rush_yds": 11,
-  "rec_yds": 21
- },
+ "manifest_sha256": "dabb9d17acc392b266fbff1419f5192ca6060d2cc8a9eede3e948e5eef04ad03",
+ "total_lines_by_market": {},
  "total_lines_with_prices": 0,
- "next_kickoff_min": 1156.2
+ "next_kickoff_min": 61.3
 }

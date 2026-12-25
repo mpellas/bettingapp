@@ -158,12 +158,31 @@ def scores(ev):
         box(ev)
     return g
 def stat(B,aid,mk):
-    """Actual stat. Player absent from the boxscore -> None (VOID_dnp). Present but no row for this stat type -> 0 for
-    count stats (DK grades a player who played with zero catches as 0), None for 'longest' markets."""
+    """Actual stat. Player absent from the boxscore stat tables -> None (caller checks the ESPN athlete gamelog before
+    calling it VOID_dnp). Present but no row for this stat type -> 0 (DK grades a player who played with zero catches /
+    carries as 0). Changed 2026-12-15 (user approved): 'longest_*' markets also settle at 0 for a player who played."""
     r=B.get(aid)
     if r is None: return None
     if mk in r: return r[mk]
-    return None if mk.startswith('longest') else 0.0
+    return 0.0
+GL='https://site.web.api.espn.com/apis/common/v3/sports/football/nfl/athletes/%s/gamelog'
+PLAYED_CACHE=BOX/'played_gamelog_cache.json'
+_neg={}
+_played=json.loads(PLAYED_CACHE.read_text()) if PLAYED_CACHE.exists() else {}
+def played_in_gamelog(aid,ev):
+    """True if event ev is in the player's ESPN athlete gamelog (he played). Only positives are cached. Returns False when
+    the game is missing from the gamelog, None when the gamelog could not be fetched (caller keeps VOID_dnp and flags it).
+    Added 2026-12-15 (user approved): void ONLY when the game is missing from the player's ESPN gamelog."""
+    k=f'{aid}:{ev}'
+    if _played.get(k): return True
+    if k in _neg: return _neg[k]      # in-run cache of negatives / failures (never persisted)
+    try: d=requests.get(GL%aid,headers=H,timeout=(10,25)).json()
+    except Exception as e: print(f'gamelog fetch failed {aid}: {e}'); _neg[k]=None; return None
+    if not isinstance(d,dict) or 'events' not in d: _neg[k]=None; return None
+    ok=str(ev) in {str(x) for x in (d.get('events') or {})}
+    if ok: _played[k]=True; PLAYED_CACHE.write_text(json.dumps(_played))
+    else: _neg[k]=False
+    return ok
 def ats(margin, line):
     """cover / push / loss from (team_score - opp_score) and the team's spread line."""
     if margin is None or line is None: return None
@@ -212,6 +231,7 @@ def main(season,week):
                     elif dl and not cl and ccand: r['status']='pulled_before_close'
                     if B is not None and r['status'] in ('PENDING','pulled_before_close'):
                         y=stat(B,aid,mk)
+                        if y is None and played_in_gamelog(aid,ev): y=0.0   # played (e.g. only returns / defense): settle at 0
                         if y is None: r['status']='VOID_dnp'
                         else:
                             r['actual']=y; r['status']='OK' if r['status']=='PENDING' else r['status']

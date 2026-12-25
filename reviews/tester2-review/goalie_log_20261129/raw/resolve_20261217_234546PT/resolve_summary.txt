@@ -1,0 +1,109 @@
+Goalie resolve at 2026-12-17 23:45:46 PT
+Dates: 2026-12-17
+Newly resolved starters: 16
+Actuals file rows: 162  -> /workspace/tester2-review/goalie_log_20261129/goalie_actuals.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/resolve_20261217_234546PT
+
+Actual starters this run:
+  2026-12-17 STL Joel Hofer  (game 2026020551, starter_flag, TOI 60:00)
+  2026-12-17 BOS Jeremy Swayman  (game 2026020551, starter_flag, TOI 32:28)
+  2026-12-17 CGY Dustin Wolf  (game 2026020552, starter_flag, TOI 63:38)
+  2026-12-17 TBL Dennis Hildeby  (game 2026020552, starter_flag, TOI 61:56)
+  2026-12-17 LAK Darcy Kuemper  (game 2026020554, starter_flag, TOI 29:13)
+  2026-12-17 PIT Sergei Murashov  (game 2026020554, starter_flag, TOI 64:45)
+  2026-12-17 DET Michal Postava  (game 2026020555, starter_flag, TOI 60:00)
+  2026-12-17 WSH Logan Thompson  (game 2026020555, starter_flag, TOI 59:27)
+  2026-12-17 SEA Philipp Grubauer  (game 2026020556, starter_flag, TOI 63:14)
+  2026-12-17 CBJ Cam Talbot  (game 2026020556, starter_flag, TOI 63:55)
+  2026-12-17 TOR Anthony Stolarz  (game 2026020553, starter_flag, TOI 57:25)
+  2026-12-17 NJD Connor Hellebuyck  (game 2026020553, starter_flag, TOI 59:26)
+  2026-12-17 DAL Casey DeSmith  (game 2026020557, starter_flag, TOI 58:26)
+  2026-12-17 EDM Devon Levi  (game 2026020557, starter_flag, TOI 60:00)
+  2026-12-17 CAR Brandon Bussi  (game 2026020558, starter_flag, TOI 57:29)
+  2026-12-17 UTA Karel Vejmelka  (game 2026020558, starter_flag, TOI 60:00)
+
+Match rates use the latest snapshot of each kind (guess vs confirmed) per source/team/game, compared by accent-insensitive last name (and first initial when both sides have one).
+
+dailyfaceoff:
+  guess-vs-actual: 123/151 (81%)
+      miss: PHI predicted Joseph Woll vs Dan Vladar
+      miss: VGK predicted Carter Hart vs Adin Hill
+      miss: WPG predicted Stuart Skinner vs Nico Daws
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: CGY predicted Dustin Wolf vs Devin Cooley
+      miss: COL predicted Scott Wedgewood vs Ilya Nabokov
+      miss: BOS predicted Jeremy Swayman vs Michael DiPietro
+      miss: CBJ predicted Cam Talbot vs Jet Greaves
+      miss: EDM predicted Devon Levi vs Tristan Jarry
+      miss: MIN predicted Jesper Wallstedt vs Filip Gustavsson
+      miss: PIT predicted Sergei Murashov vs Arturs Silovs
+      miss: WPG predicted Stuart Skinner vs Nico Daws
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: DET predicted John Gibson vs Daniil Tarasov
+      miss: ANA predicted Lukas Dostal vs Ville Husso
+      miss: OTT predicted Linus Ullmark vs Samuel Ersson
+      miss: MTL predicted Jacob Fowler vs Jakub Dobes
+      miss: COL predicted Ilya Nabokov vs Scott Wedgewood
+      miss: CGY predicted Devin Cooley vs Dustin Wolf
+      miss: FLA predicted Akira Schmid vs Jacob Markstrom
+      miss: NYR predicted Dylan Garand vs Joonas Korpisalo
+      miss: PIT predicted Sergei Murashov vs Arturs Silovs
+      miss: DET predicted Daniil Tarasov vs Michal Postava
+      miss: COL predicted Scott Wedgewood vs Ilya Nabokov
+      miss: CBJ predicted Jet Greaves vs Cam Talbot
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: TBL predicted Andrei Vasilevskiy vs Dennis Hildeby
+      miss: DAL predicted Jake Oettinger vs Casey DeSmith
+  confirmed-vs-actual: 137/137 (100%)
+  median confirmation lead time: 408 min (n=137; signed, negative means after puck drop)
+
+gamedaytweets:
+  guess-vs-actual: 103/145 (71%)
+      miss: CAR predicted Pyotr Kochetkov vs Brandon Bussi
+      miss: NYR predicted Dylan Garand vs Joonas Korpisalo
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: PHI predicted Dan Vladar vs Joseph Woll
+      miss: VGK predicted Carter Hart vs Adin Hill
+      miss: WPG predicted Stuart Skinner vs Nico Daws
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: CGY predicted Dustin Wolf vs Devin Cooley
+      miss: COL predicted Scott Wedgewood vs Ilya Nabokov
+      miss: SEA predicted Joey Daccord vs Nikke Kokko
+      miss: SJS predicted Alex Nedeljkovic vs Yaroslav Askarov
+      miss: SJS predicted Alex Nedeljkovic vs Yaroslav Askarov
+      miss: ANA predicted Lukas Dostal vs Ville Husso
+      miss: BOS predicted Jeremy Swayman vs Michael DiPietro
+      miss: CBJ predicted Cam Talbot vs Jet Greaves
+      miss: CHI predicted Spencer Knight vs Drew Commesso
+      miss: EDM predicted Devon Levi vs Tristan Jarry
+      miss: MIN predicted Jesper Wallstedt vs Filip Gustavsson
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: ANA predicted Lukas Dostal vs Ville Husso
+      miss: DET predicted John Gibson vs Daniil Tarasov
+      miss: VGK predicted Carter Hart vs Adin Hill
+      miss: SEA predicted Joey Daccord vs Philipp Grubauer
+      miss: VAN predicted Leevi Merilainen vs Kevin Lankinen
+      miss: ANA predicted Lukas Dostal vs Ville Husso
+      miss: BUF predicted Ukko-Pekka Luukkonen vs Colten Ellis
+      miss: OTT predicted Linus Ullmark vs Samuel Ersson
+      miss: FLA predicted Jacob Markstrom vs Akira Schmid
+      miss: MTL predicted Jacob Fowler vs Jakub Dobes
+      miss: VAN predicted Leevi Merilainen vs Kevin Lankinen
+      miss: BUF predicted Alex Lyon vs Ukko-Pekka Luukkonen
+      miss: CAR predicted Brandon Bussi vs Pyotr Kochetkov
+      miss: DET predicted John Gibson vs Michal Postava
+      miss: ANA predicted Lukas Dostal vs Ville Husso
+      miss: COL predicted Scott Wedgewood vs Ilya Nabokov
+      miss: SJS predicted Alex Nedeljkovic vs Yaroslav Askarov
+      miss: VGK predicted Carter Hart vs Adin Hill
+      miss: CBJ predicted Jet Greaves vs Cam Talbot
+      miss: CGY predicted Devin Cooley vs Dustin Wolf
+      miss: TBL predicted Andrei Vasilevskiy vs Dennis Hildeby
+      miss: TOR predicted Sergei Bobrovsky vs Anthony Stolarz
+      miss: DAL predicted Jake Oettinger vs Casey DeSmith
+  confirmed-vs-actual: 149/152 (98%)
+      miss: SEA predicted (none) vs Philipp Grubauer
+      miss: COL predicted (none) vs Ilya Nabokov
+      miss: DAL predicted (none) vs Casey DeSmith
+  median confirmation lead time: n/a (no confirm_time_pt / minutes_before_start on confirmed rows)
+

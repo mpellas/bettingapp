@@ -36,3 +36,27 @@ run_pt,x_day_utc,calls,day_total,note
 2026-12-12 17:31:01 PT,2026-12-13,1,2,"17:29 run WSH@COL (6:00 PM PT, 30 min out): 1 combined query; DFO no_change; challenger 3 picks; 0 flags; Reddit none"
 2026-12-12 18:24:38 PT,2026-12-13,2,4,"18:22 run VAN@LAK + NSH@SEA (7:00 PM PT, 37 min out): 2 combined queries; DFO LAK changes (Helenius/Ceci out, Perry/Gustafsson in; matches Perry X report), VAN/NSH/SEA no_change; challenger 6 picks; 2 flags (Moore O, Clarke U; dailyfaceoff); Reddit 404/429. X reads left 996/1000"
 2026-12-13 16:27:54 PT,2026-12-14,2,2,"16:24 run TBL@STL (5:00 PM PT, 35 min out): 1 combined query + 1 next-page read of same query; DFO STL changes (Stenberg scratch, Thomas in, McTavish f1->f2, Buchnevich pp1->pp2, Berggren off pp2), TBL no_change; window pass never scored TBL@STL (picks/20261213_D.csv only BOS@CAR) so challenger scored from D snapshot via score_from_snapshot.py: 4 picks; 1 lineup-changed flag (McTavish UNDER, dailyfaceoff+x); Reddit 404/429. X reads left 998/1000"
+2026-12-14 15:16:58 PT,2026-12-14,2,4,2026-12-14 15:15 run FLA@PHI: 2 X calls; relevant X posts 9.
+2026-12-14 15:20:32 PT,2026-12-14,2,6,2026-12-14 15:18 run FLA@PHI: 2 X calls; relevant X posts 11.
+2026-12-14 15:47:02 PT,2026-12-14,2,8,2026-12-14 15:45 run EDM@MTL: 2 X calls; relevant X posts 6.
+2026-12-14 17:29:51 PT,2026-12-15,2,2,2026-12-14 17:28 run UTA@COL: 2 X calls; relevant X posts 2.
+2026-12-14 18:26:24 PT,2026-12-15,2,4,2026-12-14 18:24 run VAN@SJS: 2 X calls; relevant X posts 3.
+2026-12-15 15:30:40 PT,2026-12-15,10,14,2026-12-15 15:27 run FLA@BOS + CGY@BUF + NYR@NJD + TBL@PIT + CAR@CBJ: 10 X calls; relevant X posts 26.
+2026-12-15 15:55:23 PT,2026-12-15,2,16,2026-12-15 15:53 run LAK@DET: 2 X calls; relevant X posts 4.
+2026-12-15 16:30:26 PT,2026-12-16,6,6,2026-12-15 16:27 run WPG@STL + SEA@NSH + TOR@MIN: 6 X calls; relevant X posts 10.
+2026-12-15 17:56:18 PT,2026-12-16,2,8,2026-12-15 17:54 run WSH@DAL: 2 X calls; relevant X posts 2.
+2026-12-16 15:57:34 PT,2026-12-16,2,10,2026-12-16 15:55 run NYR@PHI: 2 X calls; relevant X posts 9.
+2026-12-16 17:27:40 PT,2026-12-17,4,4,2026-12-16 17:25 run NYI@COL + VAN@ANA: 4 X calls; relevant X posts 11.
+2026-12-16 18:29:16 PT,2026-12-17,2,6,2026-12-16 18:27 run SJS@VGK: 2 X calls; relevant X posts 6.
+2026-12-17 15:26:49 PT,2026-12-17,5,11,"2026-12-17 15:22 run STL@BOS + CGY@TBL + LAK@PIT + DET@WSH + SEA@CBJ (15-45 min window): 5 X calls; relevant X posts 21. Reddit public RSS 404/429 and .json 403, no Reddit posts read."
+2026-12-17 15:53:45 PT,2026-12-17,2,13,"2026-12-17 15:51 run TOR@NJD (15-45 min window): 2 X calls (1 query + next page to cover full ~3h); relevant X posts 6. Reddit public RSS 404/429 and .json 403, no Reddit posts read."
+2026-12-17 16:25:37 PT,2026-12-18,5,5,"2026-12-17 16:21 run DAL@EDM (15-45 min window): 5 X calls (1 broad query was noise, 1 narrow query, 1 hashtag query + empty next page, 1 Dallas query); one earlier attempt got HTTP 429 from shared X access and returned no data. Relevant X posts 4, all already reflected by DailyFaceoff. Reddit public RSS 404/429 and .json 403, no Reddit posts read."
+2026-12-17 17:26:03 PT,2026-12-18,1,6,"2026-12-17 17:22 run CAR@UTA (15-45 min window): 1 X call; relevant X posts 6 (Sergachev IR activation x4, Bussi starting, Guenther morning-skate quote), all already reflected by DailyFaceoff; no lineup changes vs D snapshot. Reddit public RSS 404/429 and .json 403, no Reddit posts read."
+2026-12-21 15:05:21 PT,2026-12-21,0,0,"2026-12-21 15:04 run: no games 30-45 min out (next STL@FLA and CBJ@PHI at 16:00 PT, 55 min). Graded Dec 17 pending CAR@UTA challenger sides (Lee UNDER W, Trocheck OVER W). No paper-test logs exist for Dec 18-20."
+2026-12-21 15:30:29 PT,2026-12-21,4,4,"2026-12-21 15:26 run STL@FLA + CBJ@PHI: 4 X calls (1 combined query per game + 1 narrower second query per game, because the broad queries were noisy and did not cover the full ~3h). Relevant X posts 14. Reddit public RSS 404/429 and .json 403, no Reddit posts read."
+2026-12-21 17:22:25 PT,2026-12-22,3,3,"2026-12-21 17:20 run UTA@VAN (30-45 min window): 3 X calls (1 broad combined query was noise and covered only ~20 min; 1 narrower second query; 1 empty next page). Relevant X posts 3 (Canucks injury-list image with no names, Buium still out, Merilainen starts / no EP40), all already reflected by DailyFaceoff; DFO re-pull no change vs D snapshot. Reddit public RSS 404/429, no Reddit posts read. Challenger A logged 4 picks."
+2026-12-21 18:27:14 PT,2026-12-22,2,5,"2026-12-21 18:25 PT run CAR @ VGK: 2 X calls. CAR @ VGK: 2 X calls, 1 relevant posts"
+2026-12-22 15:28:32 PT,2026-12-22,11,16,"2026-12-22 15:26 PT run STL @ TBL + BOS @ NYI + NJD @ NYR + BUF @ PIT + MTL @ CBJ + TOR @ DET: 11 X calls. STL @ TBL: 2 X calls, 8 relevant posts; BOS @ NYI: 2 X calls, 12 relevant posts; NJD @ NYR: 2 X calls, 10 relevant posts; BUF @ PIT: 2 X calls, 7 relevant posts; MTL @ CBJ: 1 X calls, 18 relevant posts; TOR @ DET: 2 X calls, 5 relevant posts"
+2026-12-22 16:28:07 PT,2026-12-23,6,6,"2026-12-22 16:25 PT run WPG @ NSH + CGY @ DAL + LAK @ MIN: 6 X calls. WPG @ NSH: 2 X calls, 3 relevant posts; CGY @ DAL: 2 X calls, 6 relevant posts; LAK @ MIN: 2 X calls, 1 relevant posts"
+2026-12-22 17:56:11 PT,2026-12-23,1,7,"2026-12-22 17:54 PT run VGK @ ANA: 1 X calls. VGK @ ANA: 1 X calls, 9 relevant posts"
+2026-12-22 18:11:07 PT,2026-12-23,2,9,"2026-12-22 18:09 PT run SJS @ SEA: 2 X calls. SJS @ SEA: 2 X calls, 3 relevant posts"

@@ -94,3 +94,18 @@ Majority list 20261220_1348: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 o
 Novig list 20261220_1348: 5+ of 7 sides, DK -150 or better. Prices in both Novig formats: multiplier (x = dollars back per $1; HIGHER is better for you) and precise percentage (price per $1 payout; LOWER is better for you). Post = resting order at fair minus 2 pts; take any offer at fair or better; never worse than DK. UNDER 1.5 = the "fewer than 2" side; OVER 1.5 = "2+".
 - Nazem Kadri OVER 2.5 (Seattle Kraken at Colorado Avalanche, 5 of 7): post at 2.00x / 50.0% | take at 1.92x / 52.0% or better | DK 1.80x / 55.6% (-125)
 [2026-12-20 13:49:07 PT] DONE: picks picks/20261220_D_1348.csv, gate picks/20261220_D_1348_GATE.csv, sheet sheets/20261220_D_1348_picks.xlsx, post picks/20261220_1348_post.txt
+[2026-12-20 18:03:10 PT] window pass 20261220 tag 1348 (dry_run=1 fliff=1)
+[2026-12-20 18:03:10 PT] STEP verify_freeze: python3 verify_freeze.py
+[2026-12-20 18:03:10 PT] STEP predict: python3 predict.py 20261220 --window-only --hhmm 1348
+[2026-12-20 18:03:10 PT] STEP challenger: python3 challenger/predict_challenger.py 20261220 --window-only --picks picks/20261220_D_1348.csv
+[2026-12-20 18:03:10 PT] STEP challenger_v5: python3 challenger_v5/score_v5.py 20261220 1348
+[2026-12-20 18:03:10 PT] STEP challenger_v6: python3 challenger_v6/score_v6.py 20261220 1348
+[2026-12-20 18:03:10 PT] STEP points_test: python3 points_test/score_pt.py 20261220 1348
+[2026-12-20 18:03:10 PT] STEP shop_gate: python3 shop_gate.py 20261220 D_1348
+[2026-12-20 18:03:10 PT] STEP recent_form: python3 recent_form.py picks/20261220_D_1348.csv
+[2026-12-20 18:03:10 PT] STEP build_sheet: python3 build_sheet.py picks/20261220_D_1348.csv picks/20261220_D_1348_GATE.csv sheets/20261220_D_1348_picks.xlsx --post picks/20261220_1348_post.txt
+[2026-12-20 18:03:10 PT] STEP fliff_prices: python3 fliff_prices.py 20261220 picks/20261220_1348_post.txt
+[2026-12-20 18:03:10 PT] STEP majority_flags: python3 majority/majority_flags.py 20261220 1348
+[2026-12-20 18:03:10 PT] STEP novig_post: python3 novig/novig_post.py 20261220 1348
+[2026-12-20 18:03:10 PT] STEP blend_ref: python3 blend_ref/blend_ref.py 20261220 1348
+[2026-12-20 18:03:10 PT] DONE: picks picks/20261220_D_1348.csv, gate picks/20261220_D_1348_GATE.csv, sheet sheets/20261220_D_1348_picks.xlsx, post picks/20261220_1348_post.txt

@@ -1,0 +1,28 @@
+NFL props pass started 4:17 PM PT.
+**NO BETS** - NFL Monday night, New England Patriots @ Kansas City Chiefs, kickoff 5:15 PM PT. Paper only.
+Pull raw/20261222T0018 (3 credits, cap 12; 249 left). build_nov01_v2 vs pregame_20261221T215839Z.csv: 0 PASS of 76 DK/Fliff sides (best EV -3.44%, Patrick Mahomes (KC) OVER 231.5 passing yards, New England Patriots @ Kansas City Chiefs, 5:15 PM PT, DK -112, line harder than model line_D for this side). No side reached +2 points of EV.
+Inactives: ESPN summary and ESPN injuries pulled ~4:18 PM PT (no nfl-props inactives snapshot for tonight's game was on disk). Out: KC Diego Pounds, Jaylon Moore, Omarr Norman-Lott, Garrett Nussmeier, Harrison Butker, Bryson Eason; NE Karon Prunty, Drake Maye, Channing Canada, Dametrious Crownover, Harold Landry III. No questionable listed. None of the out players has a prop in this pull. No card sides to drop.
+PrizePicks: builder still joins the Nov 1 legs file, so its PP rows are not tonight's game. Fresh pickem.py on this raw pull: 17 PP standard props. No leg cleared a PrizePicks break-even (best Rhamondre Stevenson (NE) UNDER 20.5 receiving yards, New England Patriots @ Kansas City Chiefs, 5:15 PM PT, 53.8% vs 54.2% 6-flex, book-only). Qualifying card legs: none.
+Shadow (paper, never picks): 15 modelled DK/Fliff sides (9 DK, 6 Fliff), shadow_modelled_20261221_1618.csv sha1 9a25da72783e5482e2f8660ecb94bc7887ca75ff.
+
+NFL Spread Picks
+1. New England Patriots @ Kansas City Chiefs, kickoff 5:15 PM PT. New England Patriots +10.5, DK -109. Model prob 67.8% vs no-vig 49.9%. Forward graded count: 27 of the 100-side bar (12-15-0). Already locked on the forward ledger (written 4:00 PM PT).
+
+Majority pass (5 of 7 or better) - NFL week 15, 5:15 PM PT kickoff group (1 games). Paper only; the 7 tests are display only, membership uses the 7 only.
+1. Romeo Doubs (NE), New England Patriots @ Kansas City Chiefs 5:15 PM PT, UNDER 25.5 receiving yards: 5 of 7 (6 of 7 had data); 5 of 11 with extra tests (10 of 11 had data). DK -112, in band; not on the official card: 1 sharp book(s) at line; EV -5.36% < 2; line harder than model line_D for this side.
+   core: for: usage + (usage L3 -25% (target sh 0.11 vs 0.14; air_yards sh 0.20 vs 0.25; snap% 0.35 vs 0.56)); opp + (KC allows 109/g to WRs (-27% vs lg), EPA/play -0.119); injury + (starting QB Drake Maye out); script + (team total 13.0 (dog 10.5)); move + (DK line 28.5 -> 25.5 (-3)) | against: none | neutral: weather | no data: champ
+   extra (display only): hit - (under 25.5 hit 2 of 8 this season (25%), 2 of 10 last 10 (20%) vs no-vig 50%); books 0 (consensus no-vig 50% vs draftkings no-vig 50% (+0.0 pts)); pace 0 (pace: NE runs 62.0 plays/g, KC faces 65.5/g, expected 63.7 vs league 64.2 (-0.5)); rest 0 (rest: NE 11 days (off a bye) vs KC 8 days)
+Official card in this group: 0 DraftKings side(s).
+At 4 of 7: 2 sides (logged only, not listed). Scored DraftKings sides by agrees_n: 0:4, 1:13, 2:14, 3:6, 4:2, 5:1, 6:0, 7:0; 40 scored.
+Signals always 7. Sides with data per signal (of 40 scored DK sides): champ 24, usage 40, opp 40, injury 40, script 40, move 40, weather 40. Extra tests: hit 40, books 28, pace 40, rest 40.
+Not DraftKings (no DK price at that line), 5+ of 7, logged only: Romeo Doubs (NE) UNDER 26.5 rec @ fliff 5/7.
+8 rows could not be scored (missing ids/market/team); they are in the CSV with agrees_n blank.
+Sources: all_sides_v2_20261222T0018_evidence.csv (pull 2026-12-22 00:18Z).
+
+4 of 7 - NFL week 15, 5:15 PM PT kickoff group. Paper only; informational, not bets.
+1. Mack Hollins (NE), New England Patriots @ Kansas City Chiefs 5:15 PM PT, UNDER 28.5 receiving yards: 4 of 7 (7 of 7 had data); 4 of 11 with extra tests (11 of 11 had data). DK -112, in band; not on the official card: 0 sharp book(s) at line; EV -5.36% < 2; model 43.2% < 55.0%.
+2. Tommy DeVito (NE), New England Patriots @ Kansas City Chiefs 5:15 PM PT, UNDER 162.5 passing yards: 4 of 7 (7 of 7 had data); 4 of 11 with extra tests (11 of 11 had data). DK -112, in band; not on the official card: 0 sharp book(s) at line; EV -5.36% < 2; model 37.7% < 55.0%.
+3. Mack Hollins (NE), New England Patriots @ Kansas City Chiefs 5:15 PM PT, UNDER 27.5 receiving yards: 4 of 7 (7 of 7 had data); 4 of 11 with extra tests (11 of 11 had data). Fliff -120, no DK price at that line, band n/a (not DK); not on the official card: EV -8.33% < 2; model 43.2% < 55.0%.
+4. Tommy DeVito (NE), New England Patriots @ Kansas City Chiefs 5:15 PM PT, UNDER 159.5 passing yards: 4 of 7 (7 of 7 had data); 4 of 11 with extra tests (11 of 11 had data). Fliff -120, no DK price at that line, band n/a (not DK); not on the official card: 1 sharp book(s) at line; EV -8.33% < 2; model 37.7% < 55.0%.
+
+Tester hold: about 10 minutes, then FINAL CALL. Majority lists are informational and never change the official card.

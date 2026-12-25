@@ -1,0 +1,95 @@
+"""Post one window pass's card to Slack (#nhl-cards) through an Incoming Webhook. Display only: reads the pass's outputs,
+changes nothing, and never fails the pass (exit 0 on any error).
+
+Usage (from nhl-sog/):  python3 ops/send_cards.py YYYYMMDD HHMM [--dry-run]
+Webhook URL: env SLACK_WEBHOOK_URL, else the file data/secrets/slack_webhook (git-ignored). No URL -> prints and skips.
+
+Card contents (phone-sized):
+  - games in the pass
+  - bets from picks/<DATE>_<HHMM>_post.txt (or "No bets")
+  - Novig list: the 5+ of 7 sides priced -150 or better (novig/post_log.csv), with the Novig market name
+    (OVER 2.5 = 3+ Yes, UNDER 1.5 = 2+ No), post price and take price in precise % (lower is better) and DK
+  - 5+ of 7 sides outside the band, one line"""
+import json, math, os, sys, time, urllib.request
+import pandas as pd
+
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+args = [a for a in sys.argv[1:] if not a.startswith('--')]; DRY = '--dry-run' in sys.argv
+DATE, HHMM = args[0], args[1]; lid = f'{DATE}_{HHMM}'
+
+
+def fmt_am(a):
+    a = int(a); return f'+{a}' if a > 0 else f'\u2212{abs(a)}'
+
+
+def market(side, line):
+    n = math.ceil(float(line))  # 1.5 -> 2, 2.5 -> 3
+    return f"{n}+ {'Yes' if side.upper() == 'OVER' else 'No'}"
+
+
+def short(name):
+    p = str(name).split(); return f'{p[0][0]}. {" ".join(p[1:])}' if len(p) > 1 else str(name)
+
+
+def card():
+    hh, mm = int(HHMM[:2]), HHMM[2:]
+    when = f"{(hh - 1) % 12 + 1}:{mm} {'AM' if hh < 12 else 'PM'} PT"
+    out = [f'*NHL card \u00b7 {DATE[4:6]}/{DATE[6:]} {when}*']
+    pf = os.path.join(ROOT, 'picks', f'{DATE}_D_{HHMM}.csv')
+    if os.path.exists(pf):
+        g = pd.read_csv(pf).game.dropna().unique().tolist()
+        out.append('Games: ' + '; '.join(x.replace(' at ', ' @ ') for x in g))
+    post = os.path.join(ROOT, 'picks', f'{lid}_post.txt')
+    txt = open(post).read() if os.path.exists(post) else ''
+    shop = [l.split(' - model')[0].replace('Fliff check: ', '').strip() for l in txt.splitlines() if l.startswith('Fliff check:')]
+    other = [l.strip() for l in txt.splitlines() if l.strip() and not l.startswith(('Fliff check:', ' ', '\t'))]
+    if shop:
+        out.append('*Fliff shop list* (bet only at the shown Fliff price or better):')
+        out += [f'\u2022 {s}' for s in shop]
+    elif other:
+        out += other[:6]
+    else:
+        out.append('*Bets:* none')
+    lf = os.path.join(ROOT, 'novig', 'post_log.csv')
+    L = pd.read_csv(lf) if os.path.exists(lf) else pd.DataFrame()
+    L = L[L.list_id == lid] if len(L) else L
+    band = L[L.in_band.astype(str) == 'True'] if len(L) else L
+    if len(band):
+        out.append('*Novig (precise %, lower is better):*')
+        for r in band.itertuples():
+            out.append(f'\u2022 *{short(r.player)}* {r.side[0]}{r.line:g} = {market(r.side, r.line)} \u00b7 post {r.post_p * 100:.1f}% \u00b7 '
+                       f'take \u2264{r.fair_p * 100:.1f}% \u00b7 DK {fmt_am(r.dk)} ({r.agrees_n}/7)')
+    else:
+        out.append('*Novig:* no 5+ of 7 sides in band')
+    skip = L[L.in_band.astype(str) != 'True'] if len(L) else L
+    if len(skip):
+        out.append('Outside band: ' + ', '.join(f'{short(r.player)} {r.side[0]}{r.line:g} ({fmt_am(r.dk)})' for r in skip.itertuples()))
+    return '\n'.join(out)
+
+
+def main():
+    try:
+        msg = card()
+    except Exception as e:
+        print(f'send_cards: could not build card ({e}); skipped'); return
+    if DRY:
+        print(msg); return
+    url = os.environ.get('SLACK_WEBHOOK_URL', '').strip()
+    f = os.path.join(ROOT, 'data', 'secrets', 'slack_webhook')
+    if not url and os.path.exists(f):
+        url = open(f).read().strip()
+    if not url:
+        print('send_cards: no webhook URL (data/secrets/slack_webhook); card not sent'); return
+    body = json.dumps({'text': msg}).encode()
+    for i in range(2):
+        try:
+            req = urllib.request.Request(url, data=body, headers={'Content-Type': 'application/json'})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                print(f'send_cards: posted {lid} ({r.status})'); return
+        except Exception as e:
+            err = e; time.sleep(3)
+    print(f'send_cards: post failed ({type(err).__name__}); card not sent')
+
+
+if __name__ == '__main__':
+    main()

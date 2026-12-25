@@ -1,0 +1,448 @@
+
+import { readdir, readFile, stat, writeFile, mkdir } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import path from "node:path";
+
+const DRY = process.env.DRY === "1";
+const NOW = process.env.NOW_MS ? Number(process.env.NOW_MS) : Date.now();
+const MIN = 60_000;
+
+function ptParts(ms) {
+  const fmt = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Los_Angeles",
+    year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", hourCycle: "h23",
+  });
+  const o = {};
+  for (const p of fmt.formatToParts(new Date(ms))) o[p.type] = p.value;
+  return o;
+}
+function ptClock(ms) {
+  return new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Los_Angeles", hour: "numeric", minute: "2-digit", hour12: true,
+  }).format(new Date(ms)).replace("\u202f", " ") + " PT";
+}
+function stampClock(hhmm) {
+  let h = Number(hhmm.slice(0, 2));
+  const m = hhmm.slice(2, 4);
+  const ap = h >= 12 ? "PM" : "AM";
+  h = h % 12; if (h === 0) h = 12;
+  return h + ":" + m + " " + ap + " PT";
+}
+function zonedPtToUtc(ymd, hhmm) {
+  const y = Number(ymd.slice(0, 4)), mo = Number(ymd.slice(4, 6)), d = Number(ymd.slice(6, 8));
+  const h = Number(hhmm.slice(0, 2)), mi = Number(hhmm.slice(2, 4));
+  let guess = Date.UTC(y, mo - 1, d, h, mi);
+  for (let i = 0; i < 3; i++) {
+    const p = ptParts(guess);
+    const asUtc = Date.UTC(Number(p.year), Number(p.month) - 1, Number(p.day), Number(p.hour), Number(p.minute));
+    const want = Date.UTC(y, mo - 1, d, h, mi);
+    guess += want - asUtc;
+  }
+  return guess;
+}
+async function mtime(p) {
+  try { return (await stat(p)).mtimeMs; } catch { return null; }
+}
+async function text(p) {
+  try { return await readFile(p, "utf8"); } catch { return null; }
+}
+async function listDir(p) {
+  try { return await readdir(p); } catch { return []; }
+}
+
+function markerHit(names, stamp, extra) {
+  const keys = [stamp, ...(extra || [])];
+  return names.some((n) => keys.some((k) => n === k + ".txt" || n.startsWith(k + "_") || n.startsWith(k + ".")));
+}
+
+const nhlPicks = "/workspace/nhl-sog/picks";
+const nhlSheets = "/workspace/nhl-sog/sheets";
+const nhlMarkers = await listDir(path.join(nhlPicks, "finalcall_done"));
+
+const candidates = [];
+
+// NHL room/post
+const pickFiles = await listDir(nhlPicks);
+const nhlStamps = new Map();
+for (const f of pickFiles) {
+  const m = f.match(/^(\d{8})_(\d{4})_(room|post)\.txt$/);
+  if (!m) continue;
+  const stamp = m[1] + "_" + m[2];
+  const mt = await mtime(path.join(nhlPicks, f));
+  const prev = nhlStamps.get(stamp);
+  if (!prev || mt > prev.mtime) nhlStamps.set(stamp, { mtime: mt, file: f });
+  else if (mt < prev.mtime) {
+    // keep earliest? posted time: use the earliest write of room/post as when the list went out,
+    // but if room is written later as the fuller post, the hold starts when the list is posted.
+    // Use the earliest mtime as posted time.
+  }
+  const cur = nhlStamps.get(stamp);
+  if (mt < cur.mtime) cur.mtime = mt;
+  cur.files = cur.files || [];
+  cur.files.push(f);
+}
+// sheets without room/post
+for (const f of await listDir(nhlSheets)) {
+  const m = f.match(/^(\d{8})_D_(\d{4})_picks\.xlsx$/);
+  if (!m) continue;
+  const stamp = m[1] + "_" + m[2];
+  if (nhlStamps.has(stamp)) continue;
+  const mt = await mtime(path.join(nhlSheets, f));
+  nhlStamps.set(stamp, { mtime: mt, file: f, files: [f], sheetOnly: true });
+}
+
+for (const [stamp, info] of nhlStamps) {
+  const ageMin = (NOW - info.mtime) / MIN;
+  if (ageMin < 12 || ageMin > 45) continue;
+  const stampMs = zonedPtToUtc(stamp.slice(0, 8), stamp.slice(9));
+  if (Math.abs(info.mtime - stampMs) > 6 * 60 * MIN) continue;
+  if (markerHit(nhlMarkers, stamp)) continue;
+  candidates.push({ sport: "NHL", stamp, ageMin, postedMs: info.mtime, ...info });
+}
+
+// NFL props-finder room/list
+const pf = "/workspace/props-finder/analysis";
+for (const dir of await listDir(pf)) {
+  const dp = path.join(pf, dir);
+  let st;
+  try { st = await stat(dp); } catch { continue; }
+  if (!st.isDirectory()) continue;
+  const files = await listDir(dp);
+  const markers = await listDir(path.join(dp, "finalcall_done"));
+  const seen = new Set();
+  for (const f of files) {
+    let stamp = null, kind = null;
+    let m = f.match(/^(\d{8})_(\d{4})_room\.txt$/);
+    if (m) { stamp = m[1] + "_" + m[2]; kind = "room"; }
+    m = f.match(/^nfl_.*_(\d{4})_list\.md$/);
+    if (!stamp && m) {
+      // date from directory isn't reliable; use file mtime date in PT
+      const mt = await mtime(path.join(dp, f));
+      const p = ptParts(mt);
+      stamp = p.year + p.month + p.day + "_" + m[1];
+      kind = "list";
+    }
+    if (!stamp || seen.has(stamp)) continue;
+    // prefer room file if both exist
+    const roomName = stamp + "_room.txt";
+    const use = files.includes(roomName) ? roomName : f;
+    seen.add(stamp);
+    const mt = await mtime(path.join(dp, use));
+    const ageMin = (NOW - mt) / MIN;
+    if (ageMin < 12 || ageMin > 45) continue;
+    const doneHere = markerHit(markers, stamp, [stamp + "_room", stamp + "_post"]);
+    const doneNhl = markerHit(nhlMarkers, stamp) || nhlMarkers.some((n) => n.includes(stamp.slice(0, 8)) && n.includes(stamp.slice(9)) && n.toLowerCase().includes("nfl"));
+    // also nfl_wk*_decDD_HHMM
+    const hhmm = stamp.slice(9);
+    const doneNflName = nhlMarkers.some((n) => n.toLowerCase().includes("nfl") && n.includes(hhmm) && n.includes(stamp.slice(0, 8)));
+    if (doneHere || doneNhl || doneNflName) continue;
+    candidates.push({ sport: "NFL", stamp, ageMin, postedMs: mt, dir: dp, file: use });
+  }
+}
+
+// CFB
+const cfb = "/workspace/cfb/leans";
+const cfbMarkers = await listDir(path.join(cfb, "finalcall_done"));
+for (const f of await listDir(cfb)) {
+  const m = f.match(/^(\d{8})_(\d{4})_.*post\.txt$/);
+  if (!m) continue;
+  const stamp = m[1] + "_" + m[2];
+  const mt = await mtime(path.join(cfb, f));
+  const ageMin = (NOW - mt) / MIN;
+  if (ageMin < 12 || ageMin > 45) continue;
+  if (markerHit(cfbMarkers, stamp) || cfbMarkers.includes(f) || markerHit(nhlMarkers, stamp)) continue;
+  candidates.push({ sport: "CFB", stamp, ageMin, postedMs: mt, dir: cfb, file: f });
+}
+
+function section(src, startRe, endRes) {
+  const lines = src.split(/\r?\n/);
+  let i = lines.findIndex((l) => startRe.test(l));
+  if (i < 0) return null;
+  const out = [lines[i]];
+  for (let j = i + 1; j < lines.length; j++) {
+    if (endRes.some((re) => re.test(lines[j]))) break;
+    out.push(lines[j]);
+  }
+  while (out.length && out[out.length - 1].trim() === "") out.pop();
+  return out.join("\n");
+}
+
+function isNoBets(room, post) {
+  const t = (room || "") + "\n" + (post || "");
+  if (/Official card:\s*(?!none)/i.test(room || "") && /Official card:/i.test(room || "")) {
+    const m = (room || "").match(/Official card:\s*([^\n.]*)/i);
+    if (m && !/^none\b/i.test(m[1].trim()) && m[1].trim() !== "") return false;
+  }
+  if (/\*\*NO BETS\*\*|NO BETS/i.test(t)) return true;
+  if (/Official card:\s*none/i.test(t)) return true;
+  if (/DraftKings list:\s*none/i.test(t) || /Official DraftKings list:\s*none/i.test(t)) return true;
+  if (/Both official lists are empty/i.test(t)) return true;
+  if (/no new bets this pass/i.test(t)) return true;
+  return false;
+}
+
+function passScoreBlock(room, majority) {
+  const src = room || "";
+  let block = section(src, /^5 of 7 or better/m, [/^Count check:/, /^Flags are display-only/, /^Blended probability/, /^Champion leans/, /^Puck line/, /^Files:/, /^Paper only\.?$/]);
+  if (block && /no side reached 5 of 7|no lines were scored, so no side reached 5 of 7|0 sheet rows at 5\+ of 7/i.test(block) && !/^- /m.test(block)) {
+    return "Pass scores: no side reached 5 of 7 this pass";
+  }
+  if (block) {
+    const lines = block.split("\n");
+    lines[0] = lines[0].replace(/^5 of 7 or better/, "Pass scores (5 of 7 or better)");
+    if (/Pass scores \(5 of 7 or better\):\s*no /i.test(lines[0]) && lines.length === 1) {
+      return "Pass scores: no side reached 5 of 7 this pass";
+    }
+    return lines.join("\n");
+  }
+  if (majority) {
+    const mb = section(majority, /^5 or more of 7:/m, [/^4 of 7/]);
+    if (mb) {
+      if (/:\s*0 sides/.test(mb.split("\n")[0])) return "Pass scores: no side reached 5 of 7 this pass";
+      return mb.replace(/^5 or more of 7:/, "Pass scores (5 of 7 or better):");
+    }
+  }
+  return "Pass scores: no side reached 5 of 7 this pass";
+}
+
+function reasonFromRoom(room) {
+  if (!room) return "Reason: room file missing.";
+  const lines = room.split(/\r?\n/);
+  const bits = [];
+  const scored = lines.find((l) => /^Games scored|^Scored this pass|^No games were scored|^Game:/i.test(l.trim()));
+  if (scored) bits.push(scored.trim());
+  const dk = lines.find((l) => /DraftKings list:|Official card:|Both official lists are empty/i.test(l));
+  if (dk) bits.push(dk.trim());
+  const fliffIdx = lines.findIndex((l) => /^Fliff check/i.test(l.trim()));
+  if (fliffIdx >= 0) {
+    bits.push(lines[fliffIdx].trim());
+    for (let j = fliffIdx + 1; j < lines.length; j++) {
+      const l = lines[j];
+      if (!l.trim()) break;
+      if (/^Fliff credits:/i.test(l.trim())) break;
+      if (/^Champion leans|^5 of 7 or better|^Pass scores/i.test(l.trim())) break;
+      bits.push(l.trimEnd());
+    }
+  }
+  if (!bits.length) {
+    const nb = lines.find((l) => /NO BETS/i.test(l));
+    bits.push((nb || lines.find((l) => l.trim()) || "No qualifying bets.").trim());
+  }
+  return "Reason: " + bits.join("\n");
+}
+
+function officialPicks(room) {
+  if (!room) return [];
+  const lines = room.split(/\r?\n/);
+  const idx = lines.findIndex((l) => /^DraftKings list:|^Official card:|^Official DraftKings list:/i.test(l.trim()));
+  if (idx < 0) return [];
+  const head = lines[idx];
+  if (/:\s*none\b/i.test(head)) return [];
+  const out = [];
+  if (!/:\s*$/.test(head) && !/:\s*none\b/i.test(head)) {
+    // content on same line after colon, if it names a side
+    const rest = head.split(":").slice(1).join(":").trim();
+    if (rest && !/^none\b/i.test(rest)) out.push(rest);
+  }
+  for (let j = idx + 1; j < lines.length; j++) {
+    const l = lines[j];
+    if (!l.trim()) { if (out.length) break; else continue; }
+    if (/^Fliff check|^Champion|^5 of 7|^Vetoes|^Spreadsheet|^Paper only/i.test(l.trim())) break;
+    if (/^[-*]|^\d+\./.test(l.trim()) || /OVER|UNDER/i.test(l)) out.push(l.trim());
+  }
+  return out;
+}
+
+function parseCsv(s) {
+  const rows = [];
+  let row = [], cur = "", q = false;
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i];
+    if (q) {
+      if (c === '"') { if (s[i + 1] === '"') { cur += '"'; i++; } else q = false; }
+      else cur += c;
+    } else if (c === '"') q = true;
+    else if (c === ",") { row.push(cur); cur = ""; }
+    else if (c === "\n") { row.push(cur); rows.push(row); row = []; cur = ""; }
+    else if (c !== "\r") cur += c;
+  }
+  if (cur.length || row.length) { row.push(cur); rows.push(row); }
+  return rows;
+}
+
+function american(p) {
+  const n = Number(p);
+  if (!Number.isFinite(n)) return String(p);
+  const r = Math.round(n);
+  return (r > 0 ? "+" : "") + String(r);
+}
+
+function fullTeam(abbr, game, side) {
+  const parts = game.split(/ at /i);
+  if (parts.length === 2) {
+    if (side === "away") return parts[0].trim();
+    if (side === "home") return parts[1].trim();
+  }
+  return abbr;
+}
+
+async function puckBlock(stamp, room) {
+  const ymd = stamp.slice(0, 8), hhmm = stamp.slice(9);
+  const passUtc = zonedPtToUtc(ymd, hhmm);
+  const csv = await text("/workspace/nhl-sog/models_extra/puckline/forward_picks.csv");
+  const picks = [];
+  if (csv) {
+    const rows = parseCsv(csv);
+    const h = rows[0];
+    const ix = Object.fromEntries(h.map((k, i) => [k, i]));
+    const dayStart = zonedPtToUtc(ymd, "0000");
+    const dayEnd = dayStart + 24 * 60 * MIN;
+    const scored = (room || "");
+    for (const r of rows.slice(1)) {
+      if (!r[ix.label] || r[ix.label] !== "FORWARD") continue;
+      const w = Date.parse(r[ix.written_utc]);
+      if (!Number.isFinite(w)) continue;
+      const start = Date.parse(r[ix.start_utc]);
+      const inWindow = w >= passUtc && w <= passUtc + 20 * MIN;
+      const earlierToday = w >= dayStart && w < passUtc && w < dayEnd;
+      const game = r[ix.game] || "";
+      const inScored = game && scored.includes(game);
+      const notStarted = Number.isFinite(start) ? start > NOW : true;
+      let include = inWindow;
+      if (!include && earlierToday && inScored && notStarted) {
+        // include only if no earlier card showed it
+        const decisions = (await text("/workspace/nhl-sog/card_decisions.csv")) || "";
+        const team = fullTeam(r[ix.team], game, r[ix.side]);
+        const shown = decisions.split(/\n/).some((line) => line.includes("puck line") && (line.includes(team) || line.includes(r[ix.team])) && line.includes(stamp.slice(0, 8)) === false ? false : (line.includes("puck line") && (line.includes(team) || line.includes(String(r[ix.team])))));
+        // simpler: shown if any decision line mentions this team puck line
+        const shown2 = decisions.split(/\n/).some((line) => /puck line/i.test(line) && (line.includes(team) || line.includes(r[ix.team] + " ") || line.includes(r[ix.team] + "+")));
+        if (!shown2) include = true;
+      }
+      if (!include) continue;
+      const team = fullTeam(r[ix.team], game, r[ix.side]);
+      const line = r[ix.line];
+      const sign = String(line).startsWith("-") || String(line).startsWith("+") ? "" : "+";
+      const edge = (Number(r[ix.model_p]) - Number(r[ix.nv_p])) * 100;
+      const edgeS = (edge >= 0 ? "+" : "") + edge.toFixed(1) + " pts";
+      const startPt = Number.isFinite(start) ? ptClock(start) : "";
+      picks.push("- " + team + " " + sign + line + ", " + game + (startPt ? ", " + startPt : "") + ", DK " + american(r[ix.price]) + ", edge " + edgeS);
+    }
+  }
+  const lines = [];
+  if (!picks.length) lines.push("Puck line (paper): no pick this pass");
+  else {
+    lines.push("Puck line (paper, not bets):");
+    lines.push(...picks);
+  }
+  const last = (await text("/workspace/nhl-sog/models_extra/shadow/last_run.txt")) || "";
+  const m = last.match(/puckline forward \(pregame, paper\):\s*(\d+-\d+-\d+)\s*\([^)]*\)\s*([+-]?\d+(?:\.\d+)?)u.*?n=(\d+)/i);
+  if (m) lines.push("Forward record: " + m[1] + ", " + m[2] + "u at actual prices, n=" + m[3] + "/100 toward the bar.");
+  else lines.push("Forward record: unavailable.");
+  return lines.join("\n");
+}
+
+async function sidecar(stamp, kind) {
+  const p = path.join(nhlPicks, stamp + "_" + kind + ".txt");
+  let t = await text(p);
+  if (t && t.trim()) return t.trim();
+  const cmd = kind === "leans"
+    ? "cd /workspace/nhl-sog && timeout 120 python3 sidecars/champion_leans.py " + stamp + " || true"
+    : "cd /workspace/nhl-sog && timeout 120 python3 blend_ref/blend_ref.py " + stamp + " || true";
+  if (!DRY) {
+    const { execSync } = await import("node:child_process");
+    try { execSync(cmd, { stdio: "ignore" }); } catch {}
+    t = await text(p);
+    if (t && t.trim()) return t.trim();
+  } else {
+    // dry run: do not generate, just report missing
+    t = await text(p);
+    if (t && t.trim()) return t.trim();
+  }
+  return kind === "leans" ? "Champion leans: unavailable" : "Blended probability: unavailable";
+}
+
+async function buildNhl(c) {
+  const stamp = c.stamp;
+  const room = await text(path.join(nhlPicks, stamp + "_room.txt"));
+  const post = await text(path.join(nhlPicks, stamp + "_post.txt"));
+  const majority = await text(path.join(nhlPicks, stamp + "_majority_flags.txt"));
+  const clock = stampClock(stamp.slice(9));
+  const src = room || post || "";
+  const picks = officialPicks(room || "");
+  const noBets = picks.length === 0 && isNoBets(room, post);
+  const out = [];
+  if (noBets || picks.length === 0) {
+    out.push("**FINAL CALL: NO BETS** NHL " + clock);
+    out.push(reasonFromRoom(room || post || ""));
+  } else {
+    out.push("FINAL CALL: NHL " + clock);
+    for (const p of picks) out.push(p.startsWith("-") ? p : "- " + p);
+    out.push("Skip: none (pending cross-check)");
+  }
+  out.push("");
+  out.push(passScoreBlock(room || "", majority));
+  out.push("");
+  out.push(await sidecar(stamp, "leans"));
+  out.push("");
+  out.push(await puckBlock(stamp, src));
+  out.push("");
+  out.push(await sidecar(stamp, "blend"));
+  out.push("");
+  out.push("Only the FINAL CALL picks above are bets.");
+  return out.join("\n");
+}
+
+async function buildOther(c) {
+  const p = path.join(c.dir, c.file);
+  const body = (await text(p)) || "";
+  const clock = stampClock(c.stamp.slice(9));
+  const sport = c.sport === "CFB" ? "college football" : "NFL";
+  const noBets = /NO BETS/i.test(body) || /qualifying card legs: none/i.test(body);
+  const out = [];
+  if (noBets) out.push("**FINAL CALL: NO BETS** " + sport + " " + clock);
+  else out.push("FINAL CALL: " + sport + " " + clock);
+  out.push("Source list: " + p);
+  out.push(body.trim());
+  if (!noBets) out.push("Skip: none (pending cross-check)");
+  return out.join("\n");
+}
+
+async function claim(c) {
+  if (DRY) return;
+  const note = "draft claimed by final-call routine " + new Date(NOW).toLocaleString("sv-SE", { timeZone: "America/Los_Angeles" }).slice(0, 16) + " PT\n";
+  if (c.sport === "NHL") {
+    await mkdir(path.join(nhlPicks, "finalcall_done"), { recursive: true });
+    await writeFile(path.join(nhlPicks, "finalcall_done", c.stamp + ".txt"), note, { flag: "wx" }).catch(async (e) => {
+      if (e.code !== "EEXIST") throw e;
+    });
+  } else if (c.sport === "NFL") {
+    const d = path.join(c.dir, "finalcall_done");
+    await mkdir(d, { recursive: true });
+    await writeFile(path.join(d, c.stamp + "_room.txt"), note);
+  } else {
+    const d = path.join(c.dir, "finalcall_done");
+    await mkdir(d, { recursive: true });
+    await writeFile(path.join(d, c.file), note);
+  }
+}
+
+if (process.env.BUILD_STAMP) {
+  const stamp = process.env.BUILD_STAMP;
+  console.log(await buildNhl({ stamp, sport: "NHL" }));
+} else if (!candidates.length) {
+  // quiet
+} else {
+  const chunks = [];
+  for (const c of candidates) {
+    await claim(c);
+    const draft = c.sport === "NHL" ? await buildNhl(c) : await buildOther(c);
+    chunks.push(
+      "QUALIFYING LIST: " + c.sport + " " + c.stamp + " (posted about " + Math.round(c.ageMin) + " min ago). Marker written.\n\n" +
+      "DRAFT CARD:\n" + draft + "\n\n" +
+      "PARENT: Read the Betting App room since this list went out, apply the skip rules, then post the card to the Betting App room and the user's DM. Skip a pick if the tester consensus said skip, a lineup or injury recheck failed, or the edge was flagged thin and nobody defended it; if the testers split, go with the majority. Never label DK's current price as a shop-at price. Keep the pass score, champion lean, puck line and blended probability blocks on the card as drafted."
+    );
+  }
+  console.log(chunks.join("\n\n-----\n\n"));
+}
+

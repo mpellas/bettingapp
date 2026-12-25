@@ -1,0 +1,112 @@
+[2026-12-21 16:09:49 PT] window pass 20261221 tag 1609 (dry_run=0 fliff=1)
+[2026-12-21 16:09:49 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (56 files, lock written 2026-12-19T04:25:46+00:00)
+[2026-12-21 16:09:50 PT] STEP predict: python3 predict.py 20261221 --window-only --hhmm 1609
+kept unchanged (already scored by an earlier pass): St. Louis Blues at Florida Panthers; Columbus Blue Jackets at Philadelphia Flyers; Utah Mammoth at Vancouver Canucks
+window check at 16:09 PT
+  Washington Capitals at Toronto Maple Leafs: -310 min to drop, outside 150-210 (or <=240)
+  Carolina Hurricanes at Vegas Golden Knights: IN WINDOW (170 min to drop, D snapshot 180 min out)
+picks/20261221_D.csv merged: 1 game(s) written, 3 game(s) kept byte-identical
+picks/20261221_D_1609.csv 17 lines; 0 with blended EV>0
+             player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+        Taylor Hall   1.5 +100  -135    0.465 1.845         0.540   -0.062    -0.076     F_top6           0.937               
+         Mark Stone   1.5 -130  -105    0.525 1.852         0.543   -0.070    -0.074 F_top6+PP1           0.891      OVER     
+   William Karlsson   1.5 -135  +100    0.535 1.946         0.568   -0.066    -0.073     F_top6           0.908      OVER     
+        Tomas Hertl   1.5 -155  +115    0.566 2.095         0.606   -0.065    -0.072 F_top6+PP1           0.891      OVER     
+Shayne Gostisbehere   1.5 +110  -150    0.442 1.711         0.502   -0.065    -0.076      D+PP1           0.928               
+    William Carrier   1.5 +130  -175    0.406 1.265         0.358   -0.072    -0.063      F_3rd           0.920               
+      Shea Theodore   1.5 +120  -165    0.422 1.725         0.506   -0.062    -0.078          D           0.801      OVER     
+     Nikolaj Ehlers   1.5 -195  +145    0.618 2.454         0.687   -0.060    -0.073 F_top6+PP1           0.934               
+     Ivan Barbashev   1.5 +110  -150    0.442 1.530         0.446   -0.070    -0.071     F_top6           0.908      OVER     
+        Jack Eichel   2.5 -120  -115    0.505 2.939         0.550   -0.070    -0.079 F_top6+PP1           0.891      OVER     
+       Mitch Marner   2.5 +135  -180    0.398 2.658         0.487   -0.054    -0.071 F_top6+PP1           0.891      OVER     
+      Sebastian Aho   2.5 +135  -185    0.396 2.501         0.449   -0.063    -0.074 F_top6+PP1           0.934               
+  Andrei Svechnikov   2.5 +130  -175    0.406 2.309         0.402   -0.067    -0.066 F_top6+PP1           0.934               
+        Seth Jarvis   1.5 -140  +100    0.538 2.092         0.606   -0.071    -0.084     F_top6           0.937               
+    Logan Stankoven   1.5 -190  +140    0.611 2.295         0.653   -0.064    -0.072     F_top6           0.937               
+      Jackson Blake   2.5 +140  -190    0.389 2.233         0.383   -0.068    -0.067 F_top6+PP1           0.934               
+    Trevor Connelly   2.5 +135  -185    0.396 2.006         0.325   -0.078    -0.064 F_top6+PP1           0.891      OVER     
+[2026-12-21 16:09:56 PT] STEP challenger: python3 challenger/predict_challenger.py 20261221 --window-only --picks picks/20261221_D_1609.csv
+/workspace/nhl-sog/challenger/shadow/20261221_D_3386583f18.csv merged: 1 game(s) written, 3 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261221_D_3386583f18_1609.csv 17 lines; skipped []  ; STALE INPUTS
+[2026-12-21 16:10:04 PT] STEP challenger_v5: python3 challenger_v5/score_v5.py 20261221 1609
+challenger v5 20261221_1609: 17 new lines, 1 games; moneyline found for 17; all before puck drop: True
+[2026-12-21 16:10:05 PT] STEP challenger_v6: python3 challenger_v6/score_v6.py 20261221 1609
+challenger v6 20261221_1609: 17 new lines, 1 games; moneyline 17, opp blocks 17; all before puck drop: True
+[2026-12-21 16:10:06 PT] STEP points_test: python3 points_test/score_pt.py 20261221 1609
+WARN no MoneyPuck file: opponent defense input missing (z = 0)
+points test 20261221_1609: 48 new lines (24 points, 24 assists), 1 games; opp defense 0; all before puck drop: True
+[2026-12-21 16:10:08 PT] STEP shop_gate: python3 shop_gate.py 20261221 D_1609
+picks/20261221_D_1609_GATE.csv 17 lines; 0 vetoed; 0 leans; 17 pass veto; 0 DK-listable
+Empty DataFrame
+Columns: [player, game, line, slot, ev_base, ev_now, pp_base, pp_now, pick, shop_veto]
+Index: []
+role_change: {'demotion': 3, 'promotion': 1}
+         player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                     role_reason
+    Tomas Hertl   1.5 F_top6+PP1     f3    pp1   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6+PP1, today f3/pp1)
+William Carrier   1.5      F_3rd     f1    NaN   NaN           False             True                                         role changed (promotion: history F_3rd, today f1/no_pp)
+ Nikolaj Ehlers   1.5 F_top6+PP1     f3    pp1   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6+PP1, today f3/pp1)
+    Seth Jarvis   1.5     F_top6     f3    pp2   NaN            True            False     lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+[2026-12-21 16:10:09 PT] STEP recent_form: python3 recent_form.py picks/20261221_D_1609.csv
+                 player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0           Taylor Hall   1.5    0.465      2.104          0.621              True           0.379              False
+1            Mark Stone   1.5    0.525      1.654          0.492             False           0.508               True
+2      William Karlsson   1.5    0.535      2.212          0.648              True           0.352              False
+3           Tomas Hertl   1.5    0.566      1.865          0.556             False           0.444               True
+4   Shayne Gostisbehere   1.5    0.442      1.524          0.450              True           0.550              False
+5       William Carrier   1.5    0.406      2.225          0.651              True           0.349              False
+6         Shea Theodore   1.5    0.422      1.697          0.506              True           0.494              False
+7        Nikolaj Ehlers   1.5    0.618      2.831          0.774              True           0.226              False
+8        Ivan Barbashev   1.5    0.442      1.574          0.467              True           0.533              False
+9           Jack Eichel   2.5    0.505      3.457          0.671              True           0.329              False
+10         Mitch Marner   2.5    0.398      2.194          0.376             False           0.624               True
+11        Sebastian Aho   2.5    0.396      2.708          0.508              True           0.492              False
+12    Andrei Svechnikov   2.5    0.406      2.328          0.411              True           0.589              False
+13          Seth Jarvis   1.5    0.538      2.353          0.681              True           0.319              False
+14      Logan Stankoven   1.5    0.611      3.008          0.802              True           0.198              False
+15        Jackson Blake   2.5    0.389      2.423          0.436              True           0.564              False
+16      Trevor Connelly   2.5    0.396      2.280          0.399              True           0.601              False
+[2026-12-21 16:10:09 PT] STEP build_sheet: python3 build_sheet.py picks/20261221_D_1609.csv picks/20261221_D_1609_GATE.csv sheets/20261221_D_1609_picks.xlsx --post picks/20261221_1609_post.txt
+post text -> picks/20261221_1609_post.txt
+        player  side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+0  Taylor Hall  OVER   1.5            114     0.54    0.465     0.621  Fliff check     
+status
+Skipped        33
+Fliff check     1
+[2026-12-21 16:10:15 PT] STEP fliff_prices: python3 fliff_prices.py 20261221 picks/20261221_1609_post.txt
+Fliff prices, NHL shots on goal, 20261221 (4:10 PM PT):
+- Taylor Hall OVER 1.5: Fliff -110, worse than shop-at +114 (DK +100)
+Credits: 6 of 10 used today; 252 remaining on the account.  csv -> ./fliff_prices/20261221_1610.csv
+[2026-12-21 16:10:16 PT] STEP majority_flags: python3 majority/majority_flags.py 20261221 1609
+Majority list 20261221_1609: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from 2026-12-07.
+
+5 or more of 7: 3 sides
+- Jack Eichel (VGK) OVER 2.5, Carolina Hurricanes at Vegas Golden Knights, 5 of 7, DK -120 [flags: O25(F), HOT]
+- Mark Stone (VGK) OVER 1.5, Carolina Hurricanes at Vegas Golden Knights, 5 of 7, DK -130 [CLEAN]
+- Nikolaj Ehlers (CAR) OVER 1.5, Carolina Hurricanes at Vegas Golden Knights, 5 of 7, DK -195 [CLEAN]
+
+4 of 7 (logged only, not a lean): 8 sides
+- Ivan Barbashev (VGK) UNDER 1.5, Carolina Hurricanes at Vegas Golden Knights, 4 of 7, DK -150 [4 of 7: logged only, not a lean]
+- Jackson Blake (CAR) UNDER 2.5, Carolina Hurricanes at Vegas Golden Knights, 4 of 7, DK -190 [4 of 7: logged only, not a lean]
+- Logan Stankoven (CAR) OVER 1.5, Carolina Hurricanes at Vegas Golden Knights, 4 of 7, DK -190 [4 of 7: logged only, not a lean]
+- Mitch Marner (VGK) OVER 2.5, Carolina Hurricanes at Vegas Golden Knights, 4 of 7, DK +135 [flags: O25(F), HOT, MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Sebastian Aho (CAR) OVER 2.5, Carolina Hurricanes at Vegas Golden Knights, 4 of 7, DK +135 [flags: O25(F); 4 of 7: logged only, not a lean]
+- Shayne Gostisbehere (CAR) OVER 1.5, Carolina Hurricanes at Vegas Golden Knights, 4 of 7, DK +110 [4 of 7: logged only, not a lean]
+- Tomas Hertl (VGK) OVER 1.5, Carolina Hurricanes at Vegas Golden Knights, 4 of 7, DK -155 [4 of 7: logged only, not a lean]
+- William Carrier (CAR) UNDER 1.5, Carolina Hurricanes at Vegas Golden Knights, 4 of 7, DK -175 [flags: MODEL_AHEAD; 4 of 7: logged only, not a lean]
+
+[wrote /workspace/nhl-sog/picks/20261221_1609_majority_flags.txt; logged to /workspace/nhl-sog/majority/flags_log.csv]
+[2026-12-21 16:10:16 PT] STEP novig_post: python3 novig/novig_post.py 20261221 1609
+Novig list 20261221_1609: 5+ of 7 sides, DK -150 or better. Prices in both Novig formats: multiplier (x = dollars back per $1; HIGHER is better for you) and precise percentage (price per $1 payout; LOWER is better for you). Post = resting order at fair minus 2 pts; take any offer at fair or better; never worse than DK. UNDER 1.5 = the "fewer than 2" side; OVER 1.5 = "2+".
+- Jack Eichel OVER 2.5 (Carolina Hurricanes at Vegas Golden Knights, 5 of 7): post at 2.06x / 48.5% | take at 1.98x / 50.5% or better | DK 1.83x / 54.5% (-120)
+- Mark Stone OVER 1.5 (Carolina Hurricanes at Vegas Golden Knights, 5 of 7): post at 1.98x / 50.5% | take at 1.91x / 52.5% or better | DK 1.77x / 56.5% (-130)
+Outside band, skip: Nikolaj Ehlers OVER 1.5 (DK -195)
+[2026-12-21 16:10:17 PT] STEP blend_ref: python3 blend_ref/blend_ref.py 20261221 1609
+Blended probability (25/75 audit blend, reference only, not bets)
+- Jack Eichel (VGK) OVER 2.5, Carolina Hurricanes at Vegas Golden Knights, 5 of 7, DK -120: blended 50.9% vs DK no-vig 50.5% (+0.4 pts); model 55.0%
+- Mark Stone (VGK) OVER 1.5, Carolina Hurricanes at Vegas Golden Knights, 5 of 7, DK -130: blended 53.1% vs DK no-vig 52.5% (+0.7 pts); model 54.3%
+- Nikolaj Ehlers (CAR) OVER 1.5, Carolina Hurricanes at Vegas Golden Knights, 5 of 7, DK -195: blended 63.3% vs DK no-vig 61.8% (+1.4 pts); model 68.7%
+- Taylor Hall (CAR) OVER 1.5, Carolina Hurricanes at Vegas Golden Knights, 3 of 7, DK +100: blended 48.6% vs DK no-vig 46.5% (+2.1 pts); model 54.0% [Fliff check]
+[2026-12-21 16:10:18 PT] STEP send_cards: python3 ops/send_cards.py 20261221 1609
+send_cards: posted 20261221_1609 (200)
+[2026-12-21 16:10:18 PT] DONE: picks picks/20261221_D_1609.csv, gate picks/20261221_D_1609_GATE.csv, sheet sheets/20261221_D_1609_picks.xlsx, post picks/20261221_1609_post.txt

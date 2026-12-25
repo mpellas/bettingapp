@@ -1,0 +1,83 @@
+[2026-12-16 13:31:13 PT] window pass 20261216 tag 1331 (dry_run=0 fliff=1)
+[2026-12-16 13:31:13 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-12-07T00:20:36+00:00)
+[2026-12-16 13:31:14 PT] STEP predict: python3 predict.py 20261216 --window-only --hhmm 1331
+window check at 13:31 PT
+  New York Rangers at Philadelphia Flyers: IN WINDOW (179 min to drop, D snapshot 182 min out)
+picks/20261216_D.csv merged: 1 game(s) written, 0 game(s) kept byte-identical
+picks/20261216_D_1331.csv 16 lines; 0 with blended EV>0
+            player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+Vladimir Tarasenko   1.5 -160  +120    0.575 1.706         0.500   -0.071    -0.057 F_top6+PP1           0.972               
+    Mika Zibanejad   2.5 +140  -190    0.389 2.199         0.374   -0.069    -0.066 F_top6+PP1           0.972               
+       J.T. Miller   1.5 -180  +130    0.596 2.194         0.630   -0.070    -0.076 F_top6+PP1           0.972               
+  Christian Dvorak   1.5 -110  -125    0.485 1.655         0.485   -0.074    -0.074     F_top6           1.002               
+   Michael Bunting   1.5 +105  -145    0.452 1.844         0.540   -0.065    -0.081      F_4th           0.986               
+    Travis Konecny   2.5 +125  -170    0.414 2.499         0.449   -0.065    -0.072 F_top6+PP1           1.006               
+          Adam Fox   1.5 -115  -120    0.495 1.450         0.420   -0.081    -0.067      D+PP1           0.949               
+      Owen Tippett   2.5 +105  -145    0.452 2.479         0.444   -0.075    -0.073     F_top6           1.002               
+        Noah Cates   1.5 +120  -165    0.422 1.452         0.421   -0.072    -0.072      F_3rd           0.950               
+     Trevor Zegras   1.5 -140  +100    0.538 2.023         0.588   -0.073    -0.082 F_top6+PP1           1.006               
+        Tye Kartye   1.5 -115  -120    0.495 1.604         0.470   -0.077    -0.072     F_top6           0.973               
+ Alexis Lafreniere   2.5 +140  -185    0.391 2.108         0.351   -0.067    -0.059 F_top6+PP1           0.972               
+    Jamie Drysdale   1.5 +105  -140    0.455 1.441         0.418   -0.070    -0.063      D+PP1           1.056               
+    Tyson Foerster   1.5 -185  +135    0.604 2.113         0.611   -0.069    -0.070     F_top6           1.002               
+       Will Cuylle   1.5 -180  +130    0.596 1.879         0.550   -0.076    -0.067     F_top6           0.973               
+    Matvei Michkov   1.5 -185  +135    0.604 1.898         0.555   -0.073    -0.064 F_top6+PP1           1.006               
+[2026-12-16 13:31:20 PT] STEP challenger: python3 challenger/predict_challenger.py 20261216 --window-only --picks picks/20261216_D_1331.csv
+/workspace/nhl-sog/challenger/shadow/20261216_D_3386583f18.csv merged: 1 game(s) written, 0 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261216_D_3386583f18_1331.csv 16 lines; skipped []  
+[2026-12-16 13:31:47 PT] STEP shop_gate: python3 shop_gate.py 20261216 D_1331
+picks/20261216_D_1331_GATE.csv 16 lines; 0 vetoed; 0 leans; 16 pass veto; 0 DK-listable
+Empty DataFrame
+Columns: [player, game, line, slot, ev_base, ev_now, pp_base, pp_now, pick, shop_veto]
+Index: []
+role_change: {'promotion': 1, 'demotion': 1}
+        player  line   slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                 role_reason
+    Noah Cates   1.5  F_3rd     f1    NaN   NaN           False             True                                     role changed (promotion: history F_3rd, today f1/no_pp)
+Tyson Foerster   1.5 F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+[2026-12-16 13:31:48 PT] STEP recent_form: python3 recent_form.py picks/20261216_D_1331.csv
+                player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0   Vladimir Tarasenko   1.5    0.575      1.917          0.571             False           0.429               True
+1       Mika Zibanejad   2.5    0.389      1.874          0.289             False           0.711               True
+2          J.T. Miller   1.5    0.596      1.987          0.590             False           0.410               True
+3     Christian Dvorak   1.5    0.485      1.700          0.507              True           0.493              False
+4      Michael Bunting   1.5    0.452      1.791          0.535              True           0.465              False
+5       Travis Konecny   2.5    0.414      2.349          0.417              True           0.583              False
+6             Adam Fox   1.5    0.495      1.381          0.402             False           0.598               True
+7         Owen Tippett   2.5    0.452      2.572          0.474              True           0.526              False
+8           Noah Cates   1.5    0.422      1.043          0.280             False           0.720               True
+9        Trevor Zegras   1.5    0.538      1.303          0.374             False           0.626               True
+10          Tye Kartye   1.5    0.495      2.284          0.665              True           0.335              False
+11   Alexis Lafreniere   2.5    0.391      2.651          0.494              True           0.506              False
+12      Jamie Drysdale   1.5    0.455      1.356          0.393             False           0.607               True
+13      Tyson Foerster   1.5    0.604      2.547          0.722              True           0.278              False
+14         Will Cuylle   1.5    0.596      2.494          0.712              True           0.288              False
+15      Matvei Michkov   1.5    0.604      1.915          0.571             False           0.429               True
+[2026-12-16 13:31:48 PT] STEP build_sheet: python3 build_sheet.py picks/20261216_D_1331.csv picks/20261216_D_1331_GATE.csv sheets/20261216_D_1331_picks.xlsx --post picks/20261216_1331_post.txt
+post text -> picks/20261216_1331_post.txt
+             player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+8   Michael Bunting   OVER   1.5            120     0.54    0.452     0.535  Fliff check     
+13         Adam Fox  UNDER   1.5           -103     0.58    0.505     0.598  Fliff check     
+status
+Skipped        30
+Fliff check     2
+[2026-12-16 13:31:56 PT] STEP fliff_prices: python3 fliff_prices.py 20261216 picks/20261216_1331_post.txt
+Fliff prices, NHL shots on goal, 20261216 (1:31 PM PT):
+- Michael Bunting OVER 1.5: Fliff +105, worse than shop-at +120 (DK +105)
+- Adam Fox UNDER 1.5: Fliff -125, worse than shop-at -103 (DK -120)
+Credits: 1 of 10 used today; 334 remaining on the account.  csv -> ./fliff_prices/20261216_1331.csv
+[2026-12-16 13:31:56 PT] STEP majority_flags: python3 majority/majority_flags.py 20261216 1331
+Majority list 20261216_1331: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from 2026-12-07.
+
+5 or more of 7: 1 sides
+- Michael Bunting (PHI) OVER 1.5, New York Rangers at Philadelphia Flyers, 5 of 7, DK +105 [CLEAN]
+
+4 of 7 (logged only, not a lean): 5 sides
+- Adam Fox (NYR) UNDER 1.5, New York Rangers at Philadelphia Flyers, 4 of 7, DK -120 [4 of 7: logged only, not a lean]
+- Christian Dvorak (PHI) UNDER 1.5, New York Rangers at Philadelphia Flyers, 4 of 7, DK -125 [4 of 7: logged only, not a lean]
+- Jamie Drysdale (PHI) UNDER 1.5, New York Rangers at Philadelphia Flyers, 4 of 7, DK -140 [4 of 7: logged only, not a lean]
+- Matvei Michkov (PHI) UNDER 1.5, New York Rangers at Philadelphia Flyers, 4 of 7, DK +135 [4 of 7: logged only, not a lean]
+- Noah Cates (PHI) UNDER 1.5, New York Rangers at Philadelphia Flyers, 4 of 7, DK -165 [flags: HOT; 4 of 7: logged only, not a lean]
+
+[wrote /workspace/nhl-sog/picks/20261216_1331_majority_flags.txt; logged to /workspace/nhl-sog/majority/flags_log.csv]
+[2026-12-16 13:31:57 PT] DONE: picks picks/20261216_D_1331.csv, gate picks/20261216_D_1331_GATE.csv, sheet sheets/20261216_D_1331_picks.xlsx, post picks/20261216_1331_post.txt

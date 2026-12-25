@@ -1,6 +1,6 @@
 # NHL SOG grading report (primary score: z-CLV vs close)
 
-Dates: 20261011, 20261012, 20261013, 20261014, 20261015, 20261016, 20261017, 20261018, 20261019, 20261020, 20261024, 20261025, 20261026, 20261027, 20261028, 20261029, 20261031, 20261101, 20261102, 20261103, 20261104, 20261105, 20261109, 20261110, 20261111, 20261112, 20261116, 20261117, 20261118, 20261119, 20261121, 20261122, 20261123, 20261124, 20261125, 20261127, 20261128, 20261129, 20261130, 20261201, 20261202, 20261203, 20261204, 20261205, 20261206, 20261207, 20261208, 20261209, 20261210, 20261211, 20261212, 20261213. Lines 5341; status {'OK': 4433, 'VOID_noC': 760, 'excluded_pre_noon': 94, 'VOID_dnp': 41, 'VOID_pulled_before_close': 13}.
+Dates: 20261011, 20261012, 20261013, 20261014, 20261015, 20261016, 20261017, 20261018, 20261019, 20261020, 20261024, 20261025, 20261026, 20261027, 20261028, 20261029, 20261031, 20261101, 20261102, 20261103, 20261104, 20261105, 20261109, 20261110, 20261111, 20261112, 20261116, 20261117, 20261118, 20261119, 20261121, 20261122, 20261123, 20261124, 20261125, 20261127, 20261128, 20261129, 20261130, 20261201, 20261202, 20261203, 20261204, 20261205, 20261206, 20261207, 20261208, 20261209, 20261210, 20261211, 20261212, 20261213, 20261214, 20261215, 20261216, 20261217, 20261218, 20261219, 20261220, 20261221, 20261222. Lines 6440; status {'OK': 5517, 'VOID_noC': 760, 'excluded_pre_noon': 94, 'VOID_dnp': 50, 'VOID_pulled_before_close': 19}.
 
 | slice | n lines (OK, with C) | games | mean z-CLV | 95% CI (game-clustered) | share moved for / against | lean hit vs no-vig fair (pts ± 1 SE; not break-even) | verdict |
 |---|---|---|---|---|---|---|---|
@@ -56,13 +56,22 @@ Dates: 20261011, 20261012, 20261013, 20261014, 20261015, 20261016, 20261017, 202
 | 20261211 | 62 | 4 | +0.0180 | [+0.0081, +0.0273] | 40.3% / 16.1% | 58.1% vs 50.0% (+8.1 ± 6.4) | too few games for a verdict (<5) |
 | 20261212 | 209 | 13 | +0.0092 | [+0.0009, +0.0185] | 30.1% / 22.0% | 53.6% vs 50.6% (+3.0 ± 3.5) | positive CLV |
 | 20261213 | 18 | 1 | +0.0088 | [+0.0088, +0.0088] | 38.9% / 27.8% | 55.6% vs 49.3% (+6.2 ± 11.8) | too few games for a verdict (<5) |
-| **all** | 4419 | 278 | +0.0070 | [+0.0048, +0.0092] | 32.9% / 26.6% | 52.0% vs 50.6% (+1.3 ± 0.8) | positive CLV |
-| all, lean >= 5 pts | 1632 | 278 | +0.0114 | [+0.0081, +0.0148] | 34.9% / 25.0% | 55.0% vs 51.3% (+3.7 ± 1.2) | positive CLV |
-| all, lean < 5 pts | 2787 | 278 | +0.0045 | [+0.0016, +0.0072] | 31.8% / 27.5% | 50.2% vs 50.3% (-0.1 ± 0.9) | positive CLV |
+| 20261214 | 82 | 5 | +0.0167 | [+0.0084, +0.0244] | 30.5% / 20.7% | 43.9% vs 51.0% (-7.1 ± 5.5) | positive CLV |
+| 20261215 | 175 | 11 | +0.0032 | [-0.0052, +0.0117] | 24.6% / 16.0% | 47.4% vs 51.4% (-4.0 ± 3.8) | no evidence of edge (CI includes 0) |
+| 20261216 | 73 | 4 | +0.0076 | [+0.0025, +0.0124] | 31.5% / 17.8% | 46.6% vs 51.9% (-5.3 ± 5.8) | too few games for a verdict (<5) |
+| 20261217 | 128 | 8 | +0.0144 | [+0.0058, +0.0237] | 39.8% / 25.8% | 53.9% vs 50.4% (+3.5 ± 4.4) | positive CLV |
+| 20261218 | 121 | 8 | +0.0123 | [-0.0037, +0.0307] | 31.4% / 22.3% | 53.7% vs 50.3% (+3.4 ± 4.5) | no evidence of edge (CI includes 0) |
+| 20261219 | 149 | 9 | +0.0064 | [+0.0010, +0.0125] | 33.6% / 22.1% | 50.3% vs 50.6% (-0.3 ± 4.1) | positive CLV |
+| 20261220 | 114 | 8 | +0.0267 | [+0.0065, +0.0520] | 33.3% / 17.5% | 49.1% vs 52.0% (-2.9 ± 4.7) | positive CLV |
+| 20261221 | 61 | 4 | +0.0020 | [-0.0092, +0.0093] | 16.4% / 16.4% | 45.9% vs 50.9% (-5.0 ± 6.4) | too few games for a verdict (<5) |
+| 20261222 | 181 | 11 | +0.0073 | [+0.0003, +0.0146] | 25.4% / 14.9% | 51.4% vs 50.3% (+1.1 ± 3.7) | positive CLV |
+| **all** | 5503 | 346 | +0.0077 | [+0.0058, +0.0096] | 32.3% / 25.1% | 51.5% vs 50.7% (+0.8 ± 0.7) | positive CLV |
+| all, lean >= 5 pts | 2004 | 346 | +0.0126 | [+0.0095, +0.0157] | 34.6% / 23.4% | 54.7% vs 51.2% (+3.4 ± 1.1) | positive CLV |
+| all, lean < 5 pts | 3499 | 346 | +0.0049 | [+0.0025, +0.0071] | 31.0% / 26.1% | 49.7% vs 50.4% (-0.7 ± 0.8) | positive CLV |
 
 ### Same CLV table with capture_gap games excluded (post-hoc reporting choice, not prereg)
 
-capture_gap = our capture stopped > 5 min before puck drop, so the close is just the last price we saw. The table above (all games) stays the primary number. Excluded here: Anaheim Ducks at Los Angeles Kings (20261128); Anaheim Ducks at Montreal Canadiens (20261210); Anaheim Ducks at Ottawa Senators (20261208); Boston Bruins at Anaheim Ducks (20261016); Boston Bruins at Florida Panthers (20261208); Boston Bruins at Tampa Bay Lightning (20261210); Buffalo Sabres at Florida Panthers (20261121); Buffalo Sabres at Washington Capitals (20261024); Calgary Flames at Colorado Avalanche (20261031); Calgary Flames at Detroit Red Wings (20261201); Calgary Flames at New Jersey Devils (20261127); Calgary Flames at New York Islanders (20261210); Calgary Flames at Ottawa Senators (20261123); Carolina Hurricanes at New York Rangers (20261122); Carolina Hurricanes at St. Louis Blues (20261024); Chicago Blackhawks at Calgary Flames (20261121); Chicago Blackhawks at Winnipeg Jets (20261210); Colorado Avalanche at Minnesota Wild (20261127); Colorado Avalanche at Nashville Predators (20261025); Columbus Blue Jackets at Minnesota Wild (20261018); Detroit Red Wings at Calgary Flames (20261024); Edmonton Oilers at Buffalo Sabres (20261210); Edmonton Oilers at Carolina Hurricanes (20261121); Edmonton Oilers at Chicago Blackhawks (20261206); Edmonton Oilers at New York Islanders (20261031); Edmonton Oilers at Utah Mammoth (20261017); Florida Panthers at New York Islanders (20261201); Los Angeles Kings at Anaheim Ducks (20261127); Los Angeles Kings at Montreal Canadiens (20261123); Los Angeles Kings at New Jersey Devils (20261024); Minnesota Wild at Columbus Blue Jackets (20261210); Minnesota Wild at Seattle Kraken (20261024); Nashville Predators at Dallas Stars (20261125); Nashville Predators at Pittsburgh Penguins (20261024); New York Islanders at Philadelphia Flyers (20261203); New York Rangers at Carolina Hurricanes (20261208); New York Rangers at Chicago Blackhawks (20261127); New York Rangers at Ottawa Senators (20261024); Ottawa Senators at Montreal Canadiens (20261206); Philadelphia Flyers at Winnipeg Jets (20261208); Pittsburgh Penguins at Florida Panthers (20261210); Pittsburgh Penguins at Nashville Predators (20261121); Pittsburgh Penguins at Vegas Golden Knights (20261017); San Jose Sharks at Boston Bruins (20261024); San Jose Sharks at Colorado Avalanche (20261128); San Jose Sharks at New Jersey Devils (20261201); San Jose Sharks at Toronto Maple Leafs (20261019); Tampa Bay Lightning at Nashville Predators (20261031); Toronto Maple Leafs at Boston Bruins (20261127); Toronto Maple Leafs at Edmonton Oilers (20261024); Toronto Maple Leafs at New York Islanders (20261123); Utah Mammoth at Dallas Stars (20261128); Utah Mammoth at Minnesota Wild (20261125); Utah Mammoth at Nashville Predators (20261127); Utah Mammoth at Winnipeg Jets (20261123); Vancouver Canucks at Washington Capitals (20261201); Vegas Golden Knights at Columbus Blue Jackets (20261024); Vegas Golden Knights at Montreal Canadiens (20261208); Vegas Golden Knights at Ottawa Senators (20261210); Vegas Golden Knights at San Jose Sharks (20261127). Hit rates are unchanged; only z-CLV rows drop.
+capture_gap = our capture stopped > 5 min before puck drop, so the close is just the last price we saw. The table above (all games) stays the primary number. Excluded here: Anaheim Ducks at Edmonton Oilers (20261220); Anaheim Ducks at Los Angeles Kings (20261128); Anaheim Ducks at Minnesota Wild (20261218); Anaheim Ducks at Montreal Canadiens (20261210); Anaheim Ducks at Ottawa Senators (20261208); Boston Bruins at Anaheim Ducks (20261016); Boston Bruins at Florida Panthers (20261208); Boston Bruins at Tampa Bay Lightning (20261210); Buffalo Sabres at Florida Panthers (20261121); Buffalo Sabres at Washington Capitals (20261024); Calgary Flames at Colorado Avalanche (20261031); Calgary Flames at Detroit Red Wings (20261201); Calgary Flames at Florida Panthers (20261219); Calgary Flames at New Jersey Devils (20261127); Calgary Flames at New York Islanders (20261210); Calgary Flames at Ottawa Senators (20261123); Carolina Hurricanes at Colorado Avalanche (20261218); Carolina Hurricanes at New York Rangers (20261122); Carolina Hurricanes at St. Louis Blues (20261024); Chicago Blackhawks at Calgary Flames (20261121); Chicago Blackhawks at Ottawa Senators (20261218); Chicago Blackhawks at Winnipeg Jets (20261210); Colorado Avalanche at Minnesota Wild (20261127); Colorado Avalanche at Nashville Predators (20261025); Columbus Blue Jackets at Minnesota Wild (20261018); Dallas Stars at Winnipeg Jets (20261219); Dallas Stars at Winnipeg Jets (20261220); Detroit Red Wings at Calgary Flames (20261024); Detroit Red Wings at Philadelphia Flyers (20261218); Edmonton Oilers at Buffalo Sabres (20261210); Edmonton Oilers at Carolina Hurricanes (20261121); Edmonton Oilers at Chicago Blackhawks (20261206); Edmonton Oilers at New York Islanders (20261031); Edmonton Oilers at Utah Mammoth (20261017); Florida Panthers at New York Islanders (20261201); Los Angeles Kings at Anaheim Ducks (20261127); Los Angeles Kings at Buffalo Sabres (20261220); Los Angeles Kings at Columbus Blue Jackets (20261219); Los Angeles Kings at Montreal Canadiens (20261123); Los Angeles Kings at New Jersey Devils (20261024); Minnesota Wild at Columbus Blue Jackets (20261210); Minnesota Wild at Seattle Kraken (20261024); Montreal Canadiens at Minnesota Wild (20261219); Nashville Predators at Dallas Stars (20261125); Nashville Predators at New Jersey Devils (20261220); Nashville Predators at New York Rangers (20261218); Nashville Predators at Pittsburgh Penguins (20261024); New York Islanders at Philadelphia Flyers (20261203); New York Islanders at Vegas Golden Knights (20261218); New York Rangers at Carolina Hurricanes (20261208); New York Rangers at Chicago Blackhawks (20261127); New York Rangers at New York Islanders (20261220); New York Rangers at Ottawa Senators (20261024); Ottawa Senators at Montreal Canadiens (20261206); Philadelphia Flyers at Boston Bruins (20261220); Philadelphia Flyers at Winnipeg Jets (20261208); Pittsburgh Penguins at Florida Panthers (20261210); Pittsburgh Penguins at Nashville Predators (20261121); Pittsburgh Penguins at Vegas Golden Knights (20261017); San Jose Sharks at Boston Bruins (20261024); San Jose Sharks at Colorado Avalanche (20261128); San Jose Sharks at New Jersey Devils (20261201); San Jose Sharks at Toronto Maple Leafs (20261019); San Jose Sharks at Vancouver Canucks (20261219); Seattle Kraken at Colorado Avalanche (20261220); Seattle Kraken at Pittsburgh Penguins (20261218); St. Louis Blues at Washington Capitals (20261219); Tampa Bay Lightning at Detroit Red Wings (20261220); Tampa Bay Lightning at Nashville Predators (20261031); Tampa Bay Lightning at Toronto Maple Leafs (20261219); Toronto Maple Leafs at Boston Bruins (20261127); Toronto Maple Leafs at Edmonton Oilers (20261024); Toronto Maple Leafs at New York Islanders (20261123); Utah Mammoth at Dallas Stars (20261128); Utah Mammoth at Edmonton Oilers (20261219); Utah Mammoth at Minnesota Wild (20261125); Utah Mammoth at Nashville Predators (20261127); Utah Mammoth at Winnipeg Jets (20261123); Vancouver Canucks at Washington Capitals (20261201); Vegas Golden Knights at Columbus Blue Jackets (20261024); Vegas Golden Knights at Montreal Canadiens (20261208); Vegas Golden Knights at Ottawa Senators (20261210); Vegas Golden Knights at San Jose Sharks (20261127). Hit rates are unchanged; only z-CLV rows drop.
 
 | slice | n lines (OK, with C) | games | mean z-CLV | 95% CI (game-clustered) | share moved for / against | lean hit vs no-vig fair (pts ± 1 SE; not break-even) | verdict |
 |---|---|---|---|---|---|---|---|
@@ -118,9 +127,18 @@ capture_gap = our capture stopped > 5 min before puck drop, so the close is just
 | 20261211 | 62 | 4 | +0.0180 | [+0.0081, +0.0273] | 40.3% / 16.1% | 58.1% vs 50.0% (+8.1 ± 6.4) | too few games for a verdict (<5) |
 | 20261212 | 209 | 13 | +0.0092 | [+0.0009, +0.0185] | 30.1% / 22.0% | 53.6% vs 50.6% (+3.0 ± 3.5) | positive CLV |
 | 20261213 | 18 | 1 | +0.0088 | [+0.0088, +0.0088] | 38.9% / 27.8% | 55.6% vs 49.3% (+6.2 ± 11.8) | too few games for a verdict (<5) |
-| **all, capture_gap excluded** | 3525 | 220 | +0.0084 | [+0.0060, +0.0107] | 34.1% / 26.7% | 52.0% vs 50.6% (+1.3 ± 0.8) | positive CLV |
-| all, lean >= 5 pts, capture_gap excluded | 1295 | 220 | +0.0125 | [+0.0089, +0.0159] | 35.8% / 25.2% | 55.0% vs 51.3% (+3.7 ± 1.2) | positive CLV |
-| all, lean < 5 pts, capture_gap excluded | 2230 | 220 | +0.0060 | [+0.0029, +0.0091] | 33.1% / 27.6% | 50.2% vs 50.3% (-0.1 ± 0.9) | positive CLV |
+| 20261214 | 82 | 5 | +0.0167 | [+0.0084, +0.0244] | 30.5% / 20.7% | 43.9% vs 51.0% (-7.1 ± 5.5) | positive CLV |
+| 20261215 | 175 | 11 | +0.0032 | [-0.0052, +0.0117] | 24.6% / 16.0% | 47.4% vs 51.4% (-4.0 ± 3.8) | no evidence of edge (CI includes 0) |
+| 20261216 | 73 | 4 | +0.0076 | [+0.0025, +0.0124] | 31.5% / 17.8% | 46.6% vs 51.9% (-5.3 ± 5.8) | too few games for a verdict (<5) |
+| 20261217 | 128 | 8 | +0.0144 | [+0.0058, +0.0237] | 39.8% / 25.8% | 53.9% vs 50.4% (+3.5 ± 4.4) | positive CLV |
+| 20261218 | 14 | 1 | +0.0199 | [+0.0199, +0.0199] | 42.9% / 21.4% | 53.7% vs 50.3% (+3.4 ± 4.5) | too few games for a verdict (<5) |
+| 20261219 | 17 | 1 | +0.0038 | [+0.0038, +0.0038] | 29.4% / 29.4% | 50.3% vs 50.6% (-0.3 ± 4.1) | too few games for a verdict (<5) |
+| 20261220 | 0 | 0 | +nan | [+nan, +nan] | nan% / nan% | 49.1% vs 52.0% (-2.9 ± 4.7) | too few games for a verdict (<5) |
+| 20261221 | 61 | 4 | +0.0020 | [-0.0092, +0.0093] | 16.4% / 16.4% | 45.9% vs 50.9% (-5.0 ± 6.4) | too few games for a verdict (<5) |
+| 20261222 | 181 | 11 | +0.0073 | [+0.0003, +0.0146] | 25.4% / 14.9% | 51.4% vs 50.3% (+1.1 ± 3.7) | positive CLV |
+| **all, capture_gap excluded** | 4256 | 265 | +0.0084 | [+0.0064, +0.0104] | 33.1% / 25.3% | 51.5% vs 50.7% (+0.8 ± 0.7) | positive CLV |
+| all, lean >= 5 pts, capture_gap excluded | 1545 | 265 | +0.0132 | [+0.0101, +0.0166] | 35.3% / 23.4% | 54.7% vs 51.2% (+3.4 ± 1.1) | positive CLV |
+| all, lean < 5 pts, capture_gap excluded | 2711 | 265 | +0.0056 | [+0.0030, +0.0083] | 31.9% / 26.4% | 49.7% vs 50.4% (-0.7 ± 0.8) | positive CLV |
 
 Picks carried in D files: 0 graded (lists were built from the sheet, not the D file; real bets live in props-finder/user_bets, kept separate).
 
@@ -136,7 +154,7 @@ A game is an early close when the last close-window snapshot with lines was more
 |---|---|---|---|---|---|---|
 | 20261017 | Boston Bruins at Los Angeles Kings | 401892530 | 16.7 | 15 (14) | -0.0070 | 57.1% vs 48.6% (14) |
 
-Info (IN the primary CLV numbers; excluded from the second CLV table): games where OUR capture stopped before puck drop (no later snapshot), so the close is the last price we saw: Boston Bruins at Anaheim Ducks (20261016, last lines 19.0 min out, 17 rows); Edmonton Oilers at Utah Mammoth (20261017, last lines 11.8 min out, 17 rows); Pittsburgh Penguins at Vegas Golden Knights (20261017, last lines 11.8 min out, 20 rows); Columbus Blue Jackets at Minnesota Wild (20261018, last lines 10.9 min out, 17 rows); San Jose Sharks at Toronto Maple Leafs (20261019, last lines 11.5 min out, 15 rows); Los Angeles Kings at New Jersey Devils (20261024, last lines 12.6 min out, 16 rows); San Jose Sharks at Boston Bruins (20261024, last lines 5.8 min out, 19 rows); New York Rangers at Ottawa Senators (20261024, last lines 5.8 min out, 15 rows); Nashville Predators at Pittsburgh Penguins (20261024, last lines 5.8 min out, 13 rows); Buffalo Sabres at Washington Capitals (20261024, last lines 5.8 min out, 21 rows); Vegas Golden Knights at Columbus Blue Jackets (20261024, last lines 5.8 min out, 15 rows); Carolina Hurricanes at St. Louis Blues (20261024, last lines 5.8 min out, 15 rows); Toronto Maple Leafs at Edmonton Oilers (20261024, last lines 5.8 min out, 16 rows); Detroit Red Wings at Calgary Flames (20261024, last lines 15.5 min out, 17 rows); Minnesota Wild at Seattle Kraken (20261024, last lines 15.5 min out, 12 rows); Colorado Avalanche at Nashville Predators (20261025, last lines 7.8 min out, 18 rows); Tampa Bay Lightning at Nashville Predators (20261031, last lines 11.9 min out, 15 rows); Edmonton Oilers at New York Islanders (20261031, last lines 11.9 min out, 15 rows); Calgary Flames at Colorado Avalanche (20261031, last lines 14.8 min out, 16 rows); Edmonton Oilers at Carolina Hurricanes (20261121, last lines 10.0 min out, 12 rows); Chicago Blackhawks at Calgary Flames (20261121, last lines 8.5 min out, 18 rows); Buffalo Sabres at Florida Panthers (20261121, last lines 8.0 min out, 15 rows); Pittsburgh Penguins at Nashville Predators (20261121, last lines 8.0 min out, 15 rows); Carolina Hurricanes at New York Rangers (20261122, last lines 8.8 min out, 12 rows); Los Angeles Kings at Montreal Canadiens (20261123, last lines 8.7 min out, 15 rows); Calgary Flames at Ottawa Senators (20261123, last lines 8.7 min out, 7 rows); Toronto Maple Leafs at New York Islanders (20261123, last lines 8.7 min out, 18 rows); Utah Mammoth at Winnipeg Jets (20261123, last lines 8.7 min out, 12 rows); Nashville Predators at Dallas Stars (20261125, last lines 6.7 min out, 16 rows); Utah Mammoth at Minnesota Wild (20261125, last lines 6.7 min out, 17 rows); Toronto Maple Leafs at Boston Bruins (20261127, last lines 19.0 min out, 12 rows); Calgary Flames at New Jersey Devils (20261127, last lines 19.0 min out, 16 rows); Utah Mammoth at Nashville Predators (20261127, last lines 19.0 min out, 15 rows); Colorado Avalanche at Minnesota Wild (20261127, last lines 9.4 min out, 16 rows); Los Angeles Kings at Anaheim Ducks (20261127, last lines 9.4 min out, 15 rows); Vegas Golden Knights at San Jose Sharks (20261127, last lines 9.4 min out, 17 rows); New York Rangers at Chicago Blackhawks (20261127, last lines 7.1 min out, 10 rows); Utah Mammoth at Dallas Stars (20261128, last lines 10.8 min out, 13 rows); San Jose Sharks at Colorado Avalanche (20261128, last lines 9.2 min out, 17 rows); Anaheim Ducks at Los Angeles Kings (20261128, last lines 9.2 min out, 16 rows); Calgary Flames at Detroit Red Wings (20261201, last lines 6.1 min out, 17 rows); San Jose Sharks at New Jersey Devils (20261201, last lines 23.9 min out, 16 rows); Florida Panthers at New York Islanders (20261201, last lines 6.1 min out, 17 rows); Vancouver Canucks at Washington Capitals (20261201, last lines 6.1 min out, 17 rows); New York Islanders at Philadelphia Flyers (20261203, last lines 7.5 min out, 18 rows); Ottawa Senators at Montreal Canadiens (20261206, last lines 18.5 min out, 16 rows); Edmonton Oilers at Chicago Blackhawks (20261206, last lines 18.5 min out, 13 rows); Vegas Golden Knights at Montreal Canadiens (20261208, last lines 19.4 min out, 14 rows); Anaheim Ducks at Ottawa Senators (20261208, last lines 19.4 min out, 14 rows); Boston Bruins at Florida Panthers (20261208, last lines 19.4 min out, 20 rows); New York Rangers at Carolina Hurricanes (20261208, last lines 19.4 min out, 12 rows); Philadelphia Flyers at Winnipeg Jets (20261208, last lines 19.4 min out, 11 rows); Edmonton Oilers at Buffalo Sabres (20261210, last lines 7.1 min out, 13 rows); Anaheim Ducks at Montreal Canadiens (20261210, last lines 7.1 min out, 17 rows); Vegas Golden Knights at Ottawa Senators (20261210, last lines 7.1 min out, 17 rows); Boston Bruins at Tampa Bay Lightning (20261210, last lines 7.1 min out, 14 rows); Pittsburgh Penguins at Florida Panthers (20261210, last lines 7.1 min out, 19 rows); Calgary Flames at New York Islanders (20261210, last lines 7.1 min out, 18 rows); Minnesota Wild at Columbus Blue Jackets (20261210, last lines 7.1 min out, 18 rows); Chicago Blackhawks at Winnipeg Jets (20261210, last lines 7.1 min out, 14 rows).
+Info (IN the primary CLV numbers; excluded from the second CLV table): games where OUR capture stopped before puck drop (no later snapshot), so the close is the last price we saw: Boston Bruins at Anaheim Ducks (20261016, last lines 19.0 min out, 17 rows); Edmonton Oilers at Utah Mammoth (20261017, last lines 11.8 min out, 17 rows); Pittsburgh Penguins at Vegas Golden Knights (20261017, last lines 11.8 min out, 20 rows); Columbus Blue Jackets at Minnesota Wild (20261018, last lines 10.9 min out, 17 rows); San Jose Sharks at Toronto Maple Leafs (20261019, last lines 11.5 min out, 15 rows); Los Angeles Kings at New Jersey Devils (20261024, last lines 12.6 min out, 16 rows); San Jose Sharks at Boston Bruins (20261024, last lines 5.8 min out, 19 rows); New York Rangers at Ottawa Senators (20261024, last lines 5.8 min out, 15 rows); Nashville Predators at Pittsburgh Penguins (20261024, last lines 5.8 min out, 13 rows); Buffalo Sabres at Washington Capitals (20261024, last lines 5.8 min out, 21 rows); Vegas Golden Knights at Columbus Blue Jackets (20261024, last lines 5.8 min out, 15 rows); Carolina Hurricanes at St. Louis Blues (20261024, last lines 5.8 min out, 15 rows); Toronto Maple Leafs at Edmonton Oilers (20261024, last lines 5.8 min out, 16 rows); Detroit Red Wings at Calgary Flames (20261024, last lines 15.5 min out, 17 rows); Minnesota Wild at Seattle Kraken (20261024, last lines 15.5 min out, 12 rows); Colorado Avalanche at Nashville Predators (20261025, last lines 7.8 min out, 18 rows); Tampa Bay Lightning at Nashville Predators (20261031, last lines 11.9 min out, 15 rows); Edmonton Oilers at New York Islanders (20261031, last lines 11.9 min out, 15 rows); Calgary Flames at Colorado Avalanche (20261031, last lines 14.8 min out, 16 rows); Edmonton Oilers at Carolina Hurricanes (20261121, last lines 10.0 min out, 12 rows); Chicago Blackhawks at Calgary Flames (20261121, last lines 8.5 min out, 18 rows); Buffalo Sabres at Florida Panthers (20261121, last lines 8.0 min out, 15 rows); Pittsburgh Penguins at Nashville Predators (20261121, last lines 8.0 min out, 15 rows); Carolina Hurricanes at New York Rangers (20261122, last lines 8.8 min out, 12 rows); Los Angeles Kings at Montreal Canadiens (20261123, last lines 8.7 min out, 15 rows); Calgary Flames at Ottawa Senators (20261123, last lines 8.7 min out, 7 rows); Toronto Maple Leafs at New York Islanders (20261123, last lines 8.7 min out, 18 rows); Utah Mammoth at Winnipeg Jets (20261123, last lines 8.7 min out, 12 rows); Nashville Predators at Dallas Stars (20261125, last lines 6.7 min out, 16 rows); Utah Mammoth at Minnesota Wild (20261125, last lines 6.7 min out, 17 rows); Toronto Maple Leafs at Boston Bruins (20261127, last lines 19.0 min out, 12 rows); Calgary Flames at New Jersey Devils (20261127, last lines 19.0 min out, 16 rows); Utah Mammoth at Nashville Predators (20261127, last lines 19.0 min out, 15 rows); Colorado Avalanche at Minnesota Wild (20261127, last lines 9.4 min out, 16 rows); Los Angeles Kings at Anaheim Ducks (20261127, last lines 9.4 min out, 15 rows); Vegas Golden Knights at San Jose Sharks (20261127, last lines 9.4 min out, 17 rows); New York Rangers at Chicago Blackhawks (20261127, last lines 7.1 min out, 10 rows); Utah Mammoth at Dallas Stars (20261128, last lines 10.8 min out, 13 rows); San Jose Sharks at Colorado Avalanche (20261128, last lines 9.2 min out, 17 rows); Anaheim Ducks at Los Angeles Kings (20261128, last lines 9.2 min out, 16 rows); Calgary Flames at Detroit Red Wings (20261201, last lines 6.1 min out, 17 rows); San Jose Sharks at New Jersey Devils (20261201, last lines 23.9 min out, 16 rows); Florida Panthers at New York Islanders (20261201, last lines 6.1 min out, 17 rows); Vancouver Canucks at Washington Capitals (20261201, last lines 6.1 min out, 17 rows); New York Islanders at Philadelphia Flyers (20261203, last lines 7.5 min out, 18 rows); Ottawa Senators at Montreal Canadiens (20261206, last lines 18.5 min out, 16 rows); Edmonton Oilers at Chicago Blackhawks (20261206, last lines 18.5 min out, 13 rows); Vegas Golden Knights at Montreal Canadiens (20261208, last lines 19.4 min out, 14 rows); Anaheim Ducks at Ottawa Senators (20261208, last lines 19.4 min out, 14 rows); Boston Bruins at Florida Panthers (20261208, last lines 19.4 min out, 20 rows); New York Rangers at Carolina Hurricanes (20261208, last lines 19.4 min out, 12 rows); Philadelphia Flyers at Winnipeg Jets (20261208, last lines 19.4 min out, 11 rows); Edmonton Oilers at Buffalo Sabres (20261210, last lines 7.1 min out, 13 rows); Anaheim Ducks at Montreal Canadiens (20261210, last lines 7.1 min out, 17 rows); Vegas Golden Knights at Ottawa Senators (20261210, last lines 7.1 min out, 17 rows); Boston Bruins at Tampa Bay Lightning (20261210, last lines 7.1 min out, 14 rows); Pittsburgh Penguins at Florida Panthers (20261210, last lines 7.1 min out, 19 rows); Calgary Flames at New York Islanders (20261210, last lines 7.1 min out, 18 rows); Minnesota Wild at Columbus Blue Jackets (20261210, last lines 7.1 min out, 18 rows); Chicago Blackhawks at Winnipeg Jets (20261210, last lines 7.1 min out, 14 rows); Chicago Blackhawks at Ottawa Senators (20261218, last lines 27.8 min out, 15 rows); Nashville Predators at New York Rangers (20261218, last lines 11.4 min out, 17 rows); Detroit Red Wings at Philadelphia Flyers (20261218, last lines 11.4 min out, 14 rows); Seattle Kraken at Pittsburgh Penguins (20261218, last lines 11.4 min out, 16 rows); Anaheim Ducks at Minnesota Wild (20261218, last lines 11.1 min out, 17 rows); Carolina Hurricanes at Colorado Avalanche (20261218, last lines 11.3 min out, 19 rows); New York Islanders at Vegas Golden Knights (20261218, last lines 11.2 min out, 16 rows); Calgary Flames at Florida Panthers (20261219, last lines 11.3 min out, 18 rows); Utah Mammoth at Edmonton Oilers (20261219, last lines 11.4 min out, 18 rows); Tampa Bay Lightning at Toronto Maple Leafs (20261219, last lines 11.4 min out, 16 rows); St. Louis Blues at Washington Capitals (20261219, last lines 11.4 min out, 19 rows); Los Angeles Kings at Columbus Blue Jackets (20261219, last lines 11.4 min out, 16 rows); Montreal Canadiens at Minnesota Wild (20261219, last lines 11.4 min out, 14 rows); Dallas Stars at Winnipeg Jets (20261219, last lines 11.4 min out, 14 rows); San Jose Sharks at Vancouver Canucks (20261219, last lines 11.3 min out, 18 rows); Philadelphia Flyers at Boston Bruins (20261220, last lines 12.0 min out, 15 rows); Tampa Bay Lightning at Detroit Red Wings (20261220, last lines 11.5 min out, 10 rows); Los Angeles Kings at Buffalo Sabres (20261220, last lines 11.2 min out, 15 rows); Dallas Stars at Winnipeg Jets (20261220, last lines 11.5 min out, 15 rows); Nashville Predators at New Jersey Devils (20261220, last lines 11.5 min out, 16 rows); New York Rangers at New York Islanders (20261220, last lines 11.5 min out, 13 rows); Anaheim Ducks at Edmonton Oilers (20261220, last lines 11.5 min out, 17 rows); Seattle Kraken at Colorado Avalanche (20261220, last lines 11.5 min out, 15 rows).
 
 ## Pre-noon PT exclusion (draft prereg)
 
@@ -188,8 +206,17 @@ Eligible graded-track games have puck drop at or after 12:00 PM America/Los_Ange
 - **20261211**: 0 pre-noon graded rows.
 - **20261212**: 29 OK rows / 29 total rows were pre-noon. Games: New Jersey Devils at Boston Bruins (2026-12-12 10:00 PST, 15 OK), Montreal Canadiens at Columbus Blue Jackets (2026-12-12 10:00 PST, 14 OK).
 - **20261213**: 18 OK rows / 18 total rows were pre-noon. Games: Boston Bruins at Carolina Hurricanes (2026-12-13 10:00 PST, 18 OK).
+- **20261214**: 11 OK rows / 11 total rows were pre-noon. Games: Buffalo Sabres at Ottawa Senators (2026-12-14 11:00 PST, 11 OK).
+- **20261215**: 0 pre-noon graded rows.
+- **20261216**: 0 pre-noon graded rows.
+- **20261217**: 0 pre-noon graded rows.
+- **20261218**: 15 OK rows / 15 total rows were pre-noon. Games: Chicago Blackhawks at Ottawa Senators (2026-12-18 10:00 PST, 15 OK).
+- **20261219**: 35 OK rows / 35 total rows were pre-noon. Games: Boston Bruins at New Jersey Devils (2026-12-19 09:00 PST, 17 OK), Calgary Flames at Florida Panthers (2026-12-19 10:00 PST, 18 OK).
+- **20261220**: 14 OK rows / 15 total rows were pre-noon. Games: Philadelphia Flyers at Boston Bruins (2026-12-20 10:00 PST, 14 OK).
+- **20261221**: 0 pre-noon graded rows.
+- **20261222**: 0 pre-noon graded rows.
 
-Pre-noon OK rows on earlier days: 137. Counterfactual scored OK lines: 430 (was 430).
+Pre-noon OK rows on earlier days: 212. Counterfactual scored OK lines: 430 (was 430).
 - CLV **all** with pre-noon excluded: n=430, games=28, mean z-CLV +0.0041 [-0.0033, +0.0122].
 - Model-only champion with pre-noon excluded: 204-168, +4.79 u on 372 bets.
 
@@ -251,7 +278,16 @@ Oct 12-16 rows here used STALE inputs (NOTES.md) and are kept as logged. The cle
 | champion c3ab760178, 20261211 | DK | 55 (4 g) | 31-24 | +3.18 u | +5.8% [-10.0%, +22.0%] | +0.0196 [+0.0092, +0.0288] | 56.4% vs 50.1% |
 | champion c3ab760178, 20261212 | DK | 172 (13 g) | 99-73 | +9.79 u | +5.7% [-9.9%, +18.9%] | +0.0093 [+0.0012, +0.0174] | 57.6% vs 50.6% |
 | champion c3ab760178, 20261213 | DK | 16 (1 g) | 9-7 | +1.16 u | +7.2% [+7.2%, +7.2%] | +0.0146 [+0.0146, +0.0146] | 56.2% vs 49.2% |
-| **champion c3ab760178, all** | DK | 3828 (279 g) | 2005-1823 | -145.52 u | -3.8% [-6.7%, -0.9%] | +0.0079 [+0.0056, +0.0101] | 52.4% vs 50.7% |
+| champion c3ab760178, 20261214 | DK | 71 (5 g) | 33-38 | -9.96 u | -14.0% [-28.4%, +6.8%] | +0.0172 [+0.0082, +0.0267] | 46.5% vs 51.1% |
+| champion c3ab760178, 20261215 | DK | 153 (11 g) | 76-77 | -15.25 u | -10.0% [-24.3%, +3.9%] | +0.0045 [-0.0048, +0.0142] | 49.7% vs 51.8% |
+| champion c3ab760178, 20261216 | DK | 57 (4 g) | 28-29 | -6.81 u | -11.9% [-37.8%, +6.6%] | +0.0023 [-0.0080, +0.0137] | 49.1% vs 51.5% |
+| champion c3ab760178, 20261217 | DK | 113 (8 g) | 63-50 | +1.66 u | +1.5% [-15.9%, +19.3%] | +0.0134 [+0.0037, +0.0243] | 55.8% vs 51.0% |
+| champion c3ab760178, 20261218 | DK | 104 (8 g) | 56-48 | -0.30 u | -0.3% [-13.6%, +10.6%] | +0.0137 [-0.0046, +0.0335] | 53.8% vs 50.5% |
+| champion c3ab760178, 20261219 | DK | 131 (9 g) | 65-66 | -11.67 u | -8.9% [-22.7%, +5.3%] | +0.0080 [+0.0024, +0.0141] | 49.6% vs 50.8% |
+| champion c3ab760178, 20261220 | DK | 103 (8 g) | 51-52 | -13.54 u | -13.1% [-37.0%, +12.3%] | +0.0332 [+0.0096, +0.0625] | 49.5% vs 52.0% |
+| champion c3ab760178, 20261221 | DK | 49 (4 g) | 25-24 | -1.39 u | -2.8% [-23.1%, +23.6%] | +0.0050 [+0.0019, +0.0074] | 51.0% vs 50.3% |
+| champion c3ab760178, 20261222 | DK | 158 (11 g) | 85-73 | -1.08 u | -0.7% [-12.7%, +13.4%] | +0.0089 [+0.0009, +0.0172] | 53.8% vs 50.2% |
+| **champion c3ab760178, all** | DK | 4767 (347 g) | 2487-2280 | -203.87 u | -4.3% [-6.9%, -1.5%] | +0.0087 [+0.0066, +0.0108] | 52.2% vs 50.8% |
 | champion c3ab760178, all | Fliff | not captured | | | | | |
 | challenger 3386583f18, 20261011 | DK | 0 | | | | | |
 | challenger 3386583f18, 20261012 | DK | 0 | | | | | |
@@ -305,14 +341,23 @@ Oct 12-16 rows here used STALE inputs (NOTES.md) and are kept as logged. The cle
 | challenger 3386583f18, 20261211 | DK | 54 (4 g) | 28-26 | -1.41 u | -2.6% [-23.9%, +13.5%] | +0.0159 [+0.0042, +0.0229] | 51.9% vs 50.0% |
 | challenger 3386583f18, 20261212 | DK | 165 (13 g) | 88-77 | -3.57 u | -2.2% [-14.4%, +11.1%] | +0.0084 [+0.0012, +0.0165] | 53.3% vs 50.5% |
 | challenger 3386583f18, 20261213 | DK | 17 (1 g) | 8-9 | -2.33 u | -13.7% [-13.7%, -13.7%] | +0.0376 [+0.0376, +0.0376] | 47.1% vs 50.7% |
-| **challenger 3386583f18, all** | DK | 3345 (250 g) | 1747-1598 | -132.07 u | -3.9% [-7.3%, -0.7%] | +0.0088 [+0.0063, +0.0111] | 52.2% vs 50.7% |
+| challenger 3386583f18, 20261214 | DK | 70 (5 g) | 31-39 | -13.91 u | -19.9% [-34.2%, -8.9%] | +0.0138 [+0.0043, +0.0303] | 44.3% vs 51.4% |
+| challenger 3386583f18, 20261215 | DK | 142 (11 g) | 72-70 | -11.84 u | -8.3% [-24.5%, +7.2%] | +0.0042 [-0.0045, +0.0134] | 50.7% vs 51.8% |
+| challenger 3386583f18, 20261216 | DK | 61 (4 g) | 30-31 | -7.62 u | -12.5% [-37.6%, -0.0%] | +0.0053 [+0.0001, +0.0117] | 49.2% vs 51.5% |
+| challenger 3386583f18, 20261217 | DK | 108 (8 g) | 60-48 | +1.16 u | +1.1% [-22.0%, +21.8%] | +0.0253 [+0.0121, +0.0382] | 55.6% vs 50.9% |
+| challenger 3386583f18, 20261218 | DK | 98 (8 g) | 54-44 | +1.61 u | +1.6% [-12.8%, +10.5%] | +0.0115 [-0.0045, +0.0282] | 55.1% vs 50.3% |
+| challenger 3386583f18, 20261219 | DK | 129 (9 g) | 61-68 | -16.09 u | -12.5% [-25.8%, +2.6%] | +0.0083 [+0.0032, +0.0137] | 47.3% vs 50.6% |
+| challenger 3386583f18, 20261220 | DK | 100 (8 g) | 48-52 | -14.51 u | -14.5% [-39.2%, +13.0%] | +0.0257 [+0.0035, +0.0512] | 48.0% vs 51.0% |
+| challenger 3386583f18, 20261221 | DK | 53 (4 g) | 28-25 | +0.57 u | +1.1% [-37.3%, +28.7%] | +0.0019 [-0.0009, +0.0040] | 52.8% vs 50.2% |
+| challenger 3386583f18, 20261222 | DK | 152 (11 g) | 87-65 | +11.06 u | +7.3% [-1.1%, +16.6%] | +0.0096 [+0.0029, +0.0172] | 57.2% vs 49.8% |
+| **challenger 3386583f18, all** | DK | 4258 (318 g) | 2218-2040 | -181.65 u | -4.3% [-7.0%, -1.3%] | +0.0095 [+0.0072, +0.0116] | 52.1% vs 50.7% |
 | challenger 3386583f18, all | Fliff | not captured | | | | | |
 
 Paper only: flat 1 unit per side at the DraftKings price captured in the D snapshot. Not bets placed; real bets live in props-finder/user_bets.
 
 ## Fliff list (as posted): paper track at the real captured Fliff price (from Oct 17)
 
-Posted Fliff-check sides captured: 369; Fliff status {'not offered on Fliff (no Fliff shots market posted for this game yet)': 222, 'offered': 99, 'captured before Fliff posted (no Fliff shots market at capture time)': 39, 'not captured (cap or dry run)': 5, 'different line': 4}. Graded (offered at the posted line, box score in): 99.
+Posted Fliff-check sides captured: 466; Fliff status {'not offered on Fliff (no Fliff shots market posted for this game yet)': 276, 'offered': 135, 'captured before Fliff posted (no Fliff shots market at capture time)': 39, 'not captured (cap or dry run)': 9, 'different line': 7}. Graded (offered at the posted line, box score in): 135.
 
 | slice | bets (games) | W-L | units | ROI (95% CI, game-clustered) | z-CLV of those sides (95% CI) | verdict |
 |---|---|---|---|---|---|---|
@@ -362,7 +407,16 @@ Posted Fliff-check sides captured: 369; Fliff status {'not offered on Fliff (no 
 | Fliff list (as posted), 20261211 | 4 (3 g) | 1-3 | -1.70 u | -42.5% [-100.0%, +15.0%] | +0.0740 [+0.0366, +0.1181] | too few games for a verdict (<5) |
 | Fliff list (as posted), 20261212 | 0 | | | | | |
 | Fliff list (as posted), 20261213 | 0 | | | | | |
-| **Fliff list (as posted), all** | 99 (55 g) | 54-45 | -1.73 u | -1.7% [-17.1%, +12.8%] | +0.0158 [+0.0042, +0.0284] | no evidence of profit (CI includes 0) |
+| Fliff list (as posted), 20261214 | 3 (2 g) | 0-3 | -3.00 u | -100.0% [-100.0%, -100.0%] | +0.0461 [+0.0000, +0.0691] | too few games for a verdict (<5) |
+| Fliff list (as posted), 20261215 | 8 (4 g) | 2-6 | -4.57 u | -57.2% [-100.0%, -21.0%] | +0.0241 [+0.0000, +0.0322] | too few games for a verdict (<5) |
+| Fliff list (as posted), 20261216 | 7 (3 g) | 6-1 | +3.77 u | +53.8% [+23.1%, +92.5%] | +0.0066 [+0.0000, +0.0196] | too few games for a verdict (<5) |
+| Fliff list (as posted), 20261217 | 7 (3 g) | 5-2 | +1.91 u | +27.3% [-20.6%, +87.0%] | +0.0145 [-0.0153, +0.0812] | too few games for a verdict (<5) |
+| Fliff list (as posted), 20261218 | 6 (3 g) | 4-2 | +1.64 u | +27.3% [-100.0%, +93.8%] | +0.0610 [+0.0000, +0.1058] | too few games for a verdict (<5) |
+| Fliff list (as posted), 20261219 | 3 (2 g) | 3-0 | +1.93 u | +64.2% [+64.1%, +64.5%] | +0.0118 [+0.0000, +0.0355] | too few games for a verdict (<5) |
+| Fliff list (as posted), 20261220 | 0 | | | | | |
+| Fliff list (as posted), 20261221 | 2 (2 g) | 0-2 | -2.00 u | -100.0% [-100.0%, -100.0%] | +0.0493 [+0.0000, +0.0986] | too few games for a verdict (<5) |
+| Fliff list (as posted), 20261222 | 0 | | | | | |
+| **Fliff list (as posted), all** | 135 (74 g) | 74-61 | -2.06 u | -1.5% [-15.9%, +12.6%] | +0.0193 [+0.0098, +0.0292] | no evidence of profit (CI includes 0) |
 | all, Fliff price beat shop-at | 0 | | | | | |
 
 Paper only: flat 1 unit on every posted Fliff-check side Fliff offered at the same line, at the captured Fliff price, whether or not it was bet.
@@ -499,8 +553,42 @@ Paper only: flat 1 unit on every posted Fliff-check side Fliff offered at the sa
 | 20261212_1407 (post-floor) | 2 | 2 | 1-1 | -0.46 u | 0 | 0-0 | +0.00 u |
 | 20261212_1502 (post-floor) | 2 | 2 | 0-2 | -2.00 u | 0 | 0-0 | +0.00 u |
 | 20261212_1538 (post-floor) | 2 | 2 | 0-2 | -2.00 u | 0 | 0-0 | +0.00 u |
+| 20261214_1309 (post-floor) | 2 | 2 | 2-0 | +1.46 u | 0 | 0-0 | +0.00 u |
+| 20261214_1505 (post-floor) | 2 | 2 | 0-2 | -2.00 u | 2 | 0-2 | -2.00 u |
+| 20261214_1537 (post-floor) | 1 | 1 | 0-1 | -1.00 u | 1 | 0-1 | -1.00 u |
+| 20261215_1303 (post-floor) | 5 | 5 | 4-1 | +2.45 u | 1 | 0-1 | -1.00 u |
+| 20261215_1306 (post-floor) | 4 | 4 | 2-2 | -0.54 u | 4 | 2-2 | -0.57 u |
+| 20261215_1337 (post-floor) | 5 | 5 | 2-3 | -1.67 u | 2 | 0-2 | -2.00 u |
+| 20261215_1438 (post-floor) | 1 | 1 | 0-1 | -1.00 u | 1 | 0-1 | -1.00 u |
+| 20261215_1539 (post-floor) | 2 | 2 | 2-0 | +1.20 u | 0 | 0-0 | +0.00 u |
+| 20261216_1331 (post-floor) | 2 | 2 | 2-0 | +1.88 u | 2 | 2-0 | +1.85 u |
+| 20261216_1503 (post-floor) | 5 | 5 | 4-1 | +2.09 u | 5 | 4-1 | +1.92 u |
+| 20261216_1605 (post-floor) | 1 | 1 | 1-0 | +0.54 u | 0 | 0-0 | +0.00 u |
+| 20261217_1300 (post-floor) | 5 | 5 | 2-3 | -1.44 u | 1 | 1-0 | +0.87 u |
+| 20261217_1333 (post-floor) | 3 | 3 | 2-1 | +0.19 u | 2 | 1-1 | -0.41 u |
+| 20261217_1404 (post-floor) | 4 | 4 | 3-1 | +1.56 u | 4 | 3-1 | +1.46 u |
+| 20261218_0705 (post-floor) | 2 | 2 | 0-2 | -2.00 u | 2 | 0-2 | -2.00 u |
+| 20261218_0922 (post-floor) | 2 | 2 | 0-2 | -2.00 u | 0 | 0-0 | +0.00 u |
+| 20261218_1320 (post-floor) | 5 | 5 | 3-2 | +0.43 u | 2 | 2-0 | +1.76 u |
+| 20261218_1421 (post-floor) | 4 | 4 | 2-2 | -0.81 u | 0 | 0-0 | +0.00 u |
+| 20261218_1618 (post-floor) | 2 | 2 | 2-0 | +1.85 u | 2 | 2-0 | +1.88 u |
+| 20261219_0700 (post-floor) | 1 | 1 | 0-1 | -1.00 u | 0 | 0-0 | +0.00 u |
+| 20261219_0930 (post-floor) | 3 | 3 | 1-2 | -0.90 u | 0 | 0-0 | +0.00 u |
+| 20261219_1300 (post-floor) | 5 | 5 | 3-2 | +0.08 u | 1 | 1-0 | +0.65 u |
+| 20261219_1548 (post-floor) | 2 | 2 | 2-0 | +1.46 u | 2 | 2-0 | +1.28 u |
+| 20261220_0701 (post-floor) | 1 | 1 | 1-0 | +0.83 u | 0 | 0-0 | +0.00 u |
+| 20261220_1100 (post-floor) | 3 | 3 | 1-2 | -1.17 u | 0 | 0-0 | +0.00 u |
+| 20261220_1200 (post-floor) | 3 | 3 | 2-1 | +0.90 u | 0 | 0-0 | +0.00 u |
+| 20261220_1300 (post-floor) | 5 | 5 | 2-3 | -1.73 u | 0 | 0-0 | +0.00 u |
+| 20261220_1348 (post-floor) | 2 | 2 | 2-0 | +1.60 u | 0 | 0-0 | +0.00 u |
+| 20261221_1302 (post-floor) | 3 | 3 | 2-1 | +1.50 u | 0 | 0-0 | +0.00 u |
+| 20261221_1504 (post-floor) | 2 | 2 | 1-1 | -0.47 u | 1 | 0-1 | -1.00 u |
+| 20261221_1609 (post-floor) | 1 | 1 | 0-1 | -1.00 u | 1 | 0-1 | -1.00 u |
+| 20261222_1238 (post-floor) | 5 | 5 | 1-4 | -2.65 u | 0 | 0-0 | +0.00 u |
+| 20261222_1339 (post-floor) | 4 | 4 | 3-1 | +0.97 u | 0 | 0-0 | +0.00 u |
+| 20261222_1534 (post-floor) | 2 | 2 | 1-1 | -0.20 u | 0 | 0-0 | +0.00 u |
 | **all pre-floor** | 48 | 48 | 27-21 | +1.11 u | 4 | 3-1 | +0.87 u |
-| **all post-floor** | 333 | 331 | 177-154 | -11.16 u | 93 | 49-44 | -4.16 u |
+| **all post-floor** | 432 | 430 | 232-198 | -11.75 u | 129 | 69-60 | -4.49 u |
 
 | list | side | DK | shop-at | captured Fliff | shots | result |
 |---|---|---|---|---|---|---|
@@ -885,6 +973,105 @@ Paper only: flat 1 unit on every posted Fliff-check side Fliff offered at the sa
 | 20261212_1502 | Devon Toews OVER 1.5 | -115 | +101 |  | 1 | L |
 | 20261212_1538 | Kaapo Kakko UNDER 1.5 | -130 | -114 |  | 2 | L |
 | 20261212_1538 | Bobby McMann UNDER 2.5 | -135 | -116 |  | 5 | L |
+| 20261214_1309 | Dylan Larkin OVER 2.5 | -110 | +105 |  | 4 | W |
+| 20261214_1309 | Noah Dobson OVER 1.5 | -180 | -149 |  | 2 | W |
+| 20261214_1505 | Nick Schmaltz UNDER 2.5 | -185 | -155 | -200 | 4 | L |
+| 20261214_1505 | Martin Necas OVER 2.5 | +135 | +150 | +125 | 2 | L |
+| 20261214_1537 | Marco Rossi UNDER 1.5 | +115 | +129 | +105 | 5 | L |
+| 20261215_1303 | Luke Hughes UNDER 2.5 | -155 | -132 | -170 | 3 | L |
+| 20261215_1303 | Sidney Crosby OVER 1.5 | -160 | -137 |  | 2 | W |
+| 20261215_1303 | Erik Karlsson OVER 1.5 | -175 | -148 |  | 2 | W |
+| 20261215_1303 | Jake Guentzel UNDER 2.5 | +110 | +123 |  | 2 | W |
+| 20261215_1303 | Sebastian Aho OVER 2.5 | +115 | +131 |  | 4 | W |
+| 20261215_1306 | Mats Zuccarello UNDER 1.5 | -140 | -121 | -155 | 2 | L |
+| 20261215_1306 | Justin Faulk OVER 1.5 | -110 | +103 | -115 | 4 | W |
+| 20261215_1306 | Andrew Copp OVER 1.5 | -110 | +103 | -120 | 1 | L |
+| 20261215_1306 | Quinton Byfield UNDER 2.5 | -180 | -151 | -180 | 2 | W |
+| 20261215_1337 | Viggo Bjorck UNDER 1.5 | -150 | -127 |  | 0 | W |
+| 20261215_1337 | Frederick Gaudreau UNDER 1.5 | -150 | -128 |  | 1 | W |
+| 20261215_1337 | Vince Dunn UNDER 1.5 | +110 | +125 |  | 3 | L |
+| 20261215_1337 | William Nylander OVER 1.5 | -165 | -139 | -180 | 1 | L |
+| 20261215_1337 | Auston Matthews OVER 2.5 | -145 | -122 | -160 | 2 | L |
+| 20261215_1438 | Nick Schmaltz UNDER 2.5 | -165 | -138 | -185 | 3 | L |
+| 20261215_1539 | Mikko Rantanen OVER 1.5 | -195 | -161 |  | 3 | W |
+| 20261215_1539 | Jason Robertson OVER 2.5 | -145 | -122 |  | 5 | W |
+| 20261216_1331 | Michael Bunting OVER 1.5 | +105 | +120 | +105 | 4 | W |
+| 20261216_1331 | Adam Fox UNDER 1.5 | -120 | -103 | -125 | 1 | W |
+| 20261216_1503 | Brock Nelson OVER 2.5 | +140 | +155 | +130 | 2 | L |
+| 20261216_1503 | Devon Toews OVER 1.5 | -135 | -116 | -135 | 3 | W |
+| 20261216_1503 | Martin Necas OVER 2.5 | +105 | +118 | -105 | 4 | W |
+| 20261216_1503 | Jackson LaCombe UNDER 1.5 | -145 | -127 | -150 | 0 | W |
+| 20261216_1503 | Leo Carlsson UNDER 2.5 | -165 | -139 | -180 | 2 | W |
+| 20261216_1605 | Mark Stone UNDER 2.5 | -185 | -157 |  | 1 | W |
+| 20261217_1300 | Evgeni Malkin OVER 1.5 | -180 | -149 |  | 1 | L |
+| 20261217_1300 | Kris Letang OVER 1.5 | -120 | -103 |  | 0 | L |
+| 20261217_1300 | Kevin Fiala OVER 1.5 | -165 | -141 |  | 3 | W |
+| 20261217_1300 | Pierre-Luc Dubois UNDER 1.5 | -105 | +107 | -115 | 0 | W |
+| 20261217_1300 | Kent Johnson UNDER 2.5 | -160 | -138 |  | 4 | L |
+| 20261217_1333 | William Nylander OVER 1.5 | -150 | -128 | -170 | 4 | W |
+| 20261217_1333 | Auston Matthews OVER 2.5 | -140 | -121 | -155 | 1 | L |
+| 20261217_1333 | Kirill Marchenko UNDER 2.5 | -190 | -159 |  | 2 | W |
+| 20261217_1404 | Mattias Ekholm OVER 1.5 | +110 | +124 | +110 | 2 | W |
+| 20261217_1404 | Ryan Nugent-Hopkins OVER 1.5 | -120 | -103 | -135 | 1 | L |
+| 20261217_1404 | Connor McDavid OVER 2.5 | -140 | -121 | -150 | 4 | W |
+| 20261217_1404 | Jason Robertson OVER 2.5 | -135 | -116 | -145 | 3 | W |
+| 20261218_0705 | Sam Rinzel OVER 1.5 | +105 | +120 | +100 | 1 | L |
+| 20261218_0705 | Anton Frondell UNDER 2.5 | -195 | -164 | -200 | 3 | L |
+| 20261218_0922 | Sam Rinzel OVER 1.5 | +105 | +120 |  | 1 | L |
+| 20261218_0922 | Anton Frondell UNDER 2.5 | -195 | -164 |  | 3 | L |
+| 20261218_1320 | Cole Caufield UNDER 2.5 | +100 | +114 |  | 3 | L |
+| 20261218_1320 | Vladimir Tarasenko UNDER 2.5 | -185 | -154 |  | 0 | W |
+| 20261218_1320 | Vladislav Gavrikov UNDER 1.5 | -130 | -111 |  | 2 | L |
+| 20261218_1320 | Lucas Raymond UNDER 2.5 | -185 | -158 | -195 | 2 | W |
+| 20261218_1320 | Matvei Michkov UNDER 1.5 | +135 | +150 | +125 | 0 | W |
+| 20261218_1421 | Blake Coleman UNDER 2.5 | -145 | -122 |  | 0 | W |
+| 20261218_1421 | Quinn Hughes OVER 2.5 | +120 | +136 |  | 1 | L |
+| 20261218_1421 | Jackson LaCombe UNDER 1.5 | -200 | -166 |  | 0 | W |
+| 20261218_1421 | Maxim Shabanov UNDER 1.5 | +100 | +112 |  | 2 | L |
+| 20261218_1618 | Brayden Schenn OVER 1.5 | +120 | +135 | +125 | 3 | W |
+| 20261218_1618 | Matias Maccelli UNDER 1.5 | -155 | -132 | -160 | 1 | W |
+| 20261219_0700 | Joel Farabee OVER 1.5 | -155 | -133 |  | 1 | L |
+| 20261219_0930 | Mattias Ekholm OVER 1.5 | +110 | +124 |  | 3 | W |
+| 20261219_0930 | Ryan Nugent-Hopkins OVER 1.5 | -125 | -107 |  | 0 | L |
+| 20261219_0930 | Connor McDavid OVER 2.5 | -150 | -128 |  | 1 | L |
+| 20261219_1300 | Auston Matthews OVER 2.5 | -155 | -133 | -155 | 4 | W |
+| 20261219_1300 | Robert Thomas UNDER 1.5 | -145 | -123 |  | 2 | L |
+| 20261219_1300 | Kent Johnson UNDER 2.5 | -190 | -160 |  | 0 | W |
+| 20261219_1300 | Cole Caufield UNDER 2.5 | -110 | +104 |  | 1 | W |
+| 20261219_1300 | Mikko Rantanen OVER 2.5 | +135 | +150 |  | 1 | L |
+| 20261219_1548 | Liam Ohgren UNDER 2.5 | -160 | -138 | -185 | 2 | W |
+| 20261219_1548 | Macklin Celebrini UNDER 3.5 | -120 | -103 | -135 | 3 | W |
+| 20261220_0701 | Fraser Minten UNDER 1.5 | -120 | -105 |  | 0 | W |
+| 20261220_1100 | Anthony Cirelli UNDER 1.5 | -120 | -104 |  | 0 | W |
+| 20261220_1100 | Neal Pionk OVER 1.5 | +120 | +136 |  | 1 | L |
+| 20261220_1100 | Arttu Hyry UNDER 1.5 | +100 | +113 |  | 2 | L |
+| 20261220_1200 | Trevor Moore OVER 1.5 | -125 | -109 |  | 2 | W |
+| 20261220_1200 | Adrian Kempe OVER 2.5 | +110 | +124 |  | 4 | W |
+| 20261220_1200 | Artemi Panarin OVER 2.5 | -115 | +101 |  | 1 | L |
+| 20261220_1300 | Filip Forsberg OVER 2.5 | -130 | -112 |  | 2 | L |
+| 20261220_1300 | Jack Hughes OVER 3.5 | +125 | +140 |  | 0 | L |
+| 20261220_1300 | Mattias Ekholm OVER 1.5 | +100 | +114 |  | 1 | L |
+| 20261220_1300 | Connor McDavid OVER 2.5 | -130 | -112 |  | 4 | W |
+| 20261220_1300 | Jackson LaCombe UNDER 1.5 | -200 | -165 |  | 0 | W |
+| 20261220_1348 | Vince Dunn UNDER 1.5 | -105 | +110 |  | 0 | W |
+| 20261220_1348 | T.J. Hughes UNDER 2.5 | -155 | -132 |  | 2 | W |
+| 20261221_1302 | Connor McMichael OVER 1.5 | +115 | +129 |  | 2 | W |
+| 20261221_1302 | Trevor Zegras OVER 1.5 | -135 | -116 |  | 1 | L |
+| 20261221_1302 | Kent Johnson UNDER 1.5 | +135 | +149 |  | 1 | W |
+| 20261221_1504 | Dylan Guenther UNDER 2.5 | +105 | +118 | -105 | 5 | L |
+| 20261221_1504 | Liam Ohgren UNDER 2.5 | -190 | -160 |  | 1 | W |
+| 20261221_1609 | Taylor Hall OVER 1.5 | +100 | +114 | -110 | 0 | L |
+| 20261222_1238 | Zemgus Girgensons UNDER 1.5 | -125 | -107 |  | 2 | L |
+| 20261222_1238 | Mason McTavish UNDER 1.5 | +110 | +125 |  | 4 | L |
+| 20261222_1238 | Brayden Schenn OVER 1.5 | -110 | +105 |  | 1 | L |
+| 20261222_1238 | Kris Letang OVER 1.5 | +105 | +119 |  | 0 | L |
+| 20261222_1238 | Kent Johnson UNDER 1.5 | +135 | +150 |  | 1 | W |
+| 20261222_1339 | Roman Josi OVER 2.5 | -130 | -112 |  | 4 | W |
+| 20261222_1339 | Filip Forsberg OVER 2.5 | -160 | -138 |  | 4 | W |
+| 20261222_1339 | Adam Wilsby UNDER 1.5 | -175 | -149 |  | 1 | W |
+| 20261222_1339 | Jonathan Huberdeau OVER 1.5 | +145 | +160 |  | 0 | L |
+| 20261222_1534 | Vince Dunn UNDER 1.5 | +130 | +145 |  | 2 | L |
+| 20261222_1534 | Matthew Wood UNDER 1.5 | -125 | -107 |  | 1 | W |
 
 Pre-floor = lists before 20261020_1513 (5-pt edge floor, commit 3f24324). Fliff units use only prices fliff_prices.py captured for that list; sides with no captured Fliff offer are not graded at Fliff (no DK substitution). Paper only.
 

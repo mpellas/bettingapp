@@ -1,0 +1,23 @@
+Goalie snapshot at 2026-12-18 07:06:14 PT
+Dates: 2026-12-18
+Rows appended: 32  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261218_070614PT
+
+dailyfaceoff: 16 rows  confirmed=0  unconfirmed/blank-status=13  empty-goalie=0
+    Unconfirmed: 13
+    Likely: 3
+gamedaytweets: 16 rows  confirmed=3  unconfirmed/blank-status=0  empty-goalie=1
+    Guess: starter: 6
+    Guess: back to back: 4
+    Confirmed: 3
+    Guess: alternating: 3
+
+Example rows:
+  2026-12-18 CHI dailyfaceoff   Drew Commesso        Likely             src=Ben Pope  lead=315 min
+  2026-12-18 CHI gamedaytweets  Spencer Knight       Guess: starter     src=-  lead=- min
+  2026-12-18 OTT dailyfaceoff   Linus Ullmark        Likely             src=Graeme Nichols  lead=316 min
+  2026-12-18 OTT gamedaytweets  Linus Ullmark        Guess: starter     src=-  lead=- min
+  2026-12-18 DET dailyfaceoff   Daniil Tarasov       Unconfirmed        src=-  lead=- min
+  2026-12-18 DET gamedaytweets  Daniil Tarasov       Guess: back to back src=-  lead=- min
+  2026-12-18 NSH dailyfaceoff   Justus Annunen       Unconfirmed        src=-  lead=- min
+  2026-12-18 NSH gamedaytweets  Juuse Saros          Guess: starter     src=-  lead=- min

@@ -1,0 +1,24 @@
+Goalie snapshot at 2026-12-15 15:05:21 PT
+Dates: 2026-12-15, 2026-12-16
+Rows appended: 60  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261215_150521PT
+
+dailyfaceoff: 30 rows  confirmed=14  unconfirmed/blank-status=10  empty-goalie=0
+    Confirmed: 14
+    Unconfirmed: 10
+    Likely: 6
+gamedaytweets: 30 rows  confirmed=19  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 19
+    Guess: starter: 5
+    Guess: alternating: 4
+    Guess: back to back: 2
+
+Example rows:
+  2026-12-15 BOS dailyfaceoff   Jeremy Swayman       Confirmed          src=Scott McLaughlin  lead=452 min
+  2026-12-15 BOS gamedaytweets  Jeremy Swayman       Confirmed          src=smclaughlin9  lead=- min
+  2026-12-15 BUF dailyfaceoff   Ukko-Pekka Luukkonen Likely             src=Bill Hoppe  lead=500 min
+  2026-12-15 BUF gamedaytweets  Ukko-Pekka Luukkonen Confirmed          src=engelheather  lead=- min
+  2026-12-15 CAR dailyfaceoff   Pyotr Kochetkov      Likely             src=Walt Ruff  lead=373 min
+  2026-12-15 CAR gamedaytweets  Pyotr Kochetkov      Confirmed          src=-  lead=- min
+  2026-12-15 CBJ dailyfaceoff   Jet Greaves          Confirmed          src=Aaron Portzline  lead=473 min
+  2026-12-15 CBJ gamedaytweets  Jet Greaves          Confirmed          src=Aportzline  lead=- min

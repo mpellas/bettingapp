@@ -1,0 +1,24 @@
+Goalie snapshot at 2026-12-21 15:31:02 PT
+Dates: 2026-12-21, 2026-12-22
+Rows appended: 64  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261221_153102PT
+
+dailyfaceoff: 32 rows  confirmed=11  unconfirmed/blank-status=18  empty-goalie=0
+    Unconfirmed: 18
+    Confirmed: 11
+    Likely: 3
+gamedaytweets: 32 rows  confirmed=12  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 12
+    Guess: starter: 10
+    Guess: alternating: 7
+    Guess: back to back: 3
+
+Example rows:
+  2026-12-21 TOR dailyfaceoff   Sergei Bobrovsky     Confirmed          src=Arun Srinivasan  lead=130 min
+  2026-12-21 TOR gamedaytweets  Sergei Bobrovsky     Confirmed          src=koshtorontosun  lead=- min
+  2026-12-21 WSH dailyfaceoff   Logan Thompson       Confirmed          src=Washington Capitals  lead=87 min
+  2026-12-21 WSH gamedaytweets  Logan Thompson       Confirmed          src=-  lead=- min
+  2026-12-21 CBJ dailyfaceoff   Cam Talbot           Confirmed          src=Dave Maetzold  lead=446 min
+  2026-12-21 CBJ gamedaytweets  Cam Talbot           Confirmed          src=DMaetzMedia  lead=- min
+  2026-12-21 FLA dailyfaceoff   Jacob Markstrom      Confirmed          src=Rob Darragh  lead=487 min
+  2026-12-21 FLA gamedaytweets  Jacob Markstrom      Confirmed          src=darraghfla  lead=- min

@@ -1,0 +1,56 @@
+{
+ "created_at_utc": "2026-12-24T04:14:09+00:00",
+ "created_at_pt": "2026-12-23T20:14:09-08:00",
+ "season": 2026,
+ "week": 16,
+ "champion_hash": "aa4d70b859",
+ "config_hash": "37b5a34d8c",
+ "code_version": "6ddb05f9",
+ "pregame_code_sha1": "40b08d1852",
+ "data_version": "9a35a5b9",
+ "data_cutoff": "2026-12-24",
+ "dist_fit_before": "2026-09-09",
+ "mean_fit_before": "2026-12-03",
+ "lookback_games": 2,
+ "mode": "snapshot (D lines)",
+ "n_rows_built": 210,
+ "n_void_lines": 4,
+ "void_reasons": {
+  "no player row: no prior NFL game data for this player": 2,
+  "no player row: player's last team (IND) is not in this game": 2
+ },
+ "n_predictions": {
+  "pass_yds": 30,
+  "rush_yds": 81,
+  "rec_yds": 167
+ },
+ "d_lines_file": "data/lines/snap_2026_wk16_D.csv",
+ "d_lines_sha256": "2a89d483d4befc6a83502b24480b031d2dfe6ab76f34aa5cfa2a0db26c4bd076",
+ "d_captured_at_utc": {
+  "401873140": "2026-12-24T04:13:45+00:00",
+  "401873141": "2026-12-24T04:13:45+00:00",
+  "401873142": "2026-12-24T04:13:45+00:00",
+  "401873143": "2026-12-24T04:13:45+00:00",
+  "401873144": "2026-12-24T04:13:45+00:00",
+  "401873145": "2026-12-24T04:13:45+00:00",
+  "401873146": "2026-12-24T04:13:45+00:00",
+  "401873147": "2026-12-24T04:13:45+00:00",
+  "401873148": "2026-12-24T04:13:45+00:00",
+  "401873149": "2026-12-24T04:13:45+00:00",
+  "401873150": "2026-12-24T04:13:45+00:00",
+  "401873151": "2026-12-24T04:13:45+00:00",
+  "401873152": "2026-12-24T04:13:45+00:00",
+  "401873153": "2026-12-24T04:13:45+00:00",
+  "401873154": "2026-12-24T04:13:45+00:00",
+  "401873155": "2026-12-24T04:13:45+00:00"
+ },
+ "n_with_line_D": 278,
+ "sha256_parquet": "56c82af209010e0423c82b503f2c02ebc0e30d488ac27111a0d26c413eed39d4",
+ "sha256_csv": "b238254aff78c79ddf54a9988cfb7534c23d3651acec76a9c8445b99f0d0763c",
+ "files": [
+  "data/predictions/2026_wk16/pregame_20261224T041409Z.parquet",
+  "data/predictions/2026_wk16/pregame_20261224T041409Z.csv"
+ ],
+ "void_report": "data/predictions/2026_wk16/pregame_20261224T041409Z_voids.csv",
+ "sha256_voids": "fe4375f7f3a77b9249e6f8af925ea59a3c858ed4fae91dafceca431758710254"
+}

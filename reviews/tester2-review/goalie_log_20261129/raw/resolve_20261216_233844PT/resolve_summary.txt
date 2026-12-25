@@ -1,0 +1,91 @@
+Goalie resolve at 2026-12-16 23:38:44 PT
+Dates: 2026-12-16
+Newly resolved starters: 8
+Actuals file rows: 146  -> /workspace/tester2-review/goalie_log_20261129/goalie_actuals.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/resolve_20261216_233844PT
+
+Actual starters this run:
+  2026-12-16 NYR Dylan Garand  (game 2026020547, starter_flag, TOI 57:49)
+  2026-12-16 PHI Joseph Woll  (game 2026020547, starter_flag, TOI 60:00)
+  2026-12-16 NYI Semyon Varlamov  (game 2026020548, starter_flag, TOI 47:31)
+  2026-12-16 COL Ilya Nabokov  (game 2026020548, starter_flag, TOI 60:00)
+  2026-12-16 VAN Leevi Meriläinen  (game 2026020549, starter_flag, TOI 58:18)
+  2026-12-16 ANA Ville Husso  (game 2026020549, starter_flag, TOI 60:00)
+  2026-12-16 SJS Yaroslav Askarov  (game 2026020550, starter_flag, TOI 65:00)
+  2026-12-16 VGK Adin Hill  (game 2026020550, starter_flag, TOI 64:46)
+
+Match rates use the latest snapshot of each kind (guess vs confirmed) per source/team/game, compared by accent-insensitive last name (and first initial when both sides have one).
+
+dailyfaceoff:
+  guess-vs-actual: 112/136 (82%)
+      miss: PHI predicted Joseph Woll vs Dan Vladar
+      miss: VGK predicted Carter Hart vs Adin Hill
+      miss: WPG predicted Stuart Skinner vs Nico Daws
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: CGY predicted Dustin Wolf vs Devin Cooley
+      miss: COL predicted Scott Wedgewood vs Ilya Nabokov
+      miss: BOS predicted Jeremy Swayman vs Michael DiPietro
+      miss: CBJ predicted Cam Talbot vs Jet Greaves
+      miss: EDM predicted Devon Levi vs Tristan Jarry
+      miss: MIN predicted Jesper Wallstedt vs Filip Gustavsson
+      miss: PIT predicted Sergei Murashov vs Arturs Silovs
+      miss: WPG predicted Stuart Skinner vs Nico Daws
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: DET predicted John Gibson vs Daniil Tarasov
+      miss: ANA predicted Lukas Dostal vs Ville Husso
+      miss: OTT predicted Linus Ullmark vs Samuel Ersson
+      miss: MTL predicted Jacob Fowler vs Jakub Dobes
+      miss: COL predicted Ilya Nabokov vs Scott Wedgewood
+      miss: CGY predicted Devin Cooley vs Dustin Wolf
+      miss: FLA predicted Akira Schmid vs Jacob Markstrom
+      miss: NYR predicted Dylan Garand vs Joonas Korpisalo
+      miss: PIT predicted Sergei Murashov vs Arturs Silovs
+      miss: DET predicted Daniil Tarasov vs Michal Postava
+      miss: COL predicted Scott Wedgewood vs Ilya Nabokov
+  confirmed-vs-actual: 123/123 (100%)
+  median confirmation lead time: 413 min (n=123; signed, negative means after puck drop)
+
+gamedaytweets:
+  guess-vs-actual: 93/130 (72%)
+      miss: CAR predicted Pyotr Kochetkov vs Brandon Bussi
+      miss: NYR predicted Dylan Garand vs Joonas Korpisalo
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: PHI predicted Dan Vladar vs Joseph Woll
+      miss: VGK predicted Carter Hart vs Adin Hill
+      miss: WPG predicted Stuart Skinner vs Nico Daws
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: CGY predicted Dustin Wolf vs Devin Cooley
+      miss: COL predicted Scott Wedgewood vs Ilya Nabokov
+      miss: SEA predicted Joey Daccord vs Nikke Kokko
+      miss: SJS predicted Alex Nedeljkovic vs Yaroslav Askarov
+      miss: SJS predicted Alex Nedeljkovic vs Yaroslav Askarov
+      miss: ANA predicted Lukas Dostal vs Ville Husso
+      miss: BOS predicted Jeremy Swayman vs Michael DiPietro
+      miss: CBJ predicted Cam Talbot vs Jet Greaves
+      miss: CHI predicted Spencer Knight vs Drew Commesso
+      miss: EDM predicted Devon Levi vs Tristan Jarry
+      miss: MIN predicted Jesper Wallstedt vs Filip Gustavsson
+      miss: PIT predicted Arturs Silovs vs Sergei Murashov
+      miss: ANA predicted Lukas Dostal vs Ville Husso
+      miss: DET predicted John Gibson vs Daniil Tarasov
+      miss: VGK predicted Carter Hart vs Adin Hill
+      miss: SEA predicted Joey Daccord vs Philipp Grubauer
+      miss: VAN predicted Leevi Merilainen vs Kevin Lankinen
+      miss: ANA predicted Lukas Dostal vs Ville Husso
+      miss: BUF predicted Ukko-Pekka Luukkonen vs Colten Ellis
+      miss: OTT predicted Linus Ullmark vs Samuel Ersson
+      miss: FLA predicted Jacob Markstrom vs Akira Schmid
+      miss: MTL predicted Jacob Fowler vs Jakub Dobes
+      miss: VAN predicted Leevi Merilainen vs Kevin Lankinen
+      miss: BUF predicted Alex Lyon vs Ukko-Pekka Luukkonen
+      miss: CAR predicted Brandon Bussi vs Pyotr Kochetkov
+      miss: DET predicted John Gibson vs Michal Postava
+      miss: ANA predicted Lukas Dostal vs Ville Husso
+      miss: COL predicted Scott Wedgewood vs Ilya Nabokov
+      miss: SJS predicted Alex Nedeljkovic vs Yaroslav Askarov
+      miss: VGK predicted Carter Hart vs Adin Hill
+  confirmed-vs-actual: 134/136 (99%)
+      miss: SEA predicted (none) vs Philipp Grubauer
+      miss: COL predicted (none) vs Ilya Nabokov
+  median confirmation lead time: n/a (no confirm_time_pt / minutes_before_start on confirmed rows)
+

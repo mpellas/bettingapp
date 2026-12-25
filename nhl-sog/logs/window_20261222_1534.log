@@ -1,0 +1,125 @@
+[2026-12-22 15:34:21 PT] window pass 20261222 tag 1534 (dry_run=0 fliff=1)
+[2026-12-22 15:34:21 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (56 files, lock written 2026-12-19T04:25:46+00:00)
+[2026-12-22 15:34:21 PT] STEP predict: python3 predict.py 20261222 --window-only --hhmm 1534
+kept unchanged (already scored by an earlier pass): St. Louis Blues at Tampa Bay Lightning; Boston Bruins at New York Islanders; New Jersey Devils at New York Rangers; Buffalo Sabres at Pittsburgh Penguins; Montreal Canadiens at Columbus Blue Jackets; Toronto Maple Leafs at Detroit Red Wings; Winnipeg Jets at Nashville Predators; Calgary Flames at Dallas Stars; Los Angeles Kings at Minnesota Wild; Vegas Golden Knights at Anaheim Ducks
+window check at 15:34 PT
+  San Jose Sharks at Seattle Kraken: IN WINDOW (186 min to drop, D snapshot 188 min out)
+picks/20261222_D.csv merged: 1 game(s) written, 10 game(s) kept byte-identical
+picks/20261222_D_1534.csv 21 lines; 0 with blended EV>0
+            player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+     Jordan Eberle   1.5 -180  +135    0.602 2.121         0.612   -0.063    -0.065 F_top6+PP1           1.072               
+     Tyler Toffoli   1.5 -160  +120    0.575 1.908         0.558   -0.067    -0.064      F_3rd           1.047               
+      Jacob Trouba   1.5 -110  -125    0.485 1.536         0.448   -0.077    -0.070          D           1.108     UNDER     
+     Darnell Nurse   1.5 -130  -105    0.525 1.551         0.453   -0.078    -0.065          D           1.108     UNDER     
+Alexander Wennberg   1.5 +105  -145    0.452 1.476         0.429   -0.076    -0.072 F_top6+PP1           1.052               
+      Jared McCann   2.5 +120  -165    0.422 2.488         0.446   -0.069    -0.074 F_top6+PP1           1.072               
+   Brandon Montour   2.5 +135  -180    0.398 2.355         0.414   -0.062    -0.065          D           1.033               
+Frederick Gaudreau   1.5 +120  -160    0.425 1.431         0.414   -0.067    -0.064     F_top6           1.088     UNDER     
+        Vince Dunn   1.5 -175  +130    0.594 1.850         0.542   -0.071    -0.060      D+PP1           1.045               
+   Mason Marchment   1.5 -125  -105    0.520 1.938         0.566   -0.059    -0.068     F_top6           1.051               
+Michael Kesselring   1.5 -125  -110    0.515 1.341         0.384   -0.085    -0.061          D           1.108     UNDER     
+   Kiefer Sherwood   1.5 -160  +115    0.570 1.756         0.515   -0.079    -0.069     F_top6           1.051               
+       Kaapo Kakko   1.5 -105  -130    0.475 1.369         0.393   -0.080    -0.065     F_top6           1.088     UNDER     
+     Matty Beniers   1.5 -170  +125    0.586 2.013         0.586   -0.069    -0.069     F_top6           1.088     UNDER     
+      Bobby McMann   2.5 +145  -195    0.382 2.301         0.400   -0.062    -0.066      F_3rd           1.057               
+        Will Smith   2.5 +110  -150    0.442 2.147         0.361   -0.079    -0.064 F_top6+PP1           1.052               
+      Matthew Wood   1.5 -110  -125    0.485 1.489         0.433   -0.079    -0.069      F_3rd           1.057               
+      Luca Cagnoni   1.5 -110  -120    0.490 1.438         0.417   -0.072    -0.058      D+PP1           1.080               
+ Macklin Celebrini   3.5 -115  -115    0.500 3.168         0.387   -0.076    -0.055 F_top6+PP1           1.052               
+      Michael Misa   1.5 -115  -120    0.495 1.645         0.482   -0.076    -0.073     F_top6           1.051               
+     Ivar Stenberg   1.5 -165  +125    0.584 1.808         0.530   -0.067    -0.057 F_top6+PP1           1.052               
+[2026-12-22 15:34:26 PT] STEP challenger: python3 challenger/predict_challenger.py 20261222 --window-only --picks picks/20261222_D_1534.csv
+/workspace/nhl-sog/challenger/shadow/20261222_D_3386583f18.csv merged: 1 game(s) written, 10 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261222_D_3386583f18_1534.csv 21 lines; skipped []  ; STALE INPUTS
+[2026-12-22 15:34:34 PT] STEP challenger_v5: python3 challenger_v5/score_v5.py 20261222 1534
+challenger v5 20261222_1534: 21 new lines, 1 games; moneyline found for 21; all before puck drop: True
+[2026-12-22 15:34:35 PT] STEP challenger_v6: python3 challenger_v6/score_v6.py 20261222 1534
+challenger v6 20261222_1534: 21 new lines, 1 games; moneyline 21, opp blocks 21; all before puck drop: True
+[2026-12-22 15:34:36 PT] STEP points_test: python3 points_test/score_pt.py 20261222 1534
+points test 20261222_1534: 46 new lines (23 points, 23 assists), 1 games; opp defense 46; all before puck drop: True
+[2026-12-22 15:34:39 PT] STEP shop_gate: python3 shop_gate.py 20261222 D_1534
+picks/20261222_D_1534_GATE.csv 21 lines; 0 vetoed; 0 leans; 21 pass veto; 0 DK-listable
+Empty DataFrame
+Columns: [player, game, line, slot, ev_base, ev_now, pp_base, pp_now, pick, shop_veto]
+Index: []
+role_change: {'demotion': 3, 'promotion': 2}
+         player  line   slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                 role_reason
+  Tyler Toffoli   1.5  F_3rd     f2    pp2   NaN           False             True                                       role changed (promotion: history F_3rd, today f2/pp2)
+Mason Marchment   1.5 F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+Kiefer Sherwood   1.5 F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+  Matty Beniers   1.5 F_top6     f1    pp1   NaN           False             True                                      role changed (promotion: history F_top6, today f1/pp1)
+   Michael Misa   1.5 F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+[2026-12-22 15:34:40 PT] STEP recent_form: python3 recent_form.py picks/20261222_D_1534.csv
+                player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0        Jordan Eberle   1.5    0.602      1.789          0.534             False           0.466               True
+1        Tyler Toffoli   1.5    0.575      1.220          0.344             False           0.656               True
+2         Jacob Trouba   1.5    0.485      1.046          0.281             False           0.719               True
+3        Darnell Nurse   1.5    0.525      1.767          0.527              True           0.473              False
+4   Alexander Wennberg   1.5    0.452      1.895          0.565              True           0.435              False
+5         Jared McCann   2.5    0.422      2.568          0.474              True           0.526              False
+6      Brandon Montour   2.5    0.398      1.663          0.233             False           0.767               True
+7   Frederick Gaudreau   1.5    0.425      1.298          0.372             False           0.628               True
+8           Vince Dunn   1.5    0.594      1.540          0.456             False           0.544               True
+9      Mason Marchment   1.5    0.520      1.812          0.541              True           0.459              False
+10  Michael Kesselring   1.5    0.515      1.636          0.487             False           0.513               True
+11     Kiefer Sherwood   1.5    0.570      2.035          0.603              True           0.397              False
+12         Kaapo Kakko   1.5    0.475      0.958          0.249             False           0.751               True
+13       Matty Beniers   1.5    0.586      1.825          0.545             False           0.455               True
+14        Bobby McMann   2.5    0.382      2.879          0.549              True           0.451              False
+15          Will Smith   2.5    0.442      2.569          0.474              True           0.526              False
+16        Matthew Wood   1.5    0.485      1.400          0.408             False           0.592               True
+17        Luca Cagnoni   1.5    0.490      1.716          0.512              True           0.488              False
+18   Macklin Celebrini   3.5    0.500      2.670          0.279             False           0.721               True
+19        Michael Misa   1.5    0.495      1.812          0.541              True           0.459              False
+20       Ivar Stenberg   1.5    0.584      2.037          0.604              True           0.396              False
+[2026-12-22 15:34:41 PT] STEP build_sheet: python3 build_sheet.py picks/20261222_D_1534.csv picks/20261222_D_1534_GATE.csv sheets/20261222_D_1534_picks.xlsx --post picks/20261222_1534_post.txt
+post text -> picks/20261222_1534_post.txt
+          player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+17    Vince Dunn  UNDER   1.5            145    0.458    0.406     0.544  Fliff check     
+33  Matthew Wood  UNDER   1.5           -107    0.567    0.515     0.592  Fliff check     
+status
+Skipped        40
+Fliff check     2
+[2026-12-22 15:34:50 PT] STEP fliff_prices: python3 fliff_prices.py 20261222 picks/20261222_1534_post.txt
+Fliff prices, NHL shots on goal, 20261222 (3:34 PM PT):
+- Vince Dunn UNDER 1.5: not captured (cap or dry run)
+- Matthew Wood UNDER 1.5: not captured (cap or dry run)
+  note: cap reached (10/10 credits today): skipped event 98ab16981c6f18cf5ff529680ce03413
+Credits: 10 of 10 used today; 235 remaining on the account.  csv -> ./fliff_prices/20261222_1534.csv
+[2026-12-22 15:34:50 PT] STEP majority_flags: python3 majority/majority_flags.py 20261222 1534
+Majority list 20261222_1534: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from 2026-12-07.
+
+5 or more of 7: 2 sides
+- Jared McCann (SEA) OVER 2.5, San Jose Sharks at Seattle Kraken, 6 of 7, DK +120 [flags: O25(F)]
+- Luca Cagnoni (SJS) UNDER 1.5, San Jose Sharks at Seattle Kraken, 5 of 7, DK -120 [CLEAN]
+
+4 of 7 (logged only, not a lean): 8 sides
+- Bobby McMann (SEA) OVER 2.5, San Jose Sharks at Seattle Kraken, 4 of 7, DK +145 [flags: O25(F), HOT; 4 of 7: logged only, not a lean]
+- Brandon Montour (SEA) OVER 2.5, San Jose Sharks at Seattle Kraken, 4 of 7, DK +135 [flags: O25(D), MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Frederick Gaudreau (SEA) UNDER 1.5, San Jose Sharks at Seattle Kraken, 4 of 7, DK -160 [4 of 7: logged only, not a lean]
+- Jacob Trouba (SJS) UNDER 1.5, San Jose Sharks at Seattle Kraken, 4 of 7, DK -125 [flags: HOT; 4 of 7: logged only, not a lean]
+- Jordan Eberle (SEA) OVER 1.5, San Jose Sharks at Seattle Kraken, 4 of 7, DK -180 [flags: HOT, MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Macklin Celebrini (SJS) UNDER 3.5, San Jose Sharks at Seattle Kraken, 4 of 7, DK -115 [flags: HOT; 4 of 7: logged only, not a lean]
+- Mason Marchment (SJS) OVER 1.5, San Jose Sharks at Seattle Kraken, 4 of 7, DK -125 [4 of 7: logged only, not a lean]
+- Vince Dunn (SEA) UNDER 1.5, San Jose Sharks at Seattle Kraken, 4 of 7, DK +130 [4 of 7: logged only, not a lean]
+
+[wrote /workspace/nhl-sog/picks/20261222_1534_majority_flags.txt; logged to /workspace/nhl-sog/majority/flags_log.csv]
+[2026-12-22 15:34:50 PT] STEP novig_post: python3 novig/novig_post.py 20261222 1534
+Novig list 20261222_1534: 5+ of 7 sides, DK -150 or better. Prices in both Novig formats: multiplier (x = dollars back per $1; HIGHER is better for you) and precise percentage (price per $1 payout; LOWER is better for you). Post = resting order at fair minus 2 pts; take any offer at fair or better; never worse than DK. UNDER 1.5 = the "fewer than 2" side; OVER 1.5 = "2+".
+- Jared McCann OVER 2.5 (San Jose Sharks at Seattle Kraken, 6 of 7): post at 2.49x / 40.2% | take at 2.37x / 42.2% or better | DK 2.20x / 45.5% (+120)
+- Luca Cagnoni UNDER 1.5 (San Jose Sharks at Seattle Kraken, 5 of 7): post at 2.04x / 49.0% | take at 1.96x / 51.0% or better | DK 1.83x / 54.5% (-120)
+[2026-12-22 15:34:51 PT] STEP blend_ref: python3 blend_ref/blend_ref.py 20261222 1534
+Blended probability (25/75 audit blend, reference only, not bets)
+- Jared McCann (SEA) OVER 2.5, San Jose Sharks at Seattle Kraken, 6 of 7, DK +120: blended 42.0% vs DK no-vig 42.2% (-0.2 pts); model 44.6%
+- Luca Cagnoni (SJS) UNDER 1.5, San Jose Sharks at Seattle Kraken, 5 of 7, DK -120: blended 51.8% vs DK no-vig 51.0% (+0.8 pts); model 58.3%
+- Vince Dunn (SEA) UNDER 1.5, San Jose Sharks at Seattle Kraken, 4 of 7, DK +130: blended 42.0% vs DK no-vig 40.6% (+1.4 pts); model 45.8% [Fliff check]
+- Matthew Wood (SEA) UNDER 1.5, San Jose Sharks at Seattle Kraken, 3 of 7, DK -125: blended 52.5% vs DK no-vig 51.5% (+1.1 pts); model 56.7% [Fliff check]
+[2026-12-22 15:34:52 PT] STEP pass_totals: python3 total_test/pass_totals.py 20261222 1534
+Game totals (reference only, not bets):
+- SJ @ SEA: DK 6.5 (O -142 / U +120; open O -130 / U +110, moved toward Over) [snapshot 3:32 PM PT, 188.0 min to puck drop]
+DK = DraftKings total via ESPN (market reference; Novig game totals are not captured). Display only, never changes the card.
+forward_totals.csv: 1 new row(s)
+[2026-12-22 15:34:52 PT] STEP send_cards: python3 ops/send_cards.py 20261222 1534
+send_cards: posted 20261222_1534 (200)
+[2026-12-22 15:34:53 PT] DONE: picks picks/20261222_D_1534.csv, gate picks/20261222_D_1534_GATE.csv, sheet sheets/20261222_D_1534_picks.xlsx, post picks/20261222_1534_post.txt

@@ -1,0 +1,23 @@
+Goalie snapshot at 2026-12-22 15:08:50 PT
+Dates: 2026-12-22, 2026-12-23
+Rows appended: 44  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261222_150850PT
+
+dailyfaceoff: 22 rows  confirmed=17  unconfirmed/blank-status=1  empty-goalie=0
+    Confirmed: 17
+    Likely: 4
+    Unconfirmed: 1
+gamedaytweets: 22 rows  confirmed=19  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 19
+    Guess: back to back: 2
+    Guess: starter: 1
+
+Example rows:
+  2026-12-22 BOS dailyfaceoff   Jeremy Swayman       Confirmed          src=Russ Macias  lead=70 min
+  2026-12-22 BOS gamedaytweets  Jeremy Swayman       Confirmed          src=globejimmcbride  lead=- min
+  2026-12-22 BUF dailyfaceoff   Colten Ellis         Likely             src=Paul Hamilton  lead=478 min
+  2026-12-22 BUF gamedaytweets  Colten Ellis         Confirmed          src=pham1717  lead=- min
+  2026-12-22 CBJ dailyfaceoff   Jet Greaves          Confirmed          src=Mark Scheig  lead=152 min
+  2026-12-22 CBJ gamedaytweets  Jet Greaves          Confirmed          src=mark_scheig  lead=- min
+  2026-12-22 DET dailyfaceoff   Michal Postava       Confirmed          src=Helene St. James  lead=1855 min
+  2026-12-22 DET gamedaytweets  Michal Postava       Confirmed          src=AnsarKhanMLive  lead=- min

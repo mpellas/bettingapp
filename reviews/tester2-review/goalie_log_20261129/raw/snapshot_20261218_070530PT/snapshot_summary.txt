@@ -1,0 +1,24 @@
+Goalie snapshot at 2026-12-18 07:05:30 PT
+Dates: 2026-12-18, 2026-12-19
+Rows appended: 68  -> /workspace/tester2-review/goalie_log_20261129/goalie_log.csv
+Raw saved under: /workspace/tester2-review/goalie_log_20261129/raw/snapshot_20261218_070530PT
+
+dailyfaceoff: 34 rows  confirmed=1  unconfirmed/blank-status=30  empty-goalie=0
+    Unconfirmed: 30
+    Likely: 3
+    Confirmed: 1
+gamedaytweets: 34 rows  confirmed=4  unconfirmed/blank-status=0  empty-goalie=1
+    Guess: starter: 17
+    Guess: alternating: 8
+    Guess: back to back: 5
+    Confirmed: 4
+
+Example rows:
+  2026-12-18 CHI dailyfaceoff   Drew Commesso        Likely             src=Ben Pope  lead=315 min
+  2026-12-18 CHI gamedaytweets  Spencer Knight       Guess: starter     src=-  lead=- min
+  2026-12-18 OTT dailyfaceoff   Linus Ullmark        Likely             src=Graeme Nichols  lead=316 min
+  2026-12-18 OTT gamedaytweets  Linus Ullmark        Guess: starter     src=-  lead=- min
+  2026-12-18 DET dailyfaceoff   Daniil Tarasov       Unconfirmed        src=-  lead=- min
+  2026-12-18 DET gamedaytweets  Daniil Tarasov       Guess: back to back src=-  lead=- min
+  2026-12-18 NSH dailyfaceoff   Justus Annunen       Unconfirmed        src=-  lead=- min
+  2026-12-18 NSH gamedaytweets  Juuse Saros          Guess: starter     src=-  lead=- min

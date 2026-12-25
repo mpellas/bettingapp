@@ -1,6 +1,13 @@
-Majority pass (5 of 7 or better) - NFL week 14, 5:15 PM PT kickoff group (2 games). Paper only; the 7 tests are display only, membership uses the 7 only.
-No side passed 5 of 7.
+Majority pass (5 of 7 or better) - NFL week 14, 5:15 PM PT kickoff group (1 games). Paper only; the 7 tests are display only, membership uses the 7 only.
+1. Rico Dowdle (PIT), Pittsburgh Steelers @ Jacksonville Jaguars 5:15 PM PT, UNDER 6.5 receiving yards: 5 of 7 (6 of 7 had data); 5 of 11 with extra tests (10 of 11 had data). DK -110, in band; not on the official card: 0 sharp book(s) at line; EV -4.95% < 2; not in model universe.
+   core: for: usage + (usage L3 -20% (target sh 0.08 vs 0.09; snap% 0.27 vs 0.37)); opp + (JAX allows 31/g to RBs (-3% vs lg), EPA/play -0.082); injury + (self Questionable); script + (team total 16.0 (dog 5.5)); weather + (bad weather: Thunderstorms) | against: none | neutral: move | no data: champ
+   extra (display only): hit - (under 6.5 hit 4 of 9 this season (44%), 4 of 10 last 10 (40%) vs no-vig 50%); books - (other books (prizepicks) median line 14.5 vs 6.5 at draftkings); pace 0 (pace: PIT runs 63.0 plays/g, JAX faces 62.0/g, expected 62.5 vs league 64.2 (-1.7)); rest 0 (rest: PIT 8 days (normal week) vs JAX 8 days)
+2. Rico Dowdle (PIT), Pittsburgh Steelers @ Jacksonville Jaguars 5:15 PM PT, UNDER 28.5 rushing yards: 5 of 7 (6 of 7 had data); 5 of 11 with extra tests (10 of 11 had data). DK -117, in band; not on the official card: 1 sharp book(s) at line; EV -5.57% < 2; line harder than model line_D for this side.
+   core: for: usage + (usage L3 -24% (carries 6.0 vs 7.7; carry sh 0.23 vs 0.29; snap% 0.27 vs 0.37)); opp + (JAX allows 68/g to RBs (-27% vs lg), EPA/play -0.101); injury + (self Questionable); script + (PIT dog 5.5, team total 16.0); move + (DK line 29.5 -> 27.5 (-2)) | against: weather - (bad weather: Thunderstorms) | neutral: none | no data: champ
+   extra (display only): hit 0 (under 28.5 hit 5 of 9 this season (56%), 6 of 10 last 10 (60%) vs no-vig 51%); books 0 (consensus no-vig 51% vs draftkings no-vig 51% (-0.1 pts)); pace 0 (pace: PIT runs 63.0 plays/g, JAX faces 62.0/g, expected 62.5 vs league 64.2 (-1.7)); rest 0 (rest: PIT 8 days (normal week) vs JAX 8 days)
 Official card in this group: 0 DraftKings side(s).
-At 4 of 7: 1 sides (logged only, not listed). Scored DraftKings sides by agrees_n: 0:6, 1:18, 2:13, 3:6, 4:1, 5:0, 6:0, 7:0; 44 scored.
-Signals always 7. Sides with data per signal (of 44 scored DK sides): champ 18, usage 44, opp 44, injury 44, script 44, move 44, weather 44. Extra tests: hit 44, books 22, pace 44, rest 44.
-Sources: all_sides_v2_20261211T0010_evidence.csv (pull 2026-12-11 00:10Z).
+At 4 of 7: 5 sides (logged only, not listed). Scored DraftKings sides by agrees_n: 0:4, 1:10, 2:14, 3:4, 4:5, 5:2, 6:0, 7:0; 39 scored.
+Signals always 7. Sides with data per signal (of 39 scored DK sides): champ 20, usage 37, opp 37, injury 39, script 39, move 39, weather 39. Extra tests: hit 37, books 35, pace 39, rest 39.
+Not DraftKings (no DK price at that line), 5+ of 7, logged only: Rico Dowdle (PIT) UNDER 29.5 rush @ fliff 5/7; Rico Dowdle (PIT) UNDER 14.5 rec @ prizepicks 5/7; Rico Dowdle (PIT) UNDER 29.5 rush @ prizepicks 5/7.
+8 rows could not be scored (missing ids/market/team); they are in the CSV with agrees_n blank.
+Sources: all_sides_v2_20261215T0018_evidence.csv (pull 2026-12-15 00:18Z).

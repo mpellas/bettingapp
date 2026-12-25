@@ -1,0 +1,13 @@
+NHL SOG nightly majority-list grader, 2026-12-24 11:40 PM PT run.
+
+grade_majority.py exit 0. New 5+-of-7 graded sides: 0. Earlier 5+-of-7 grade changes: 0.
+Skipped dates (no D files / no scored sheets): Nov 6, Nov 7, Nov 8, Nov 13, Nov 14, Nov 15, Nov 20, Nov 26, Dec 23, Dec 24 (20261106, 20261107, 20261108, 20261113, 20261114, 20261115, 20261120, 20261126, 20261223, 20261224)
+NHL stats API warnings were present; see grade_run log.
+Pregame saves newly graded: 0. Shadow saves newly graded: 0.
+Pregame saves still pending: 21.
+shadow_volume.py exit 0. forward decided since 20261111: 2030 of 100 (0 to the pre-registered bar); 12 pending | Cumulative decided (recorded prices, including pre-registration) | agrees     752-651 (53.6%, 95% Wilson CI 51.0%–56.2%; n=1403), -102.12u | disagrees  387-388 (49.9%, 95% Wilson CI 46.4%–53.4%; n=775), -26.48u | Forward decided only (counts toward the 100-side bar) | agrees     702-603 (53.8%, 95% Wilson CI 51.1%–56.5%; n=1305), -89.79u | disagrees  361-358 (50.2%, 95% Wilson CI 46.6%–53.9%; n=719), -21.99u
+Shadow volume is logged only; not for the room.
+flags_report.py exit 0.
+verify_freeze.py: ok (56 files, lock written 2026-12-19T04:25:46+00:00)
+challenger_v4 ran; graded player-lines 1686 -> 1686.
+Nothing newly graded that qualifies for the room. No room message.

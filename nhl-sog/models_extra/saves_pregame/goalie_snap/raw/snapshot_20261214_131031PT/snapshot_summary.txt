@@ -1,0 +1,21 @@
+Goalie snapshot at 2026-12-14 13:10:31 PT
+Dates: 2026-12-14
+Rows appended: 20  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261214_131031PT
+
+dailyfaceoff: 10 rows  confirmed=7  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 7
+    Likely: 3
+gamedaytweets: 10 rows  confirmed=9  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 9
+    Guess: starter: 1
+
+Example rows:
+  2026-12-14 BUF dailyfaceoff   Colten Ellis         Confirmed          src=Paul Hamilton  lead=29 min
+  2026-12-14 BUF gamedaytweets  Colten Ellis         Confirmed          src=pham1717  lead=- min
+  2026-12-14 OTT dailyfaceoff   Samuel Ersson        Confirmed          src=Bruce Garrioch  lead=115 min
+  2026-12-14 OTT gamedaytweets  Samuel Ersson        Confirmed          src=pham1717  lead=- min
+  2026-12-14 FLA dailyfaceoff   Akira Schmid         Confirmed          src=Rob Darragh  lead=394 min
+  2026-12-14 FLA gamedaytweets  Akira Schmid         Confirmed          src=FlaPanthers  lead=- min
+  2026-12-14 PHI dailyfaceoff   Joseph Woll          Confirmed          src=Philadelphia Flyers  lead=502 min
+  2026-12-14 PHI gamedaytweets  Joseph Woll          Confirmed          src=NHLFlyers  lead=- min

@@ -1,0 +1,36 @@
+NHL SOG majority-list grader (4 or more of 7)
+Unique sides collected: 1798
+Skipped dates (no D files / no scored sheets): Nov 6, Nov 7, Nov 8, Nov 13, Nov 14, Nov 15, Nov 20, Nov 26 (20261106, 20261107, 20261108, 20261113, 20261114, 20261115, 20261120, 20261126)
+
+Overall:  931-856-11 (0 pending); hit rate 52.1% on 1787 decided; -113.03 u on 1787 priced sides; 54.6% break-even implied by those prices
+Price band (posted price worse than -150 is outside):
+  inside:   604-619-7 (0 pending); hit rate 49.4% on 1223 decided; -63.17 u on 1223 priced sides; 51.3% break-even implied by those prices
+  outside:  327-237-4 (0 pending); hit rate 58.0% on 564 decided; -49.86 u on 564 priced sides; 63.5% break-even implied by those prices
+By evidence count (of 7):
+  4 of 7:  643-631-5 (0 pending); hit rate 50.5% on 1274 decided; -110.48 u on 1274 priced sides; 54.1% break-even implied by those prices
+  5 of 7:  243-184-6 (0 pending); hit rate 56.9% on 427 decided; +3.10 u on 427 priced sides; 55.8% break-even implied by those prices
+  6 of 7:  40-38-0 (0 pending); hit rate 51.3% on 78 decided; -5.72 u on 78 priced sides; 56.2% break-even implied by those prices
+  7 of 7:  5-3-0 (0 pending); hit rate 62.5% on 8 decided; +0.06 u on 8 priced sides; 62.5% break-even implied by those prices
+
+Official NHL.com finals (not the W-L of sides in a game):
+  Dec 9: DET 1–NJD 7, TOR 0–DAL 3, SJS 3–LAK 6
+  Dec 10: EDM 3–BUF 1, ANA 4–MTL 3 OT, VGK 2–OTT 5, BOS 5–TBL 1, PIT 0–FLA 2, CGY 3–NYI 2, MIN 4–CBJ 7, CHI 2–WPG 5, STL 1–UTA 3, NSH 5–VAN 1, WSH 6–SEA 3
+  Dec 11: NYR 5–DET 4 OT, CGY 0–PHI 4, NYI 2–CAR 3 OT, LAK 2–SJS 5
+  Dec 12: NJD 5–BOS 3, MTL 5–CBJ 2, PIT 2–TBL 1 SO, WPG 1–MIN 3, ANA 2–BUF 3 OT, VGK 3–TOR 4 OT, EDM 1–OTT 0 OT, FLA 5–DET 4 SO, UTA 7–CHI 1, STL 4–DAL 8, WSH 2–COL 0, VAN 3–LAK 2, NSH 3–SEA 2 OT
+  Dec 13: BOS 1–CAR 4, CBJ 1–NYR 2, ANA 4–TOR 3, TBL 7–STL 2
+  Dec 14: BUF 4–OTT 3 OT, FLA 3–PHI 4 SO, EDM 1–MTL 4, UTA 3–COL 2 OT, VAN 2–SJS 5
+  Dec 15: FLA 3–BOS 4 OT, CGY 3–BUF 4 OT, NYR 3–NJD 2, TBL 2–PIT 6, CAR 8–CBJ 2, LAK 0–DET 3, WPG 2–STL 1 SO, SEA 8–NSH 2, TOR 2–MIN 3 OT, NYI 3–UTA 2 OT, WSH 3–DAL 1
+  Dec 16: NYR 2–PHI 4, NYI 3–COL 5, VAN 2–ANA 4, SJS 4–VGK 3 SO
+
+Progress toward 100 graded sides: 1787 decided (W+L), 11 void.
+  Bar of 100 decided sides has been reached.
+
+Display-only flags, FORWARD ONLY from 2026-12-07 (full table: majority/flags_forward_report.md):
+  5+ of 7 list, all: 79-57, +3.64u, in band 48-29 +13.88u (136/100)
+  flagged (any of O25/HOT/MODEL_AHEAD): 51-37, +2.50u, in band 33-18 +11.21u (88/100)
+  CLEAN list (none of the three): 28-20, +1.14u, in band 15-11 +2.67u (48/100)
+  4 of 7 list (logged only, not a lean): 182-176, -28.22u
+
+Wrote 1798 rows to /workspace/nhl-sog/majority/graded_sides.csv
+Passes considered: 20261105_1239, 20261109_1401, 20261109_1509, 20261109_1512, 20261109_1537, 20261110_1304, 20261110_1339, 20261110_1535, 20261111_1236, 20261111_1339, 20261111_1438, 20261111_1519, 20261111_1533, 20261112_1239, 20261112_1306, 20261112_1335, 20261116_1304, 20261116_1508, 20261117_1239, 20261117_1310, 20261117_1339, 20261117_1538, 20261118_1304, 20261119_1236, 20261119_1305, 20261119_1336, 20261119_1434, 20261119_1521, 20261119_1539, 20261121_0709, 20261121_0912, 20261121_1136, 20261121_1240, 20261121_1437, 20261121_1536, 20261123_1239, 20261123_1304, 20261123_1521, 20261123_1534, 20261124_1339, 20261125_1239, 20261125_1305, 20261125_1406, 20261125_1519, 20261125_1538, 20261127_0707, 20261127_0737, 20261127_0835, 20261127_0933, 20261127_1108, 20261127_1339, 20261127_1401, 20261128_0941, 20261128_1200, 20261128_1239, 20261128_1303, 20261128_1332, 20261128_1406, 20261128_1435, 20261128_1606, 20261129_0814, 20261129_1043, 20261130_1236, 20261130_1336, 20261130_1500, 20261201_1306, 20261201_1409, 20261201_1523, 20261201_1538, 20261202_1332, 20261203_1330, 20261204_1321, 20261205_1048, 20261205_1321, 20261206_0926, 20261206_1317, 20261207_1319, 20261208_1323, 20261208_1611, 20261209_1231, 20261209_1302, 20261209_1538, 20261210_1301, 20261210_1506, 20261211_1239, 20261211_1538, 20261212_0705, 20261212_0925, 20261212_1233, 20261212_1407, 20261212_1502, 20261212_1538, 20261213_0705, 20261213_0920, 20261214_0919, 20261214_1233, 20261214_1309, 20261214_1505, 20261214_1537, 20261215_1303, 20261215_1306, 20261215_1337, 20261215_1438, 20261215_1539, 20261216_1331, 20261216_1503, 20261216_1605
+skip bad snapshot /workspace/nhl-sog/captures/20261119/extra/401892741_C_024835.json: Expecting ':' delimiter: line 1 column 8193 (char 8192)

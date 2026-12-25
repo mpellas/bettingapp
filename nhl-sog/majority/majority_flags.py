@@ -95,10 +95,15 @@ def tag_text(flags: str, clean: bool, agrees_n: int) -> str:
     return "[" + "; ".join(parts) + "]" if parts else "[no flags]"
 
 
-def _fmt(r) -> str:
+def _is_o15(r, day: str) -> bool:
+    return day >= "20261223" and int(r["agrees_n"]) >= 5 and str(r["side"]).upper() == "OVER" and abs(float(r["line"]) - 1.5) < 1e-6
+
+
+def _fmt(r, day: str = "") -> str:
     team = f" ({r['team']})" if r.get("team") else ""
     price = f", DK {r['dk_price']:+.0f}" if pd.notna(r.get("dk_price")) else ""
-    return (f"- {r['player']}{team} {r['side']} {r['line']:g}, {r['game']}, {int(r['agrees_n'])} of 7{price} "
+    hl = "[O1.5 HIGHLIGHT] " if _is_o15(r, day) else ""
+    return (f"- {hl}{r['player']}{team} {r['side']} {r['line']:g}, {r['game']}, {int(r['agrees_n'])} of 7{price} "
             + tag_text(r["flags"], r["clean"], r["agrees_n"]))
 
 
@@ -121,9 +126,19 @@ def main(argv):
         part = part.sort_values(["game", "agrees_n", "player"], ascending=[True, False, True])
         lines = [f"Majority list {d}_{hhmm}: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, "
                  f"GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from {FLAG_FROM[:4]}-{FLAG_FROM[4:6]}-{FLAG_FROM[6:]}.", ""]
+        if d >= "20261223":
+            o15 = part[(part.agrees_n >= 5) & (part.side.str.upper() == "OVER") & (part.line.astype(float).sub(1.5).abs() < 1e-6)]
+            lines.append(f"O1.5 majority highlight (5+ of 7, OVER 1.5, display only): {len(o15)} sides")
+            if len(o15):
+                for _, r in o15.iterrows():
+                    band_tag = "in band" if (pd.notna(r.get("dk_price")) and float(r["dk_price"]) >= -150) else "outside band"
+                    lines.append(_fmt(r, d) + f" ({band_tag})")
+            else:
+                lines.append("- none")
+            lines.append("")
         for title, sub in (("5 or more of 7", part[part.agrees_n >= 5]), ("4 of 7 (logged only, not a lean)", part[part.agrees_n == 4])):
             lines.append(f"{title}: {len(sub)} sides")
-            lines += [_fmt(r) for _, r in sub.iterrows()]
+            lines += [_fmt(r, d) for _, r in sub.iterrows()]
             lines.append("")
         txt = "\n".join(lines)
         print(txt)

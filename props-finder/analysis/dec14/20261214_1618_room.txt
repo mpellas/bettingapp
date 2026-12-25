@@ -1,0 +1,25 @@
+NFL props pass started 4:18 PM PT.
+**NO BETS** - NFL Monday night, Pittsburgh Steelers @ Jacksonville Jaguars, kickoff 5:15 PM PT. Paper only.
+Pull raw/20261215T0018 (3 credits, cap 12; 345 left). build_nov01_v2 vs pregame_20261214T215816Z.csv: 0 PASS of 62 DK/Fliff sides (best EV -3.70%, Trevor Lawrence (JAX) UNDER 13.5 rushing yards, Pittsburgh Steelers @ Jacksonville Jaguars, DK -108, not in model universe). No side reached +2 points of EV.
+Inactives: ESPN summary and ESPN injuries pulled ~4:19 PM PT (no nfl-props inactives snapshot for tonight's game was on disk). Out: JAX Chris Rodriguez Jr., CJ Williams, Parker Washington, Albert Regis, Bryan Thomas Jr., Kaevon Merriweather, Jalen Huskey; PIT Drew Allar, Gabriel Rubio, Jack Sawyer, Kaden Wetjen, Brandin Echols, Eli Heidenreich, Donte Kent. No questionable listed. Rico Dowdle (PIT) is listed Active by ESPN as of 3:55 PM PT, although the majority evidence text still says "self Questionable". None of the out players has a prop in this pull. No card sides to drop.
+PrizePicks: builder still joins the Nov 1 legs file, so its PP rows are not tonight's game. Fresh pickem.py on this raw pull: 20 PP standard props. One leg clears the flex break-even on books only: Rico Dowdle (PIT) UNDER 30.5 rushing yards, Pittsburgh Steelers @ Jacksonville Jaguars, 5:15 PM PT, blend 54.4% vs 54.3% (5-flex) and 54.2% (6-flex). It is book-only (no model), and the model does not back the Dowdle rush under (model mean 19.8 rushing yards; the under fails the model gate at DK 28.5 and Fliff 29.5). It fails the required model gate, so it is not a card entry. Qualifying card legs: none.
+Shadow (paper, never picks): 10 modelled DK/Fliff sides (8 DK, 2 Fliff), shadow_modelled_20261214_1618.csv sha1 9f895fd915f3c709c8c7b01233b945f57b2fdc29.
+
+NFL Spread Picks (paper only, informational, not official bets)
+None qualified for Pittsburgh Steelers @ Jacksonville Jaguars, 5:15 PM PT (below edge floor; D locked). Forward graded count: 19 of the 100-side bar (9-10).
+
+Majority pass (5 of 7 or better) - NFL week 14, 5:15 PM PT kickoff group (1 games). Paper only; the 7 tests are display only, membership uses the 7 only.
+1. Rico Dowdle (PIT), Pittsburgh Steelers @ Jacksonville Jaguars 5:15 PM PT, UNDER 6.5 receiving yards: 5 of 7 (6 of 7 had data); 5 of 11 with extra tests (10 of 11 had data). DK -110, in band; not on the official card: 0 sharp book(s) at line; EV -4.95% < 2; not in model universe.
+2. Rico Dowdle (PIT), Pittsburgh Steelers @ Jacksonville Jaguars 5:15 PM PT, UNDER 28.5 rushing yards: 5 of 7 (6 of 7 had data); 5 of 11 with extra tests (10 of 11 had data). DK -117, in band; not on the official card: 1 sharp book(s) at line; EV -5.57% < 2; line harder than model line_D for this side.
+Official card in this group: 0 DraftKings side(s).
+Not DraftKings (no DK price at that line), 5+ of 7, logged only: Rico Dowdle (PIT) UNDER 29.5 rush @ fliff 5/7; Rico Dowdle (PIT) UNDER 14.5 rec @ prizepicks 5/7; Rico Dowdle (PIT) UNDER 29.5 rush @ prizepicks 5/7.
+
+4 of 7 - NFL week 14, 5:15 PM PT kickoff group (1 game). Paper only; informational, not bets.
+1. Brenton Strange (JAX), Pittsburgh Steelers @ Jacksonville Jaguars 5:15 PM PT, UNDER 34.5 receiving yards: 4 of 7 (7 of 7 had data); 4 of 11 with extra tests (11 of 11 had data). DK -111, in band; not on the official card: 1 sharp book(s) at line; EV -4.95% < 2; model 54.0% < 55.0%.
+2. DK Metcalf (PIT), Pittsburgh Steelers @ Jacksonville Jaguars 5:15 PM PT, UNDER 40.5 receiving yards: 4 of 7 (7 of 7 had data); 4 of 11 with extra tests (11 of 11 had data). DK -111, in band; not on the official card: 0 sharp book(s) at line; EV -4.95% < 2; model 52.0% < 55.0%.
+3. Darnell Washington (PIT), Pittsburgh Steelers @ Jacksonville Jaguars 5:15 PM PT, UNDER 12.5 receiving yards: 4 of 7 (7 of 7 had data); 4 of 11 with extra tests (11 of 11 had data). DK -111, in band; not on the official card: EV -4.95% < 2; model 39.2% < 55.0%.
+4. Jaylen Warren (PIT), Pittsburgh Steelers @ Jacksonville Jaguars 5:15 PM PT, UNDER 56.5 rushing yards: 4 of 7 (7 of 7 had data); 4 of 11 with extra tests (11 of 11 had data). DK -114, in band; not on the official card: 0 sharp book(s) at line; EV -5.74% < 2.
+5. Pat Freiermuth (PIT), Pittsburgh Steelers @ Jacksonville Jaguars 5:15 PM PT, UNDER 21.5 receiving yards: 4 of 7 (7 of 7 had data); 4 of 11 with extra tests (11 of 11 had data). DK -116, in band; not on the official card: 0 sharp book(s) at line; EV -5.35% < 2; model 44.9% < 55.0%.
+Not DraftKings, 4 of 7, logged only: Darnell Washington (PIT) UNDER 21.5 rec @ prizepicks; Pat Freiermuth (PIT) UNDER 20.5 rec @ fliff -120; Pat Freiermuth (PIT) UNDER 24.5 rec @ prizepicks; Trevor Lawrence (JAX) OVER 11.5 rush @ prizepicks; Trevor Lawrence (JAX) OVER 13.5 rush @ fliff -115.
+
+Tester hold: about 10 minutes, then FINAL CALL. Majority lists are informational and never change the official card.
