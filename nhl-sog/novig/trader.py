@@ -135,6 +135,12 @@ def side_of(o):
     return ''
 
 
+def player_from_desc(desc):
+    """Novig market descriptions look like 'Timo Meier 5.5 SHOTS_ON_GOAL'; older formats used 'Name - ...'."""
+    d = re.sub(r'\s+\d+(?:\.\d+)?\s+[A-Z_]+$', '', str(desc or '')).strip()
+    return re.split(r'\s[—–-]\s', d)[0].strip()
+
+
 def shots_markets(c, types=None):
     types = types or shot_types(c)
     pm = player_map(c); now_ms = int(time.time() * 1000); rows = []
@@ -150,7 +156,7 @@ def shots_markets(c, types=None):
             if s is None or not outs: continue
             yesno = 'YES' in outs or 'NO' in outs
             line = (s - 0.5) if (yesno and float(s).is_integer()) else s
-            player = pm.get(mk.get('marketId')) or re.split(r'\s[—–-]\s', str(mk.get('description', '')))[0]
+            player = pm.get(mk.get('marketId')) or player_from_desc(mk.get('description', ''))
             ev = events.get(mk.get('eventId'), {})
             starts = mk.get('startsTs') or ev.get('startsTs')
             rows.append(dict(marketId=mk.get('marketId'), eventId=mk.get('eventId'), type=t, player=player, line=line, strike=s,

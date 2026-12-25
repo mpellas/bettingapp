@@ -1,10 +1,25 @@
 # Code and process audit (current)
 
-**As of:** Dec 21, 2026 (improvement loop added; see Recommendations). The Dec 20 update is an independent read-only review of the NHL side (model, blocking change, grading, majority rule, paper tests, data feeds). NFL items are carried over from Dec 14 and were not rechecked.
+**As of:** Dec 25, 2026, `main` at `7d1000fe` plus this update. The Dec 25 audit rechecks the Dec 20 open items, reviews the new freshness checks and the Dec 22–25 changes, and adds new findings. Dec 14 NFL items were not rechecked except where noted.
 
-This is the only audit file. Each new audit replaces it, and earlier versions are in git history. Audits so far: Nov 11, Nov 20, Nov 22, Nov 28, Nov 29, Dec 14, Dec 20.
+This is the only audit file. Each new audit replaces it, and earlier versions are in git history. Audits so far: Nov 11, Nov 20, Nov 22, Nov 28, Nov 29, Dec 14, Dec 20, Dec 25.
 
 Units are 1u flat at the captured price. "Range" means a game-clustered 95% bootstrap interval. Everything is paper except two small Novig orders on Dec 19 (off-list lines, logged privately).
+
+## Bottom line (Dec 25)
+- **The plumbing is still sound.**
+  - The freeze lock passes (56 files), and every paper-test pin matches.
+  - The new freshness check passes on current data and catches the failures it targets. In tests, it flagged 11 missing games when one day was dropped from the game logs, and flagged blocking data a day behind.
+  - No secrets are in the tree: no Odds API key, Slack webhook or private key.
+  - Since Dec 23 the box posts the new health card, with drift and the decision queue.
+- **Two process gaps.**
+  - The freshness check exists, but nothing calls it before a pass.
+  - Novig price files were committed to the public repo.
+- **Results, unchanged in kind.**
+  - 5+ of 7 in band, season: 208-181, +8.3u, ROI +2.1% (−7.8% to +11.1%).
+  - Closing-line value: +0.17 pts (+0.01 to +0.33). The range sits just above 0 for the first time.
+  - Over 1.5 is still the strongest slice.
+  - v5 and v6 are slightly worse than the raw model so far, and both ranges include 0.
 
 ## Bottom line (Dec 20)
 - **The NHL plumbing is sound.**
@@ -32,6 +47,52 @@ Units are 1u flat at the captured price. "Range" means a game-clustered 95% boot
 - **NFL capture is fixed.** NHL game coverage is better since Dec 8 but not complete.
 
 ## Open items, most serious first
+
+### New on Dec 25
+1. **Novig price data is in the public repo (important).**
+   - The Dec 25 sync committed `nhl-sog/novig_capture/probe/` (20 files) and `nhl-sog/novig_capture/snapshots/` (3 folders, 42 files).
+   - That's about 9.5 MB of Novig bids and take prices from Dec 21–22.
+   - The capture script's own header says these stay local. The Novig member agreement bars redistributing price data.
+   - Fix, on the box, so local copies stay: add both folders to `.gitignore`, then run `git rm -r --cached nhl-sog/novig_capture/probe nhl-sog/novig_capture/snapshots` and commit. Removing them from history needs a rewrite (owner's call).
+2. **The freshness check isn't called by the pass (important).**
+   - `ops/check_freshness.py` works, but `window_pass.sh` doesn't run it, and neither does anything else in the repo.
+   - Fix: add `run freshness 1 $PY ops/check_freshness.py` before `predict`, so a STALE result stops the pass. Or record where the box runs it.
+   - It doesn't cover the v6 blocking copy, the points-test data, lineup age or odds capture age. The daily health check covers the first two.
+   - The NFL check (`nfl-props/ops/check_freshness.py`) isn't called either. It judges freshness by file modification time, which a git checkout resets. Timestamps inside the files would be safer.
+3. **Graded files keep pre-correction results.**
+   - 19 of 2,144 graded actuals from Dec 1–22 differ from the corrected official count, and 6 of those flip the result.
+   - `fetch.py` now refreshes the last 5 days, and the majority grader uses the corrected counts.
+   - But `graded/<date>.csv` is never regraded, and the site, health check, weekly report, closing-line value and calibration all read it.
+   - Fix: regrade the last 5 days each morning.
+4. **The assists/points summary has been stuck since Dec 22.**
+   - Health cards show 547/6000 lines and 17/200 games every day since Dec 22.
+   - Running `points_test/grade_pt.py` on the same repo data gives 1,089 lines from 32 games.
+   - The morning routine isn't running the grader, or runs it before the extra-markets grader. The runbook lists it.
+5. **One fixed spread for every player (calibration).**
+   - Every player gets NB k = 21.86.
+   - Where the model expects 3–4 shots, actual variance is 3.39 against the model's 3.90.
+   - The mean is off too: 1.35 predicted vs 1.46 actual where it expects 1–1.5 shots, and 3.33 vs 3.20 where it expects 3–4.
+   - Together these overprice overs at 3.5. Last 14 days: model 42.5% vs actual 38.5%.
+   - Fix: fold a volume-dependent spread into the pending recalibration version (`c3ab760178+cal1`).
+6. **The morning fetch is more fragile.**
+   - `fetch.py` now re-downloads 5 days of games on every run, about 4 requests per game.
+   - One failed game aborts the whole run. Nothing is half-written, and the freshness check would catch the gap, but expect more failed mornings.
+   - Fix: retry the fetch once before failing.
+7. **10 slates have games but no graded file:** Oct 21–23, Oct 30, Nov 6–8 and Nov 13–15. Captures exist for several, so a backfill may be possible.
+8. **Fixed in this update:** `novig/read_lines.py` didn't parse player names in Novig's real format ("Timo Meier 5.5 SHOTS_ON_GOAL"). It now reads Novig's public catalog by default, with no key. Tested on the Dec 22 snapshot: 850 lines, and all 20 list sides matched.
+
+### Dec 20 items, rechecked Dec 25
+- **1 (Novig list on the 5+ record):** unchanged, by owner decision. Over 1.5 is the candidate to test forward.
+- **2 (freshness):** partly fixed; see new item 2.
+  - The challenger's `stale_inputs` flag is still on for every Dec 22 row.
+  - The sheet's fresh-data check is unchanged.
+- **3 (blocking label):** unchanged. `predict.py` hasn't changed since Dec 19.
+- **4 (pin gaps):** unchanged.
+  - `capture.py`, `fetch.py`, `grade.py` and `window_pass.sh` are still unpinned.
+  - `fetch.py` changed Dec 25 (stat-correction refresh). That's allowed, but not recorded in the lock.
+- **5 (neutral-site games):** unchanged.
+- **6 (minor):** stat corrections are partly fixed; see new item 3. Paper-test graders stopping at their target wasn't rechecked.
+- **Dec 14 carried item 3:** unchanged. All 1,660 extra-model forward picks are still `written_before_start=False`.
 
 ### New on Dec 20 (NHL, independent review)
 1. **The Novig list rests on the 5+ in-band record, which shows no edge (critical).**
@@ -109,6 +170,11 @@ Units are 1u flat at the captured price. "Range" means a game-clustered 95% boot
 | Dec 14 | NFL spread picks mostly before kickoff: 17 of 19 |
 | Dec 18 | NHL stats API skater endpoint dead (HTTP 400); `fetch.py` rebuilt from api-web plus TOI reports (validated on 19,079 rows), `grade.py` reads `s2026.pkl`, Dec 14–17 graded |
 | Dec 18–20 | Challenger v6 and the assists/points test locked before their forward windows; all pins verified on Dec 20 |
+| Dec 21–23 | Daily health check, then drift and the decision queue, running on the box (Slack cards since Dec 23) |
+| Dec 25 | `fetch.py` refreshes the last 5 days so NHL stat corrections reach the game logs; the majority grader uses the corrected counts |
+| Dec 25 | Freshness checks added (`nhl-sog/ops/check_freshness.py`, `nfl-props/ops/check_freshness.py`); the NHL one was tested in this audit (not yet called by the pass) |
+| Dec 25 | Keyless Novig quote capture from the public catalog (`novig/capture_novig_quotes.py`; log git-ignored) |
+| Dec 25 | `novig/read_lines.py` reads the public catalog and parses player names correctly |
 
 ## Current results (paper)
 

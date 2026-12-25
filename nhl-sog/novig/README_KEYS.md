@@ -1,8 +1,10 @@
 # Novig API keys on the box
 
+**You don't need a key to read lines.** `python3 novig/read_lines.py` reads Novig's public catalog by default. A key is only needed for `--signed` reads and for the Paper trader.
+
 Keys never go in git or in chat. `nhl-sog/data/secrets/` is git-ignored.
 
-## Production key (for `read_lines.py`)
+## Production key (optional; for `read_lines.py --signed`)
 1. On the box, open **novig.com** in a browser and sign in.
 2. Go to **Profile → Settings → Novig API**.
 3. Press **Create Key**, name it `box-reader`, then press **Confirm Key Creation**.
@@ -15,7 +17,7 @@ Keys never go in git or in chat. `nhl-sog/data/secrets/` is git-ignored.
    chmod 600 data/secrets/novig_prod_mgmt.pem data/secrets/novig_prod_mgmt_key_id
    ```
 7. Install the one extra library if it's missing: `pip install cryptography`. Add `--break-system-packages` if pip refuses.
-8. Test: `python3 novig/read_lines.py --probe`
+8. Test: `python3 novig/read_lines.py --signed --probe`
 
 This is a **management** key. It can read the account and move money between your own subaccounts, but it can't place orders. `read_lines.py` sends only GET requests.
 
