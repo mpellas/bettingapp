@@ -42,3 +42,7 @@ nhl-sog/novig/quotes_log.csv
 backups/
 # generated model-input caches, same rule as earlier exports
 nhl-sog/models_extra/data/
+
+# Novig probe and snapshot price files stay local (public repo must not redistribute Novig prices)
+nhl-sog/novig_capture/probe/
+nhl-sog/novig_capture/snapshots/

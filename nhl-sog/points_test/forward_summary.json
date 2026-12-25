@@ -4,57 +4,57 @@
  "target_lines": 6000,
  "target_games": 200,
  "end": "2027-01-31",
- "lines": 547,
- "games": 17,
+ "lines": 1089,
+ "games": 32,
  "slates": [
   "20261219",
-  "20261220"
+  "20261222"
  ],
  "complete": false,
  "comparisons": [
   {
    "label": "Market + defense minus DraftKings (primary)",
-   "diff": 0.00033,
-   "lo": -0.00707,
-   "hi": 0.00751
+   "diff": 0.0029,
+   "lo": -0.00208,
+   "hi": 0.00851
   },
   {
    "label": "Market + defense minus DraftKings, points",
-   "diff": 0.00111,
-   "lo": -0.00665,
-   "hi": 0.00853
+   "diff": 0.0033,
+   "lo": -0.00177,
+   "hi": 0.00897
   },
   {
    "label": "Market + defense minus DraftKings, assists",
-   "diff": -0.00045,
-   "lo": -0.0077,
-   "hi": 0.00651
+   "diff": 0.0025,
+   "lo": -0.00249,
+   "hi": 0.00796
   },
   {
    "label": "Player model minus DraftKings",
-   "diff": 0.00116,
-   "lo": -0.01338,
-   "hi": 0.01464
+   "diff": -0.00234,
+   "lo": -0.01088,
+   "hi": 0.00576
   },
   {
    "label": "25/75 player blend minus DraftKings",
-   "diff": -0.0006,
-   "lo": -0.00427,
-   "hi": 0.00272
+   "diff": -0.00152,
+   "lo": -0.00367,
+   "hi": 0.00051
   }
  ],
  "paper_bets": {
-  "n": 8,
-  "w": 5,
-  "units": 3.19,
-  "roi": null,
-  "lo": null,
-  "hi": null
+  "n": 20,
+  "w": 10,
+  "units": 2.86,
+  "roi": 0.1431,
+  "lo": -1.0,
+  "hi": 0.3991
  },
  "mean_logloss": {
-  "DK_novig": 0.62368,
-  "market_defense": 0.62401,
-  "player_model": 0.62484,
-  "player_blend": 0.62309
+  "DK_novig": 0.63435,
+  "market_defense": 0.63725,
+  "player_model": 0.63201,
+  "player_blend": 0.63283
  }
 }
