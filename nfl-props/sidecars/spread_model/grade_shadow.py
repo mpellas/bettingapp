@@ -51,6 +51,13 @@ from common import (
     units,
 )
 from dlines import d_is_usable, load_week_dc
+import dlines as _dlines_mod
+_orig_amer = _dlines_mod._amer
+def _amer_with_even(v):
+    if isinstance(v, str) and v.strip().upper() == "EVEN":
+        return 100
+    return _orig_amer(v)
+_dlines_mod._amer = _amer_with_even
 from model import decide_side, fit_ratings, grade_pick, pred_margin
 
 LEDGER = SHADOW / "forward_picks.csv"
@@ -118,7 +125,7 @@ def _save_ledger(df: pd.DataFrame):
     df[cols].sort_values(["kickoff_utc", "event"], kind="mergesort").to_csv(LEDGER, index=False)
 
 
-def _scores_from_spread_csv(event: str):
+def _scores_from_spread_csv(event: str, pick_side: str = "home"):
     if not SPREAD_CSV.exists():
         return None
     sp = pd.read_csv(SPREAD_CSV, dtype={"event": str})
@@ -128,23 +135,27 @@ def _scores_from_spread_csv(event: str):
     home = rows[rows["side"] == "home"]
     if not len(home) or pd.isna(home.iloc[0]["actual_margin"]):
         return None
-    # actual_margin is team - opponent, so home_margin is that value; away score implied later.
-    # We only need home and away scores for grade_pick. Reconstruct:
-    # We don't have raw scores on nfl_spread.csv, only margin. That's enough if we pass
-    # home_score=margin, away_score=0 when we already have home margin... grade_pick uses
-    # home_score - away_score. So home_score=actual_margin, away_score=0 works for HOME margin,
-    # and team_margin for away would be -home_margin. Yes.
-    return float(home.iloc[0]["actual_margin"]), 0.0, home.iloc[0].get("line_close"), home.iloc[0].get("price_close"), home.iloc[0].get("close_captured_utc")
+    side_rows = rows[rows["side"] == pick_side]
+    side_row = side_rows.iloc[0] if len(side_rows) else home.iloc[0]
+    return float(home.iloc[0]["actual_margin"]), 0.0, side_row.get("line_close"), side_row.get("price_close"), side_row.get("close_captured_utc")
 
 
-def _scores_from_sched(sched, espn: str):
+def _scores_from_sched(sched, espn: str, pick_side: str | None = None, dc_map: dict | None = None):
     row = sched[sched["espn"].astype(str) == str(espn)]
     if not len(row):
         return None
     r = row.iloc[0]
     if pd.isna(r["home_score"]) or pd.isna(r["away_score"]):
         return None
-    return float(r["home_score"]), float(r["away_score"]), None, None, None
+    close_line = close_price = close_at = None
+    if dc_map and pick_side:
+        info = dc_map.get(str(espn))
+        if info and info.get("C") and pick_side in info["C"]:
+            c_side = info["C"][pick_side]
+            close_line = c_side.get("line")
+            close_price = c_side.get("price")
+            close_at = info.get("close_captured_utc")
+    return float(r["home_score"]), float(r["away_score"]), close_line, close_price, close_at
 
 
 def _append_considered(row: dict):
@@ -266,16 +277,33 @@ def run(season: int, week: int | None, picks_only: bool = False) -> dict:
             existing.add(ev)
             new_picks += 1
 
-    # Fill PENDING results (never rewrite the pick itself).
+    # Fill PENDING results and backfill missing closing lines from dlines (never rewrite the pick itself).
     if not picks_only and len(ledger):
+        dc_all = load_week_dc(season=season)
         for i, row in ledger.iterrows():
-            if row.get("pick_result") not in (None, "PENDING") and not (isinstance(row.get("pick_result"), float) and pd.isna(row.get("pick_result"))):
-                continue
             ev = str(row["event"])
-            scored_pair = _scores_from_sched(sched, ev)
+            pside = str(row.get("pick_side") or "")
+            is_pending = row.get("pick_result") in (None, "PENDING") or (isinstance(row.get("pick_result"), float) and pd.isna(row.get("pick_result")))
+            if not is_pending:
+                # Backfill missing closing line/price from dlines if previously blank
+                if pd.isna(row.get("line_close")) or pd.isna(row.get("price_close")):
+                    info = dc_all.get(ev)
+                    if info and info.get("C") and pside in info["C"]:
+                        c_side = info["C"][pside]
+                        changed = False
+                        if c_side.get("line") is not None and pd.isna(row.get("line_close")):
+                            ledger.at[i, "line_close"] = c_side.get("line"); changed = True
+                        if c_side.get("price") is not None and pd.isna(row.get("price_close")):
+                            ledger.at[i, "price_close"] = c_side.get("price"); changed = True
+                        if info.get("close_captured_utc") is not None and pd.isna(row.get("close_captured_utc")):
+                            ledger.at[i, "close_captured_utc"] = info.get("close_captured_utc"); changed = True
+                        if changed:
+                            ledger.at[i, "updated_utc"] = now
+                continue
+            scored_pair = _scores_from_sched(sched, ev, pick_side=pside, dc_map=dc_all)
             close_line = close_price = close_at = None
             if scored_pair is None:
-                alt = _scores_from_spread_csv(ev)
+                alt = _scores_from_spread_csv(ev, pick_side=pside)
                 if alt is None:
                     continue
                 home_margin, zero, close_line, close_price, close_at = alt

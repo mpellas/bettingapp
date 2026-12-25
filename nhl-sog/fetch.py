@@ -92,13 +92,24 @@ for s,(a,b) in SEAS.items():
         NAMES.update(old.drop_duplicates('playerId',keep='last').set_index('playerId').skaterFullName.to_dict())
     games=schedule(a,b)
     have=set(old.gameId.unique()) if old is not None else set()
-    todo=[g for _,g in games if g not in have]
+    refresh_days=int(os.environ.get('FETCH_REFRESH_DAYS','5')) if s==2026 else 0
+    refresh_cutoff=(dt.date.today()-dt.timedelta(days=refresh_days)).isoformat() if refresh_days>0 else '9999-99-99'
+    refresh_gids={g for gd,g in games if gd>=refresh_cutoff}
+    todo=[g for _,g in games if (g not in have) or (g in refresh_gids)]
     if old is not None and not todo:
         print(s,len(old),'no new completed games',flush=True); continue
     new=pd.DataFrame(fetch_games(todo,s),columns=COLS)
     if old is not None:
         for c in COLS: new[c]=new[c].astype(old[c].dtype)
-        df=pd.concat([old,new],ignore_index=True)
+        df=pd.concat([old[~old.gameId.isin(todo)],new],ignore_index=True)
+    # Invalidate shadow/edge8_band/box_cache JSONs for refreshed games so stat corrections propagate
+    box_cache_dir=os.path.join('shadow','edge8_band','box_cache')
+    if os.path.isdir(box_cache_dir):
+        for gid in todo:
+            cfp=os.path.join(box_cache_dir,f'{int(gid)}.json')
+            if os.path.exists(cfp):
+                try: os.remove(cfp)
+                except OSError: pass
     else:
         df=new
         for c,t in {'playerId':'int64','gameId':'int64','shots':'int64','timeOnIcePerGame':'float64','ppTimeOnIce':'int64','shTimeOnIce':'int64','totalShotAttempts':'int64','season':'int64'}.items(): df[c]=df[c].astype(t)

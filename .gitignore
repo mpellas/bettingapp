@@ -35,3 +35,10 @@ nhl-sog/novig/trader_log.csv
 nhl-sog/novig/api_fills.csv
 nhl-sog/novig/lines/
 nhl-sog/novig/STOP
+
+# Novig live quotes stay local (public repo must not redistribute Novig prices)
+nhl-sog/novig/quotes_log.csv
+*.bak_*
+backups/
+# generated model-input caches, same rule as earlier exports
+nhl-sog/models_extra/data/

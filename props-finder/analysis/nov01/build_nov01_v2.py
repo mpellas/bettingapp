@@ -4,12 +4,15 @@
 #  2 player-name normalization (Joshua->Josh, suffixes, punctuation)
 #  3 team from frozen model file
 #  4 model gate: in_model_universe True and model P(side) >= 55% (DK/Fliff) or >= PP break-even (PP-only)
-import sys, json, glob, re, statistics
+import sys, os, math, json, glob, re, statistics
 import pandas as pd, numpy as np
 sys.path.insert(0, '/workspace/props-finder'); import find as F
 HERE = '/workspace/props-finder/analysis/nov01'
-if len(sys.argv) != 3: sys.exit('usage: python3 build_nov01_v2.py <raw_pull_dir> <pregame_predictions.csv>')
+if len(sys.argv) < 3 or len(sys.argv) > 5:
+    sys.exit('usage: python3 build_nov01_v2.py <raw_pull_dir> <pregame_predictions.csv> [pickem_legs.csv] [pickem_qualifying.csv]')
 RAW, MODEL = sys.argv[1], sys.argv[2]
+PP_LEGS_ARG = sys.argv[3] if len(sys.argv) >= 4 else os.environ.get('PICKEM_LEGS_CSV')
+PP_QUAL_ARG = sys.argv[4] if len(sys.argv) >= 5 else os.environ.get('PICKEM_QUAL_CSV')
 # find.py defines SHARP = {"pinnacle": 3} only; FanDuel and Circa added per the room decision (Circa is not in this pull)
 SHARPS = {'pinnacle', 'fanduel'}
 BET = {'draftkings', 'fliff'}; MK = {'player_pass_yds': 'pass_yds', 'player_rush_yds': 'rush_yds', 'player_reception_yds': 'reception_yds'}
@@ -22,14 +25,38 @@ def norm_name(n):
 M = pd.read_csv(MODEL); M['nk'] = M.player_display_name.map(norm_name); M['market'] = M.market.replace({'rec_yds': 'reception_yds'})
 TEAM = M.drop_duplicates('nk').set_index('nk').team.to_dict()
 Mi = {(r.nk, r.market): r for r in M.itertuples()}
+def prob_over_from_params(mu, s, line, is_mad=True):
+    # Recompute P(Y > line) from model mean mu and scale s (nfl-props MAD scale = sqrt(pi/2)*s, else sd).
+    denom = float(s) * math.sqrt(math.pi) if is_mad else float(s) * math.sqrt(2.0)
+    if denom <= 0 or not math.isfinite(denom) or not math.isfinite(float(mu)):
+        return None
+    p = 0.5 * (1.0 - math.erf((float(line) - float(mu)) / denom))
+    return max(0.0001, min(0.9999, p))
+
 def model_p(nk, mk, line, side):
     r = Mi.get((nk, mk))
     if r is None: return None, TEAM.get(nk), False
     if not bool(r.in_model_universe): return None, r.team, False
-    # file's own probability at line_D only; a different line is allowed only if same-or-easier for the side
-    p = float(r.p_over_D) if side == 'Over' else 1 - float(r.p_over_D)
-    ok = line <= r.line_D if side == 'Over' else line >= r.line_D
-    return (p if ok else 0.0), r.team, True
+    line_d = getattr(r, 'line_D', None)
+    if line_d is not None and pd.notna(line_d) and abs(float(line) - float(line_d)) < 1e-9:
+        p_over = float(r.p_over_D)
+    else:
+        mu = getattr(r, 'mu', None)
+        s = getattr(r, 's', None)
+        sd = getattr(r, 'sd', None)
+        p_over = None
+        if mu is not None and pd.notna(mu):
+            if s is not None and pd.notna(s) and float(s) > 0:
+                p_over = prob_over_from_params(mu, s, line, is_mad=True)
+            elif sd is not None and pd.notna(sd) and float(sd) > 0:
+                p_over = prob_over_from_params(mu, sd, line, is_mad=False)
+        if p_over is None:
+            # Fallback if distribution params unavailable: allow only same-or-easier line vs line_D
+            p = float(r.p_over_D) if side == 'Over' else 1 - float(r.p_over_D)
+            ok = (line <= r.line_D) if side == 'Over' else (line >= r.line_D)
+            return (p if ok else 0.0), r.team, True
+    p = p_over if side == 'Over' else 1.0 - p_over
+    return p, r.team, True
 events = [json.load(open(f)) for f in sorted(glob.glob(RAW + '/*.json'))]
 props, dfs, gm = {}, {}, {}
 for ev in events:
@@ -58,8 +85,21 @@ for k in props:
         if not c: continue
         b, pr = max(c, key=lambda x: F.dec(x[1])); fp = fo if side == 'Over' else 1 - fo
         out.append(dict(src='DK/Fliff', key=k, side=side, book=b, price=pr, fp=fp, ev=(fp * F.dec(pr) - 1) * 100, n=len(two), sh=sh, need=.55, bar='ev>=2'))
-L = pd.read_csv(sorted(glob.glob('/workspace/props-finder/analysis/pickem_nfl_legs_20261101T*.csv'))[-1])
-Q = pd.read_csv(sorted(glob.glob('/workspace/props-finder/analysis/pickem_nfl_qualifying_20261101T*.csv'))[-1])
+def _find_pickem(prefix, explicit_path):
+    if explicit_path:
+        return explicit_path
+    m_dt = re.search(r'(\d{8})', os.path.basename(os.path.normpath(RAW)))
+    if m_dt:
+        cands = sorted(glob.glob(f'/workspace/props-finder/analysis/{prefix}_{m_dt.group(1)}T*.csv'))
+        if cands:
+            return cands[-1]
+    cands = sorted(glob.glob(f'/workspace/props-finder/analysis/{prefix}_*.csv'))
+    return cands[-1] if cands else None
+
+_legs_path = _find_pickem('pickem_nfl_legs', PP_LEGS_ARG)
+_qual_path = _find_pickem('pickem_nfl_qualifying', PP_QUAL_ARG)
+L = pd.read_csv(_legs_path) if _legs_path else pd.DataFrame()
+Q = pd.read_csv(_qual_path) if _qual_path else pd.DataFrame(columns=['type', 'breakeven'])
 BE = {'power2': .5774, 'power3': .5503, 'flex3': .5774, 'flex4': .5503, 'flex5': .5426, 'flex6': .5421}
 for t, b in Q.groupby('type').breakeven.min().items(): BE[t] = b
 for r in L.itertuples():
@@ -81,7 +121,7 @@ for o in out:
     rows.append(dict(status='PASS' if not why else 'fail', source=o['src'], game=gm.get(eid), team=team or '', player=nk, market=mk, line=ln, side=o['side'],
                      book=o['book'], price=o['price'], fair_prob=None if o['fp'] is None else round(o['fp'], 4), ev_pct=None if o['ev'] is None else round(o['ev'], 2),
                      n_books=o['n'], sharps=','.join(o['sh']), model_p=None if mp is None else round(mp, 4), reason='; '.join(why) or 'all gates pass'))
-import os; tag = os.path.basename(os.path.normpath(RAW))
+tag = os.path.basename(os.path.normpath(RAW))
 A = pd.DataFrame(rows); A.to_csv(HERE + f'/all_sides_v2_{tag}.csv', index=False)
 S = pd.DataFrame(stat); S.to_csv(HERE + f'/sharp_coverage_v2_{tag}.csv', index=False)
 print('PASS:', (A.status == 'PASS').sum())

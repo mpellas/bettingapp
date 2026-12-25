@@ -78,13 +78,14 @@ def analysis_rel(analysis_root: str, path: str) -> str:
 
 
 def row_key(r: dict) -> tuple:
+    # Deduplicate across pass files on the same game/player/market/line/side/book
     return (
-        r.get("file", ""),
-        r.get("player", "").lower(),
-        r.get("market", ""),
-        str(r.get("line", "")),
-        r.get("side", ""),
-        r.get("book", ""),
+        str(r.get("game", "")).strip().lower(),
+        str(r.get("player", "")).strip().lower(),
+        str(r.get("market", "")).strip().lower(),
+        str(r.get("line", "")).strip(),
+        str(r.get("side", "")).strip().lower(),
+        str(r.get("book", "")).strip().lower(),
     )
 
 
@@ -419,6 +420,7 @@ def main():
             k = row_key({**r, "file": rel})
             if k in ledger_keys:
                 continue
+            ledger_keys.add(k)
             leftover.append(r)
         if leftover:
             work.append((f, rel, leftover))

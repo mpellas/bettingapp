@@ -57,6 +57,7 @@ def game_features(upcoming=None):
                                  goalsFor=np.nan, goalsAgainst=np.nan, shotsForPerGame=np.nan,
                                  shotsAgainstPerGame=np.nan))
         df = pd.concat([df, pd.DataFrame(rows)], ignore_index=True)
+    df['gameId'] = df['gameId'].astype(str)
     df = df.sort_values(['date', 'gameId', 'teamAbbrev']).reset_index(drop=True)
     tmp = df.rename(columns={'teamAbbrev': 'playerId'})
     tmp = tb.add_rest_home(tmp)

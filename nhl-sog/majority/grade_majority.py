@@ -418,14 +418,17 @@ def load_local_shots() -> tuple[dict, dict, set]:
             games.add(int(r.gameId))
             if pd.notna(r.actual):
                 shots[k] = int(r.actual)
-    pkl = os.path.join("shadow", "s2026_live.pkl")
+    # Prefer data/s2026.pkl (maintained by fetch.py with rolling stat-correction refresh), fallback to shadow/s2026_live.pkl
+    pkl = os.path.join("data", "s2026.pkl")
+    if not os.path.exists(pkl):
+        pkl = os.path.join("shadow", "s2026_live.pkl")
     if os.path.exists(pkl):
         logs = pd.read_pickle(pkl)
         for _, r in logs.iterrows():
             k = (int(r.playerId), int(r.gameId))
             games.add(int(r.gameId))
-            if k not in shots and pd.notna(r.shots):
-                shots[k] = int(r.shots)
+            if pd.notna(r.shots):
+                shots[k] = int(r.shots)  # authoritative official boxscore overrides stale graded CSVs
             if pd.notna(r.get("gameDate")):
                 gd = str(r.gameDate).replace("-", "")[:8]
                 covered_dates.add(gd)

@@ -162,7 +162,7 @@ for r in after_s:
 team_of = {}
 try:
     import pandas as pd
-    sk = pd.read_pickle("shadow/s2026_live.pkl")
+    sk = pd.read_pickle("data/s2026.pkl" if os.path.exists("data/s2026.pkl") else "shadow/s2026_live.pkl")
     sk = sk.sort_values("gameDate")
     for rec in sk.itertuples():
         team_of[(str(int(rec.playerId)), str(rec.gameId))] = rec.teamAbbrev

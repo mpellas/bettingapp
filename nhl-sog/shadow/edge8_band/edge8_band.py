@@ -15,7 +15,12 @@ def rows(date):
     for f in sorted(glob.glob(f'{NHL}/sheets/{date}_D_*_picks.xlsx')):
         p = re.search(r'_D_(\d{4})_picks', f)[1]
         s = pd.read_excel(f, sheet_name='Picks')
-        pk = pd.read_csv(f'{NHL}/picks/{date}_D_{p}.csv')[['player', 'line', 'nhl_id', 'gameId', 'captured_utc']].drop_duplicates(['player', 'line'])
+        pk_path = f'{NHL}/picks/{date}_D_{p}.csv'
+        if not os.path.exists(pk_path):
+            pk_path = f'{NHL}/picks/{date}_D.csv'
+        if not os.path.exists(pk_path):
+            continue
+        pk = pd.read_csv(pk_path)[['player', 'line', 'nhl_id', 'gameId', 'captured_utc']].drop_duplicates(['player', 'line'])
         s = s.merge(pk, on=['player', 'line'], how='left'); s['pass'] = f'{date}_{p}'; out.append(s)
     if not out: return pd.DataFrame()
     a = pd.concat(out, ignore_index=True); a = a[a.nhl_id.notna()]
@@ -23,7 +28,7 @@ def rows(date):
     st = {g: nb.start_utc(g) for g in a.gameId.unique()}
     a['mins_before'] = [(st[g] - c).total_seconds()/60 for g, c in zip(a.gameId, a.cap)]
     a = a[a.mins_before >= 150]
-    a = a[a.cap == a.groupby(['nhl_id', 'gameId']).cap.transform('max')]
+    a = a[a.cap == a.groupby(['nhl_id', 'gameId']).cap.transform('max')].sort_values(['cap', 'pass']).drop_duplicates(['nhl_id', 'gameId', 'side', 'line'], keep='last')
     a['edge_pts'] = ((a.p_model - a.p_novig)*100).round(2)
     a['in_band'] = (a.dk_price >= -150) & (a.dk_price <= 110)
     a['candidate'] = a.status_reason.astype(str).str.startswith('model +')
