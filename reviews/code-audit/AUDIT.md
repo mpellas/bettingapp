@@ -1,6 +1,6 @@
 # Code and process audit (current)
 
-**As of:** Dec 25, 2026, `main` at `90bf6420` plus this update (recheck at 3:50 PM PT after the owner's fixes). The Dec 25 audit rechecks the Dec 20 open items, reviews the new freshness checks and the Dec 22–25 changes, and adds new findings. Dec 14 NFL items were not rechecked except where noted.
+**As of:** Dec 25, 2026, `main` at `6c8f5ec9` plus this update (rechecked at 3:50 and 3:55 PM PT after the owner's fixes). The Dec 25 audit rechecks the Dec 20 open items, reviews the new freshness checks and the Dec 22–25 changes, and adds new findings. Dec 14 NFL items were not rechecked except where noted.
 
 This is the only audit file. Each new audit replaces it, and earlier versions are in git history. Audits so far: Nov 11, Nov 20, Nov 22, Nov 28, Nov 29, Dec 14, Dec 20, Dec 25.
 
@@ -49,6 +49,21 @@ Units are 1u flat at the captured price. "Range" means a game-clustered 95% boot
 ## Open items, most serious first
 
 ### New on Dec 25
+**Recheck, 3:55 PM PT (commit `6c8f5ec9`):**
+- **Item 2 is fixed.** `window_pass.sh` runs `ops/check_freshness.py` as a fatal step after the freeze check and before `predict`, so a stale pass stops with no picks. By design, an NHL API outage now stops passes too.
+- **Item 6 is fixed.** `fetch.py` retries each game up to 3 times, after 2 and then 4 seconds. The same commit moved a misplaced `else` that had been attached to the cache-folder check: with no `shadow/edge8_band/box_cache` folder, the old code would have rebuilt `s2026.pkl` from the refreshed games alone. The existing guard against writing a file under 95% of the old row count would have stopped that write, so no data was at risk.
+- **Item 3 now has a recurring tool, but nothing runs it.**
+  - `ops/sync_graded_actuals.py` copies corrected counts into `graded/*.csv`, touching only `actual`.
+  - Tested in this audit: a dry run over all 59 files found 0 changes. On a copy with one result deliberately altered, it restored the official count and changed no other column.
+  - Nothing in the repo calls it. The runbook's morning step now lists it right after the fetch (added in this update); the box routine needs the same line.
+- **Still open:**
+  - item 5 (one spread for all volumes);
+  - item 7 (10 ungraded slates);
+  - the NFL freshness check, still not called;
+  - Dec 20 items 3–5: the blocking label, pin gaps (`fetch.py` and `window_pass.sh` changed again, still unpinned) and neutral-site games;
+  - the challenger's stale flag;
+  - extra-model picks written after puck drop.
+
 **Recheck, 3:50 PM PT (commit `90bf6420`):**
 - Item 1 is fixed in the current tree. The Novig folders are untracked and ignored, and the local copies were kept. The files are still in git history.
 - Item 3 is fixed for now. All 6,390 graded actuals now match the corrected game logs (0 mismatches). It was a one-time correction, though, so it will drift again until a daily regrade step exists.
@@ -183,6 +198,9 @@ Units are 1u flat at the captured price. "Range" means a game-clustered 95% boot
 | Dec 25 | `novig/read_lines.py` reads the public catalog and parses player names correctly |
 | Dec 25 | Novig probe and snapshot prices untracked and ignored (still in history) |
 | Dec 25 | 20 graded files corrected against the official counts (0 mismatches remain); points-test summary regraded (1,089 lines, 32 games) |
+| Dec 25 | `window_pass.sh` runs the freshness check as a fatal step before `predict` |
+| Dec 25 | `fetch.py` retries each game 3 times; misplaced `else` fixed |
+| Dec 25 | `ops/sync_graded_actuals.py` added (copies only `actual`; tested); listed in the runbook's morning step |
 
 ## Current results (paper)
 
