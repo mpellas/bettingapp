@@ -1,6 +1,6 @@
 # Code and process audit (current)
 
-**As of:** Dec 25, 2026, `main` at `7d1000fe` plus this update. The Dec 25 audit rechecks the Dec 20 open items, reviews the new freshness checks and the Dec 22–25 changes, and adds new findings. Dec 14 NFL items were not rechecked except where noted.
+**As of:** Dec 25, 2026, `main` at `90bf6420` plus this update (recheck at 3:50 PM PT after the owner's fixes). The Dec 25 audit rechecks the Dec 20 open items, reviews the new freshness checks and the Dec 22–25 changes, and adds new findings. Dec 14 NFL items were not rechecked except where noted.
 
 This is the only audit file. Each new audit replaces it, and earlier versions are in git history. Audits so far: Nov 11, Nov 20, Nov 22, Nov 28, Nov 29, Dec 14, Dec 20, Dec 25.
 
@@ -49,6 +49,12 @@ Units are 1u flat at the captured price. "Range" means a game-clustered 95% boot
 ## Open items, most serious first
 
 ### New on Dec 25
+**Recheck, 3:50 PM PT (commit `90bf6420`):**
+- Item 1 is fixed in the current tree. The Novig folders are untracked and ignored, and the local copies were kept. The files are still in git history.
+- Item 3 is fixed for now. All 6,390 graded actuals now match the corrected game logs (0 mismatches). It was a one-time correction, though, so it will drift again until a daily regrade step exists.
+- Item 4 is fixed. The assists/points summary shows 1,089 lines from 32 games.
+- Still open: item 2 (`window_pass.sh` still doesn't call the freshness check), item 5, item 6 (no retry in `fetch.py`) and item 7.
+
 1. **Novig price data is in the public repo (important).**
    - The Dec 25 sync committed `nhl-sog/novig_capture/probe/` (20 files) and `nhl-sog/novig_capture/snapshots/` (3 folders, 42 files).
    - That's about 9.5 MB of Novig bids and take prices from Dec 21–22.
@@ -175,6 +181,8 @@ Units are 1u flat at the captured price. "Range" means a game-clustered 95% boot
 | Dec 25 | Freshness checks added (`nhl-sog/ops/check_freshness.py`, `nfl-props/ops/check_freshness.py`); the NHL one was tested in this audit (not yet called by the pass) |
 | Dec 25 | Keyless Novig quote capture from the public catalog (`novig/capture_novig_quotes.py`; log git-ignored) |
 | Dec 25 | `novig/read_lines.py` reads the public catalog and parses player names correctly |
+| Dec 25 | Novig probe and snapshot prices untracked and ignored (still in history) |
+| Dec 25 | 20 graded files corrected against the official counts (0 mismatches remain); points-test summary regraded (1,089 lines, 32 games) |
 
 ## Current results (paper)
 
