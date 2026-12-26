@@ -67,6 +67,27 @@ if not todo:
     print(msg + '; 0 new games to score'); sys.exit(0)
 
 feats, mh, ma = L.load_models()
+# Neutral-site game matching (2026-12-25 #6): reconcile ESPN home/away against NHL API official home team via (date, frozenset({team_a, team_b}))
+import requests as _req
+_nhl_by_date = {}
+for _s in todo.values():
+    _ed = L.eastern_date(_s['start_utc'])
+    if _ed not in _nhl_by_date:
+        try:
+            _nhl_by_date[_ed] = _req.get(f'https://api-web.nhle.com/v1/score/{_ed}', timeout=15).json().get('games', [])
+        except Exception:
+            _nhl_by_date[_ed] = []
+for _e, _s in todo.items():
+    _ed = L.eastern_date(_s['start_utc'])
+    for _g in _nhl_by_date.get(_ed, []):
+        _hn, _an = _g['homeTeam']['name']['default'], _g['awayTeam']['name']['default']
+        if _hn in _s['away'] and _an in _s['home']:
+            # ESPN flipped home/away vs NHL official designation; normalize to NHL official home/away
+            _s['home'], _s['away'] = _s['away'], _s['home']
+            _s['home_abbr'], _s['away_abbr'] = _s['away_abbr'], _s['home_abbr']
+            if 'puckline' in _s and isinstance(_s['puckline'], dict):
+                _s['puckline']['home'], _s['puckline']['away'] = _s['puckline']['away'], _s['puckline']['home']
+            break
 ups = [dict(key='EV' + e, date=L.eastern_date(s['start_utc']), home=s['home'], away=s['away']) for e, s in todo.items()]
 try:
     g, nm, through = L.game_features(ups)

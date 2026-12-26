@@ -4,7 +4,7 @@ VOID: no C for line (VOID_pulled_before_close if pulled), player DNP (no box row
 import pandas as pd,numpy as np,requests,json,glob,sys,os,time
 from scipy import stats,optimize
 date=sys.argv[1]; iso=f'{date[:4]}-{date[4:6]}-{date[6:]}'
-P=pd.read_csv(f'picks/{date}_D.csv'); k=json.load(open(f"models/model_{P.model_hash.iloc[0]}.json"))['k']
+P=pd.read_csv(f'picks/{date}_D.csv'); k=json.load(open(f"models/model_{str(P.model_hash.iloc[0]).split('+')[0]}.json"))['k']
 def summary_rows(iso):
     """Skater rows for one date. 2026-12-18: api.nhle.com/stats/rest/en/skater/summary returns HTTP 400 "Unsupported request"
     (since ~Dec 15), so rows come from data/s2026.pkl as rebuilt by fetch.py (api-web boxscore + play-by-play + NHL TOI

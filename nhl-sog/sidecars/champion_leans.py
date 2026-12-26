@@ -156,7 +156,7 @@ def main():
         g = G.get((player, line, game))
         pm, pn = float(p["p_model"]), float(p["p_novig"])
         if g is not None:
-            if g.get("model_hash") and g["model_hash"] != "c3ab760178":
+            if g.get("model_hash") and str(g["model_hash"]).split("+")[0] != "c3ab760178":
                 warn.append(f"{player}: model_hash {g['model_hash']} is not champion")
             mo, no = float(g["p_model_over"]), float(g["nv_over"])
             gm, gn = (mo, no) if side == "OVER" else (1 - mo, 1 - no)

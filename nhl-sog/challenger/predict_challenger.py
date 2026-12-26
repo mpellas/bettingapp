@@ -34,12 +34,13 @@ cwd = os.getcwd(); os.chdir(ROOT); hist = F.load(); os.chdir(cwd)
 hist = hist[hist.gameDate < iso]
 tg = pd.read_pickle(os.path.join(HERE, 'team_games.pkl')); tg = tg[tg.gameDate < iso]
 inputs_through = dict(players=hist.gameDate.max(), teams=tg.gameDate.max())
-yday = (pd.Timestamp(iso) - pd.Timedelta(days=1)).strftime('%Y-%m-%d')
-stale = inputs_through['players'] < yday or inputs_through['teams'] < yday  # no games yesterday also triggers this: checked below
+# Local data-freshness check (2026-12-25 amendment #5): compare challenger team_games.pkl max date
+# against data/s2026.pkl max game date (< iso), mirroring ops/check_freshness.py.
+s2026 = pd.read_pickle(os.path.join(ROOT, 'data', 's2026.pkl'))
+s2026_prior = s2026.loc[s2026.gameDate < iso, 'gameDate']
+expected_max = str(s2026_prior.max())[:10] if len(s2026_prior) else ''
+stale = bool(expected_max) and (str(inputs_through['teams'])[:10] < expected_max or str(inputs_through['players'])[:10] < expected_max)
 sched = {g['id']: g for g in requests.get(f'https://api-web.nhle.com/v1/score/{iso}', timeout=30).json()['games']}
-if stale:
-    yg = requests.get(f'https://api-web.nhle.com/v1/score/{yday}', timeout=30).json().get('games', [])
-    stale = len(yg) > 0 and (inputs_through['players'] < yday or inputs_through['teams'] < yday)
 rows, skipped = [], []
 for r in D.drop_duplicates(['nhl_id', 'gameId']).itertuples():
     g = sched.get(r.gameId); last = hist[hist.playerId == r.nhl_id].tail(1)

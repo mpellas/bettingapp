@@ -177,6 +177,7 @@ def update_ledger(new):
     new['event'] = new.event.astype(str); new['espn_id'] = new.espn_id.astype(str)
     new['first_scored_utc'] = now; new['updated_utc'] = now
     new['written_before_start'] = _before_start(new['first_scored_utc'], new.get('start_utc'))
+    new['period'] = np.where(new['written_before_start'].astype(str) == 'True', 'forward', 'post_puck_drop_non_forward')
     for c in LEDGER_COLS:
         if c not in new.columns:
             new[c] = np.nan
@@ -231,20 +232,39 @@ def run():
             import traceback; traceback.print_exc()
             err = f'{type(e).__name__}: {e}'
             ledger = pd.read_csv(LEDGER, dtype={'event': str, 'espn_id': str}) if os.path.exists(LEDGER) else None
-    # forward record (counts toward the bar)
+    # Relabel any legacy post-puck-drop rows cleanly so only true pregame rows count as forward
+    if ledger is not None and len(ledger):
+        is_pregame = ledger['written_before_start'].astype(str) == 'True'
+        need_relabel = (~is_pregame) & (ledger['period'] != 'post_puck_drop_non_forward')
+        if need_relabel.any():
+            ledger = ledger.copy()
+            ledger.loc[need_relabel, 'period'] = 'post_puck_drop_non_forward'
+            ledger.to_csv(LEDGER, index=False)
+    # forward record (strictly pregame written_before_start == True; counts toward the bar)
     for model in ('points', 'saves', 'saves_bc'):
-        f = ledger[ledger.model == model] if ledger is not None and len(ledger) else pd.DataFrame()
+        all_m = ledger[ledger.model == model] if ledger is not None and len(ledger) else pd.DataFrame()
+        f = all_m[all_m['written_before_start'].astype(str) == 'True'] if len(all_m) else pd.DataFrame()
+        ppd = all_m[all_m['written_before_start'].astype(str) != 'True'] if len(all_m) else pd.DataFrame()
         if not len(f):
-            lines.append(f'{model} forward (from {FORWARD_START}): no sides yet')
-            cumulative.append({'market': model, 'period': 'forward', 'n': 0, 'in_band_n': 0}); continue
-        f = f.copy(); f['in_band'] = f.pick_price.map(in_band)
-        pend = int((f.pick_result == 'PENDING').sum())
-        a = _summ(f, f'{model} forward all'); b = _summ(f[f.in_band], f'{model} forward in-band')
-        nb = int(b.get('n') or 0)
-        lines.append(_fmt(b) + (f'; pending {pend}' if pend else '') +
-                     f'; bar {nb}/{BAR} forward in-band' + ('' if nb < BAR else ' REACHED: review before promoting'))
-        cumulative.append({'market': model, 'period': 'forward', **a, 'in_band_n': nb,
-                           **{f'band_{k}': v for k, v in b.items()}})
+            note = f' ({len(ppd)} post-puck-drop non-forward excluded)' if len(ppd) else ''
+            lines.append(f'{model} pregame forward (from {FORWARD_START}): no sides yet{note}')
+            cumulative.append({'market': model, 'period': 'forward', 'label': f'{model} forward all', 'n': 0, 'in_band_n': 0})
+        else:
+            f = f.copy(); f['in_band'] = f.pick_price.map(in_band)
+            pend = int((f.pick_result == 'PENDING').sum())
+            a = _summ(f, f'{model} forward all'); b = _summ(f[f.in_band], f'{model} forward in-band')
+            nb = int(b.get('n') or 0)
+            lines.append(_fmt(b) + (f'; pending {pend}' if pend else '') +
+                         f'; bar {nb}/{BAR} forward in-band' + ('' if nb < BAR else ' REACHED: review before promoting'))
+            cumulative.append({'market': model, 'period': 'forward', **a, 'in_band_n': nb,
+                               **{f'band_{k}': v for k, v in b.items()}})
+        if len(ppd):
+            ppd = ppd.copy(); ppd['in_band'] = ppd.pick_price.map(in_band)
+            pa = _summ(ppd, f'{model} post-puck-drop (non-forward, not counted)')
+            pb = _summ(ppd[ppd.in_band], f'{model} post-puck-drop in-band (non-forward, not counted)')
+            cumulative.append({'market': model, 'period': 'post_puck_drop_non_forward', **pa,
+                               'in_band_n': int(pb.get('n') or 0),
+                               **{f'band_{k}': v for k, v in pb.items()}})
     # selection period (in-sample: seen before the models were chosen; never counted toward the bar)
     for model in ('points', 'saves', 'saves_bc'):
         p = os.path.join(SHADOW, f'{model}_oos_picks.csv')

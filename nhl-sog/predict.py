@@ -26,16 +26,23 @@ date=sys.argv[1]; TAG=sys.argv[2] if len(sys.argv)>2 else 'D'; W_BOOK=0.95
 h=open('models/CURRENT').read().strip(); meta=json.load(open(f'models/model_{h}.json')); m=lgb.Booster(model_file=f'models/model_{h}.txt'); k=meta['k']
 iso=f'{date[:4]}-{date[4:6]}-{date[6:]}'
 games=requests.get(f'https://api-web.nhle.com/v1/score/{iso}',timeout=30).json()['games']
-def gm(home):  # match ESPN home displayName to NHL game
+def gm(home, away=''):  # match ESPN teams to NHL game by (date, frozenset({team_a, team_b})) so neutral-site home/away flips never drop a game
+    def _pair_match(g, a, b):
+        hn, an = g['homeTeam']['name']['default'], g['awayTeam']['name']['default']
+        if not a or not b:
+            return hn in (a or b)
+        return (hn in a and an in b) or (hn in b and an in a)
     for g in games:
-        if g['homeTeam']['name']['default'] in home: return g
+        if _pair_match(g, home, away): return g
+    for g in games:
+        if g['homeTeam']['name']['default'] in (home or ''): return g
 import unicodedata
 norm=lambda x:re.sub(r'[^a-z]','',unicodedata.normalize('NFKD',x or '').encode('ascii','ignore').decode().lower())
 hist=load(); hist=hist[hist.gameDate<iso].reset_index(drop=True); rows=[]; lines=[]  # point-in-time cut (2026-10-17)
 MAIN=f'picks/{date}_{TAG}.csv'; DONE=set() if (OUT or RESCORE) else WN.existing_ids(MAIN)  # games already scored by an earlier pass
 kept_note=[]; win_note=[]
 for f in sorted(glob.glob(f'captures/*/*_{TAG}.json')):
-    d=json.load(open(f)); g=gm(d['home'])
+    d=json.load(open(f)); g=gm(d.get('home',''), d.get('away',''))
     if not g or g['startTimeUTC'][:10]!=d['start_utc'][:10] and g['startTimeUTC'][:16]!=d['start_utc'][:16]: continue
     if not d['start_utc'].startswith(iso) and pd.Timestamp(d['start_utc']).tz_convert('America/Los_Angeles').strftime('%Y%m%d')!=date: continue
     if int(g['id']) in DONE: kept_note.append(d['name']); continue
@@ -101,7 +108,7 @@ L['slot']=sl; L['opp_slot_ratio']=ratios; L['opp_slot_n_eff']=ns
 L['slot_veto']=np.where(L.opp_slot_ratio<0.92,'OVER',np.where(L.opp_slot_ratio>1.08,'UNDER',''))  # side vetoed
 L['pick']=np.where(L.ev_over>0,'OVER',np.where(L.ev_under>0,'UNDER',''))
 L.loc[L.pick==L.slot_veto,'pick']=''
-L['model_hash']=h
+L['model_hash']=f'{h}+blk' if iso>='2026-12-19' else h
 if OUT or (RESCORE and not WINDOW): out=OUT or MAIN; L.to_csv(out,index=False)
 else:
     kept,new=WN.merge_keep(MAIN,L,set(L.gameId.astype(int))); out=MAIN

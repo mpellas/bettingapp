@@ -84,6 +84,45 @@ for folder in ('challenger_v5', 'challenger_v6', 'points_test'):
     except Exception as e:
         say(False, f'{folder} pins: check failed ({type(e).__name__})')
 
+# 2b. unpinned pipeline file fingerprints (fetch.py, capture.py, grade.py, window_pass.sh)
+PIPELINE_FILES = ('fetch.py', 'capture.py', 'grade.py', 'window_pass.sh')
+FP_PATH = os.path.join(HERE, 'pipeline_fingerprints.json')
+
+
+def check_pipeline_fingerprints(persist=True):
+    cur = {}
+    for rel in PIPELINE_FILES:
+        p = os.path.join(ROOT, rel)
+        cur[rel] = hashlib.sha1(open(p, 'rb').read()).hexdigest() if os.path.exists(p) else None
+    now_utc = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+    prev = json.load(open(FP_PATH)) if os.path.exists(FP_PATH) else None
+    if prev is None:
+        rec = {'updated_utc': now_utc, 'current': cur, 'history': [{'utc': now_utc, 'event': 'baseline', 'current': cur}]}
+        if persist:
+            json.dump(rec, open(FP_PATH, 'w'), indent=2, sort_keys=True)
+        return True, f'Pipeline fingerprints: baseline recorded ({len(cur)}/{len(PIPELINE_FILES)} files)'
+    old = prev.get('current', {})
+    changes = {k: {'old': old.get(k), 'new': cur[k]} for k in PIPELINE_FILES if old.get(k) != cur[k]}
+    if changes:
+        hist = list(prev.get('history', []))
+        hist.append({'utc': now_utc, 'event': 'changed', 'changes': changes})
+        if persist:
+            json.dump({'updated_utc': now_utc, 'current': cur, 'history': hist}, open(FP_PATH, 'w'), indent=2, sort_keys=True)
+        summary = ', '.join(f'{k} ({(v["old"] or "none")[:8]}->{(v["new"] or "missing")[:8]})' for k, v in changes.items())
+        return False, f'Pipeline fingerprints: CHANGED {summary}'
+    if persist:
+        prev['checked_utc'] = now_utc
+        json.dump(prev, open(FP_PATH, 'w'), indent=2, sort_keys=True)
+    short = ', '.join(f'{k}:{cur[k][:7]}' for k in PIPELINE_FILES if cur[k])
+    return True, f'Pipeline fingerprints: OK ({len(PIPELINE_FILES)}/{len(PIPELINE_FILES)} unchanged · {short})'
+
+
+try:
+    ok_fp, msg_fp = check_pipeline_fingerprints(persist=not DRY)
+    say(ok_fp, msg_fp)
+except Exception as e:
+    say(False, f'Pipeline fingerprints: check failed ({type(e).__name__}: {e})')
+
 # 3. yesterday's grading
 G = None
 try:

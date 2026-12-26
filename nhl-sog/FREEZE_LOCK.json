@@ -9,7 +9,7 @@
   "challenger/common.py": "6268f108622be0737a46391963a94a17d1e250dc4a23b8363ea62189f6e78d53",
   "challenger/models/model_3386583f18.json": "eda2fba71b588a08824f7c36f08852c087c44212d149fe7a240db94f6dc4cb8a",
   "challenger/models/model_3386583f18.txt": "3386583f1887198deefbc4524026d83c7dd3a4ef33e255ca81e103f1f01b2b43",
-  "challenger/predict_challenger.py": "67104290e11942581333979155dbd66fd38144d4dd01189e8ea7ed29d047c5c0",
+  "challenger/predict_challenger.py": "9824075319d3baad216d2698594f34b8b3dd82f0561ac63dddda4b93a1620b31",
   "evidence.py": "f9b4c1d34e0ed1146c4941d18143a3e2a77b894fe8bc26ef8ba0f7da65c6db95",
   "evidence_extra.py": "3cc7cd4c059c490095c3f699f76b979623b8d18f686f4567f68bd6aff5cfd12b",
   "features.py": "72700c126f8bc655e546c2160ab9a7f0bbbce3139a5d0bead8af74d6b12641e4",
@@ -23,7 +23,7 @@
   "models/model_c3ab760178.txt": "c3ab760178f17ddb5d121d640239f87c24d001ad7e569640afcc3815b59c332e",
   "models_extra/backtest_results.json": "4785d23a4c8c09798e17afea630f2d9f4ab007048cfe36e2b784d4d0073c4348",
   "models_extra/common.py": "ebe53ba30b6aecb30fcc04ab9a339d14ed55f10e87a39fac154f48b5abbc96b7",
-  "models_extra/grade_shadow.py": "39c2db8b1bc0d05d51bdbe5ac9448842b9d93b54e1dcdf6ecf08b3be20d28b77",
+  "models_extra/grade_shadow.py": "f3fe4edc6b93f548cba2d8327250ca779348c479728b04bfe1c0b03c696bff61",
   "models_extra/models/points.json": "5872c10725d86022e9c001621ef8ec435be7cecb0de80edcef1f52ea2e2359ae",
   "models_extra/models/points.txt": "f7606bf1bbad7b5fc83adcf228f9a201c5388b6adea17698189d973d6eed50f5",
   "models_extra/models/points_wf_2023.json": "232dc95d39a36e5f36ead66235a842cad1f3109c3b0d0a499942aac98b4c46ba",
@@ -50,13 +50,13 @@
   "models_extra/models/saves_wf_2025.json": "852b3a5e9db2690c96e3877ee256b270f96032f02f56e534014ecc1fa76b8b76",
   "models_extra/models/saves_wf_2025.txt": "7de86b001594342579a8b4f03051f2a7f95786ed567376448eb6be24a1affb12",
   "models_extra/train_and_backtest.py": "36af260c204ef61a7db6df67d114c351b53f6ec31f9eb4973d9df70e1564b0fa",
-  "predict.py": "b47a36aa44bd1e39d1e4eb4705d5a08ebc0897a2734925fb0ac3cd1425ace662",
+  "predict.py": "c82487dc9109c28988cabc0c55c349e549f7f7ced48cf41a9a3675de3cd0cfe7",
   "recent_form.py": "c996b52ca094ae8c4099d9bd6c2260ae86d59678b2445d2af1370b25e0816d30",
   "role_check.py": "e3673e966d72e22d54847aab4ad809e673c8666e3fc5e76cc04a1d931a35507a",
   "shop_gate.py": "6cb0f11da6d8c348f261bd73d9fcddd2847902bc302b17f6e7759958bdda8eb6",
   "shrink.py": "da4608bcdae5e4af429b5a36588c180dbf23577cde7d7176acaeb5f12997ff74",
   "window.py": "a9a84c0908f46daac9fd663ed47044dc3999d4899dc9c2358a0e84ff2bf23332"
  },
- "locked_utc": "2026-12-19T04:25:46+00:00",
- "reason": "user-approved Dec 18 2026 8:22 PM PT: opponent shot-blocking adjustment added to the live champion mean (blocks_adj.py, models/blocks_adj.json, predict.py writes mu_raw + opp_blk_r20)"
+ "locked_utc": "2026-12-26T00:36:06+00:00",
+ "reason": "user-approved Dec 25 2026: audit amendments #4 (+blk label), #5 (challenger local freshness), #6 (neutral-site frozenset matching), #8 (grade_shadow post_puck_drop_non_forward)"
 }
