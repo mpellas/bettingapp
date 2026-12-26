@@ -55,6 +55,8 @@ if [ $FLIFF = 1 ]; then run fliff_prices 1 $PY fliff_prices.py "$DATE" "$POST"; 
 run majority_flags 0 $PY majority/majority_flags.py "$DATE" "$T"
 # 2026-12-19 (user-requested, display only): Novig price list for the 5+ of 7 sides in band -> picks/<date>_<HHMM>_novig.txt + novig/post_log.csv. Non-fatal; no pick/gate effect.
 run novig_post 0 $PY novig/novig_post.py "$DATE" "$T"
+# 2026-12-25 (user-approved, local only): decision-time Novig public quote snapshot -> novig/quotes_log.csv (gitignored). Non-fatal.
+run novig_quotes 0 $PY novig/capture_novig_quotes.py --league NHL --gamelines || true
 run novig_trader 0 $PY novig/trader.py trade "$DATE" "$T"   # Paper only; skips itself until data/secrets has a trading key
 # 2026-12-25 (user-approved, paper only): c3ab760178+cal1 recalibration sidecar -> sidecars/cal1/forward_picks.csv. Non-fatal; never changes official picks or gates.
 run cal1_paper 0 $PY sidecars/cal1/log_cal1.py "$DATE" "$T" || true
