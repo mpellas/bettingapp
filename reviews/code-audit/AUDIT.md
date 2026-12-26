@@ -1,10 +1,26 @@
 # Code and process audit (current)
 
-**As of:** Dec 25, 2026, `main` at `6c8f5ec9` plus this update (rechecked at 3:50 and 3:55 PM PT after the owner's fixes). The Dec 25 audit rechecks the Dec 20 open items, reviews the new freshness checks and the Dec 22–25 changes, and adds new findings. Dec 14 NFL items were not rechecked except where noted.
+**As of:** Dec 25, 2026, 6 PM PT, `main` at `6696ff12` plus this update. Git history was rewritten on Dec 25 to remove the Novig files, so commit IDs quoted below from before that (for example `2a37614f`, `7d1000fe`, `90bf6420`) no longer resolve. The repo now starts at Nov 11 with 44 commits.
 
 This is the only audit file. Each new audit replaces it, and earlier versions are in git history. Audits so far: Nov 11, Nov 20, Nov 22, Nov 28, Nov 29, Dec 14, Dec 20, Dec 25.
 
 Units are 1u flat at the captured price. "Range" means a game-clustered 95% bootstrap interval. Everything is paper except two small Novig orders on Dec 19 (off-list lines, logged privately).
+
+## Bottom line (Dec 25, 6 PM)
+- **Most open items are closed, and the fixes check out.** Verified in this update:
+  - the freeze lock (56 files, re-locked under a recorded amendment);
+  - the neutral-site matching;
+  - the `+blk` label;
+  - the challenger's freshness logic;
+  - the extra-model relabeling;
+  - the pipeline fingerprints;
+  - the rebuilt slates, kept apart from the forward ledger;
+  - the Novig history scrub.
+- **Three things still need action:**
+  1. The challenger's team data stops at Dec 15, and nothing refreshes it.
+  2. The `cal1` paper sidecar has no pre-registration or pins.
+  3. The NFL freshness check still isn't called.
+- **Expect one warning on the next health card:** "Pipeline fingerprints: CHANGED window_pass.sh". The baseline was recorded just before the `cal1` line was added. It's a true change, and it clears the following day.
 
 ## Bottom line (Dec 25)
 - **The plumbing is still sound.**
@@ -47,6 +63,35 @@ Units are 1u flat at the captured price. "Range" means a game-clustered 95% boot
 - **NFL capture is fixed.** NHL game coverage is better since Dec 8 but not complete.
 
 ## Open items, most serious first
+
+### Evening recheck, Dec 25 (commit `6696ff12`)
+| Item | Status | Notes |
+| --- | --- | --- |
+| Daily graded sync | Can't verify from the repo | It's in the runbook's morning step. Confirm the box routine runs it. |
+| One spread for all volumes | Paper sidecar `cal1` | See new item A. |
+| Pin gaps | Fixed | The health check fingerprints `fetch.py`, `capture.py`, `grade.py` and `window_pass.sh` and warns on any change. In this audit's dry run it flagged the `window_pass.sh` edit. |
+| Blocking label | Fixed for new passes | `predict.py` stamps `c3ab760178+blk` from Dec 19, and `grade.py` strips the suffix. Pass files from Dec 19–22 keep the old label. |
+| Challenger stale flag | Logic fixed; data stale | See new item B. |
+| Neutral-site games | Fixed | `predict.py` matches on both teams plus the date, with a home-only fallback. The puckline model swaps to the NHL's home team. Re-locked under `FREEZE_AMENDMENT_20261225.md`; `verify_freeze` passes. |
+| NFL freshness | Improved; not called | It now reads timestamps inside the files, but the NFL pass still doesn't run it. |
+| Extra-model picks after puck drop | Fixed | All 1,660 are labeled non-forward and left out of totals, so forward is now n = 0. Their records were negative: points −3.3%, saves −10.6%. |
+| Ungraded slates | 5 of 10 rebuilt | In `graded/rebuilt/`, separate from the forward ledger. 5 dates had no saved captures. Two rebuilt dates (Nov 8, Nov 15) used closing prices as the decision price, so they're fine for calibration but not for closing-line value or ROI. |
+| Novig files in history | Fixed | No longer reachable from `main`. Old clones must reset. Copies made before the rewrite can't be recalled. |
+
+**New items A–C:**
+- **A. `cal1` has no pre-registration or pins.**
+  - The sidecar logs forward probabilities on every pass, but there's no `PREREG.md` (start, size, pass rule) and no `FROZEN.sha1`.
+  - `params.json` can be refit at any time. A refit during the test would mix parameter sets in one forward record.
+  - The fit covers Oct 11–Dec 22, including rebuilt slates. Walk-forward log loss beats the champion by 0.00041 but is still 0.0018 worse than DK.
+  - It fixes the 3.5 line (error +3.07 → +0.75 pts) but worsens the 2.5 line (−1.29 → −2.22).
+  - It's a third shots paper test, while `IDEAS.md` allows two. That needs the owner's sign-off on record.
+  - Fix: freeze `params.json` and `log_cal1.py`, write a `PREREG.md`, add its pins to the health check, and add it to the decision queue.
+- **B. The challenger's team data is a week old.**
+  - `challenger/team_games.pkl` stops at Dec 15, and `challenger/fetch_team.py` isn't called by the window pass, the runbook or the freshness check.
+  - The challenger, one of the 7 tests, has been voting on week-old team data. The fixed flag will stay on until the refresh runs.
+  - Tested in this audit: `fetch_team.py` brought the file through Dec 22 (148 new team-games). The file was then restored.
+  - Fix: run it each morning after `fetch.py`.
+- **C. The health check now writes a file** (`ops/pipeline_fingerprints.json`), but its header still says read-only. Minor: update the header.
 
 ### New on Dec 25
 **Recheck, 3:55 PM PT (commit `6c8f5ec9`):**
@@ -201,6 +246,10 @@ Units are 1u flat at the captured price. "Range" means a game-clustered 95% boot
 | Dec 25 | `window_pass.sh` runs the freshness check as a fatal step before `predict` |
 | Dec 25 | `fetch.py` retries each game 3 times; misplaced `else` fixed |
 | Dec 25 | `ops/sync_graded_actuals.py` added (copies only `actual`; tested); listed in the runbook's morning step |
+| Dec 25 | Freeze amendment: `+blk` label, challenger local freshness, neutral-site matching, extra-model relabeling; lock re-written and verified |
+| Dec 25 | Pipeline fingerprints in the daily health check |
+| Dec 25 | 5 missing slates rebuilt into `graded/rebuilt/` (not forward) |
+| Dec 25 | Git history rewritten without the Novig files |
 
 ## Current results (paper)
 

@@ -62,7 +62,7 @@ Both use game-clustered standard errors.
 | 21 | Dec 20 | Arena scorer bias | Beyond the live model | −0.1% per SD; rink effects barely persist | Rejected |
 | 22 | Dec 20 | DK line movement, open to D | vs D price | +0.25 pts, not significant | Rejected (re-tested weekly) |
 | 23 | Dec 20 | Replace the 7-test vote with a 25/75 blend (25% model, 75% DK no-vig) | Calibrated Oct 17–Nov 22, tested Nov 23–Dec 19 | Log loss vs DK −0.0012 (−0.0021 to −0.0003); CLV of favored sides +0.22 pts. v6's forward window so far: +0.0022 (+0.0001 to +0.0040), worse than DK on 149 lines | Paper test (v6). Owner keeps the 7-test vote for the list |
-| 24 | Dec 20 | Recalibrate the mean: log E[shots] = 0.11 + 0.86 × log(mu) | Fit on halves | Second-half log loss −0.0011; stable across halves | Proposed: new version `c3ab760178+cal1`, needs a review and sign-off |
+| 24 | Dec 20 | Recalibrate the mean: log E[shots] = 0.11 + 0.86 × log(mu) | Fit on halves | Second-half log loss −0.0011; stable across halves | Paper sidecar since Dec 25 (`sidecars/cal1`, approved by the owner), the third shots test. Needs a `PREREG.md` and pins before its forward record counts |
 | 25 | Dec 20 | Near-fair price rule: bet only when the blend's edge is ≥ 1 pt at DK no-vig or better | Exploratory (4 thresholds, 2 calibrations) | +5.9% (+1.8% to +9.7%) on 2,560 sides | Proposed hypothesis; needs a pre-registered forward test with real Novig fills |
 | 26 | Dec 20 | Log every Novig quote, fill and close | Measures the price actually achievable, and adverse selection | n/a | Proposed |
 | 27 | Dec 20 | Quarter-Kelly sizing on the blended edge (caps: 1% per side, 2% per game, 5% per day) | n/a | n/a | Proposed, only after a forward test passes |
