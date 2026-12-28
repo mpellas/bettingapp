@@ -1,0 +1,53 @@
+{
+ "created_at_utc": "2026-11-30T22:03:11+00:00",
+ "created_at_pt": "2026-11-30T14:03:11-08:00",
+ "season": 2026,
+ "week": 12,
+ "champion_hash": "aa4d70b859",
+ "config_hash": "37b5a34d8c",
+ "code_version": "6ddb05f9",
+ "pregame_code_sha1": "40b08d1852",
+ "data_version": "3960aeb4",
+ "data_cutoff": "2026-11-25",
+ "dist_fit_before": "2026-09-09",
+ "mean_fit_before": "2026-11-05",
+ "lookback_games": 2,
+ "mode": "snapshot (D lines)",
+ "n_rows_built": 258,
+ "n_void_lines": 0,
+ "void_reasons": {},
+ "n_predictions": {
+  "pass_yds": 32,
+  "rush_yds": 97,
+  "rec_yds": 212
+ },
+ "d_lines_file": "data/lines/snap_2026_wk12_D.csv",
+ "d_lines_sha256": "1dbcd3204af1a80d7146382f67da193fa0582bb09a4e31411a93a75bc0c5357d",
+ "d_captured_at_utc": {
+  "401873079": "2026-11-25T21:54:43+00:00",
+  "401873080": "2026-11-26T14:41:36+00:00",
+  "401873081": "2026-11-26T14:41:36+00:00",
+  "401873082": "2026-11-26T22:14:18+00:00",
+  "401873083": "2026-11-27T16:54:47+00:00",
+  "401873084": "2026-11-29T14:48:12+00:00",
+  "401873085": "2026-11-29T14:48:12+00:00",
+  "401873086": "2026-11-29T22:08:41+00:00",
+  "401873087": "2026-11-29T14:48:12+00:00",
+  "401873088": "2026-11-29T14:48:12+00:00",
+  "401873089": "2026-11-29T14:48:12+00:00",
+  "401873090": "2026-11-29T14:48:12+00:00",
+  "401873091": "2026-11-29T17:56:13+00:00",
+  "401873092": "2026-11-29T17:56:13+00:00",
+  "401873093": "2026-11-29T17:56:13+00:00",
+  "401873094": "2026-11-30T22:02:47+00:00"
+ },
+ "n_with_line_D": 341,
+ "sha256_parquet": "16f078434740c6d4987c62bfedfc1effec28c39f92b1095d2214467b6d5c0be5",
+ "sha256_csv": "17c7c76687b7fab5efe4067106e8ea1eb0e2ed4fe0ce988180e16ac7426037a1",
+ "files": [
+  "data/predictions/2026_wk12/pregame_20261130T220311Z.parquet",
+  "data/predictions/2026_wk12/pregame_20261130T220311Z.csv"
+ ],
+ "void_report": "data/predictions/2026_wk12/pregame_20261130T220311Z_voids.csv",
+ "sha256_voids": "6b88b940936fba872cfea5d9b29db28ac588dd0b1b35afcac03f07efcb8608a4"
+}

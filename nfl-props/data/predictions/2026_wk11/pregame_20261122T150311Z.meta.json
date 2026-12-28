@@ -1,0 +1,53 @@
+{
+ "created_at_utc": "2026-11-22T15:03:11+00:00",
+ "created_at_pt": "2026-11-22T07:03:11-08:00",
+ "season": 2026,
+ "week": 11,
+ "champion_hash": "aa4d70b859",
+ "config_hash": "37b5a34d8c",
+ "code_version": "6ddb05f9",
+ "pregame_code_sha1": "40b08d1852",
+ "data_version": "e1a3ece1",
+ "data_cutoff": "2026-11-19",
+ "dist_fit_before": "2026-09-09",
+ "mean_fit_before": "2026-11-05",
+ "lookback_games": 2,
+ "mode": "snapshot (D lines)",
+ "n_rows_built": 185,
+ "n_void_lines": 24,
+ "void_reasons": {
+  "kickoff_moved: D captured 2026-11-22T07:02:02-08:00 for kickoff 2026-11-22T13:25:00-08:00, but actual kickoff is 2026-11-22T10:00:00-08:00 (< 3 h)": 22,
+  "no player row: player's last team (WAS) is not in this game": 2
+ },
+ "n_predictions": {
+  "pass_yds": 20,
+  "rush_yds": 69,
+  "rec_yds": 151
+ },
+ "d_lines_file": "data/lines/snap_2026_wk11_D.csv",
+ "d_lines_sha256": "419c5ff4f8ad03f69c6b703925ba8b46a4e5a5aa567c3a2dec74192c490c3e54",
+ "d_captured_at_utc": {
+  "401873066": "2026-11-19T22:14:05+00:00",
+  "401873067": "2026-11-22T14:51:50+00:00",
+  "401873068": "2026-11-22T14:51:50+00:00",
+  "401873069": "2026-11-22T15:02:02+00:00",
+  "401873070": "2026-11-22T14:51:50+00:00",
+  "401873071": "2026-11-22T14:51:50+00:00",
+  "401873072": "2026-11-22T14:51:50+00:00",
+  "401873073": "2026-11-22T14:51:50+00:00",
+  "401873074": "2026-11-22T15:02:02+00:00",
+  "401873075": "2026-11-22T15:02:02+00:00",
+  "401873076": "2026-11-22T14:51:50+00:00",
+  "401873077": "2026-11-22T15:02:02+00:00",
+  "401873078": "2026-11-22T15:02:02+00:00"
+ },
+ "n_with_line_D": 240,
+ "sha256_parquet": "6fd484c81a0cbc7cf46950f70b2c8bbee50b18bd200b4ca4946fa121dae2c985",
+ "sha256_csv": "d3d5f6449a605be0a7f27d14a84cae351bf86f110fe7f1a48109d38041cc1265",
+ "files": [
+  "data/predictions/2026_wk11/pregame_20261122T150311Z.parquet",
+  "data/predictions/2026_wk11/pregame_20261122T150311Z.csv"
+ ],
+ "void_report": "data/predictions/2026_wk11/pregame_20261122T150311Z_voids.csv",
+ "sha256_voids": "34ef4323d67ada5bb29470d1590926beab95f373f86f608cf9225fbf7a0564f3"
+}

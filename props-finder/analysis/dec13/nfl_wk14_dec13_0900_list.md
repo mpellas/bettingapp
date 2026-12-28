@@ -1,0 +1,1 @@
+NFL wk14 Sun price-shop pass 2026-12-13 08:54 PT. Pull raw/20261213T1654 (36 credits, 355 left). Builder v2 PASS: 0 -> FINAL CALL: NO BETS. Shadow modelled: 100 sides (68 DK, 32 Fliff) shadow_modelled_20261213_0900.csv sha1 10b16686c4ac6752750286541c79fbe64ef4b41a. Majority files: nfl-props/sidecars/evidence/majority/wk14_1000-1305-1325_*.

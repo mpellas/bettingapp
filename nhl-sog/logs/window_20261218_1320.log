@@ -1,0 +1,215 @@
+[2026-12-18 13:21:06 PT] window pass 20261218 tag 1320 (dry_run=0 fliff=1)
+[2026-12-18 13:21:06 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-12-07T00:20:36+00:00)
+[2026-12-18 13:21:07 PT] STEP predict: python3 predict.py 20261218 --window-only --hhmm 1320
+kept unchanged (already scored by an earlier pass): Chicago Blackhawks at Ottawa Senators
+window check at 13:21 PT
+  Montreal Canadiens at Buffalo Sabres: IN WINDOW (189 min to drop, D snapshot 189 min out)
+  Nashville Predators at New York Rangers: IN WINDOW (159 min to drop, D snapshot 159 min out)
+  Detroit Red Wings at Philadelphia Flyers: IN WINDOW (159 min to drop, D snapshot 159 min out)
+  Seattle Kraken at Pittsburgh Penguins: IN WINDOW (159 min to drop, D snapshot 159 min out)
+picks/20261218_D.csv merged: 4 game(s) written, 1 game(s) kept byte-identical
+picks/20261218_D_1320.csv 61 lines; 0 with blended EV>0
+               player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+         Dylan Larkin   2.5 -115  -120    0.495 2.922         0.546   -0.070    -0.079 F_top6+PP1           1.020               
+        Tage Thompson   3.5 +130  -175    0.406 3.237         0.402   -0.067    -0.066 F_top6+PP1           1.025               
+          Nick Suzuki   2.5 +135  -180    0.398 2.353         0.413   -0.062    -0.065 F_top6+PP1           1.020               
+          Josh Norris   1.5 +165  -230    0.351 1.258         0.355   -0.068    -0.070      F_3rd           0.993               
+        Rasmus Dahlin   2.5 +110  -150    0.442 2.645         0.484   -0.066    -0.074      D+PP1           0.987               
+          Noah Dobson   1.5 -195  +145    0.618 2.254         0.644   -0.063    -0.068          D           0.968               
+        Cole Caufield   2.5 -135  +100    0.535 2.603         0.474   -0.075    -0.063 F_top6+PP1           1.020               
+           Jack Quinn   2.5 -140  +105    0.545 2.588         0.470   -0.073    -0.059 F_top6+PP1           1.025               
+           Owen Power   1.5 +160  -220    0.359 1.253         0.354   -0.068    -0.067          D           0.953               
+            Josh Doan   1.5 -170  +125    0.586 2.120         0.612   -0.067    -0.072 F_top6+PP1           1.025               
+     Juraj Slafkovsky   2.5 +140  -190    0.389 2.132         0.357   -0.071    -0.065 F_top6+PP1           1.020               
+          Jiri Kulich   1.5 -115  -120    0.495 1.707         0.501   -0.074    -0.075     F_top6           1.029               
+          Lane Hutson   1.5 -135  +100    0.535 1.929         0.563   -0.067    -0.072      D+PP1           0.988               
+          Zach Benson   2.5 +135  -180    0.398 2.091         0.347   -0.070    -0.060 F_top6+PP1           1.025               
+       Steven Stamkos   2.5 +115  -150    0.437 2.412         0.428   -0.062    -0.060 F_top6+PP1           1.003               
+        Ryan O'Reilly   1.5 -120  -115    0.505 1.809         0.530   -0.072    -0.077 F_top6+PP1           1.003               
+           Roman Josi   2.5 -135  +100    0.535 3.057         0.574   -0.066    -0.073      D+PP1           1.056               
+   Vladimir Tarasenko   2.5 +135  -185    0.396 2.054         0.337   -0.076    -0.065 F_top6+PP1           1.041               
+       Mika Zibanejad   2.5 +115  -160    0.430 2.636         0.481   -0.069    -0.079 F_top6+PP1           1.041               
+          J.T. Miller   2.5 +130  -175    0.406 2.605         0.474   -0.059    -0.072 F_top6+PP1           1.041               
+Jonathan Marchessault   2.5 +140  -190    0.389 2.284         0.396   -0.066    -0.068 F_top6+PP1           1.003               
+       Filip Forsberg   2.5 -165  +120    0.578 3.264         0.615   -0.069    -0.076 F_top6+PP1           1.003               
+   Vladislav Gavrikov   1.5 -105  -130    0.475 1.438         0.416   -0.078    -0.067          D           1.014               
+             Adam Fox   1.5 -110  -120    0.490 1.938         0.566   -0.057    -0.072      D+PP1           1.019               
+          Ross Colton   1.5 -145  +105    0.548 1.703         0.500   -0.078    -0.069      F_4th           0.999               
+       Nils Hoglander   1.5 +115  -160    0.430 1.237         0.348   -0.083    -0.068      F_3rd           0.947               
+           Tye Kartye   1.5 -140  +100    0.538 1.810         0.531   -0.078    -0.076     F_top6           1.056               
+    Alexis Lafreniere   2.5 +100  -135    0.465 2.535         0.458   -0.070    -0.069 F_top6+PP1           1.041               
+       Mavrik Bourque   1.5 -155  +115    0.566 1.821         0.534   -0.071    -0.064     F_top6           0.999               
+          Will Cuylle   2.5 +105  -140    0.455 2.064         0.340   -0.078    -0.056     F_top6           1.056               
+         Shane Wright   1.5 +130  -175    0.406 1.334         0.381   -0.069    -0.064     F_top6           0.999               
+          Andrew Copp   1.5 -105  -130    0.475 1.479         0.430   -0.076    -0.068     F_top6           0.977               
+     Christian Dvorak   1.5 +105  -140    0.455 1.471         0.427   -0.069    -0.064     F_top6           0.972               
+     Viktor Arvidsson   2.5 +120  -160    0.425 2.168         0.366   -0.072    -0.061 F_top6+PP1           0.976               
+       Travis Konecny   1.5 -185  +135    0.604 2.266         0.647   -0.066    -0.074 F_top6+PP1           0.961               
+       Alex DeBrincat   3.5 +110  -150    0.442 2.966         0.345   -0.081    -0.063 F_top6+PP1           0.976               
+         Owen Tippett   2.5 +120  -160    0.425 2.323         0.406   -0.068    -0.064     F_top6           0.972               
+        Moritz Seider   1.5 -135  +100    0.535 1.959         0.571   -0.066    -0.073      D+PP1           0.949               
+        Trevor Zegras   1.5 -145  +110    0.554 1.858         0.544   -0.065    -0.063 F_top6+PP1           0.961               
+        Lucas Raymond   2.5 +140  -185    0.391 1.952         0.311   -0.071    -0.055 F_top6+PP1           0.976               
+       Jamie Drysdale   1.5 +130  -175    0.406 1.353         0.388   -0.068    -0.065      D+PP1           0.959               
+       Tyson Foerster   1.5 -175  +130    0.594 1.943         0.567   -0.069    -0.063     F_top6           0.972               
+       Matvei Michkov   1.5 -185  +135    0.604 1.764         0.517   -0.076    -0.059 F_top6+PP1           0.961               
+        Emmitt Finnie   1.5 -115  -115    0.500 1.572         0.460   -0.069    -0.061 F_top6+PP1           0.976               
+       Porter Martone   1.5 -135  +100    0.535 1.519         0.443   -0.077    -0.060      F_3rd           0.971               
+        Sidney Crosby   2.5 +125  -165    0.416 2.549         0.461   -0.058    -0.066 F_top6+PP1           1.047               
+        Evgeni Malkin   2.5 +125  -170    0.414 2.320         0.405   -0.070    -0.068 F_top6+PP1           1.047               
+        Jordan Eberle   1.5 -145  +105    0.548 1.688         0.495   -0.078    -0.068     F_top6           1.000               
+        Erik Karlsson   2.5 +100  -140    0.462 2.487         0.446   -0.079    -0.076      D+PP1           1.071               
+           Bryan Rust   2.5 +105  -145    0.452 2.313         0.403   -0.079    -0.070 F_top6+PP1           1.047               
+  Chandler Stephenson   0.5 -165  +125    0.584 1.023         0.632   -0.059    -0.068     F_top6           1.000               
+         Jared McCann   2.5 +120  -165    0.422 2.323         0.406   -0.073    -0.070 F_top6+PP1           1.004               
+      Brandon Montour   2.5 +135  -185    0.396 2.148         0.361   -0.073    -0.067      D+PP1           0.996               
+           Vince Dunn   1.5 -135  +100    0.535 1.702         0.499   -0.072    -0.066          D           0.983               
+          Tommy Novak   1.5 -170  +125    0.586 1.769         0.519   -0.074    -0.061     F_top6           1.051               
+          Kaapo Kakko   1.5 +115  -155    0.434 1.330         0.380   -0.074    -0.064 F_top6+PP1           1.004               
+        Matty Beniers   1.5 -155  +115    0.566 1.757         0.515   -0.072    -0.062 F_top6+PP1           1.004               
+         Bobby McMann   2.5 +130  -180    0.404 2.084         0.345   -0.079    -0.068     F_top6           1.000               
+     Rutger McGroarty   1.5 -105  -125    0.480 1.304         0.371   -0.074    -0.054      F_4th           1.078               
+         Matthew Wood   1.5 +135  -180    0.398 1.415         0.409   -0.063    -0.065      F_3rd           1.032               
+           Ben Kindel   2.5 -110  -125    0.485 2.086         0.345   -0.087    -0.061     F_top6           1.051               
+[2026-12-18 13:21:13 PT] STEP challenger: python3 challenger/predict_challenger.py 20261218 --window-only --picks picks/20261218_D_1320.csv
+/home/claude/bettingapp/nhl-sog/challenger/shadow/20261218_D_3386583f18.csv merged: 4 game(s) written, 0 kept byte-identical
+/home/claude/bettingapp/nhl-sog/challenger/shadow/20261218_D_3386583f18_1320.csv 61 lines; skipped []  ; STALE INPUTS
+[2026-12-18 13:21:21 PT] STEP challenger_v5: python3 challenger_v5/score_v5.py 20261218 1320
+challenger v5 20261218_1320: 61 new lines, 4 games; moneyline found for 61; all before puck drop: True
+[2026-12-18 13:21:22 PT] STEP shop_gate: python3 shop_gate.py 20261218 D_1320
+picks/20261218_D_1320_GATE.csv 61 lines; 2 vetoed; 0 leans; 59 pass veto; 0 DK-listable
+        player                                     game  line       slot ev_base ev_now pp_base pp_now  pick                                         shop_veto
+Porter Martone Detroit Red Wings at Philadelphia Flyers   1.5      F_3rd      f4     f4     pp1    pp1   NaN role changed (mixed: history F_3rd, today f4/pp1)
+  Jared McCann    Seattle Kraken at Pittsburgh Penguins   2.5 F_top6+PP1      f1     f1     pp1    pp1   NaN                                               gtd
+role_change: {'demotion': 4, 'promotion': 4, 'mixed': 1}
+               player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                                                 role_reason
+Jonathan Marchessault   2.5 F_top6+PP1     f3    pp1   NaN            True            False                             lineup: below recent top-6, today f3; role changed (demotion: history F_top6+PP1, today f3/pp1)
+       Nils Hoglander   1.5      F_3rd     f2    pp2   NaN           False             True                                                                       role changed (promotion: history F_3rd, today f2/pp2)
+          Andrew Copp   1.5     F_top6     f2    pp1   NaN           False             True                                                                      role changed (promotion: history F_top6, today f2/pp1)
+       Travis Konecny   1.5 F_top6+PP1     f4    pp2   NaN            True            False lineup: below recent top-6, today f4; lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f4/pp2)
+       Tyson Foerster   1.5     F_top6     f3    pp2   NaN            True            False                                 lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+        Emmitt Finnie   1.5 F_top6+PP1     f1    pp2   NaN            True            False                                       lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f1/pp2)
+       Porter Martone   1.5      F_3rd     f4    pp1   NaN            True             True                                                                           role changed (mixed: history F_3rd, today f4/pp1)
+     Rutger McGroarty   1.5      F_4th     f2    pp2   NaN           False             True                                                                       role changed (promotion: history F_4th, today f2/pp2)
+           Ben Kindel   2.5     F_top6     f2    pp1   NaN           False             True                                                                      role changed (promotion: history F_top6, today f2/pp1)
+[2026-12-18 13:21:30 PT] STEP recent_form: python3 recent_form.py picks/20261218_D_1320.csv
+                   player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0            Dylan Larkin   2.5    0.495      3.302          0.641              True           0.359              False
+1           Tage Thompson   3.5    0.406      2.246          0.190             False           0.810               True
+2             Nick Suzuki   2.5    0.398      2.294          0.402              True           0.598              False
+3             Josh Norris   1.5    0.351      1.054          0.284             False           0.716               True
+4           Rasmus Dahlin   2.5    0.442      2.083          0.346             False           0.654               True
+5             Noah Dobson   1.5    0.618      2.537          0.720              True           0.280              False
+6           Cole Caufield   2.5    0.535      1.626          0.223             False           0.777               True
+7              Jack Quinn   2.5    0.545      3.540          0.686              True           0.314              False
+8              Owen Power   1.5    0.359      1.391          0.405              True           0.595              False
+9               Josh Doan   1.5    0.586      2.864          0.780              True           0.220              False
+10       Juraj Slafkovsky   2.5    0.389      2.847          0.542              True           0.458              False
+11            Jiri Kulich   1.5    0.495      1.938          0.577              True           0.423              False
+12            Lane Hutson   1.5    0.535      2.221          0.651              True           0.349              False
+13            Zach Benson   2.5    0.398      2.674          0.500              True           0.500              False
+14         Steven Stamkos   2.5    0.437      2.332          0.412             False           0.588               True
+15          Ryan O'Reilly   1.5    0.505      1.748          0.521              True           0.479              False
+16             Roman Josi   2.5    0.535      3.380          0.656              True           0.344              False
+17     Vladimir Tarasenko   2.5    0.396      1.840          0.280             False           0.720               True
+18         Mika Zibanejad   2.5    0.430      2.178          0.371             False           0.629               True
+19            J.T. Miller   2.5    0.406      2.256          0.392             False           0.608               True
+20  Jonathan Marchessault   2.5    0.389      2.532          0.464              True           0.536              False
+21         Filip Forsberg   2.5    0.578      3.512          0.681              True           0.319              False
+22     Vladislav Gavrikov   1.5    0.475      1.405          0.410             False           0.590               True
+23               Adam Fox   1.5    0.490      1.322          0.381             False           0.619               True
+24            Ross Colton   1.5    0.548      1.821          0.543             False           0.457               True
+25         Nils Hoglander   1.5    0.430      1.050          0.283             False           0.717               True
+26             Tye Kartye   1.5    0.538      2.104          0.621              True           0.379              False
+27      Alexis Lafreniere   2.5    0.465      2.834          0.539              True           0.461              False
+28         Mavrik Bourque   1.5    0.566      2.568          0.726              True           0.274              False
+29            Will Cuylle   2.5    0.455      2.551          0.469              True           0.531              False
+30           Shane Wright   1.5    0.406      0.821          0.199             False           0.801               True
+31            Andrew Copp   1.5    0.475      1.914          0.570              True           0.430              False
+32       Christian Dvorak   1.5    0.455      1.608          0.478              True           0.522              False
+33       Viktor Arvidsson   2.5    0.425      2.380          0.425              True           0.575              False
+34         Travis Konecny   1.5    0.604      2.340          0.678              True           0.322              False
+35         Alex DeBrincat   3.5    0.442      3.850          0.537              True           0.463              False
+36           Owen Tippett   2.5    0.425      2.502          0.457              True           0.543              False
+37          Moritz Seider   1.5    0.535      3.128          0.819              True           0.181              False
+38          Trevor Zegras   1.5    0.554      1.397          0.407             False           0.593               True
+39          Lucas Raymond   2.5    0.391      1.973          0.316             False           0.684               True
+40         Jamie Drysdale   1.5    0.406      1.553          0.460              True           0.540              False
+41         Tyson Foerster   1.5    0.594      2.325          0.675              True           0.325              False
+42         Matvei Michkov   1.5    0.604      1.974          0.587             False           0.413               True
+43          Emmitt Finnie   1.5    0.500      1.451          0.426             False           0.574               True
+44         Porter Martone   1.5    0.535      1.821          0.543              True           0.457              False
+45          Sidney Crosby   2.5    0.416      2.399          0.430              True           0.570              False
+46          Evgeni Malkin   2.5    0.414      2.573          0.475              True           0.525              False
+47          Jordan Eberle   1.5    0.548      1.389          0.404             False           0.596               True
+48          Erik Karlsson   2.5    0.462      1.970          0.315             False           0.685               True
+49             Bryan Rust   2.5    0.452      1.826          0.276             False           0.724               True
+50    Chandler Stephenson   0.5    0.584      0.470          0.375             False           0.625               True
+51           Jared McCann   2.5    0.422      2.606          0.483              True           0.517              False
+52        Brandon Montour   2.5    0.396      1.598          0.216             False           0.784               True
+53             Vince Dunn   1.5    0.535      1.652          0.492             False           0.508               True
+54            Tommy Novak   1.5    0.586      2.141          0.631              True           0.369              False
+55            Kaapo Kakko   1.5    0.434      1.141          0.316             False           0.684               True
+56          Matty Beniers   1.5    0.566      2.057          0.609              True           0.391              False
+57           Bobby McMann   2.5    0.404      2.115          0.354             False           0.646               True
+58       Rutger McGroarty   1.5    0.480      1.195          0.336             False           0.664               True
+59           Matthew Wood   1.5    0.398      1.309          0.377             False           0.623               True
+60             Ben Kindel   2.5    0.485      2.301          0.404             False           0.596               True
+[2026-12-18 13:21:30 PT] STEP build_sheet: python3 build_sheet.py picks/20261218_D_1320.csv picks/20261218_D_1320_GATE.csv sheets/20261218_D_1320_picks.xlsx --post picks/20261218_1320_post.txt
+post text -> picks/20261218_1320_post.txt
+                player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+13       Cole Caufield  UNDER   2.5            114    0.526    0.465     0.777  Fliff check     
+35  Vladimir Tarasenko  UNDER   2.5           -154    0.663    0.604     0.720  Fliff check     
+45  Vladislav Gavrikov  UNDER   1.5           -111    0.584    0.525     0.590  Fliff check     
+79       Lucas Raymond  UNDER   2.5           -158    0.689    0.609     0.684  Fliff check     
+85      Matvei Michkov  UNDER   1.5            150    0.483    0.396     0.413  Fliff check     
+status
+Skipped        117
+Fliff check      5
+[2026-12-18 13:21:43 PT] STEP fliff_prices: python3 fliff_prices.py 20261218 picks/20261218_1320_post.txt
+Fliff prices, NHL shots on goal, 20261218 (1:21 PM PT):
+- Cole Caufield UNDER 2.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Vladimir Tarasenko UNDER 2.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Vladislav Gavrikov UNDER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Lucas Raymond UNDER 2.5: Fliff -195, worse than shop-at -158 (DK -185)
+- Matvei Michkov UNDER 1.5: Fliff +125, worse than shop-at +150 (DK +135)
+Credits: 3 of 10 used today; 317 remaining on the account.  csv -> ./fliff_prices/20261218_1321.csv
+[2026-12-18 13:21:44 PT] STEP majority_flags: python3 majority/majority_flags.py 20261218 1320
+Majority list 20261218_1320: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from 2026-12-07.
+
+5 or more of 7: 10 sides
+- Jamie Drysdale (PHI) UNDER 1.5, Detroit Red Wings at Philadelphia Flyers, 5 of 7, DK -175 [CLEAN]
+- Porter Martone (PHI) UNDER 1.5, Detroit Red Wings at Philadelphia Flyers, 5 of 7, DK +100 [flags: MODEL_AHEAD]
+- Dylan Larkin (MTL) OVER 2.5, Montreal Canadiens at Buffalo Sabres, 5 of 7, DK -115 [flags: O25(F), HOT]
+- Josh Doan (BUF) OVER 1.5, Montreal Canadiens at Buffalo Sabres, 5 of 7, DK -170 [flags: HOT]
+- Rasmus Dahlin (BUF) OVER 2.5, Montreal Canadiens at Buffalo Sabres, 5 of 7, DK +110 [flags: O25(D), MODEL_AHEAD]
+- Roman Josi (NSH) OVER 2.5, Nashville Predators at New York Rangers, 6 of 7, DK -135 [flags: O25(D), HOT, GAME4]
+- J.T. Miller (NYR) OVER 2.5, Nashville Predators at New York Rangers, 5 of 7, DK +130 [flags: O25(F), MODEL_AHEAD, GAME4]
+- Mika Zibanejad (NYR) OVER 2.5, Nashville Predators at New York Rangers, 5 of 7, DK +115 [flags: O25(F), MODEL_AHEAD, GAME4]
+- Nils Hoglander (NSH) UNDER 1.5, Nashville Predators at New York Rangers, 5 of 7, DK -160 [flags: HOT, GAME4]
+- Erik Karlsson (PIT) UNDER 2.5, Seattle Kraken at Pittsburgh Penguins, 5 of 7, DK -140 [flags: HOT]
+
+4 of 7 (logged only, not a lean): 19 sides
+- Christian Dvorak (PHI) UNDER 1.5, Detroit Red Wings at Philadelphia Flyers, 4 of 7, DK -140 [4 of 7: logged only, not a lean]
+- Matvei Michkov (PHI) UNDER 1.5, Detroit Red Wings at Philadelphia Flyers, 4 of 7, DK +135 [4 of 7: logged only, not a lean]
+- Moritz Seider (DET) OVER 1.5, Detroit Red Wings at Philadelphia Flyers, 4 of 7, DK -135 [flags: HOT; 4 of 7: logged only, not a lean]
+- Trevor Zegras (PHI) UNDER 1.5, Detroit Red Wings at Philadelphia Flyers, 4 of 7, DK +110 [4 of 7: logged only, not a lean]
+- Nick Suzuki (MTL) OVER 2.5, Montreal Canadiens at Buffalo Sabres, 4 of 7, DK +135 [flags: O25(F); 4 of 7: logged only, not a lean]
+- Tage Thompson (BUF) OVER 3.5, Montreal Canadiens at Buffalo Sabres, 4 of 7, DK +130 [flags: MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Alexis Lafreniere (NYR) UNDER 2.5, Nashville Predators at New York Rangers, 4 of 7, DK -135 [flags: GAME4; 4 of 7: logged only, not a lean]
+- Filip Forsberg (NSH) OVER 2.5, Nashville Predators at New York Rangers, 4 of 7, DK -165 [flags: O25(F), HOT, GAME4; 4 of 7: logged only, not a lean]
+- Ross Colton (NSH) UNDER 1.5, Nashville Predators at New York Rangers, 4 of 7, DK +105 [flags: GAME4; 4 of 7: logged only, not a lean]
+- Ryan O'Reilly (NSH) UNDER 1.5, Nashville Predators at New York Rangers, 4 of 7, DK -115 [flags: GAME4; 4 of 7: logged only, not a lean]
+- Bryan Rust (PIT) UNDER 2.5, Seattle Kraken at Pittsburgh Penguins, 4 of 7, DK -145 [flags: HOT; 4 of 7: logged only, not a lean]
+- Jordan Eberle (SEA) UNDER 1.5, Seattle Kraken at Pittsburgh Penguins, 4 of 7, DK +105 [4 of 7: logged only, not a lean]
+- Kaapo Kakko (SEA) UNDER 1.5, Seattle Kraken at Pittsburgh Penguins, 4 of 7, DK -155 [4 of 7: logged only, not a lean]
+- Matthew Wood (SEA) OVER 1.5, Seattle Kraken at Pittsburgh Penguins, 4 of 7, DK +135 [4 of 7: logged only, not a lean]
+- Matty Beniers (SEA) UNDER 1.5, Seattle Kraken at Pittsburgh Penguins, 4 of 7, DK +115 [flags: MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Rutger McGroarty (PIT) UNDER 1.5, Seattle Kraken at Pittsburgh Penguins, 4 of 7, DK -125 [4 of 7: logged only, not a lean]
+- Sidney Crosby (PIT) OVER 2.5, Seattle Kraken at Pittsburgh Penguins, 4 of 7, DK +125 [flags: O25(F); 4 of 7: logged only, not a lean]
+- Tommy Novak (PIT) UNDER 1.5, Seattle Kraken at Pittsburgh Penguins, 4 of 7, DK +125 [flags: MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Vince Dunn (SEA) UNDER 1.5, Seattle Kraken at Pittsburgh Penguins, 4 of 7, DK +100 [4 of 7: logged only, not a lean]
+
+[wrote /home/claude/bettingapp/nhl-sog/picks/20261218_1320_majority_flags.txt; logged to /home/claude/bettingapp/nhl-sog/majority/flags_log.csv]
+[2026-12-18 13:21:45 PT] DONE: picks picks/20261218_D_1320.csv, gate picks/20261218_D_1320_GATE.csv, sheet sheets/20261218_D_1320_picks.xlsx, post picks/20261218_1320_post.txt

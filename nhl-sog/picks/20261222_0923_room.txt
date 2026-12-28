@@ -1,0 +1,34 @@
+NHL shots pass started 9:23 AM PT.
+
+Hold about 10 minutes for the testers' cross-check before betting.
+
+NHL shots on goal, Tue Dec 22 line-capture pass (run 9:23–9:27 AM PT, list 20261222_0923). No games were scored this pass. Paper only.
+
+GAP CHECK FAILED: shots differ from the official boxscore for 5 completed games (104 completed games checked, 5 problems), after a refetch and recheck. Dec 18, Pittsburgh Penguins vs Seattle Kraken (game 2026020563): Bryan Rust and Sidney Crosby. Dec 19, Minnesota Wild vs Montreal Canadiens (game 2026020573): Ryan Hartman and Quinn Hughes. Dec 20, Chicago Blackhawks vs Ottawa Senators (game 2026020577): Alex Vlasic. Dec 20, Buffalo Sabres vs Los Angeles Kings (game 2026020579): Erik Haula and Brandt Clarke. Dec 20, Anaheim Ducks vs Edmonton Oilers (game 2026020583): A.J. Greer. The stored rows were not refreshed. Game logs are fresh through yesterday (2026-12-21). Model freeze c3ab760178 verified (56 files). shadow/gamelog.py failed (KeyError 'data'), so the shadow game-log cache is still from Dec 15. Close snapshot missing from yesterday: Washington Capitals at Toronto Maple Leafs (11:00 AM PT, no in-window snapshot); those sides get no CLV.
+
+Today's slate (11 games), none scored yet because no D snapshot is in our captures. The D snapshot is taken 150–210 minutes before puck drop:
+- St. Louis Blues at Tampa Bay Lightning, Boston Bruins at New York Islanders, New Jersey Devils at New York Rangers, Buffalo Sabres at Pittsburgh Penguins, Montreal Canadiens at Columbus Blue Jackets, Toronto Maple Leafs at Detroit Red Wings (all 4:00 PM PT)
+- Winnipeg Jets at Nashville Predators, Calgary Flames at Dallas Stars, Los Angeles Kings at Minnesota Wild (all 5:00 PM PT)
+- Vegas Golden Knights at Anaheim Ducks (6:30 PM PT)
+- San Jose Sharks at Seattle Kraken (6:40 PM PT)
+The first D snapshots are due around 12:30 PM PT. No earlier pass today scored any of these games. Challenger shadow 3386583f18 was not written because there is no saved D file to score or backfill.
+
+DraftKings list: none. No side was scored, so none is DK-listable.
+Fliff check: none.
+
+Both official lists are empty, so there are no bets this pass. No spreadsheet was built (no picks file), and no Fliff price pull was made, 0 credits used (0 of 10 used today). Lineup, stale-lineup and role vetoes skipped 0 sides, because no sides were scored.
+
+Champion leans: unavailable
+
+5 of 7 or better: no sides were scored this pass, so no side reached 5 of 7. This is not a scoring failure; the D snapshots are not due yet.
+Flags: flags unavailable
+
+Blended probability (25/75 audit blend, reference only, not bets): unavailable
+
+Game totals (reference only, not bets):
+No pass file picks/20261222_D_0923.csv.
+DK = DraftKings total via ESPN (market reference; Novig game totals are not captured). Display only, never changes the card.
+
+Files: picks/20261222_0923_totals.txt. No picks csv, gate csv, sheet, or post file, because predict.py found no lines to score.
+
+Paper only.

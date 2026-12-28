@@ -1,0 +1,8 @@
+# Frozen pregame total-saves scorer, 2026-12-05 PT. Scorer, grader, shared lib and rules are pinned.
+# It reuses (does not copy) the frozen models in models_extra/models/saves.{txt,json} and the pinned code in
+# train_and_backtest.py / grade_shadow.py / common.py, all under verify_freeze.py. score_today.py refuses on a mismatch.
+# Check: sha1sum -c FROZEN.sha1
+d30781b25b2dc3c2a12e7f45b0aa5053e0dd9342  score_today.py
+c8afc045e236c5e6003a0d8e0992fd53e90d60f2  grade.py
+3e75710773daa69742e6e08486510a07e83a5d8b  sv_lib.py
+800ac6ebaadabf8ab39746132a1f6ab302f8f715  RULES.md

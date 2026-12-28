@@ -1,0 +1,54 @@
+{
+ "created_at_utc": "2026-12-10T22:01:24+00:00",
+ "created_at_pt": "2026-12-10T14:01:24-08:00",
+ "season": 2026,
+ "week": 14,
+ "champion_hash": "aa4d70b859",
+ "config_hash": "37b5a34d8c",
+ "code_version": "6ddb05f9",
+ "pregame_code_sha1": "40b08d1852",
+ "data_version": "bff32983",
+ "data_cutoff": "2026-12-10",
+ "dist_fit_before": "2026-09-09",
+ "mean_fit_before": "2026-12-03",
+ "lookback_games": 2,
+ "mode": "snapshot (D lines)",
+ "n_rows_built": 197,
+ "n_void_lines": 1,
+ "void_reasons": {
+  "no player row: player's last team (SF) is not in this game": 1
+ },
+ "n_predictions": {
+  "pass_yds": 29,
+  "rush_yds": 72,
+  "rec_yds": 161
+ },
+ "d_lines_file": "data/lines/snap_2026_wk14_D.csv",
+ "d_lines_sha256": "38710f13a73c99384e0c2873eb2ef44e6d5a2806cbcc15366ae929ca9f0a7b44",
+ "d_captured_at_utc": {
+  "401873109": "2026-12-10T22:00:58+00:00",
+  "401873110": "2026-12-10T22:00:58+00:00",
+  "401873111": "2026-12-10T22:00:58+00:00",
+  "401873112": "2026-12-10T22:00:58+00:00",
+  "401873113": "2026-12-10T22:00:58+00:00",
+  "401873114": "2026-12-10T22:00:58+00:00",
+  "401873115": "2026-12-10T22:00:58+00:00",
+  "401873116": "2026-12-10T22:00:58+00:00",
+  "401873117": "2026-12-10T22:00:58+00:00",
+  "401873118": "2026-12-10T22:00:58+00:00",
+  "401873119": "2026-12-10T22:00:58+00:00",
+  "401873120": "2026-12-10T22:00:58+00:00",
+  "401873121": "2026-12-10T22:00:58+00:00",
+  "401873122": "2026-12-10T22:00:58+00:00",
+  "401873123": "2026-12-10T22:00:58+00:00"
+ },
+ "n_with_line_D": 262,
+ "sha256_parquet": "baa62682d60c7c7b7408d24e3eac8f8abd05f7f1f5d49ff771c71ed9d4b4886f",
+ "sha256_csv": "c4e4a29b5743f26a98d314ffc4def97fd741a7ded75590437aba37c895f070a5",
+ "files": [
+  "data/predictions/2026_wk14/pregame_20261210T220124Z.parquet",
+  "data/predictions/2026_wk14/pregame_20261210T220124Z.csv"
+ ],
+ "void_report": "data/predictions/2026_wk14/pregame_20261210T220124Z_voids.csv",
+ "sha256_voids": "a42c299576a62136f5626be97eb74d81c44223dd610b841ef390e1876722f479"
+}

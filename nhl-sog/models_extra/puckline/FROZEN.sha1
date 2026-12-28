@@ -1,0 +1,7 @@
+# Frozen puckline model, 2026-12-04. Trained ONLY on seasons 2021-2025 (all games before 2026-11-23); same files as
+# models_extra/models/puckline_home.txt / puckline_away.txt / puckline.json (pinned by FREEZE_LOCK.json), copied here.
+# n_est home 152, away 50. RULES.md is pinned too. Check: sha1sum -c FROZEN.sha1 (score_today.py does this and refuses on mismatch).
+d8e2ba2bdf880f5cfecc2d67cbe1827cb0c30984  puckline_home.txt
+45dcb6b201b453bea6cdd3f8ade2b727a6195511  puckline_away.txt
+b4e5c9a76bc48b85abcd3647ea191a202efa48ef  features.json
+90494fee977269b877d774a91a0eadf7ca086c02  RULES.md

@@ -1,0 +1,88 @@
+[2026-12-18 07:05:40 PT] window pass 20261218 tag 0705 (dry_run=0 fliff=1)
+[2026-12-18 07:05:40 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-12-07T00:20:36+00:00)
+[2026-12-18 07:05:40 PT] STEP predict: python3 predict.py 20261218 --window-only --hhmm 0705
+window check at 07:05 PT
+  Chicago Blackhawks at Ottawa Senators: IN WINDOW (174 min to drop, D snapshot 175 min out)
+picks/20261218_D.csv merged: 1 game(s) written, 0 game(s) kept byte-identical
+picks/20261218_D_0705.csv 15 lines; 0 with blended EV>0
+           player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+    Claude Giroux   1.5 -115  -120    0.495 1.946         0.568   -0.068    -0.081     F_top6           1.061               
+   Tyler Bertuzzi   1.5 -135  +100    0.535 1.766         0.518   -0.071    -0.068 F_top6+PP1           0.932               
+      Ryan Donato   1.5 +130  -175    0.406 1.721         0.505   -0.055    -0.074      F_3rd           0.984               
+    Thomas Chabot   1.5 -130  -105    0.525 1.921         0.561   -0.069    -0.075          D           1.044               
+  Drake Batherson   1.5 -190  +140    0.611 2.254         0.644   -0.064    -0.071 F_top6+PP1           1.057               
+     Dylan Cozens   2.5 +140  -190    0.389 2.363         0.416   -0.064    -0.069 F_top6+PP1           1.057               
+      Shane Pinto   1.5 -175  +130    0.594 2.239         0.640   -0.063    -0.072     F_top6           1.061               
+Fabian Zetterlund   1.5 -115  -115    0.500 1.612         0.472   -0.068    -0.063      F_3rd           1.006               
+      Tim Stutzle   2.5 +140  -185    0.391 2.518         0.453   -0.054    -0.066 F_top6+PP1           1.057               
+   Jake Sanderson   1.5 -180  +135    0.602 1.998         0.582   -0.066    -0.062      D+PP1           1.049               
+      Ridly Greig   1.5 -150  +110    0.558 1.483         0.431   -0.081    -0.057     F_top6           1.061               
+      Frank Nazar   1.5 -160  +120    0.575 1.956         0.571   -0.066    -0.065 F_top6+PP1           0.932               
+       Sam Rinzel   1.5 +105  -145    0.452 1.779         0.522   -0.067    -0.080      D+PP1           0.928               
+  Roman Kantserov   1.5 +100  -135    0.465 1.669         0.489   -0.067    -0.071 F_top6+PP1           0.932               
+   Anton Frondell   2.5 +145  -195    0.382 1.938         0.307   -0.074    -0.059 F_top6+PP1           0.932               
+[2026-12-18 07:05:46 PT] STEP challenger: python3 challenger/predict_challenger.py 20261218 --window-only --picks picks/20261218_D_0705.csv
+/workspace/nhl-sog/challenger/shadow/20261218_D_3386583f18.csv merged: 1 game(s) written, 0 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261218_D_3386583f18_0705.csv 15 lines; skipped []  ; STALE INPUTS
+[2026-12-18 07:05:55 PT] STEP shop_gate: python3 shop_gate.py 20261218 D_0705
+picks/20261218_D_0705_GATE.csv 15 lines; 1 vetoed; 0 leans; 14 pass veto; 0 DK-listable
+     player                                  game  line   slot ev_base ev_now pp_base pp_now  pick                                                                                shop_veto
+Ridly Greig Chicago Blackhawks at Ottawa Senators   1.5 F_top6      f3     f3     pp1    pp1   NaN lineup: below recent top-6, today f3; role changed (mixed: history F_top6, today f3/pp1)
+role_change: {'demotion': 2, 'promotion': 2, 'mixed': 1}
+           player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                 role_reason
+    Claude Giroux   1.5     F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+      Ryan Donato   1.5      F_3rd     f2    pp2   NaN           False             True                                       role changed (promotion: history F_3rd, today f2/pp2)
+     Dylan Cozens   2.5 F_top6+PP1     f1    pp2   NaN            True            False       lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f1/pp2)
+Fabian Zetterlund   1.5      F_3rd     f2    NaN   NaN           False             True                                     role changed (promotion: history F_3rd, today f2/no_pp)
+      Ridly Greig   1.5     F_top6     f3    pp1   NaN            True             True    lineup: below recent top-6, today f3; role changed (mixed: history F_top6, today f3/pp1)
+[2026-12-18 07:05:55 PT] STEP recent_form: python3 recent_form.py picks/20261218_D_0705.csv
+               player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0       Claude Giroux   1.5    0.495      1.514          0.447             False           0.553               True
+1      Tyler Bertuzzi   1.5    0.535      2.870          0.781              True           0.219              False
+2         Ryan Donato   1.5    0.406      1.042          0.280             False           0.720               True
+3       Thomas Chabot   1.5    0.525      0.830          0.202             False           0.798               True
+4     Drake Batherson   1.5    0.611      1.905          0.568             False           0.432               True
+5        Dylan Cozens   2.5    0.389      2.043          0.335             False           0.665               True
+6         Shane Pinto   1.5    0.594      2.520          0.717              True           0.283              False
+7   Fabian Zetterlund   1.5    0.500      1.638          0.487             False           0.513               True
+8         Tim Stutzle   2.5    0.391      2.150          0.364             False           0.636               True
+9      Jake Sanderson   1.5    0.602      2.191          0.643              True           0.357              False
+10        Ridly Greig   1.5    0.558      0.803          0.192             False           0.808               True
+11        Frank Nazar   1.5    0.575      1.540          0.455             False           0.545               True
+12         Sam Rinzel   1.5    0.452      2.173          0.639              True           0.361              False
+13    Roman Kantserov   1.5    0.465      1.253          0.356             False           0.644               True
+14     Anton Frondell   2.5    0.382      2.065          0.341             False           0.659               True
+[2026-12-18 07:05:56 PT] STEP build_sheet: python3 build_sheet.py picks/20261218_D_0705.csv picks/20261218_D_0705_GATE.csv sheets/20261218_D_0705_picks.xlsx --post picks/20261218_0705_post.txt
+post text -> picks/20261218_0705_post.txt
+            player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+24      Sam Rinzel   OVER   1.5            120    0.522    0.452     0.639  Fliff check     
+29  Anton Frondell  UNDER   2.5           -164    0.693    0.618     0.659  Fliff check     
+status
+Skipped        28
+Fliff check     2
+[2026-12-18 07:06:04 PT] STEP fliff_prices: python3 fliff_prices.py 20261218 picks/20261218_0705_post.txt
+Fliff prices, NHL shots on goal, 20261218 (7:06 AM PT):
+- Sam Rinzel OVER 1.5: Fliff +100, worse than shop-at +120 (DK +105)
+- Anton Frondell UNDER 2.5: Fliff -200, worse than shop-at -164 (DK -195)
+Credits: 1 of 10 used today; 320 remaining on the account.  csv -> ./fliff_prices/20261218_0706.csv
+[2026-12-18 07:06:04 PT] STEP majority_flags: python3 majority/majority_flags.py 20261218 0705
+Majority list 20261218_0705: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from 2026-12-07.
+
+5 or more of 7: 2 sides
+- Anton Frondell (CHI) UNDER 2.5, Chicago Blackhawks at Ottawa Senators, 5 of 7, DK -195 [CLEAN]
+- Sam Rinzel (CHI) OVER 1.5, Chicago Blackhawks at Ottawa Senators, 5 of 7, DK +105 [flags: HOT]
+
+4 of 7 (logged only, not a lean): 9 sides
+- Claude Giroux (OTT) OVER 1.5, Chicago Blackhawks at Ottawa Senators, 4 of 7, DK -115 [flags: MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Drake Batherson (OTT) OVER 1.5, Chicago Blackhawks at Ottawa Senators, 4 of 7, DK -190 [flags: MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Dylan Cozens (OTT) OVER 2.5, Chicago Blackhawks at Ottawa Senators, 4 of 7, DK +140 [flags: O25(F), MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Fabian Zetterlund (OTT) UNDER 1.5, Chicago Blackhawks at Ottawa Senators, 4 of 7, DK -115 [4 of 7: logged only, not a lean]
+- Jake Sanderson (OTT) OVER 1.5, Chicago Blackhawks at Ottawa Senators, 4 of 7, DK -180 [4 of 7: logged only, not a lean]
+- Ridly Greig (OTT) UNDER 1.5, Chicago Blackhawks at Ottawa Senators, 4 of 7, DK +110 [flags: HOT; 4 of 7: logged only, not a lean]
+- Ryan Donato (CHI) OVER 1.5, Chicago Blackhawks at Ottawa Senators, 4 of 7, DK +130 [flags: MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Shane Pinto (OTT) OVER 1.5, Chicago Blackhawks at Ottawa Senators, 4 of 7, DK -175 [flags: HOT; 4 of 7: logged only, not a lean]
+- Tim Stutzle (OTT) OVER 2.5, Chicago Blackhawks at Ottawa Senators, 4 of 7, DK +140 [flags: O25(F), MODEL_AHEAD; 4 of 7: logged only, not a lean]
+
+[wrote /workspace/nhl-sog/picks/20261218_0705_majority_flags.txt; logged to /workspace/nhl-sog/majority/flags_log.csv]
+[2026-12-18 07:06:05 PT] DONE: picks picks/20261218_D_0705.csv, gate picks/20261218_D_0705_GATE.csv, sheet sheets/20261218_D_0705_picks.xlsx, post picks/20261218_0705_post.txt

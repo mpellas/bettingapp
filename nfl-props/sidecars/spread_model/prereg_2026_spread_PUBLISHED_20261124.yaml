@@ -1,0 +1,58 @@
+# Frozen preregistration for the NFL point-spread paper sidecar.
+# Published: Tue Nov 24, 2026 (America/Los_Angeles).
+# Paper only. Off the real card until ~100 forward in-band decided sides
+# (covers + losses; pushes are reported but do not pad the bar).
+# Official forward paper starts 2026 week 12. Weeks 4-11 at captured DK D
+# prices are a labeled research backtest only — not card picks, not a FINAL CALL.
+#
+# Does not modify track.py, predict.py, prereg_2026_wk5-18_PUBLISHED_20261005.yaml,
+# or any SOG logic. No --rescore. No Odds API. No invented or backfilled prices.
+
+name: nfl_spread_power_rating_v1
+published_at_pt: 2026-11-24
+published_at_label: "Tue Nov 24, 2026 (America/Los_Angeles)"
+paper_only: true
+off_card_until_forward_in_band_decided: 100
+forward_start:
+  season: 2026
+  week: 12
+
+decision_rules:
+  snapshot: "D = last capture at or before that capture's reported kickoff minus 3 hours, same window as snaplines.py / grade_extra_nfl.py"
+  stale: "skip unless that D capture falls in [kickoff-12h, kickoff-3h]. Do not use a midweek file and do not invent a line."
+  edge_floor: 0.05   # 5 probability points: p_model - no-vig >= 0.05 on the picked side
+  price_band: "enforced only at the -150 end (-155 or worse is out of band). Plus prices are in."
+  one_side_per_game: true
+  grade: "ATS at the captured DraftKings D price. Cover if team_score - opp_score + team_spread > 0; loss if < 0; push if equal. Push units = 0. Win units = American profit on 1 unit; loss = -1."
+  clv: "informational only, and only when a real C snapshot exists (last capture in the final 30 minutes). Never backfill C from D or from nflverse."
+  no_invented_prices: true
+  no_odds_api: true
+  same_week_results: false   # ratings for week W use only earlier weeks (and earlier seasons)
+
+model:
+  type: "weighted ridge Massey power rating plus home-field; expected home margin vs the market line; cover probability from a normal residual"
+  hyperparameters:
+    lookback_seasons: 4
+    half_life_days: 112.0
+    ridge: 3.0
+    sigma_floor: 12.0
+    sigma_ceil: 15.0
+    sigma_default: 13.5
+    sigma_min_prior: 200
+    margin_distribution: normal_continuous
+  data:
+    history: "nflverse / Lee Sharpe schedules (Pro-Football-Reference closing spread_line, home_spread_odds, away_spread_odds). Units only where both odds exist. Sign convention: spread_line > 0 means the home team is favored; home betting line = -spread_line."
+    live_prices: "DraftKings via ESPN game-odds snapshots already saved by the pinned capture loop. No new feed."
+    schedules: "data/cache/raw/schedules.parquet (fresh/raw; not the stale processed data/cache/schedules.parquet)"
+
+# sha1 of file bytes (sha1sum). grade_shadow.py refuses to write new picks if
+# common.py, model.py, or dlines.py do not match.
+file_sha1:
+  common.py: 96a9bd1e3c143aa10c6c70d0ba3cbdf5907ff566
+  model.py: d2997f57a9ff06364d64b30a4f5cbf59911c65ba
+  dlines.py: 52e1884f0f010fad49bce4076047877b428208bc
+  train_and_backtest.py: 4aece958ffb72eca13844576a32555d5f0e1107e
+  grade_shadow.py: e5030de979ee712d9fdc8bfada679161b1b7c247
+  models/frozen_config.json: a40512f3393f8dc7de4f91d7314a5529a388d3a9
+
+config_sha1: a40512f3393f8dc7de4f91d7314a5529a388d3a9

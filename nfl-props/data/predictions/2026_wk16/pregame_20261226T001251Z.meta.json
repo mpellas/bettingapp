@@ -1,0 +1,57 @@
+{
+ "created_at_utc": "2026-12-26T00:12:51+00:00",
+ "created_at_pt": "2026-12-25T16:12:51-08:00",
+ "season": 2026,
+ "week": 16,
+ "champion_hash": "aa4d70b859",
+ "config_hash": "37b5a34d8c",
+ "code_version": "6ddb05f9",
+ "pregame_code_sha1": "40b08d1852",
+ "data_version": "4ab2ca76",
+ "data_cutoff": "2026-12-24",
+ "dist_fit_before": "2026-09-09",
+ "mean_fit_before": "2026-12-03",
+ "lookback_games": 2,
+ "mode": "snapshot (D lines)",
+ "n_rows_built": 220,
+ "n_void_lines": 6,
+ "void_reasons": {
+  "no player row: player's last team (HOU) is not in this game": 2,
+  "no player row: no prior NFL game data for this player": 2,
+  "no player row: player's last team (IND) is not in this game": 2
+ },
+ "n_predictions": {
+  "pass_yds": 30,
+  "rush_yds": 88,
+  "rec_yds": 177
+ },
+ "d_lines_file": "data/lines/snap_2026_wk16_D.csv",
+ "d_lines_sha256": "aa5972641b213f1201d313ae452c7fc31e494f503cbc3f8f19449a1c9fd59478",
+ "d_captured_at_utc": {
+  "401873140": "2026-12-24T22:07:09+00:00",
+  "401873141": "2026-12-25T07:39:03+00:00",
+  "401873142": "2026-12-25T17:54:32+00:00",
+  "401873143": "2026-12-25T22:14:17+00:00",
+  "401873144": "2026-12-26T00:11:22+00:00",
+  "401873145": "2026-12-26T00:11:22+00:00",
+  "401873146": "2026-12-26T00:11:22+00:00",
+  "401873147": "2026-12-26T00:11:22+00:00",
+  "401873148": "2026-12-26T00:11:22+00:00",
+  "401873149": "2026-12-26T00:11:22+00:00",
+  "401873150": "2026-12-26T00:11:22+00:00",
+  "401873151": "2026-12-26T00:11:22+00:00",
+  "401873152": "2026-12-26T00:11:22+00:00",
+  "401873153": "2026-12-26T00:11:22+00:00",
+  "401873154": "2026-12-26T00:11:22+00:00",
+  "401873155": "2026-12-26T00:11:22+00:00"
+ },
+ "n_with_line_D": 295,
+ "sha256_parquet": "2dbc64f610d59e20b643a470c6508ed60c197a43012fdac9e0620c55afa8b924",
+ "sha256_csv": "dc1663404c93690bba6fd5ac4846444a444c2a2456dbfedf5c34e3df466e2c31",
+ "files": [
+  "data/predictions/2026_wk16/pregame_20261226T001251Z.parquet",
+  "data/predictions/2026_wk16/pregame_20261226T001251Z.csv"
+ ],
+ "void_report": "data/predictions/2026_wk16/pregame_20261226T001251Z_voids.csv",
+ "sha256_voids": "6b248df16fbd55dc2647bc567245352e59554cf92cbd297c3ab9eeb993a3dd5f"
+}

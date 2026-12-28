@@ -1,0 +1,90 @@
+{
+  "name": "nfl_totals_points_rating_v1",
+  "published_at_pt": "2026-11-26",
+  "published_at_label": "Thu Nov 26, 2026 (America/Los_Angeles)",
+  "paper_only": true,
+  "off_card_until_forward_in_band_decided": 100,
+  "forward_start": {
+    "season": 2026,
+    "week": 12,
+    "d_cutoff_at_or_after_utc": "2026-11-27T00:00:00+00:00"
+  },
+  "decision_rules": {
+    "snapshot": "D (last capture at or before kickoff-3h with a DK total)",
+    "stale": "skip unless D falls in [kickoff-12h, kickoff-3h]",
+    "edge_floor": 0.05,
+    "price_band": "enforced only at the -150 end; plus prices are in",
+    "one_side_per_game": true,
+    "grade": "over/under the captured D total at the captured D price; push = 0u",
+    "clv": "informational only, only when a real C snapshot exists; never backfill",
+    "no_invented_prices": true,
+    "no_odds_api": true,
+    "same_week_results": false
+  },
+  "hyperparameters": {
+    "lookback_seasons": 4,
+    "half_life_days": 365.0,
+    "ridge": 10.0,
+    "home_ridge": 0.25,
+    "indoor_ridge": 0.25,
+    "use_indoor": true,
+    "indoor_definition": "stadium_id majority roof in {dome, closed, open} over seasons < target season; fallback: that row's roof",
+    "cal_seasons": 4,
+    "cal_min_games": 200,
+    "shrink_bias_term": false,
+    "w_clip": [
+      0.0,
+      1.0
+    ],
+    "sigma_floor": 12.0,
+    "sigma_ceil": 16.0,
+    "sigma_default": 13.5,
+    "edge_floor": 0.05,
+    "band_floor": -150,
+    "stale_hours": 12.0,
+    "d_hours": 3.0,
+    "same_week_results": false,
+    "total_distribution": "normal_continuous",
+    "weather_features": false
+  },
+  "calibration_forward": {
+    "2026": {
+      "w": 0.061938,
+      "sigma": 13.012821,
+      "n_cal": 1087,
+      "cal_seasons": [
+        2022,
+        2025
+      ]
+    }
+  },
+  "data": {
+    "history": "nflverse/Lee Sharpe schedules (PFR closing total_line, over_odds, under_odds); units only where both odds exist",
+    "schedules_file": "/workspace/nfl-props/data/cache/raw/schedules.parquet",
+    "live_prices": "DraftKings via ESPN game-odds snapshots already saved by the pinned capture loop"
+  },
+  "file_sha1": {
+    "common.py": "e48d846c474c672a256d58b20e8dccb3cde5582b",
+    "model.py": "9f8a1c87f5e5fdb42838324cfa772a8fcd22688f",
+    "dlines.py": "69b61e09b0883203f94191a89e9d53cf64d06017",
+    "train_and_backtest.py": "30cfa7ce93dacfcdc109e4b5c5ae9b878ceb3cbe",
+    "grade_shadow.py": "93974e137cb12764710a2654c2b8761de0f1e465"
+  },
+  "leakage_test": {
+    "future_seasons": {
+      "ok": true,
+      "max_rating_diff": 0.0,
+      "n_prior": 1068
+    },
+    "same_week": {
+      "ok": true,
+      "max_rating_diff": 0.0,
+      "max_prior_key": [
+        2023,
+        4
+      ]
+    },
+    "ok": true,
+    "note": "Ratings for (S, W) ignore all results from week W of S onward; every backtest fit also asserts max (season, week) used < (S, W); calibration for season S uses seasons S-4..S-1 only."
+  }
+}

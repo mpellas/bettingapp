@@ -1,0 +1,41 @@
+Hold about 10 minutes for the testers' cross-check before betting.
+
+**NO BETS**
+
+NHL shots on goal, Tue Dec 8 catch-up window pass (run 4:11 PM PT, list 20261208_1611). Games scored (1): Seattle Kraken at San Jose Sharks (7:00 PM PT, 169 min out, D snapshot 170 min out). 36 sides (34 Skipped, 2 Fliff check). Paper only.
+
+DraftKings list: none. Official card: none.
+
+Fliff check (did not clear):
+- Collin Graf (San Jose Sharks) UNDER 1.5, Seattle Kraken at San Jose Sharks: Fliff -140, DK -135, shop-at -116. Fliff and DK are both worse than shop-at. 3 of 7; 5 of 12 with new tests.
+- Macklin Celebrini (San Jose Sharks) UNDER 3.5, Seattle Kraken at San Jose Sharks: Fliff -105, DK -105, shop-at +110. Fliff and DK are both worse than shop-at. 4 of 7; 4 of 12 with new tests.
+
+Fliff credits: 1 this pass, 4 of 10 used today (419 left on the account).
+
+Missed games (not scored by any window pass, logged in NOTES.md): Colorado Avalanche at St. Louis Blues, Nashville Predators at Calgary Flames and Edmonton Oilers at Minnesota Wild (all 5:00 PM PT). The 1:16 PM pass did not score them (they were about 224 min out then, with D snapshots from 1:40 PM PT, after that pass), and by this pass they were 49 min out, outside the 150-210 (or up to 240) minute window. No picks for them. No supported option exists to score them outside the window (the only time override, predict.py --now, is a testing flag and would backdate the run), so I did not use it.
+
+Files: picks/20261208_D_1611.csv, picks/20261208_D_1611_GATE.csv, sheets/20261208_D_1611_picks.xlsx, picks/20261208_1611_post.txt, picks/20261208_1611_majority_flags.txt, fliff_prices/20261208_1611.csv.
+Spreadsheet: /workspace/nhl-sog/sheets/20261208_D_1611_picks.xlsx (the conditional colors only work in Excel or Google Sheets).
+
+5 of 7 or better: 2 sides.
+- Alexander Wennberg (San Jose Sharks) UNDER 1.5, Seattle Kraken at San Jose Sharks, 5 of 7; 5 of 12 with new tests; shop-at -115 (DK -135, in band; Fliff not offered); skipped: recent form does not beat no-vig; no positive blended EV at DraftKings. New against: DK game total 6.5 (open). [flags: MODEL_AHEAD]
+- Matty Beniers (Seattle Kraken) OVER 1.5, Seattle Kraken at San Jose Sharks, 5 of 7; 6 of 12 with new tests; shop-at -152 (DK -185, worse than -150, so outside the price band; Fliff not offered); skipped: model not above no-vig; no positive blended EV at DraftKings. PrizePicks types: power2, power3, flex3, flex4, flex5, flex6. [flags: HOT]
+
+Count check: 2 sheet rows at 5+ of 7 = 1 in band + 1 outside. 4-of-7 sides (6) were logged on the spreadsheet and not sent.
+Flags are display-only and tracked forward from Dec 7; they never change the card.
+
+Puck line (paper):
+- No new picks. 4 new games scored (Colorado Avalanche at St. Louis Blues, Nashville Predators at Calgary Flames, Edmonton Oilers at Minnesota Wild, Seattle Kraken at San Jose Sharks), 0 paper picks. (The New York Rangers +1.5 at +124 pick, New York Rangers at Carolina Hurricanes, was posted at 1:23 PM.)
+
+Total saves (paper, pregame), new sides only:
+- Joel Hofer (STL), Colorado Avalanche at St. Louis Blues, UNDER 26.5, DK -115, model saves, starter confirmed
+- Joel Hofer (STL), Colorado Avalanche at St. Louis Blues, UNDER 26.5, DK -115, model saves_bc, starter confirmed
+- Juuse Saros (NSH), Nashville Predators at Calgary Flames, UNDER 24.5, DK +100, model saves, starter confirmed
+- Juuse Saros (NSH), Nashville Predators at Calgary Flames, UNDER 24.5, DK +100, model saves_bc, starter confirmed
+- Devin Cooley (CGY), Nashville Predators at Calgary Flames, UNDER 24.5, DK +100, model saves, starter confirmed
+- Devin Cooley (CGY), Nashville Predators at Calgary Flames, UNDER 24.5, DK +100, model saves_bc, starter confirmed
+- Jesper Wallstedt (MIN), Edmonton Oilers at Minnesota Wild, UNDER 22.5, DK -135, model saves, starter confirmed
+- Jesper Wallstedt (MIN), Edmonton Oilers at Minnesota Wild, UNDER 22.5, DK -135, model saves_bc, starter confirmed
+- Nikke Kokko (SEA), Seattle Kraken at San Jose Sharks, UNDER 25.5, DK -125, model saves, starter confirmed
+Not scored: Scott Wedgewood (San Jose Sharks) starter not confirmed (back-to-back guess).
+These are paper only and are not on the real card or in the FINAL CALL.

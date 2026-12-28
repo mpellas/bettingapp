@@ -1,0 +1,20 @@
+[2026-12-25 18:02:59 PT] window pass 20261225 tag 1802 (dry_run=1 fliff=1)
+[2026-12-25 18:02:59 PT] STEP verify_freeze: python3 verify_freeze.py
+[2026-12-25 18:02:59 PT] STEP freshness: python3 ops/check_freshness.py
+[2026-12-25 18:02:59 PT] STEP predict: python3 predict.py 20261225 --window-only --hhmm 1802
+[2026-12-25 18:02:59 PT] STEP challenger: python3 challenger/predict_challenger.py 20261225 --window-only --picks picks/20261225_D_1802.csv
+[2026-12-25 18:02:59 PT] STEP challenger_v5: python3 challenger_v5/score_v5.py 20261225 1802
+[2026-12-25 18:02:59 PT] STEP challenger_v6: python3 challenger_v6/score_v6.py 20261225 1802
+[2026-12-25 18:02:59 PT] STEP points_test: python3 points_test/score_pt.py 20261225 1802
+[2026-12-25 18:02:59 PT] STEP shop_gate: python3 shop_gate.py 20261225 D_1802
+[2026-12-25 18:02:59 PT] STEP recent_form: python3 recent_form.py picks/20261225_D_1802.csv
+[2026-12-25 18:02:59 PT] STEP build_sheet: python3 build_sheet.py picks/20261225_D_1802.csv picks/20261225_D_1802_GATE.csv sheets/20261225_D_1802_picks.xlsx --post picks/20261225_1802_post.txt
+[2026-12-25 18:02:59 PT] STEP fliff_prices: python3 fliff_prices.py 20261225 picks/20261225_1802_post.txt
+[2026-12-25 18:02:59 PT] STEP majority_flags: python3 majority/majority_flags.py 20261225 1802
+[2026-12-25 18:02:59 PT] STEP novig_post: python3 novig/novig_post.py 20261225 1802
+[2026-12-25 18:02:59 PT] STEP novig_quotes: python3 novig/capture_novig_quotes.py --league NHL --gamelines
+[2026-12-25 18:02:59 PT] STEP cal1_paper: python3 sidecars/cal1/log_cal1.py 20261225 1802
+[2026-12-25 18:02:59 PT] STEP blend_ref: python3 blend_ref/blend_ref.py 20261225 1802
+[2026-12-25 18:02:59 PT] STEP pass_totals: python3 total_test/pass_totals.py 20261225 1802
+[2026-12-25 18:02:59 PT] STEP send_cards: python3 ops/send_cards.py 20261225 1802
+[2026-12-25 18:02:59 PT] DONE: picks picks/20261225_D_1802.csv, gate picks/20261225_D_1802_GATE.csv, sheet sheets/20261225_D_1802_picks.xlsx, post picks/20261225_1802_post.txt

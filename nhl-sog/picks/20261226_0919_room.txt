@@ -1,0 +1,36 @@
+NHL shots pass started 9:17 AM PT.
+
+Hold about 10 minutes for the testers' cross-check before betting.
+
+NHL shots on goal, Sat Dec 26 line-capture pass (run 9:17–9:20 AM PT, list 20261226_0919). No games were scored this pass. Paper only.
+
+Gap check OK. Game logs are fresh through the last game day (2026-12-22); there were no NHL games on Dec 23, Dec 24 or Dec 25. Model freeze c3ab760178 verified (56 files). shadow/gamelog.py completed (game logs through 2026-12-22).
+
+Grading: grade.py 20261225 could not run because there is no picks/20261225_D.csv (no NHL games on Dec 25). No earlier graded day is marked pending. grade_report.py and challenger/grade_shadow.py completed.
+
+Today's slate (11 games), none scored yet because no D snapshot is in our captures. The D snapshot is taken 150–210 minutes before puck drop:
+- Tampa Bay Lightning at Florida Panthers (3:00 PM PT)
+- New York Islanders at Boston Bruins, New Jersey Devils at Buffalo Sabres, Toronto Maple Leafs at Montreal Canadiens, Pittsburgh Penguins at Carolina Hurricanes, Detroit Red Wings at Nashville Predators, Winnipeg Jets at Minnesota Wild (all 4:00 PM PT)
+- Columbus Blue Jackets at Washington Capitals (5:00 PM PT)
+- Vancouver Canucks at Calgary Flames, Utah Mammoth at Los Angeles Kings, Vegas Golden Knights at San Jose Sharks (all 7:00 PM PT)
+The first D snapshots can start around 11:30 AM PT. No earlier pass today scored any of these games. Challenger shadow 3386583f18 was not written because there is no saved D file to score or backfill.
+
+DraftKings list: none. No side was scored, so none is DK-listable.
+Fliff check: none.
+
+Both official lists are empty, so there are no bets this pass. No spreadsheet was built (no picks file), and no Fliff price pull was made, 0 credits used (0 of 10 used today). Lineup, stale-lineup and role vetoes skipped 0 sides, because no sides were scored.
+
+Champion leans: unavailable
+
+5 of 7 or better: no sides were scored this pass, so no side reached 5 of 7. This is not a scoring failure; the D snapshots are not due yet.
+O1.5 majority highlight (5+ of 7, OVER 1.5, display only): none
+Flags: flags unavailable
+
+Blended probability (25/75 audit blend, reference only, not bets): unavailable
+
+Game totals (reference only, not bets):
+No pass file picks/20261226_D_0919.csv.
+
+Files: picks/20261226_0919_totals.txt. No picks csv, gate csv, sheet, or post file, because predict.py found no lines to score.
+
+Paper only.

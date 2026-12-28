@@ -1,0 +1,97 @@
+[2026-12-18 14:21:53 PT] window pass 20261218 tag 1421 (dry_run=0 fliff=1)
+[2026-12-18 14:21:53 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (54 files, lock written 2026-12-07T00:20:36+00:00)
+[2026-12-18 14:21:53 PT] STEP predict: python3 predict.py 20261218 --window-only --hhmm 1421
+kept unchanged (already scored by an earlier pass): Chicago Blackhawks at Ottawa Senators; Montreal Canadiens at Buffalo Sabres; Nashville Predators at New York Rangers; Detroit Red Wings at Philadelphia Flyers; Seattle Kraken at Pittsburgh Penguins
+window check at 14:21 PT
+  Anaheim Ducks at Minnesota Wild: IN WINDOW (158 min to drop, D snapshot 158 min out)
+picks/20261218_D.csv merged: 1 game(s) written, 5 game(s) kept byte-identical
+picks/20261218_D_1421.csv 17 lines; 0 with blended EV>0
+          player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+    Alex Killorn   1.5 +125  -170    0.414 1.443         0.418   -0.068    -0.069     F_top6           0.962               
+ Mikael Granlund   1.5 -125  -110    0.515 1.760         0.516   -0.073    -0.074 F_top6+PP1           0.978               
+   Blake Coleman   2.5 +105  -145    0.452 2.253         0.388   -0.080    -0.068     F_top6           0.962               
+Michael McCarron   1.5 -115  -115    0.500 1.580         0.462   -0.069    -0.062      F_3rd           1.057               
+    Ryan Hartman   1.5 -175  +130    0.594 1.846         0.541   -0.071    -0.060     F_top6           0.962               
+Joel Eriksson Ek   2.5 -175  +125    0.589 2.780         0.515   -0.081    -0.066 F_top6+PP1           0.966               
+   Ryan Poehling   1.5 +145  -195    0.382 1.317         0.376   -0.065    -0.064     F_top6           0.962               
+    Quinn Hughes   2.5 +120  -165    0.422 2.609         0.475   -0.066    -0.076      D+PP1           0.968               
+      Matt Boldy   3.5 +115  -155    0.434 3.206         0.395   -0.072    -0.065 F_top6+PP1           0.966               
+     Bobby Brink   1.5 +105  -145    0.452 1.513         0.441   -0.075    -0.073      F_3rd           1.057               
+ Jackson LaCombe   1.5 +145  -200    0.380 1.079         0.292   -0.080    -0.063      D+PP1           1.030               
+     Brock Faber   1.5 -195  +145    0.618 1.929         0.563   -0.069    -0.058          D           0.965               
+ Cutter Gauthier   3.5 -120  -115    0.505 3.209         0.396   -0.084    -0.064 F_top6+PP1           0.978               
+    Leo Carlsson   1.5 -180  +135    0.602 1.794         0.526   -0.070    -0.055 F_top6+PP1           0.978               
+Beckett Sennecke   2.5 +110  -150    0.442 2.365         0.416   -0.074    -0.069 F_top6+PP1           0.978               
+   Stian Solberg   1.5 -125  -110    0.515 1.650         0.484   -0.076    -0.071          D           1.066               
+  Maxim Shabanov   1.5 -130  +100    0.531 1.565         0.457   -0.068    -0.054 F_top6+PP1           0.966               
+[2026-12-18 14:21:58 PT] STEP challenger: python3 challenger/predict_challenger.py 20261218 --window-only --picks picks/20261218_D_1421.csv
+/home/claude/bettingapp/nhl-sog/challenger/shadow/20261218_D_3386583f18.csv merged: 1 game(s) written, 4 kept byte-identical
+/home/claude/bettingapp/nhl-sog/challenger/shadow/20261218_D_3386583f18_1421.csv 17 lines; skipped []  ; STALE INPUTS
+[2026-12-18 14:22:05 PT] STEP challenger_v5: python3 challenger_v5/score_v5.py 20261218 1421
+challenger v5 20261218_1421: 17 new lines, 1 games; moneyline found for 17; all before puck drop: True
+[2026-12-18 14:22:06 PT] STEP shop_gate: python3 shop_gate.py 20261218 D_1421
+picks/20261218_D_1421_GATE.csv 17 lines; 0 vetoed; 0 leans; 17 pass veto; 0 DK-listable
+Empty DataFrame
+Columns: [player, game, line, slot, ev_base, ev_now, pp_base, pp_now, pick, shop_veto]
+Index: []
+role_change: {'promotion': 2, 'demotion': 1}
+       player  line   slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                 role_reason
+ Ryan Hartman   1.5 F_top6     f2    pp1   NaN           False             True                                      role changed (promotion: history F_top6, today f2/pp1)
+Ryan Poehling   1.5 F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+  Bobby Brink   1.5  F_3rd     f2    pp2   NaN           False             True                                       role changed (promotion: history F_3rd, today f2/pp2)
+[2026-12-18 14:22:08 PT] STEP recent_form: python3 recent_form.py picks/20261218_D_1421.csv
+              player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0       Alex Killorn   1.5    0.414      1.101          0.301             False           0.699               True
+1    Mikael Granlund   1.5    0.515      1.091          0.298             False           0.702               True
+2      Blake Coleman   2.5    0.452      2.360          0.420             False           0.580               True
+3   Michael McCarron   1.5    0.500      2.696          0.751              True           0.249              False
+4       Ryan Hartman   1.5    0.594      1.909          0.569             False           0.431               True
+5   Joel Eriksson Ek   2.5    0.589      3.118          0.603              True           0.397              False
+6      Ryan Poehling   1.5    0.382      1.730          0.516              True           0.484              False
+7       Quinn Hughes   2.5    0.422      3.033          0.584              True           0.416              False
+8         Matt Boldy   3.5    0.434      2.584          0.261             False           0.739               True
+9        Bobby Brink   1.5    0.452      2.016          0.598              True           0.402              False
+10   Jackson LaCombe   1.5    0.380      0.683          0.150             False           0.850               True
+11       Brock Faber   1.5    0.618      2.726          0.756              True           0.244              False
+12   Cutter Gauthier   3.5    0.505      4.070          0.580              True           0.420              False
+13      Leo Carlsson   1.5    0.602      2.034          0.603              True           0.397              False
+14  Beckett Sennecke   2.5    0.442      2.524          0.462              True           0.538              False
+15     Stian Solberg   1.5    0.515      2.173          0.639              True           0.361              False
+16    Maxim Shabanov   1.5    0.531      1.710          0.510             False           0.490               True
+[2026-12-18 14:22:09 PT] STEP build_sheet: python3 build_sheet.py picks/20261218_D_1421.csv picks/20261218_D_1421_GATE.csv sheets/20261218_D_1421_picks.xlsx --post picks/20261218_1421_post.txt
+post text -> picks/20261218_1421_post.txt
+             player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+5     Blake Coleman  UNDER   2.5           -122    0.612    0.548     0.580  Fliff check     
+14     Quinn Hughes   OVER   2.5            136    0.475    0.422     0.584  Fliff check     
+21  Jackson LaCombe  UNDER   1.5           -166    0.708    0.620     0.850  Fliff check     
+33   Maxim Shabanov  UNDER   1.5            112    0.543    0.469     0.490  Fliff check     
+status
+Skipped        30
+Fliff check     4
+[2026-12-18 14:22:17 PT] STEP fliff_prices: python3 fliff_prices.py 20261218 picks/20261218_1421_post.txt
+Fliff prices, NHL shots on goal, 20261218 (2:22 PM PT):
+- Blake Coleman UNDER 2.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Quinn Hughes OVER 2.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Jackson LaCombe UNDER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Maxim Shabanov UNDER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+Credits: 4 of 10 used today; 316 remaining on the account.  csv -> ./fliff_prices/20261218_1422.csv
+[2026-12-18 14:22:18 PT] STEP majority_flags: python3 majority/majority_flags.py 20261218 1421
+Majority list 20261218_1421: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from 2026-12-07.
+
+5 or more of 7: 4 sides
+- Beckett Sennecke (ANA) UNDER 2.5, Anaheim Ducks at Minnesota Wild, 5 of 7, DK -150 [flags: GAME4; CLEAN]
+- Jackson LaCombe (ANA) UNDER 1.5, Anaheim Ducks at Minnesota Wild, 5 of 7, DK -200 [flags: HOT, GAME4]
+- Maxim Shabanov (MIN) UNDER 1.5, Anaheim Ducks at Minnesota Wild, 5 of 7, DK +100 [flags: GAME4; CLEAN]
+- Quinn Hughes (MIN) OVER 2.5, Anaheim Ducks at Minnesota Wild, 5 of 7, DK +120 [flags: O25(D), GAME4]
+
+4 of 7 (logged only, not a lean): 6 sides
+- Alex Killorn (ANA) UNDER 1.5, Anaheim Ducks at Minnesota Wild, 4 of 7, DK -170 [flags: HOT, GAME4; 4 of 7: logged only, not a lean]
+- Blake Coleman (MIN) UNDER 2.5, Anaheim Ducks at Minnesota Wild, 4 of 7, DK -145 [flags: HOT, GAME4; 4 of 7: logged only, not a lean]
+- Michael McCarron (MIN) UNDER 1.5, Anaheim Ducks at Minnesota Wild, 4 of 7, DK -115 [flags: MODEL_AHEAD, GAME4; 4 of 7: logged only, not a lean]
+- Mikael Granlund (ANA) UNDER 1.5, Anaheim Ducks at Minnesota Wild, 4 of 7, DK -110 [flags: HOT, GAME4; 4 of 7: logged only, not a lean]
+- Ryan Hartman (MIN) UNDER 1.5, Anaheim Ducks at Minnesota Wild, 4 of 7, DK +130 [flags: GAME4; 4 of 7: logged only, not a lean]
+- Ryan Poehling (ANA) UNDER 1.5, Anaheim Ducks at Minnesota Wild, 4 of 7, DK -195 [flags: MODEL_AHEAD, GAME4; 4 of 7: logged only, not a lean]
+
+[wrote /home/claude/bettingapp/nhl-sog/picks/20261218_1421_majority_flags.txt; logged to /home/claude/bettingapp/nhl-sog/majority/flags_log.csv]
+[2026-12-18 14:22:18 PT] DONE: picks picks/20261218_D_1421.csv, gate picks/20261218_D_1421_GATE.csv, sheet sheets/20261218_D_1421_picks.xlsx, post picks/20261218_1421_post.txt

@@ -1,0 +1,232 @@
+[2026-12-26 15:32:47 PT] window pass 20261226 tag 1532 (dry_run=0 fliff=1)
+[2026-12-26 15:32:47 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (56 files, lock written 2026-12-26T00:36:06+00:00)
+[2026-12-26 15:32:47 PT] STEP freshness: python3 ops/check_freshness.py
+OK: NHL SOG inputs fresh for 2026-12-26 PT: 34 completed regular-season games 2026-12-19..2026-12-26 (excl.) all in data/s2026.pkl (21599 rows thru 2026-12-22); shadow/s2026_live.pkl synced (21599 rows thru 2026-12-22); team_blocks_2026.csv covers 2026-12-22 (600 games thru 2026-12-22)
+[2026-12-26 15:32:48 PT] STEP predict: python3 predict.py 20261226 --window-only --hhmm 1532
+kept unchanged (already scored by an earlier pass): Tampa Bay Lightning at Florida Panthers; New York Islanders at Boston Bruins; New Jersey Devils at Buffalo Sabres; Toronto Maple Leafs at Montreal Canadiens; Columbus Blue Jackets at Washington Capitals; Pittsburgh Penguins at Carolina Hurricanes; Detroit Red Wings at Nashville Predators; Winnipeg Jets at Minnesota Wild
+window check at 15:32 PT
+  Vancouver Canucks at Calgary Flames: IN WINDOW (207 min to drop, D snapshot 208 min out)
+  Utah Mammoth at Los Angeles Kings: IN WINDOW (207 min to drop, D snapshot 208 min out)
+  Vegas Golden Knights at San Jose Sharks: IN WINDOW (207 min to drop, D snapshot 208 min out)
+WARN blocks_adj: blocks data ends 2026-12-22, run fetch_blocks.py
+picks/20261226_D.csv merged: 3 game(s) written, 8 game(s) kept byte-identical
+picks/20261226_D_1532.csv 48 lines; 0 with blended EV>0
+              player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+     Mikael Backlund   2.5 +110  -150    0.442 2.536         0.458   -0.069    -0.072     F_top6           1.048               
+  Jonathan Huberdeau   1.5 -105  -125    0.480 1.703         0.500   -0.062    -0.065     F_top6           1.048               
+        Brock Boeser   2.5 +135  -185    0.396 2.014         0.327   -0.078    -0.064 F_top6+PP1           1.088     UNDER     
+        Morgan Frost   1.5 -135  +100    0.535 1.849         0.541   -0.069    -0.070 F_top6+PP1           1.053               
+        Joel Farabee   2.5 +105  -145    0.452 2.413         0.428   -0.076    -0.072 F_top6+PP1           1.053               
+     Martin Pospisil   1.5 +130  -175    0.406 1.450         0.420   -0.065    -0.068      F_3rd           1.112     UNDER     
+      Linus Karlsson   1.5 -155  +115    0.566 1.593         0.466   -0.076    -0.057      F_3rd           1.077               
+  Yegor Sharangovich   1.5 -155  +115    0.566 1.975         0.576   -0.067    -0.069     F_top6           1.048               
+         Marco Rossi   1.5 -150  +110    0.558 1.596         0.467   -0.078    -0.061 F_top6+PP1           1.088     UNDER     
+       Drew O'Connor   1.5 -145  +110    0.554 1.716         0.503   -0.068    -0.058     F_top6           1.096     UNDER     
+       Matt Coronato   2.5 +115  -155    0.434 2.443         0.435   -0.068    -0.068 F_top6+PP1           1.053               
+         Simon Nemec   1.5 -155  +115    0.566 1.762         0.517   -0.072    -0.063      D+PP1           1.033               
+         Adam Klapka   1.5 +115  -150    0.437 1.415         0.409   -0.064    -0.059      F_3rd           1.112     UNDER     
+Jonathan Lekkerimaki   1.5 -125  -110    0.515 1.609         0.471   -0.077    -0.069  F_3rd+PP1           1.078               
+         Liam Ohgren   1.5 -170  +125    0.586 1.756         0.515   -0.075    -0.061 F_top6+PP1           1.088     UNDER     
+        Aydar Suniev   1.5 -140  +100    0.538 1.587         0.464   -0.083    -0.070      F_3rd           1.112     UNDER     
+       Matvei Gridin   2.5 +135  -180    0.398 2.275         0.394   -0.065    -0.064 F_top6+PP1           1.053               
+          Anders Lee   1.5 -150  +110    0.558 1.920         0.561   -0.071    -0.071      F_3rd           0.939               
+    Vincent Trocheck   1.5 -160  +120    0.575 2.094         0.606   -0.063    -0.069     F_top6           1.002               
+        Trevor Moore   1.5 -130  +100    0.531 2.022         0.588   -0.056    -0.067      F_3rd           0.889      OVER     
+         Kevin Fiala   1.5 -170  +125    0.586 2.375         0.670   -0.062    -0.078     F_top6           0.936               
+       Nick Schmaltz   2.5 +140  -190    0.389 2.096         0.348   -0.072    -0.064 F_top6+PP1           0.994               
+        Adrian Kempe   2.5 -115  -120    0.495 3.185         0.600   -0.065    -0.084 F_top6+PP1           0.945               
+      Artemi Panarin   2.5 -120  -110    0.510 3.143         0.592   -0.057    -0.073 F_top6+PP1           0.945               
+      Clayton Keller   2.5 +100  -135    0.465 2.357         0.414   -0.075    -0.065 F_top6+PP1           0.994               
+   Mikhail Sergachev   1.5 -170  +125    0.586 1.802         0.528   -0.074    -0.062      D+PP1           0.982               
+     Quinton Byfield   2.5 +120  -160    0.425 2.166         0.366   -0.072    -0.061 F_top6+PP1           0.945               
+     Alex Laferriere   2.5 -150  +110    0.558 2.885         0.538   -0.072    -0.069 F_top6+PP1           0.945               
+       Brandt Clarke   1.5 -155  +115    0.566 1.809         0.530   -0.071    -0.064      D+PP1           0.967               
+      Dylan Guenther   2.5 -130  -105    0.525 2.488         0.446   -0.079    -0.064 F_top6+PP1           0.994               
+        Logan Cooley   1.5 -170  +125    0.586 2.090         0.605   -0.067    -0.071 F_top6+PP1           0.994               
+          Mark Stone   1.5 -170  +125    0.586 1.924         0.562   -0.071    -0.066 F_top6+PP1           1.073               
+       Tyler Toffoli   1.5 -115  -120    0.495 1.903         0.556   -0.069    -0.080      F_3rd           0.908      OVER     
+    William Karlsson   1.5 -175  +130    0.594 2.080         0.603   -0.066    -0.067     F_top6           1.088     UNDER     
+         Tomas Hertl   2.5 +115  -155    0.434 2.350         0.412   -0.070    -0.066 F_top6+PP1           1.073               
+       Darnell Nurse   1.5 +110  -150    0.442 1.547         0.452   -0.070    -0.072          D           0.931               
+       Shea Theodore   1.5 -135  +100    0.535 1.881         0.550   -0.068    -0.071          D           1.033               
+      Ivan Barbashev   1.5 +100  -135    0.465 1.710         0.502   -0.066    -0.072     F_top6           1.088     UNDER     
+         Jack Eichel   3.5 +115  -155    0.434 3.016         0.356   -0.076    -0.062 F_top6+PP1           1.073               
+        Mitch Marner   2.5 +105  -145    0.452 2.793         0.518   -0.067    -0.079 F_top6+PP1           1.073               
+       Adam Gaudette   1.5 +145  -200    0.380 1.072         0.290   -0.081    -0.063      F_3rd           0.908      OVER     
+     Mason Marchment   1.5 -115  -115    0.500 1.716         0.503   -0.065    -0.066     F_top6           0.946               
+     Kiefer Sherwood   1.5 -110  -125    0.485 1.602         0.469   -0.075    -0.072     F_top6           0.946               
+         Collin Graf   1.5 +150  -205    0.373 1.164         0.323   -0.074    -0.064     F_top6           0.946               
+          Will Smith   1.5 -190  +140    0.611 2.175         0.625   -0.066    -0.069 F_top6+PP1           0.943               
+   Macklin Celebrini   3.5 +125  -170    0.414 3.203         0.395   -0.071    -0.067 F_top6+PP1           0.943               
+     Trevor Connelly   2.5 -105  -130    0.475 2.244         0.386   -0.081    -0.064 F_top6+PP1           1.073               
+       Ivar Stenberg   1.5 -150  +110    0.558 1.735         0.509   -0.075    -0.066 F_top6+PP1           0.943               
+[2026-12-26 15:32:55 PT] STEP challenger: python3 challenger/predict_challenger.py 20261226 --window-only --picks picks/20261226_D_1532.csv
+/workspace/nhl-sog/challenger/shadow/20261226_D_3386583f18.csv merged: 3 game(s) written, 8 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261226_D_3386583f18_1532.csv 48 lines; skipped []  
+[2026-12-26 15:33:09 PT] STEP challenger_v5: python3 challenger_v5/score_v5.py 20261226 1532
+challenger v5 20261226_1532: 48 new lines, 3 games; moneyline found for 48; all before puck drop: True
+[2026-12-26 15:33:10 PT] STEP challenger_v6: python3 challenger_v6/score_v6.py 20261226 1532
+challenger v6 20261226_1532: 48 new lines, 3 games; moneyline 48, opp blocks 48; all before puck drop: True
+[2026-12-26 15:33:11 PT] STEP points_test: python3 points_test/score_pt.py 20261226 1532
+WARN MoneyPuck data ends 2026-12-22
+WARN player_box ends 2026-12-22: run points_test/build_data_pt.py
+points test 20261226_1532: 130 new lines (65 points, 65 assists), 3 games; opp defense 130; all before puck drop: True
+[2026-12-26 15:33:13 PT] STEP shop_gate: python3 shop_gate.py 20261226 D_1532
+picks/20261226_D_1532_GATE.csv 48 lines; 1 vetoed; 0 leans; 47 pass veto; 0 DK-listable
+     player                              game  line   slot ev_base ev_now pp_base pp_now  pick                                    shop_veto
+Kevin Fiala Utah Mammoth at Los Angeles Kings   1.5 F_top6     NaN    NaN     NaN    NaN   NaN dfo_dtd;lineup stale >12h, not in DFO lineup
+role_change: {'demotion': 7, 'promotion': 5}
+            player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                     role_reason
+   Mikael Backlund   2.5     F_top6     f3    NaN   NaN            True            False   lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/no_pp)
+   Martin Pospisil   1.5      F_3rd     f1    NaN   NaN           False             True                                         role changed (promotion: history F_3rd, today f1/no_pp)
+    Linus Karlsson   1.5      F_3rd     f2    pp2   NaN           False             True                                           role changed (promotion: history F_3rd, today f2/pp2)
+Yegor Sharangovich   1.5     F_top6     f3    pp2   NaN            True            False     lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+     Matt Coronato   2.5 F_top6+PP1     f3    pp1   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6+PP1, today f3/pp1)
+       Adam Klapka   1.5      F_3rd     f4    pp2   NaN            True            False                                            role changed (demotion: history F_3rd, today f4/pp2)
+      Aydar Suniev   1.5      F_3rd     f2    pp2   NaN           False             True                                           role changed (promotion: history F_3rd, today f2/pp2)
+        Anders Lee   1.5      F_3rd     f2    pp2   NaN           False             True                                           role changed (promotion: history F_3rd, today f2/pp2)
+     Tyler Toffoli   1.5      F_3rd     f2    pp2   NaN           False             True                                           role changed (promotion: history F_3rd, today f2/pp2)
+       Tomas Hertl   2.5 F_top6+PP1     f3    pp1   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6+PP1, today f3/pp1)
+   Mason Marchment   1.5     F_top6     f3    pp2   NaN            True            False     lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+       Collin Graf   1.5     F_top6     f3    NaN   NaN            True            False   lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/no_pp)
+[2026-12-26 15:33:16 PT] STEP recent_form: python3 recent_form.py picks/20261226_D_1532.csv
+                  player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0        Mikael Backlund   2.5    0.442      2.598          0.481              True           0.519              False
+1     Jonathan Huberdeau   1.5    0.480      1.961          0.583              True           0.417              False
+2           Brock Boeser   2.5    0.396      1.823          0.276             False           0.724               True
+3           Morgan Frost   1.5    0.535      1.780          0.531             False           0.469               True
+4           Joel Farabee   2.5    0.452      2.785          0.527              True           0.473              False
+5        Martin Pospisil   1.5    0.406      1.666          0.496              True           0.504              False
+6         Linus Karlsson   1.5    0.566      2.050          0.607              True           0.393              False
+7     Yegor Sharangovich   1.5    0.566      1.849          0.552             False           0.448               True
+8            Marco Rossi   1.5    0.558      1.452          0.426             False           0.574               True
+9          Drew O'Connor   1.5    0.554      2.646          0.741              True           0.259              False
+10         Matt Coronato   2.5    0.434      2.195          0.376             False           0.624               True
+11           Simon Nemec   1.5    0.566      2.012          0.597              True           0.403              False
+12           Adam Klapka   1.5    0.437      1.832          0.547              True           0.453              False
+13  Jonathan Lekkerimaki   1.5    0.515      1.630          0.485             False           0.515               True
+14           Liam Ohgren   1.5    0.586      1.596          0.474             False           0.526               True
+15          Aydar Suniev   1.5    0.538      1.723          0.514             False           0.486               True
+16         Matvei Gridin   2.5    0.398      2.541          0.467              True           0.533              False
+17            Anders Lee   1.5    0.558      1.334          0.385             False           0.615               True
+18      Vincent Trocheck   1.5    0.575      1.648          0.490             False           0.510               True
+19          Trevor Moore   1.5    0.531      2.063          0.611              True           0.389              False
+20           Kevin Fiala   1.5    0.586      2.726          0.756              True           0.244              False
+21         Nick Schmaltz   2.5    0.389      1.896          0.295             False           0.705               True
+22          Adrian Kempe   2.5    0.495      3.714          0.717              True           0.283              False
+23        Artemi Panarin   2.5    0.510      2.409          0.433             False           0.567               True
+24        Clayton Keller   2.5    0.465      1.660          0.232             False           0.768               True
+25     Mikhail Sergachev   1.5    0.586      1.829          0.546             False           0.454               True
+26       Quinton Byfield   2.5    0.425      2.206          0.379             False           0.621               True
+27       Alex Laferriere   2.5    0.558      3.023          0.582              True           0.418              False
+28         Brandt Clarke   1.5    0.566      2.603          0.733              True           0.267              False
+29        Dylan Guenther   2.5    0.525      2.758          0.520             False           0.480               True
+30          Logan Cooley   1.5    0.586      2.732          0.757              True           0.243              False
+31            Mark Stone   1.5    0.586      1.868          0.557             False           0.443               True
+32         Tyler Toffoli   1.5    0.495      1.196          0.336             False           0.664               True
+33      William Karlsson   1.5    0.594      2.152          0.634              True           0.366              False
+34           Tomas Hertl   2.5    0.434      1.582          0.212             False           0.788               True
+35         Darnell Nurse   1.5    0.442      1.891          0.564              True           0.436              False
+36         Shea Theodore   1.5    0.535      2.220          0.650              True           0.350              False
+37        Ivan Barbashev   1.5    0.465      1.654          0.492              True           0.508              False
+38           Jack Eichel   3.5    0.434      3.166          0.390             False           0.610               True
+39          Mitch Marner   2.5    0.452      2.882          0.550              True           0.450              False
+40         Adam Gaudette   1.5    0.380      0.889          0.223             False           0.777               True
+41       Mason Marchment   1.5    0.500      1.424          0.416             False           0.584               True
+42       Kiefer Sherwood   1.5    0.485      2.303          0.670              True           0.330              False
+43           Collin Graf   1.5    0.373      1.158          0.322             False           0.678               True
+44            Will Smith   1.5    0.611      2.788          0.767              True           0.233              False
+45     Macklin Celebrini   3.5    0.414      2.524          0.248             False           0.752               True
+46       Trevor Connelly   2.5    0.475      1.826          0.276             False           0.724               True
+47         Ivar Stenberg   1.5    0.558      2.037          0.604              True           0.396              False
+[2026-12-26 15:33:16 PT] STEP build_sheet: python3 build_sheet.py picks/20261226_D_1532.csv picks/20261226_D_1532_GATE.csv sheets/20261226_D_1532_picks.xlsx --post picks/20261226_1532_post.txt
+post text -> picks/20261226_1532_post.txt
+               player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+44       Adrian Kempe   OVER   2.5           -100    0.600    0.495     0.717  Fliff check     
+49     Clayton Keller  UNDER   2.5           -116    0.586    0.535     0.768  Fliff check     
+51  Mikhail Sergachev  UNDER   1.5            140    0.472    0.414     0.454  Fliff check     
+77        Jack Eichel  UNDER   3.5           -132    0.644    0.567     0.610  Fliff check     
+81      Adam Gaudette  UNDER   1.5           -166    0.710    0.620     0.777  Fliff check     
+status
+Skipped        91
+Fliff check     5
+[2026-12-26 15:33:27 PT] STEP fliff_prices: python3 fliff_prices.py 20261226 picks/20261226_1532_post.txt
+Fliff prices, NHL shots on goal, 20261226 (3:33 PM PT):
+- Adrian Kempe OVER 2.5: not captured (cap or dry run)
+- Clayton Keller UNDER 2.5: not captured (cap or dry run)
+- Mikhail Sergachev UNDER 1.5: not captured (cap or dry run)
+- Jack Eichel UNDER 3.5: not captured (cap or dry run)
+- Adam Gaudette UNDER 1.5: not captured (cap or dry run)
+  note: cap reached (10/10 credits today): skipped event cc30631327306a79d55eefb6e8533254
+  note: cap reached (10/10 credits today): skipped event 5f1cdbe314b89155d9de7d41a4d30e41
+Credits: 10 of 10 used today; 205 remaining on the account.  csv -> ./fliff_prices/20261226_1533.csv
+[2026-12-26 15:33:27 PT] STEP majority_flags: python3 majority/majority_flags.py 20261226 1532
+Majority list 20261226_1532: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from 2026-12-07.
+
+O1.5 majority highlight (5+ of 7, OVER 1.5, display only): 3 sides
+- [O1.5 HIGHLIGHT] Morgan Frost (CGY) OVER 1.5, Vancouver Canucks at Calgary Flames, 5 of 7, DK -135 [CLEAN] (in band)
+- [O1.5 HIGHLIGHT] Shea Theodore (VGK) OVER 1.5, Vegas Golden Knights at San Jose Sharks, 5 of 7, DK -135 [flags: HOT, GAME4] (in band)
+- [O1.5 HIGHLIGHT] Will Smith (SJS) OVER 1.5, Vegas Golden Knights at San Jose Sharks, 5 of 7, DK -190 [flags: HOT, GAME4] (outside band)
+
+5 or more of 7: 7 sides
+- Adrian Kempe (LAK) OVER 2.5, Utah Mammoth at Los Angeles Kings, 5 of 7, DK -115 [flags: O25(F), HOT]
+- Brock Boeser (VAN) UNDER 2.5, Vancouver Canucks at Calgary Flames, 5 of 7, DK -185 [flags: HOT]
+- [O1.5 HIGHLIGHT] Morgan Frost (CGY) OVER 1.5, Vancouver Canucks at Calgary Flames, 5 of 7, DK -135 [CLEAN]
+- Collin Graf (SJS) UNDER 1.5, Vegas Golden Knights at San Jose Sharks, 5 of 7, DK -205 [flags: HOT, GAME4]
+- Mitch Marner (VGK) OVER 2.5, Vegas Golden Knights at San Jose Sharks, 5 of 7, DK +105 [flags: O25(F), HOT, GAME4]
+- [O1.5 HIGHLIGHT] Shea Theodore (VGK) OVER 1.5, Vegas Golden Knights at San Jose Sharks, 5 of 7, DK -135 [flags: HOT, GAME4]
+- [O1.5 HIGHLIGHT] Will Smith (SJS) OVER 1.5, Vegas Golden Knights at San Jose Sharks, 5 of 7, DK -190 [flags: HOT, GAME4]
+
+4 of 7 (logged only, not a lean): 19 sides
+- Brandt Clarke (LAK) UNDER 1.5, Utah Mammoth at Los Angeles Kings, 4 of 7, DK +115 [flags: MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Kevin Fiala (LAK) OVER 1.5, Utah Mammoth at Los Angeles Kings, 4 of 7, DK -170 [flags: HOT; 4 of 7: logged only, not a lean]
+- Logan Cooley (UTA) OVER 1.5, Utah Mammoth at Los Angeles Kings, 4 of 7, DK -170 [4 of 7: logged only, not a lean]
+- Mikhail Sergachev (UTA) UNDER 1.5, Utah Mammoth at Los Angeles Kings, 4 of 7, DK +125 [4 of 7: logged only, not a lean]
+- Quinton Byfield (LAK) OVER 2.5, Utah Mammoth at Los Angeles Kings, 4 of 7, DK +120 [flags: O25(F); 4 of 7: logged only, not a lean]
+- Aydar Suniev (CGY) UNDER 1.5, Vancouver Canucks at Calgary Flames, 4 of 7, DK +100 [4 of 7: logged only, not a lean]
+- Drew O'Connor (VAN) OVER 1.5, Vancouver Canucks at Calgary Flames, 4 of 7, DK -145 [flags: HOT; 4 of 7: logged only, not a lean]
+- Jonathan Lekkerimaki (VAN) UNDER 1.5, Vancouver Canucks at Calgary Flames, 4 of 7, DK -110 [flags: HOT; 4 of 7: logged only, not a lean]
+- Liam Ohgren (VAN) UNDER 1.5, Vancouver Canucks at Calgary Flames, 4 of 7, DK +125 [4 of 7: logged only, not a lean]
+- Linus Karlsson (VAN) OVER 1.5, Vancouver Canucks at Calgary Flames, 4 of 7, DK -155 [flags: HOT; 4 of 7: logged only, not a lean]
+- Matvei Gridin (CGY) OVER 2.5, Vancouver Canucks at Calgary Flames, 4 of 7, DK +135 [flags: O25(F); 4 of 7: logged only, not a lean]
+- Simon Nemec (CGY) OVER 1.5, Vancouver Canucks at Calgary Flames, 4 of 7, DK -155 [flags: HOT; 4 of 7: logged only, not a lean]
+- Adam Gaudette (SJS) UNDER 1.5, Vegas Golden Knights at San Jose Sharks, 4 of 7, DK -200 [flags: GAME4; 4 of 7: logged only, not a lean]
+- Darnell Nurse (SJS) OVER 1.5, Vegas Golden Knights at San Jose Sharks, 4 of 7, DK +110 [flags: GAME4; 4 of 7: logged only, not a lean]
+- Jack Eichel (VGK) OVER 3.5, Vegas Golden Knights at San Jose Sharks, 4 of 7, DK +115 [flags: GAME4; 4 of 7: logged only, not a lean]
+- Macklin Celebrini (SJS) UNDER 3.5, Vegas Golden Knights at San Jose Sharks, 4 of 7, DK -170 [flags: HOT, GAME4; 4 of 7: logged only, not a lean]
+- Tomas Hertl (VGK) UNDER 2.5, Vegas Golden Knights at San Jose Sharks, 4 of 7, DK -155 [flags: GAME4; 4 of 7: logged only, not a lean]
+- Trevor Connelly (VGK) UNDER 2.5, Vegas Golden Knights at San Jose Sharks, 4 of 7, DK -130 [flags: HOT, GAME4; 4 of 7: logged only, not a lean]
+- Tyler Toffoli (SJS) OVER 1.5, Vegas Golden Knights at San Jose Sharks, 4 of 7, DK -115 [flags: MODEL_AHEAD, GAME4; 4 of 7: logged only, not a lean]
+
+[wrote /workspace/nhl-sog/picks/20261226_1532_majority_flags.txt; logged to /workspace/nhl-sog/majority/flags_log.csv]
+[2026-12-26 15:33:28 PT] STEP novig_post: python3 novig/novig_post.py 20261226 1532
+[Novig price list omitted from public export]
+[2026-12-26 15:33:28 PT] STEP novig_quotes: python3 novig/capture_novig_quotes.py --league NHL --gamelines
+[NHL] events=24, captured_quote_rows=2530, market_types={'PLAYER_GOALS': 1845, 'SHOTS_ON_GOAL': 1064, 'FIRST_GOAL_SCORER': 615, 'POINTS': 364, 'ASSISTS': 332, 'TOTAL': 183, 'SPREAD': 150, 'POWER_PLAY_POINTS': 117, 'TEAM_TOTAL': 115, 'SAVES': 30}
+Appended 2530 quote rows -> /workspace/nhl-sog/novig/quotes_log.csv
+[2026-12-26 15:33:34 PT] STEP cal1_paper: python3 sidecars/cal1/log_cal1.py 20261226 1532
+cal1: logged 48 new lines (155 total) from picks/20261226_D_1532.csv -> sidecars/cal1/forward_picks.csv
+[2026-12-26 15:33:36 PT] STEP blend_ref: python3 blend_ref/blend_ref.py 20261226 1532
+Blended probability (25/75 audit blend, reference only, not bets)
+- Adrian Kempe (LAK) OVER 2.5, Utah Mammoth at Los Angeles Kings, 5 of 7, DK -115: blended 51.1% vs DK no-vig 49.5% (+1.5 pts); model 60.0% [Fliff check]
+- Mikhail Sergachev (UTA) UNDER 1.5, Utah Mammoth at Los Angeles Kings, 4 of 7, DK +125: blended 42.3% vs DK no-vig 41.4% (+0.9 pts); model 47.2% [Fliff check]
+- Clayton Keller (UTA) UNDER 2.5, Utah Mammoth at Los Angeles Kings, 3 of 7, DK -135: blended 54.7% vs DK no-vig 53.5% (+1.3 pts); model 58.6% [Fliff check]
+- Brock Boeser (VAN) UNDER 2.5, Vancouver Canucks at Calgary Flames, 5 of 7, DK -185: blended 61.5% vs DK no-vig 60.4% (+1.1 pts); model 67.3%
+- Morgan Frost (CGY) OVER 1.5, Vancouver Canucks at Calgary Flames, 5 of 7, DK -135: blended 53.6% vs DK no-vig 53.5% (+0.1 pts); model 54.1%
+- Collin Graf (SJS) UNDER 1.5, Vegas Golden Knights at San Jose Sharks, 5 of 7, DK -205: blended 63.0% vs DK no-vig 62.7% (+0.3 pts); model 67.7%
+- Mitch Marner (VGK) OVER 2.5, Vegas Golden Knights at San Jose Sharks, 5 of 7, DK +105: blended 45.9% vs DK no-vig 45.2% (+0.7 pts); model 51.8%
+- Shea Theodore (VGK) OVER 1.5, Vegas Golden Knights at San Jose Sharks, 5 of 7, DK -135: blended 53.8% vs DK no-vig 53.5% (+0.3 pts); model 55.0%
+- Will Smith (SJS) OVER 1.5, Vegas Golden Knights at San Jose Sharks, 5 of 7, DK -190: blended 61.5% vs DK no-vig 61.1% (+0.4 pts); model 62.5%
+- Adam Gaudette (SJS) UNDER 1.5, Vegas Golden Knights at San Jose Sharks, 4 of 7, DK -200: blended 63.3% vs DK no-vig 62.0% (+1.2 pts); model 71.0% [Fliff check]
+- Jack Eichel (VGK) UNDER 3.5, Vegas Golden Knights at San Jose Sharks, 3 of 7, DK -155: blended 59.7% vs DK no-vig 56.6% (+3.1 pts); model 64.4% [Fliff check]
+[2026-12-26 15:33:37 PT] STEP pass_totals: python3 total_test/pass_totals.py 20261226 1532
+Game totals (reference only, not bets):
+- VAN @ CGY: DK 6.5 (O -105 / U -115; open O -105 / U -115, flat since open) [snapshot 3:32 PM PT, 208.0 min to puck drop]
+- UTA @ LA: DK 6.5 (O +110 / U -130; open O +105 / U -125, flat since open) [snapshot 3:32 PM PT, 208.0 min to puck drop]
+- VGK @ SJ: DK 6.5 (O -105 / U -115; open O -115 / U -105, moved toward Under) [snapshot 3:32 PM PT, 208.0 min to puck drop]
+DK = DraftKings total via ESPN (market reference; Novig game totals are not captured). Display only, never changes the card.
+forward_totals.csv: 3 new row(s)
+[2026-12-26 15:33:37 PT] STEP send_cards: python3 ops/send_cards.py 20261226 1532
+send_cards: posted 20261226_1532 (200)
+[2026-12-26 15:33:37 PT] DONE: picks picks/20261226_D_1532.csv, gate picks/20261226_D_1532_GATE.csv, sheet sheets/20261226_D_1532_picks.xlsx, post picks/20261226_1532_post.txt

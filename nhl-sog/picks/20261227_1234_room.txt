@@ -1,0 +1,78 @@
+NHL shots pass started 12:34 PM PT.
+
+Hold about 10 minutes for the testers' cross-check before betting.
+
+**NO BETS**
+
+NHL shots on goal, Sun Dec 27 window pass (run 12:34 PM PT, list 20261227_1234). Paper only.
+
+Games scored (3), 4:00 PM PT, about 206 min out at the 12:34 PM check; D snapshots in captures/20261228, taken 12:33 PM PT (206 min out): Dallas Stars at Montreal Canadiens, Boston Bruins at New Jersey Devils, Ottawa Senators at New York Islanders. No earlier pass today had scored these games. Philadelphia Flyers at Chicago Blackhawks (12:00 PM PT) was already scored by the 9:17 AM line-capture pass (list 20261227_0920), with player rows in picks/20261227_D_0920.csv. New York Rangers at St. Louis Blues (2:00 PM PT) was already scored by the 11:05 AM early window pass (list 20261227_1105), with player rows in picks/20261227_D_1105.csv. Edmonton Oilers at Columbus Blue Jackets (3:00 PM PT) was already scored by the 12:10 PM window pass (list 20261227_1210), with player rows in picks/20261227_D_1210.csv. Not scored yet, outside the 150–210 minute window: Colorado Avalanche at Anaheim Ducks (5:00 PM PT, about 266 min out). No newly missed games.
+
+Model freeze c3ab760178 verified (56 files). Freshness check OK: game logs through 2026-12-26. 39 lines, 78 sides: 75 Skipped, 3 Fliff check, 0 DK-listable. DailyFaceoff fresh: Dallas Stars (updated Dec 27, 9:29 AM PT), Montreal Canadiens (updated Dec 27, 8:30 AM PT), Ottawa Senators (updated Dec 27, 8:49 AM PT). DailyFaceoff last-game fallback (DFO older than 12 hours, last-game NHL.com fallback used): Boston Bruins (updated Dec 26, 3:39 PM PT), New Jersey Devils (updated Dec 26, 3:51 PM PT), New York Islanders (updated Dec 26, 3:40 PM PT). Role changes: promotions on Jamie Benn (Dallas Stars), Alexandre Texier (Montreal Canadiens), Justin Hryckowian (Dallas Stars), Jesper Bratt (New Jersey Devils), unders skipped; demotions on Connor Brown (New Jersey Devils), JJ Peterka (Boston Bruins), Dylan Cozens (Ottawa Senators), overs skipped; mixed on Ridly Greig (Ottawa Senators).
+
+DraftKings list: none. Official card: none.
+
+Fliff check: 3 sides. None is a bet:
+- Cole Caufield (Montreal Canadiens), Dallas Stars at Montreal Canadiens (4:00 PM PT), UNDER 2.5 shots on goal. DK -110, shop-at +105. Fliff -115, worse than shop-at +105. 5 of 7.
+  last 5: 4 of 5 under 2.5 (shots 2, 3, 1, 1, 1); model 55.7%, recent form 78.8% (shot rate last 10 x TOI last 5)
+  Evidence: Cole Caufield U2.5: agrees 5 of 7 (champion +7.2 pts; challenger +9.7 pts; shrunk form +7.0 pts; opponent allows -6% to F_top6+PP1; no-vig moved 2.0 pts toward side since open); against: on PP1
+  With new tests: agrees 7 of 12 (new: rest: his team on a back-to-back, opponent rested; DK game total 5.5 (open)); n/a: books
+- Arttu Hyry (Dallas Stars), Dallas Stars at Montreal Canadiens (4:00 PM PT), UNDER 1.5 shots on goal. DK +105, shop-at +119. Fliff +105, worse than shop-at +119. 4 of 7.
+  last 5: 3 of 5 under 1.5 (shots 4, 0, 0, 2, 1); model 56.4%, recent form 56.0% (shot rate last 10 x TOI last 5)
+  Evidence: Arttu Hyry U1.5: agrees 4 of 7 (champion +11.2 pts; challenger +10.1 pts; shrunk form +3.7 pts; no-vig moved 3.5 pts toward side since open); against: TOI last 5 16.4 vs this season 14.8 (+1.6 min); last 30 incl. last season 15.0 (reference only); opponent allows +4% to F_top6
+  With new tests: agrees 6 of 12 (new: shot attempts: att/60 last10 10.1 vs base 13.4 (-24%); SOG/att last10 0.54 vs base 0.52 (regression -4%); DK game total 5.5 (open)); new against: rest: opponent on a back-to-back, his team rested; n/a: books
+- Brayden Schenn (New York Islanders), Ottawa Senators at New York Islanders (4:00 PM PT), OVER 1.5 shots on goal. DK +105, shop-at +120. Fliff not offered (no Fliff shots market posted for this game yet). 3 of 7.
+  last 5: 4 of 5 over 1.5 (shots 3, 3, 3, 1, 2); model 52.9%, recent form 64.7% (shot rate last 10 x TOI last 5)
+  Evidence: Brayden Schenn O1.5: agrees 3 of 7 (champion +7.7 pts; challenger +4.1 pts; shrunk form +6.4 pts); against: opponent allows -6% to F_top6
+  With new tests: agrees 5 of 12 (new: over 1.5 hit 20 of 38 this season (53%), 8 of 10 last 10 (80%) vs no-vig 45%; shot attempts: att/60 last10 16.6 vs base 10.2 (+62%); SOG/att last10 0.49 vs base 0.52 (regression +7%)); new against: rest: his team on a back-to-back, opponent rested; DK game total 5.5 (open); n/a: books
+Correlation: Cole Caufield UNDER 2.5 and Arttu Hyry UNDER 1.5 are both unders in Dallas Stars at Montreal Canadiens, so they are a same-direction pair. Brayden Schenn is a different game.
+Fliff credits: 2 this pass, 5 of 10 used today; 173 remaining on the account.
+
+Spreadsheet: sheets/20261227_D_1234_picks.xlsx. The colors only work in Excel or Google Sheets. Fliff check rows match the posted list.
+
+Champion leans (informational, not bets): 10
+- Justin Hryckowian (DAL), Dallas Stars @ Montreal Canadiens, 4:00 PM PT, UNDER 1.5, model 67.0% vs no-vig 51.5% (+15.6 pts), DK -125, Fliff not checked, skipped: role changed (promotion: history F_top6, today f2/pp1), under skipped; no positive blended EV at DraftKings
+- Alexandre Texier (MTL), Dallas Stars @ Montreal Canadiens, 4:00 PM PT, UNDER 1.5, model 63.3% vs no-vig 49.5% (+13.8 pts), DK -115, Fliff not checked, skipped: role changed (promotion: history F_3rd, today f1/pp2), under skipped; no positive blended EV at DraftKings
+- Arttu Hyry (DAL), Dallas Stars @ Montreal Canadiens, 4:00 PM PT, UNDER 1.5, model 56.4% vs no-vig 45.2% (+11.2 pts), DK +105, Fliff +105, not on card: sheet status Fliff check (model +11.2 pts vs no-vig; recent +10.8 pts)
+- Luke Hughes (NJD), Boston Bruins @ New Jersey Devils, 4:00 PM PT, UNDER 2.5, model 61.0% vs no-vig 51.0% (+10.0 pts), DK -120, Fliff not checked, skipped: recent form does not beat no-vig; no positive blended EV at DraftKings
+- Ridly Greig (OTT), Ottawa Senators @ New York Islanders, 4:00 PM PT, UNDER 1.5, model 54.3% vs no-vig 45.2% (+9.1 pts), DK +105, Fliff not checked, skipped: lineup: below recent top-6, today f3; role changed (mixed: history F_top6, today f3/pp1), under skipped; no positive blended EV at DraftKings
+- Brayden Schenn (NYI), Ottawa Senators @ New York Islanders, 4:00 PM PT, OVER 1.5, model 52.9% vs no-vig 45.2% (+7.7 pts), DK +105, Fliff checked: not offered on Fliff (no Fliff shots market posted for this game yet), not on card: sheet status Fliff check (model +7.7 pts vs no-vig; recent +19.5 pts)
+- Cole Caufield (MTL), Dallas Stars @ Montreal Canadiens, 4:00 PM PT, UNDER 2.5, model 55.7% vs no-vig 48.5% (+7.2 pts), DK -110, Fliff -115, not on card: sheet status Fliff check (model +7.2 pts vs no-vig; recent +30.3 pts)
+- Simon Holmstrom (NYI), Ottawa Senators @ New York Islanders, 4:00 PM PT, UNDER 1.5, model 52.2% vs no-vig 45.5% (+6.7 pts), DK +105, Fliff not checked, skipped: side not from milestone prices; no positive blended EV at DraftKings
+- Connor Brown (NJD), Boston Bruins @ New Jersey Devils, 4:00 PM PT, UNDER 1.5, model 47.2% vs no-vig 41.4% (+5.8 pts), DK +125, Fliff not checked, skipped: recent form does not beat no-vig; no positive blended EV at DraftKings
+- Jesper Bratt (NJD), Boston Bruins @ New Jersey Devils, 4:00 PM PT, OVER 1.5, model 56.6% vs no-vig 51.5% (+5.1 pts), DK -125, Fliff not checked, skipped: recent form does not beat no-vig; no positive blended EV at DraftKings
+
+5 of 7 or better: 5 sides (2 in band, 3 outside the price band). None cleared every gate, so none made the card.
+**O1.5 majority highlight (display only)**: 1 side, Arseny Gritsyuk (New Jersey Devils) OVER 1.5, Boston Bruins at New Jersey Devils, outside the price band.
+- Alexandre Texier (Montreal Canadiens), Dallas Stars at Montreal Canadiens, UNDER 1.5, 6 of 7; 10 of 12 with new tests, DK -115, shop-at -100 [CLEAN]. Not on the card: role changed (promotion: history F_3rd, today f1/pp2), under skipped; no positive blended EV at DraftKings. New tests: under 1.5 hit 21 of 38 this season (55%), 7 of 10 last 10 (70%) vs no-vig 50%; rest: his team on a back-to-back, opponent rested; shot attempts: att/60 last10 12.4 vs base 13.9 (-11%); SOG/att last10 0.48 vs base 0.50 (regression +5%); DK game total 5.5 (open); n/a: books.
+- Cole Caufield (Montreal Canadiens), Dallas Stars at Montreal Canadiens, UNDER 2.5, 5 of 7; 7 of 12 with new tests, DK -110, Fliff -115, shop-at +105 [flags: HOT]. Not on the card: Fliff check, Fliff -115 is worse than shop-at +105.
+- Outside price band: [O1.5 HIGHLIGHT] Arseny Gritsyuk (New Jersey Devils) OVER 1.5, Boston Bruins at New Jersey Devils, 5 of 7; 6 of 12 with new tests, DK -180, shop-at -151 [CLEAN], skipped: side not from milestone prices; no positive blended EV at DraftKings; David Pastrnak (Boston Bruins) OVER 2.5, Boston Bruins at New Jersey Devils, 5 of 7; 6 of 12 with new tests, DK -155, shop-at -132 [flags: O25(F), HOT, MODEL_AHEAD], skipped: side not from milestone prices; no positive blended EV at DraftKings; Nick Suzuki (Montreal Canadiens) UNDER 2.5, Dallas Stars at Montreal Canadiens, 5 of 7; 8 of 12 with new tests, DK -180, shop-at -151 [CLEAN], skipped: edge below 5-pt floor (model +2.2 pts vs no-vig).
+
+Count check: 5 sheet rows at 5+ of 7 = 2 in band + 3 outside the price band. 4-of-7 sides were logged on the spreadsheet and not sent.
+Flags are display-only and tracked forward from Dec 7; they never change the card.
+
+Blended probability (25/75 audit blend, reference only, not bets)
+- Arseny Gritsyuk (NJD) OVER 1.5, Boston Bruins at New Jersey Devils, 5 of 7, DK -180: blended 60.8% vs DK no-vig 60.2% (+0.7 pts); model 62.5%
+- David Pastrnak (BOS) OVER 2.5, Boston Bruins at New Jersey Devils, 5 of 7, DK -155: blended 57.4% vs DK no-vig 56.6% (+0.7 pts); model 64.9%
+- Alexandre Texier (MTL) UNDER 1.5, Dallas Stars at Montreal Canadiens, 6 of 7, DK -115: blended 52.5% vs DK no-vig 49.5% (+3.0 pts); model 63.3%
+- Cole Caufield (MTL) UNDER 2.5, Dallas Stars at Montreal Canadiens, 5 of 7, DK -110: blended 51.1% vs DK no-vig 48.5% (+2.6 pts); model 55.7% [Fliff check]
+- Nick Suzuki (MTL) UNDER 2.5, Dallas Stars at Montreal Canadiens, 5 of 7, DK -180: blended 61.2% vs DK no-vig 60.2% (+1.1 pts); model 62.3%
+- Arttu Hyry (DAL) UNDER 1.5, Dallas Stars at Montreal Canadiens, 4 of 7, DK +105: blended 47.3% vs DK no-vig 45.2% (+2.2 pts); model 56.4% [Fliff check]
+- Brayden Schenn (NYI) OVER 1.5, Ottawa Senators at New York Islanders, 3 of 7, DK +105: blended 47.3% vs DK no-vig 45.2% (+2.1 pts); model 52.9% [Fliff check]
+
+[Novig price list omitted from public export]
+
+Game totals (reference only, not bets):
+- DAL @ MTL: DK 5.5 (O +110 / U -130; open O -125 / U +105, moved toward Under) [snapshot 12:33 PM PT, 206.1 min to puck drop]
+- BOS @ NJ: DK 6.5 (O -125 / U +105; open O -118 / U -102, flat since open) [snapshot 12:33 PM PT, 206.1 min to puck drop]
+- OTT @ NYI: DK 5.5 (O -118 / U -102; open O -130 / U +110, moved toward Under) [snapshot 12:33 PM PT, 206.1 min to puck drop]
+DK = DraftKings total via ESPN (market reference; Novig game totals are not captured). Display only, never changes the card.
+
+Puck line (paper):
+- Boston Bruins at New Jersey Devils: Boston Bruins +1.5, DK -148, model edge +9.9 pts (model 67.1% vs no-vig 57.2%). Paper only, not a bet.
+
+Total saves (paper, pregame): not scored. Goalie stats are still through Dec 21, so this pass did not evaluate total saves.
+
+Files: picks/20261227_D.csv, picks/20261227_D_1234.csv, picks/20261227_D_1234_GATE.csv, sheets/20261227_D_1234_picks.xlsx, picks/20261227_1234_post.txt, picks/20261227_1234_majority_flags.txt, picks/20261227_1234_leans.txt, picks/20261227_1234_blend.txt, picks/20261227_1234_totals.txt, picks/20261227_1234_novig.txt, picks/20261227_1234_room.txt.
+
+Paper only.

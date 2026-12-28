@@ -1,0 +1,34 @@
+NHL shots pass started 9:22 AM PT.
+
+Hold about 10 minutes for the testers' cross-check before betting.
+
+NHL shots on goal, Fri Dec 18 line-capture pass (run 9:22–9:27 AM PT, list 20261218_0922). No new games were scored this pass. The only game scored today, Chicago Blackhawks at Ottawa Senators (10:00 AM PT, 15 lines), was already scored and posted by the 7:05 AM PT early window pass, so its sides are not repeated on the official lists. Paper only.
+
+GAP CHECK FAILED: game 2026020552 (Ilya Mikheyev), game 2026020554 (Erik Haula) and game 2026020556 (Zach Werenski, Adam Fantilli), shots differ from the official boxscore (99 completed games checked, 3 problems), after a refetch and recheck. These are all Dec 17 games; the stored rows were not refreshed. Game logs are fresh through yesterday (2026-12-17). Model freeze c3ab760178 verified (54 files). Grading FAILED: grade.py 20261217 and grade.py 20261216 both stopped with KeyError 'data' because the NHL stats API (api.nhle.com skater summary) now returns HTTP 400 "Unsupported request". Dec 16 and Dec 17 are still ungraded. shadow/gamelog.py failed the same way, so the shadow game-log cache is still from Dec 16.
+
+Later games have no D snapshot in our captures yet, so they are not scored: Nashville Predators at New York Rangers, Detroit Red Wings at Philadelphia Flyers, Seattle Kraken at Pittsburgh Penguins (all 4:00 PM PT); Montreal Canadiens at Buffalo Sabres (4:30 PM PT); Anaheim Ducks at Minnesota Wild (5:00 PM PT); Carolina Hurricanes at Colorado Avalanche (6:00 PM PT); New York Islanders at Vegas Golden Knights (7:00 PM PT). DraftKings shots-on-goal props are already posted on ESPN for all 7 of those games, but the D snapshot is only captured 150–210 minutes before puck drop, so those lines are not in our captures yet. The first ones are due around 12:30 PM PT.
+
+DraftKings list: none. No new side is DK-listable.
+Fliff check: none. The sheet's 2 Fliff-check sides (Sam Rinzel OVER 1.5 and Anton Frondell UNDER 2.5) are from Chicago Blackhawks at Ottawa Senators, already posted at 7:05 AM PT, so they are not repeated.
+
+Both official lists are empty, so there are no new bets this pass. No Fliff price pull, 0 credits used (1 of 10 used today, from the 7:05 AM PT pass).
+
+Champion leans (informational, not bets): 5 (all from Chicago Blackhawks at Ottawa Senators, already covered at 7:05 AM PT)
+- Ridly Greig (OTT), Chicago Blackhawks @ Ottawa Senators, 10:00 AM PT, UNDER 1.5, model 56.9% vs no-vig 44.2% (+12.6 pts), DK +110, Fliff not checked, skipped: lineup: below recent top-6, today f3; role changed (mixed: history F_top6, today f3/pp1), under skipped; no positive blended EV at DraftKings
+- Ryan Donato (CHI), Chicago Blackhawks @ Ottawa Senators, 10:00 AM PT, OVER 1.5, model 50.5% vs no-vig 40.6% (+9.9 pts), DK +130, Fliff not checked, skipped: recent form does not beat no-vig; no positive blended EV at DraftKings
+- Claude Giroux (OTT), Chicago Blackhawks @ Ottawa Senators, 10:00 AM PT, OVER 1.5, model 56.8% vs no-vig 49.5% (+7.3 pts), DK -115, Fliff not checked, skipped: lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2), over skipped; no positive blended EV at DraftKings
+- Sam Rinzel (CHI), Chicago Blackhawks @ Ottawa Senators, 10:00 AM PT, OVER 1.5, model 52.2% vs no-vig 45.2% (+7.0 pts), DK +105, Fliff not checked, not on card: sheet status Fliff check (model +7.0 pts vs no-vig; recent +18.7 pts)
+- Tim Stutzle (OTT), Chicago Blackhawks @ Ottawa Senators, 10:00 AM PT, OVER 2.5, model 45.3% vs no-vig 39.1% (+6.3 pts), DK +140, Fliff not checked, skipped: recent form does not beat no-vig; no positive blended EV at DraftKings
+
+Vetoes on today's 15 scored lines (30 sides): 4 lineup sides (Claude Giroux over, Dylan Cozens over, Ridly Greig over and under), 0 stale-lineup, 6 role sides (Claude Giroux over, Ryan Donato under, Dylan Cozens over, Fabian Zetterlund under, Ridly Greig over and under). Lineups: DailyFaceoff fresh for both teams.
+Spreadsheet: /workspace/nhl-sog/sheets/20261218_D_0922_picks.xlsx (the conditional colors only work in Excel or Google Sheets). The puck-drop column shows 10:00 AM PT on every row, which is correct because every scored row is the Blackhawks at Senators game.
+
+5 of 7 or better: no new sides. 2 sides on today's sheet reached 5 of 7, both from Chicago Blackhawks at Ottawa Senators, already covered by the 7:05 AM PT pass, so they are not repeated as new:
+- Sam Rinzel (Chicago Blackhawks) OVER 1.5, Chicago Blackhawks at Ottawa Senators, 5 of 7; 6 of 12 with new tests; DK +105, Fliff +100 (7:05 AM PT pull), shop-at +120; in band. Missed official: Fliff check, Fliff +100 and DK +105 are both worse than shop-at +120. New: shot attempts: att/60 last10 14.6 vs base 12.6 (+16%); SOG/att last10 0.38 vs base 0.40 (regression +5%). New against: DK game total 5.5 (open). [flags: HOT]
+Outside price band: Anton Frondell (Chicago Blackhawks) UNDER 2.5, Chicago Blackhawks at Ottawa Senators, 5 of 7; 7 of 12 with new tests; Fliff -200 (7:05 AM PT pull), DK -195, shop-at -164. Missed official: Fliff check, Fliff -200 is worse than shop-at -164 and worse than -150. New: under 2.5 hit 26 of 33 this season (79%), 7 of 10 last 10 (70%) vs no-vig 62%; DK game total 5.5 (open). [CLEAN]
+Count check: 2 sheet rows at 5+ of 7 = 0 new + 2 already posted at 7:05 AM PT (1 in band + 1 outside the price band). 4-of-7 sides were logged on the sheet and not sent.
+Flags are display-only and tracked forward from Dec 7; they never change the card.
+
+Files: picks/20261218_D.csv, picks/20261218_D_GATE.csv, sheets/20261218_D_0922_picks.xlsx, picks/20261218_0922_post.txt, picks/20261218_0922_majority_flags.txt, picks/20261218_0922_leans.txt, picks/20261218_0922_room.txt.
+
+Paper only.

@@ -1,0 +1,70 @@
+# Frozen preregistration for the NFL game-totals (over/under) paper sidecar.
+# Published: Thu Nov 26, 2026 (America/Los_Angeles).
+# Paper only. Off the real card until ~100 forward in-band decided sides (wins + losses).
+# Official forward paper: 2026 week 12+, only games whose D cutoff (kickoff-3h) is at or after
+# 2026-11-27T00:00:00+00:00 (Thu Nov 26, 2026 4:00 PM PT). Earlier games are a labeled research replay only.
+# Does not modify track.py, predict.py, prereg_2026_wk5-18_PUBLISHED_20261005.yaml, sidecars/spread_model,
+# or any SOG logic. No --rescore. No Odds API. No Fliff. No invented or backfilled prices.
+
+name: nfl_totals_points_rating_v1
+published_at_pt: 2026-11-26
+published_at_label: "Thu Nov 26, 2026 (America/Los_Angeles)"
+paper_only: true
+off_card_until_forward_in_band_decided: 100
+forward_start:
+  season: 2026
+  week: 12
+  d_cutoff_at_or_after_utc: "2026-11-27T00:00:00+00:00"
+
+decision_rules:
+  snapshot: "D = last capture at or before that capture's reported kickoff minus 3 hours with a DraftKings game total (same window as spread_model / grade_extra_nfl.py)"
+  stale: "skip unless that D capture falls in [kickoff-12h, kickoff-3h]"
+  edge_floor: 0.05   # p_model - no-vig >= 0.05 on the picked side
+  price_band: "enforced only at the -150 end (-155 or worse is out). Plus prices are in."
+  one_side_per_game: true
+  grade: "over/under the D total at the captured DK D price. Push = 0u. Win = American profit on 1u; loss = -1u."
+  clv: "informational only, only when a real C snapshot exists. Never backfill."
+  no_invented_prices: true
+  no_odds_api: true
+  same_week_results: false
+
+model:
+  type: "weighted ridge points-for / points-against team ratings + home + indoor-stadium flag; expected total shrunk toward the market line by w (calibrated on prior seasons only); over probability from a normal residual"
+  hyperparameters:
+    lookback_seasons: 4
+    half_life_days: 365.0
+    ridge: 10.0
+    home_ridge: 0.25
+    indoor_ridge: 0.25
+    use_indoor: true
+    indoor_definition: "stadium_id majority roof in {dome, closed, open} over seasons < target season; fallback: that row's roof"
+    cal_seasons: 4
+    cal_min_games: 200
+    shrink_bias_term: false
+    w_clip: [0.0, 1.0]
+    sigma_floor: 12.0
+    sigma_ceil: 16.0
+    sigma_default: 13.5
+    edge_floor: 0.05
+    band_floor: -150
+    stale_hours: 12.0
+    d_hours: 3.0
+    same_week_results: false
+    total_distribution: "normal_continuous"
+    weather_features: false
+  calibration_2026:
+    w: 0.061938
+    sigma: 13.012821
+    n_cal: 1087
+    cal_seasons: [2022, 2025]
+
+# sha1 of file bytes. grade_shadow.py refuses to write new picks if common.py, model.py, or dlines.py do not match.
+file_sha1:
+  common.py: e48d846c474c672a256d58b20e8dccb3cde5582b
+  model.py: 9f8a1c87f5e5fdb42838324cfa772a8fcd22688f
+  dlines.py: 69b61e09b0883203f94191a89e9d53cf64d06017
+  train_and_backtest.py: 30cfa7ce93dacfcdc109e4b5c5ae9b878ceb3cbe
+  grade_shadow.py: 93974e137cb12764710a2654c2b8761de0f1e465
+  models/frozen_config.json: af26ffaf7f4a044e76c4f6633949b1931e98721c
+
+config_sha1: af26ffaf7f4a044e76c4f6633949b1931e98721c

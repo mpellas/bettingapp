@@ -1,0 +1,33 @@
+Hold about 10 minutes for the testers' cross-check before betting.
+
+NHL shots on goal, Thu Nov 19 3:12 PM PT line-capture pass (run 3:24 PM PT; paper only): Vancouver Canucks at Seattle Kraken (6:40 PM PT) is newly scored (16 players, 32 sides). DraftKings list is empty (no positive blended EV at DK). Fliff check has 3 sides; none go on the card because Fliff is worse than shop-at on all three (Gaudreau UNDER 1.5 Fliff -150 vs shop-at -122; DeBrusk OVER 2.5 Fliff +115 vs +124; Dunn UNDER 2.5 Fliff -200 vs -154). Fliff pull 1 credit (8 of 10 used today; 397 remaining on the account). Dallas Stars at Vegas Golden Knights (7:00 PM PT) is not in the D-window yet (opens 3:30 PM PT). The other 10 games were already posted by earlier window passes and were kept unchanged. The later window pass should pick up Dallas at Vegas when its D snapshot lands.
+
+DraftKings list: none.
+
+Fliff check:
+1. Frederick Gaudreau, Vancouver Canucks at Seattle Kraken (6:40 PM PT), UNDER 1.5 shots on goal. Gaudreau (Seattle Kraken). DK -140; no-vig 54.5%; model 64.5%; recent expected shots 1.14; recent-form 68.6%; shrunk 65.4%; shop-at Fliff -122 (worst price that still has blended EV above 0). Fliff's actual price: -150, worse than shop-at -122.
+   Role: history F_top6 vs today f3, no PP. Opponent (Vancouver) allows +6.9% to that slot (opp_slot_ratio 1.069) and 31.05 shots/game over the last 20 overall (+3.4 vs league).
+   Evidence: agrees 5 of 7 (champion +10.1 pts; challenger +9.9 pts; shrunk form +10.9 pts; f3 line, no PP; no-vig moved 2.0 pts toward side since open); against: opponent allows +7% to F_top6.
+
+2. Jake DeBrusk, Vancouver Canucks at Seattle Kraken (6:40 PM PT), OVER 2.5 shots on goal. DeBrusk (Vancouver Canucks). DK +110; no-vig 44.3%; model 53.0%; recent expected shots 2.66; recent-form 49.5%; shrunk 49.2%; shop-at Fliff +124. Fliff's actual price: +115, worse than shop-at +124.
+   Role: history F_top6+PP1 vs today f1/pp1. Opponent (Seattle) allows +3.2% to that slot (opp_slot_ratio 1.032) and 30.55 shots/game over the last 20 overall (+2.9 vs league).
+   Evidence: agrees 6 of 7 (champion +8.7 pts; challenger +7.7 pts; shrunk form +5.0 pts; opponent allows +3% to F_top6+PP1; on PP1; no-vig moved 4.7 pts toward side since open); nothing against.
+
+3. Vince Dunn, Vancouver Canucks at Seattle Kraken (6:40 PM PT), UNDER 2.5 shots on goal. Dunn (Seattle Kraken). DK -185; no-vig 60.4%; model 66.2%; recent expected shots 2.21; recent-form 62.0%; shrunk 60.2%; shop-at Fliff -154. Fliff's actual price: -200, worse than shop-at -154.
+   Role: history D+PP1 vs today d1/pp1. Opponent (Vancouver) allows +4.1% to that slot (opp_slot_ratio 1.041) and 31.05 shots/game over the last 20 overall (+3.4 vs league).
+   Evidence: agrees 4 of 7 (champion +5.8 pts; challenger +5.9 pts; TOI last 5 21.8 vs this season 23.0 (-1.2 min); last 30 incl. last season 22.0 (reference only); no-vig moved 1.8 pts toward side since open); against: opponent allows +4% to D+PP1; on PP1.
+
+Correlation note: Gaudreau UNDER 1.5 and Dunn UNDER 2.5 are same-direction sides in the same game, so they are correlated; play one or two of this game's Fliff-check sides at most.
+
+Vetoes: 2 lineup, 0 stale-lineup, 4 role (3 over skipped: Frederick Gaudreau, Linus Karlsson, Matthew Wood; 1 under skipped: Berkly Catton).
+Spreadsheet: `/workspace/nhl-sog/sheets/20261119_D_1521_picks.xlsx`. Colors only work in Excel or Google Sheets. The puck-drop column shows 6:40 PM PT on every row, which is this game's time.
+
+**Majority of tests** (4+ of 7 or more than half of 12): 7 sides, 5 in band, 2 outside. All in Vancouver Canucks at Seattle Kraken (6:40 PM PT). Paper only; none made the card.
+
+- Jake DeBrusk (Vancouver Canucks), Vancouver Canucks at Seattle Kraken: OVER 2.5; 6 of 7; 8 of 12 with new tests (new: shot attempts: att/60 last10 21.0 vs base 16.1 (+30%); SOG/att last10 0.46 vs base 0.57 (regression +25%); DK game total 6.5 (open)); Fliff +115, DK +110, shop-at +124; Fliff check, not on card: Fliff +115 worse than shop-at +124, DK +110 worse than shop-at.
+- Filip Hronek (Vancouver Canucks), Vancouver Canucks at Seattle Kraken: OVER 1.5; 6 of 7; 7 of 12 with new tests (new: DK game total 6.5 (open); new against: over 1.5 hit 6 of 23 this season (26%), 4 of 10 last 10 (40%) vs no-vig 50%); Fliff -110, DK -115, shop-at +102; not on card: recent form does not beat no-vig; no positive blended EV at DraftKings.
+- Frederick Gaudreau (Seattle Kraken), Vancouver Canucks at Seattle Kraken: UNDER 1.5; 5 of 7; 6 of 12 with new tests (new: under 1.5 hit 11 of 18 this season (61%), 7 of 10 last 10 (70%) vs no-vig 54%; new against: shot attempts: att/60 last10 9.4 vs base 8.2 (+14%); SOG/att last10 0.44 vs base 0.48 (regression +8%); DK game total 6.5 (open)); Fliff -150, DK -140, shop-at -122; Fliff check, not on card: Fliff -150 worse than shop-at -122, DK -140 worse than shop-at.
+- Elias Pettersson (Vancouver Canucks), Vancouver Canucks at Seattle Kraken: OVER 1.5; 5 of 7; 6 of 12 with new tests (new: DK game total 6.5 (open); new against: over 1.5 hit 7 of 23 this season (30%), 2 of 10 last 10 (20%) vs no-vig 47%); Fliff +100, DK +100, shop-at +113; not on card: recent form does not beat no-vig; no positive blended EV at DraftKings.
+- Filip Chytil (Vancouver Canucks), Vancouver Canucks at Seattle Kraken: OVER 2.5; 4 of 7; 5 of 12 with new tests (new: DK game total 6.5 (open); new against: shot attempts: att/60 last10 13.7 vs base 17.0 (-20%); SOG/att last10 0.52 vs base 0.55 (regression +4%)); Fliff +120, DK +115, shop-at +132; not on card: model not above no-vig; no positive blended EV at DraftKings.
+
+Outside price band: Brock Boeser (Vancouver Canucks at Seattle Kraken) OVER 1.5, Fliff -170 (DK -170) (7 of 7; 8 of 12); Vince Dunn (Vancouver Canucks at Seattle Kraken) UNDER 2.5, Fliff -200 (DK -185) (4 of 7; 4 of 12).

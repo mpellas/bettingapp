@@ -1,0 +1,119 @@
+[2026-12-27 11:05:51 PT] window pass 20261227 tag 1105 (dry_run=0 fliff=1)
+[2026-12-27 11:05:51 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (56 files, lock written 2026-12-26T00:36:06+00:00)
+[2026-12-27 11:05:51 PT] STEP freshness: python3 ops/check_freshness.py
+OK: NHL SOG inputs fresh for 2026-12-27 PT: 36 completed regular-season games 2026-12-20..2026-12-27 (excl.) all in data/s2026.pkl (21995 rows thru 2026-12-26); shadow/s2026_live.pkl synced (21995 rows thru 2026-12-26); team_blocks_2026.csv covers 2026-12-26 (611 games thru 2026-12-26)
+[2026-12-27 11:05:51 PT] STEP predict: python3 predict.py 20261227 --window-only --hhmm 1105
+kept unchanged (already scored by an earlier pass): Philadelphia Flyers at Chicago Blackhawks
+window check at 11:05 PT
+  New York Rangers at St. Louis Blues: IN WINDOW (174 min to drop, D snapshot 181 min out)
+picks/20261227_D.csv merged: 1 game(s) written, 1 game(s) kept byte-identical
+picks/20261227_D_1105.csv 17 lines; 0 with blended EV>0
+            player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+Vladimir Tarasenko   1.5 -110  -120    0.490 1.803         0.529   -0.061    -0.068     F_top6           0.990               
+    Mika Zibanejad   2.5 +135  -180    0.398 2.547         0.461   -0.057    -0.069 F_top6+PP1           1.004               
+       J.T. Miller   1.5 -160  +115    0.570 2.533         0.702   -0.064    -0.089 F_top6+PP1           1.004               
+  Pavel Buchnevich   1.5 -105  -130    0.475 1.718         0.504   -0.069    -0.074 F_top6+PP1           1.003               
+          Adam Fox   1.5 -110  -125    0.485 1.957         0.571   -0.065    -0.081      D+PP1           1.092     UNDER     
+     Robert Thomas   1.5 -130  -105    0.525 1.733         0.508   -0.073    -0.070 F_top6+PP1           1.003               
+    Philip Broberg   1.5 -135  +100    0.535 1.726         0.506   -0.072    -0.067      D+PP1           1.054               
+  Connor McMichael   1.5 -110  -125    0.485 1.556         0.455   -0.076    -0.071      F_3rd           0.946               
+   Pavel Dorofeyev   2.5 +110  -145    0.446 2.502         0.450   -0.063    -0.064      F_3rd           0.982               
+        Tye Kartye   1.5 +100  -135    0.465 1.739         0.510   -0.065    -0.073     F_top6           0.990               
+ Alexis Lafreniere   2.5 +115  -160    0.430 2.278         0.394   -0.078    -0.072 F_top6+PP1           1.004               
+    Dylan Holloway   2.5 +135  -180    0.398 2.391         0.423   -0.061    -0.066     F_top6           0.998               
+   Jake Neighbours   1.5 -130  -105    0.525 1.624         0.476   -0.076    -0.067 F_top6+PP1           1.003               
+       Will Cuylle   1.5 -155  +115    0.566 2.038         0.592   -0.066    -0.071     F_top6           0.990               
+    Mason McTavish   1.5 -195  +145    0.618 1.866         0.546   -0.070    -0.056     F_top6           0.998               
+   Jimmy Snuggerud   2.5 -115  -120    0.495 2.630         0.480   -0.076    -0.073 F_top6+PP1           1.003               
+    Gabe Perreault   2.5 +140  -190    0.389 1.859         0.287   -0.079    -0.059 F_top6+PP1           1.004               
+[2026-12-27 11:05:58 PT] STEP challenger: python3 challenger/predict_challenger.py 20261227 --window-only --picks picks/20261227_D_1105.csv
+/workspace/nhl-sog/challenger/shadow/20261227_D_3386583f18.csv merged: 1 game(s) written, 1 kept byte-identical
+/workspace/nhl-sog/challenger/shadow/20261227_D_3386583f18_1105.csv 17 lines; skipped []  
+[2026-12-27 11:06:07 PT] STEP challenger_v5: python3 challenger_v5/score_v5.py 20261227 1105
+challenger v5 20261227_1105: 17 new lines, 1 games; moneyline found for 16; all before puck drop: True
+[2026-12-27 11:06:08 PT] STEP challenger_v6: python3 challenger_v6/score_v6.py 20261227 1105
+challenger v6 20261227_1105: 17 new lines, 1 games; moneyline 16, opp blocks 16; all before puck drop: True
+[2026-12-27 11:06:09 PT] STEP points_test: python3 points_test/score_pt.py 20261227 1105
+points test 20261227_1105: 36 new lines (18 points, 18 assists), 1 games; opp defense 36; all before puck drop: True
+[2026-12-27 11:06:12 PT] STEP shop_gate: python3 shop_gate.py 20261227 D_1105
+picks/20261227_D_1105_GATE.csv 17 lines; 1 vetoed; 0 leans; 16 pass veto; 0 DK-listable
+        player                                game  line       slot ev_base ev_now pp_base pp_now  pick       shop_veto
+Gabe Perreault New York Rangers at St. Louis Blues   2.5 F_top6+PP1     NaN    NaN     NaN    NaN   NaN gate_unverified
+role_change: {'demotion': 3, 'promotion': 1}
+            player  line   slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                 role_reason
+Vladimir Tarasenko   1.5 F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+   Pavel Dorofeyev   2.5  F_3rd     f2    pp2   NaN           False             True                                       role changed (promotion: history F_3rd, today f2/pp2)
+       Will Cuylle   1.5 F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+    Mason McTavish   1.5 F_top6     f3    pp2   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+[2026-12-27 11:06:13 PT] STEP recent_form: python3 recent_form.py picks/20261227_D_1105.csv
+                player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0   Vladimir Tarasenko   1.5    0.490      1.119          0.308             False           0.692               True
+1       Mika Zibanejad   2.5    0.398      2.608          0.483              True           0.517              False
+2          J.T. Miller   1.5    0.570      2.164          0.637              True           0.363              False
+3     Pavel Buchnevich   1.5    0.475      1.042          0.280             False           0.720               True
+4             Adam Fox   1.5    0.485      1.174          0.328             False           0.672               True
+5        Robert Thomas   1.5    0.525      1.347          0.390             False           0.610               True
+6       Philip Broberg   1.5    0.535      1.554          0.460             False           0.540               True
+7     Connor McMichael   1.5    0.485      1.668          0.497              True           0.503              False
+8      Pavel Dorofeyev   2.5    0.446      2.600          0.482              True           0.518              False
+9           Tye Kartye   1.5    0.465      1.724          0.514              True           0.486              False
+10   Alexis Lafreniere   2.5    0.430      2.237          0.387             False           0.613               True
+11      Dylan Holloway   2.5    0.398      2.786          0.527              True           0.473              False
+12     Jake Neighbours   1.5    0.525      1.625          0.483             False           0.517               True
+13         Will Cuylle   1.5    0.566      2.471          0.707              True           0.293              False
+14      Mason McTavish   1.5    0.618      1.859          0.554             False           0.446               True
+15     Jimmy Snuggerud   2.5    0.495      2.710          0.509              True           0.491              False
+16      Gabe Perreault   2.5    0.389      2.137          0.360             False           0.640               True
+[2026-12-27 11:06:13 PT] STEP build_sheet: python3 build_sheet.py picks/20261227_D_1105.csv picks/20261227_D_1105_GATE.csv sheets/20261227_D_1105_picks.xlsx --post picks/20261227_1105_post.txt
+post text -> picks/20261227_1105_post.txt
+            player   side  line  fliff_shop_at  p_model  p_novig  p_recent       status note
+2   Mika Zibanejad   OVER   2.5            150    0.461    0.398     0.483  Fliff check     
+29  Mason McTavish  UNDER   1.5            160    0.454    0.382     0.446  Fliff check     
+status
+Skipped        32
+Fliff check     2
+[2026-12-27 11:06:21 PT] STEP fliff_prices: python3 fliff_prices.py 20261227 picks/20261227_1105_post.txt
+Fliff prices, NHL shots on goal, 20261227 (11:06 AM PT):
+- Mika Zibanejad OVER 2.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+- Mason McTavish UNDER 1.5: not offered on Fliff (no Fliff shots market posted for this game yet)
+Credits: 2 of 10 used today; 176 remaining on the account.  csv -> ./fliff_prices/20261227_1106.csv
+[2026-12-27 11:06:22 PT] STEP majority_flags: python3 majority/majority_flags.py 20261227 1105
+Majority list 20261227_1105: display-only flags (O25 = OVER 2.5, HOT = hit 4-5 of last 5, MODEL_AHEAD = model > recent by 0.3+, GAME4 = 4+ sides from one game; CLEAN = 5+ with none of O25/HOT/MODEL_AHEAD). Not gates; forward tracking from 2026-12-07.
+
+O1.5 majority highlight (5+ of 7, OVER 1.5, display only): 1 sides
+- [O1.5 HIGHLIGHT] J.T. Miller (NYR) OVER 1.5, New York Rangers at St. Louis Blues, 5 of 7, DK -160 [flags: HOT, MODEL_AHEAD] (outside band)
+
+5 or more of 7: 1 sides
+- [O1.5 HIGHLIGHT] J.T. Miller (NYR) OVER 1.5, New York Rangers at St. Louis Blues, 5 of 7, DK -160 [flags: HOT, MODEL_AHEAD]
+
+4 of 7 (logged only, not a lean): 7 sides
+- Adam Fox (NYR) OVER 1.5, New York Rangers at St. Louis Blues, 4 of 7, DK -110 [flags: MODEL_AHEAD; 4 of 7: logged only, not a lean]
+- Connor McMichael (STL) UNDER 1.5, New York Rangers at St. Louis Blues, 4 of 7, DK -125 [4 of 7: logged only, not a lean]
+- Gabe Perreault (NYR) UNDER 2.5, New York Rangers at St. Louis Blues, 4 of 7, DK -190 [4 of 7: logged only, not a lean]
+- Mason McTavish (STL) UNDER 1.5, New York Rangers at St. Louis Blues, 4 of 7, DK +145 [4 of 7: logged only, not a lean]
+- Mika Zibanejad (NYR) OVER 2.5, New York Rangers at St. Louis Blues, 4 of 7, DK +135 [flags: O25(F), HOT; 4 of 7: logged only, not a lean]
+- Philip Broberg (STL) OVER 1.5, New York Rangers at St. Louis Blues, 4 of 7, DK -135 [flags: HOT; 4 of 7: logged only, not a lean]
+- Will Cuylle (NYR) OVER 1.5, New York Rangers at St. Louis Blues, 4 of 7, DK -155 [flags: HOT; 4 of 7: logged only, not a lean]
+
+[wrote /workspace/nhl-sog/picks/20261227_1105_majority_flags.txt; logged to /workspace/nhl-sog/majority/flags_log.csv]
+[2026-12-27 11:06:23 PT] STEP novig_post: python3 novig/novig_post.py 20261227 1105
+[Novig price list omitted from public export]
+[2026-12-27 11:06:23 PT] STEP novig_quotes: python3 novig/capture_novig_quotes.py --league NHL --gamelines
+[NHL] events=25, captured_quote_rows=1676, market_types={'PLAYER_GOALS': 756, 'SHOTS_ON_GOAL': 476, 'FIRST_GOAL_SCORER': 252, 'TOTAL': 197, 'POINTS': 162, 'SPREAD': 154, 'ASSISTS': 137, 'TEAM_TOTAL': 94, 'POWER_PLAY_POINTS': 62, 'MONEY': 25}
+Appended 1676 quote rows -> /workspace/nhl-sog/novig/quotes_log.csv
+[2026-12-27 11:06:30 PT] STEP cal1_paper: python3 sidecars/cal1/log_cal1.py 20261227 1105
+cal1: logged 17 new lines (172 total) from picks/20261227_D_1105.csv -> sidecars/cal1/forward_picks.csv
+[2026-12-27 11:06:31 PT] STEP blend_ref: python3 blend_ref/blend_ref.py 20261227 1105
+Blended probability (25/75 audit blend, reference only, not bets)
+- J.T. Miller (NYR) OVER 1.5, New York Rangers at St. Louis Blues, 5 of 7, DK -160: blended 60.1% vs DK no-vig 57.0% (+3.1 pts); model 70.2%
+- Mason McTavish (STL) UNDER 1.5, New York Rangers at St. Louis Blues, 4 of 7, DK +145: blended 39.7% vs DK no-vig 38.2% (+1.5 pts); model 45.4% [Fliff check]
+- Mika Zibanejad (NYR) OVER 2.5, New York Rangers at St. Louis Blues, 4 of 7, DK +135: blended 41.1% vs DK no-vig 39.8% (+1.3 pts); model 46.1% [Fliff check]
+[2026-12-27 11:06:32 PT] STEP pass_totals: python3 total_test/pass_totals.py 20261227 1105
+Game totals (reference only, not bets):
+- NYR @ STL: DK 6.5 (O -102 / U -118; open O -110 / U -110, moved toward Under) [snapshot 10:58 AM PT, 181.3 min to puck drop]
+DK = DraftKings total via ESPN (market reference; Novig game totals are not captured). Display only, never changes the card.
+forward_totals.csv: 1 new row(s)
+[2026-12-27 11:06:32 PT] STEP send_cards: python3 ops/send_cards.py 20261227 1105
+send_cards: posted 20261227_1105 (200)
+[2026-12-27 11:06:33 PT] DONE: picks picks/20261227_D_1105.csv, gate picks/20261227_D_1105_GATE.csv, sheet sheets/20261227_D_1105_picks.xlsx, post picks/20261227_1105_post.txt

@@ -1,0 +1,41 @@
+Hold about 10 minutes for the testers' cross-check before betting.
+
+NHL shots on goal, Sat Dec 5 9:12 AM PT line-capture pass (run 9:20–9:31 AM PT). Games scored: New Jersey Devils at Pittsburgh Penguins (12:00 PM PT); Washington Capitals at Calgary Flames (12:30 PM PT). 34 lines. Official DraftKings list is empty (0 sides with positive blended EV at DraftKings). Fliff check: 2 sides, both unders in the same game. Paper only.
+
+GAP CHECK FAILED: the 14-day box-score gap check did not complete. After fetch.py and a recheck, check_gaps.py still died because the NHL games API returned no data key. Game logs are fresh through yesterday (2026-12-04).
+
+Close-snapshot gaps from last night (sides on these games get no CLV; do not backfill): San Jose Sharks at New York Islanders; Chicago Blackhawks at St. Louis Blues; Buffalo Sabres at Vancouver Canucks; Seattle Kraken at Anaheim Ducks.
+
+Missed (never scored, under 150 minutes from puck drop at this run): Detroit Red Wings at Boston Bruins (10:00 AM PT); Florida Panthers at Montreal Canadiens (10:00 AM PT); Columbus Blue Jackets at Nashville Predators (11:00 AM PT; no capture files).
+
+Later games are not in the D window yet: Tampa Bay Lightning at Ottawa Senators, Colorado Avalanche at New York Rangers, Toronto Maple Leafs at Carolina Hurricanes, and Winnipeg Jets at Vegas Golden Knights (all 4:00 PM PT); Philadelphia Flyers at Minnesota Wild (5:00 PM PT); Utah Mammoth at Los Angeles Kings and Dallas Stars at Vancouver Canucks (7:00 PM PT).
+
+DraftKings list: none.
+
+Fliff check:
+
+1. Alex Tuch, Washington Capitals at Calgary Flames (12:30 PM PT), UNDER 2.5 shots on goal
+Tuch (Washington Capitals). DraftKings -115; no-vig 49.5%; model 57.7%; recent expected shots 2.31; recent-form 59.4%; shrunk 54.1%. Worst acceptable Fliff price (shop-at): +101. Fliff's actual price: -130, worse than shop-at +101.
+Role: history F_top6+PP1 vs today's 2nd line (f2) and PP1. Calgary allows 6.8% more than typical to that slot (opp_slot_ratio 1.068) and 28.85 shots against over the last 20, +1.24 vs league. Lineup: Washington last-game NHL.com fallback (DailyFaceoff not fresh).
+Evidence: agrees 3 of 7 (champion +8.2 pts; challenger +6.0 pts; shrunk form +4.6 pts); against: opponent allows +7% to F_top6+PP1; on PP1; no-vig moved 4.9 pts away from side since open.
+
+2. Simon Nemec, Washington Capitals at Calgary Flames (12:30 PM PT), UNDER 1.5 shots on goal
+Nemec (Calgary Flames). DraftKings -125; no-vig 51.5%; model 61.5%; recent expected shots 1.15; recent-form 68.2%; shrunk 62.5%. Worst acceptable Fliff price (shop-at): -108. Fliff's actual price: -125, worse than shop-at -108.
+Role: history D vs today's 2nd pair (d2) and PP2. Washington allows 5.7% fewer than typical to that slot (opp_slot_ratio 0.943) and 25.80 shots against over the last 20, −1.81 vs league. Lineup: Calgary DailyFaceoff fresh (updated 9:22 AM PT).
+Evidence: agrees 6 of 7 (champion +10.0 pts; challenger +9.0 pts; shrunk form +11.0 pts; TOI last 5 18.9 vs this season 20.9 (−1.9 min); last 30 incl. last season 20.9 (reference only); opponent allows −6% to D; no-vig moved 2.9 pts toward side since open); nothing against.
+
+These two are same-direction unders in the same game, so they are correlated; play one or two at most.
+
+Fliff credits: 1 this pass, 1 of 10 used today (483 left on the account).
+
+Vetoes: 0 lineup, 0 stale-lineup, 9 role.
+Spreadsheet: /workspace/nhl-sog/sheets/20261205_D_picks.xlsx (the conditional colors only work in Excel or Google Sheets). The puck-drop column shows 12:00 PM PT on every row, including the Calgary game, which actually drops at 12:30 PM PT.
+
+Majority of tests (5 or more of 7; 4-of-7 sides were logged on the spreadsheet and not posted): 5 sides.
+In the price band (4):
+- Simon Nemec (Calgary Flames) UNDER 1.5, Washington Capitals at Calgary Flames, 6 of 7; 7 of 12 with new tests; Fliff -125, shop-at -108 (DK -125); official Fliff check (Fliff worse than shop-at). New tests: under 1.5 hit 17 of 30 this season (57%), 6 of 10 last 10 (60%) vs no-vig 51%; against: shot attempts att/60 last 10 12.4 vs base 12.3 (+1%); SOG/att last 10 0.29 vs base 0.38 (regression +29%); DK game total 6.5 (open); n/a: books, rest n/a
+- Adam Klapka (Calgary Flames) OVER 1.5, Washington Capitals at Calgary Flames, 5 of 7; 7 of 12 with new tests; shop-at +130 (DK +115); missed official: edge below 5-pt floor (model +2.8 pts vs no-vig). New tests: shot attempts att/60 last 10 15.3 vs base 13.7 (+12%); SOG/att last 10 0.47 vs base 0.45 (regression −4%); DK game total 6.5 (open); against: over 1.5 hit 11 of 30 this season (37%), 3 of 10 last 10 (30%) vs no-vig 43%; n/a: books, rest n/a
+- Connor Brown (New Jersey Devils) OVER 1.5, New Jersey Devils at Pittsburgh Penguins, 5 of 7; 7 of 12 with new tests; shop-at +102 (DK -115); missed official: edge below 5-pt floor (model +1.9 pts vs no-vig). New tests: over 1.5 hit 12 of 21 this season (57%), 8 of 10 last 10 (80%) vs no-vig 50%; DK game total 6.5 (open); n/a: books, rest n/a
+- Dylan Strome (Washington Capitals) UNDER 1.5, Washington Capitals at Calgary Flames, 5 of 7; 6 of 12 with new tests; shop-at +102 (DK -115); missed official: recent form does not beat no-vig. New tests: shot attempts att/60 last 10 11.3 vs base 11.2 (+1%); SOG/att last 10 0.68 vs base 0.52 (regression −23%); against: DK game total 6.5 (open); n/a: books, rest n/a
+Outside price band: Timo Meier (New Jersey Devils) OVER 2.5, DK -165.
+Count check: 5 sheet rows at 5+ of 7 = 4 in band + 1 outside. Ten sides at 4 of 7 were logged on the sheet and not sent.

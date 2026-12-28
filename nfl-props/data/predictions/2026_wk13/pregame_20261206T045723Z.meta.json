@@ -1,0 +1,53 @@
+{
+ "created_at_utc": "2026-12-06T04:57:23+00:00",
+ "created_at_pt": "2026-12-05T20:57:23-08:00",
+ "season": 2026,
+ "week": 13,
+ "champion_hash": "aa4d70b859",
+ "config_hash": "37b5a34d8c",
+ "code_version": "6ddb05f9",
+ "pregame_code_sha1": "40b08d1852",
+ "data_version": "6f61a3d8",
+ "data_cutoff": "2026-12-03",
+ "dist_fit_before": "2026-09-09",
+ "mean_fit_before": "2026-12-03",
+ "lookback_games": 2,
+ "mode": "snapshot (D lines)",
+ "n_rows_built": 214,
+ "n_void_lines": 1,
+ "void_reasons": {
+  "no player row: ESPN athlete id has no GSIS match in the nflverse players table": 1
+ },
+ "n_predictions": {
+  "pass_yds": 27,
+  "rush_yds": 78,
+  "rec_yds": 177
+ },
+ "d_lines_file": "data/lines/snap_2026_wk13_D.csv",
+ "d_lines_sha256": "c031f6d55a066824f38d11a2b2c1bead194d261117a915148f31cd127f9b6e76",
+ "d_captured_at_utc": {
+  "401873095": "2026-12-06T04:56:49+00:00",
+  "401873096": "2026-12-03T22:14:08+00:00",
+  "401873097": "2026-12-06T04:56:49+00:00",
+  "401873098": "2026-12-06T04:56:49+00:00",
+  "401873099": "2026-12-06T04:56:49+00:00",
+  "401873100": "2026-12-06T04:56:49+00:00",
+  "401873101": "2026-12-06T04:56:49+00:00",
+  "401873102": "2026-12-06T04:56:49+00:00",
+  "401873103": "2026-12-06T04:56:49+00:00",
+  "401873104": "2026-12-06T04:56:49+00:00",
+  "401873105": "2026-12-06T04:56:49+00:00",
+  "401873106": "2026-12-06T04:56:49+00:00",
+  "401873107": "2026-12-06T04:56:49+00:00",
+  "401873108": "2026-12-06T04:56:49+00:00"
+ },
+ "n_with_line_D": 282,
+ "sha256_parquet": "f5f0db5b29bf2d4ef8bb91c624df41c39d4884ca9b3014d888cdfe3f7b83d3d2",
+ "sha256_csv": "a4c0b1c8481bbd16328ad6a9d79892f3f93dfd7c4acbd61ed1b6356940eddfc1",
+ "files": [
+  "data/predictions/2026_wk13/pregame_20261206T045723Z.parquet",
+  "data/predictions/2026_wk13/pregame_20261206T045723Z.csv"
+ ],
+ "void_report": "data/predictions/2026_wk13/pregame_20261206T045723Z_voids.csv",
+ "sha256_voids": "f05af7a13dc619ed5935dded38172b87dff553614b18195d5cc1ed614fec6dcf"
+}

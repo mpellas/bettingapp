@@ -1,0 +1,8 @@
+[2026-12-20 02:00:38 PT] window pass 20261220 tag 0200 (dry_run=0 fliff=1)
+[2026-12-20 02:00:38 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (56 files, lock written 2026-12-19T04:25:46+00:00)
+[2026-12-20 02:00:38 PT] STEP predict: python3 predict.py 20261220 --window-only --hhmm 0200
+window check at 02:00 PT
+  Dallas Stars at Winnipeg Jets: 719 min to drop, outside 150-210 (or <=240)
+NO_WINDOW_GAMES
+[2026-12-20 02:00:43 PT] NO_WINDOW_GAMES (predict exit 3), stopping

@@ -1,0 +1,56 @@
+{
+ "created_at_utc": "2026-11-12T04:11:56+00:00",
+ "created_at_pt": "2026-11-11T20:11:56-08:00",
+ "season": 2026,
+ "week": 10,
+ "champion_hash": "aa4d70b859",
+ "config_hash": "37b5a34d8c",
+ "code_version": "6ddb05f9",
+ "pregame_code_sha1": "40b08d1852",
+ "data_version": "70fffac0",
+ "data_cutoff": "2026-11-12",
+ "dist_fit_before": "2026-09-09",
+ "mean_fit_before": "2026-11-05",
+ "lookback_games": 2,
+ "mode": "snapshot (D lines)",
+ "n_rows_built": 154,
+ "n_void_lines": 7,
+ "void_reasons": {
+  "no player row: no prior NFL game data for this player": 3,
+  "no player row: player's last team (ARI) is not in this game": 2,
+  "no player row: player's last team (IND) is not in this game": 1,
+  "no player row: player's last team (LV) is not in this game": 1
+ },
+ "n_predictions": {
+  "pass_yds": 23,
+  "rush_yds": 70,
+  "rec_yds": 116
+ },
+ "d_lines_file": "data/lines/snap_2026_wk10_D.csv",
+ "d_lines_sha256": "225bcd1f7166509ad88c65a7e3a327434f3e8190cc410cfd66a46f9d7336448c",
+ "d_captured_at_utc": {
+  "401873052": "2026-11-12T04:11:15+00:00",
+  "401873053": "2026-11-12T04:11:15+00:00",
+  "401873054": "2026-11-12T04:11:15+00:00",
+  "401873055": "2026-11-12T04:11:15+00:00",
+  "401873056": "2026-11-12T04:11:15+00:00",
+  "401873057": "2026-11-12T04:11:15+00:00",
+  "401873058": "2026-11-12T04:11:15+00:00",
+  "401873059": "2026-11-12T04:11:15+00:00",
+  "401873060": "2026-11-12T04:11:15+00:00",
+  "401873061": "2026-11-12T04:11:15+00:00",
+  "401873062": "2026-11-12T04:11:15+00:00",
+  "401873063": "2026-11-12T04:11:15+00:00",
+  "401873064": "2026-11-12T04:11:15+00:00",
+  "401873065": "2026-11-12T04:11:15+00:00"
+ },
+ "n_with_line_D": 209,
+ "sha256_parquet": "689c62be70419f5e55e29ad47dd73f4379a7b2ba24410abeea5f2d2dfd57a31c",
+ "sha256_csv": "a49aef1cc91a96198764db20264bfd6007bb3c97d5aa27b2585b58a6b1362f7c",
+ "files": [
+  "data/predictions/2026_wk10/pregame_20261112T041156Z.parquet",
+  "data/predictions/2026_wk10/pregame_20261112T041156Z.csv"
+ ],
+ "void_report": "data/predictions/2026_wk10/pregame_20261112T041156Z_voids.csv",
+ "sha256_voids": "4c75f2732e39ab9df211bc1234d91178837cd6735d3747e3559f202716ac0f2b"
+}

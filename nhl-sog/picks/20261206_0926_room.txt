@@ -1,0 +1,34 @@
+Hold about 10 minutes for the testers' cross-check before betting.
+
+NHL shots on goal, Sun Dec 6 9:12 AM PT line-capture pass (run 9:19–9:27 AM PT). Games scored: San Jose Sharks at Pittsburgh Penguins (12:00 PM PT). 18 lines. Official DraftKings list is empty (0 sides with positive blended EV at DraftKings). Fliff check: 2 sides. Paper only.
+
+GAP CHECK FAILED: the 14-day box-score gap check did not complete. After fetch.py and a recheck, check_gaps.py still died because the NHL games API returned no data key. Game logs are fresh through yesterday (2026-12-05).
+
+Close-snapshot gaps from last night (sides on these games get no CLV; do not backfill): Columbus Blue Jackets at Nashville Predators; New Jersey Devils at Pittsburgh Penguins; Washington Capitals at Calgary Flames; Tampa Bay Lightning at Ottawa Senators; Colorado Avalanche at New York Rangers; Toronto Maple Leafs at Carolina Hurricanes; Winnipeg Jets at Vegas Golden Knights; Philadelphia Flyers at Minnesota Wild; Utah Mammoth at Los Angeles Kings; Dallas Stars at Vancouver Canucks.
+
+Later games are not in the D window yet: Nashville Predators at St. Louis Blues (2:00 PM PT); Ottawa Senators at Montreal Canadiens and Edmonton Oilers at Chicago Blackhawks (4:00 PM PT); Winnipeg Jets at Anaheim Ducks and Buffalo Sabres at Seattle Kraken (5:00 PM PT).
+
+DraftKings list: none.
+
+Fliff check:
+
+1. Bryan Rust, San Jose Sharks at Pittsburgh Penguins (12:00 PM PT), UNDER 2.5 shots on goal
+Rust (Pittsburgh Penguins). DraftKings -130; no-vig 52.5%; model 58.6%; recent expected shots 1.75; recent-form 74.5%; shrunk 68.2%. Worst acceptable Fliff price (shop-at): -111. Fliff's actual price: not offered on Fliff yet.
+Role: history F_top6+PP1 vs today's 1st line (f1) and PP1. San Jose allows 7.8% more than typical to that slot (opp_slot_ratio 1.078) and 30.55 shots against over the last 20, +2.93 vs league. Lineup: Pittsburgh DailyFaceoff fresh (updated 6:14 AM PT).
+Evidence: agrees 3 of 7 (champion +6.2 pts; challenger +5.0 pts; shrunk form +15.7 pts); against: opponent allows +8% to F_top6+PP1; on PP1; no-vig moved 3.3 pts away from side since open.
+
+2. Darnell Nurse, San Jose Sharks at Pittsburgh Penguins (12:00 PM PT), OVER 1.5 shots on goal
+Nurse (San Jose Sharks). DraftKings +125; no-vig 41.4%; model 46.8%; recent expected shots 1.75; recent-form 52.2%; shrunk 51.3%. Worst acceptable Fliff price (shop-at): +141. Fliff's actual price: not offered on Fliff yet.
+Role: history D vs today's 1st pair (d1) and no PP. Pittsburgh allows 2.9% fewer than typical to that slot (opp_slot_ratio 0.971) and 27.65 shots against over the last 20, +0.03 vs league. Lineup: San Jose last-game NHL.com fallback (DailyFaceoff not fresh).
+Evidence: agrees 3 of 7 (champion +5.5 pts; challenger +6.0 pts; shrunk form +10.0 pts); nothing against.
+
+Fliff credits: 1 this pass, 1 of 10 used today (445 left on the account).
+
+Vetoes: 3 lineup, 0 stale-lineup, 5 role.
+Spreadsheet: /workspace/nhl-sog/sheets/20261206_D_picks.xlsx (the conditional colors only work in Excel or Google Sheets). The puck-drop column shows 12:00 PM PT on every row, which matches the only scored game.
+
+Majority of tests (5 or more of 7; 4-of-7 sides were logged on the spreadsheet and not posted): 2 sides.
+In the price band (1):
+- Rickard Rakell (Pittsburgh Penguins) OVER 2.5, San Jose Sharks at Pittsburgh Penguins, 6 of 7; 8 of 12 with new tests; shop-at +106 (DK -110); missed official: edge below 5-pt floor (model +2.1 pts vs no-vig). New tests: shot attempts att/60 last 10 17.9 vs base 15.9 (+12%); SOG/att last 10 0.52 vs base 0.53 (regression +2%); DK game total 6.5 (open); n/a: books, rest n/a
+Outside price band: Will Smith (San Jose Sharks) UNDER 2.5, DK -190.
+Count check: 2 sheet rows at 5+ of 7 = 1 in band + 1 outside. Four sides at 4 of 7 were logged on the sheet and not sent.

@@ -1,0 +1,54 @@
+{
+ "created_at_utc": "2026-12-07T22:00:57+00:00",
+ "created_at_pt": "2026-12-07T14:00:57-08:00",
+ "season": 2026,
+ "week": 13,
+ "champion_hash": "aa4d70b859",
+ "config_hash": "37b5a34d8c",
+ "code_version": "6ddb05f9",
+ "pregame_code_sha1": "40b08d1852",
+ "data_version": "e0352b34",
+ "data_cutoff": "2026-12-03",
+ "dist_fit_before": "2026-09-09",
+ "mean_fit_before": "2026-12-03",
+ "lookback_games": 2,
+ "mode": "snapshot (D lines)",
+ "n_rows_built": 215,
+ "n_void_lines": 2,
+ "void_reasons": {
+  "no player row: ESPN athlete id has no GSIS match in the nflverse players table": 1,
+  "no player row: player's last team (NO) is not in this game": 1
+ },
+ "n_predictions": {
+  "pass_yds": 27,
+  "rush_yds": 78,
+  "rec_yds": 179
+ },
+ "d_lines_file": "data/lines/snap_2026_wk13_D.csv",
+ "d_lines_sha256": "051f8f2e8c5871428856f83421372237a0fb3795c00042f6d23e197aa027c14b",
+ "d_captured_at_utc": {
+  "401873095": "2026-12-06T14:56:11+00:00",
+  "401873096": "2026-12-03T22:14:08+00:00",
+  "401873097": "2026-12-06T14:56:11+00:00",
+  "401873098": "2026-12-06T14:56:11+00:00",
+  "401873099": "2026-12-06T14:56:11+00:00",
+  "401873100": "2026-12-06T14:56:11+00:00",
+  "401873101": "2026-12-06T14:56:11+00:00",
+  "401873102": "2026-12-06T14:56:11+00:00",
+  "401873103": "2026-12-06T18:02:39+00:00",
+  "401873104": "2026-12-06T18:02:39+00:00",
+  "401873105": "2026-12-06T18:12:48+00:00",
+  "401873106": "2026-12-06T18:12:48+00:00",
+  "401873107": "2026-12-06T21:47:19+00:00",
+  "401873108": "2026-12-07T22:00:26+00:00"
+ },
+ "n_with_line_D": 284,
+ "sha256_parquet": "d781837ee1ed352e7767931174fa359604608628c4c1a42230917aed161fec77",
+ "sha256_csv": "aa2e910b8d891ea92179d31e449af1ad2140081bcc913448d6bb4f66f639d84e",
+ "files": [
+  "data/predictions/2026_wk13/pregame_20261207T220057Z.parquet",
+  "data/predictions/2026_wk13/pregame_20261207T220057Z.csv"
+ ],
+ "void_report": "data/predictions/2026_wk13/pregame_20261207T220057Z_voids.csv",
+ "sha256_voids": "11fb56b83d4c259dfcb2def7a3ac5415306441acee64e090689dda95809f042f"
+}
