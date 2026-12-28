@@ -1,0 +1,21 @@
+Goalie snapshot at 2026-12-27 16:34:08 PT
+Dates: 2026-12-27
+Rows appended: 28  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261227_163408PT
+
+dailyfaceoff: 14 rows  confirmed=14  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 14
+gamedaytweets: 14 rows  confirmed=12  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 12
+    Guess: alternating: 1
+    Guess: starter: 1
+
+Example rows:
+  2026-12-27 CHI dailyfaceoff   Spencer Knight       Confirmed          src=Ben Pope  lead=30 min
+  2026-12-27 CHI gamedaytweets  Spencer Knight       Confirmed          src=Tramyers_NHL  lead=- min
+  2026-12-27 PHI dailyfaceoff   Joseph Woll          Confirmed          src=Jackie Spiegel  lead=94 min
+  2026-12-27 PHI gamedaytweets  Joseph Woll          Confirmed          src=Tramyers_NHL  lead=- min
+  2026-12-27 NYR dailyfaceoff   Joonas Korpisalo     Confirmed          src=Mollie Walker  lead=136 min
+  2026-12-27 NYR gamedaytweets  Joonas Korpisalo     Confirmed          src=MollieeWalkerr  lead=- min
+  2026-12-27 STL dailyfaceoff   Joel Hofer           Confirmed          src=Lou Korac  lead=69 min
+  2026-12-27 STL gamedaytweets  Joel Hofer           Confirmed          src=lkorac10  lead=- min

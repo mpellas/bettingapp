@@ -1,0 +1,23 @@
+Goalie snapshot at 2026-12-22 13:02:48 PT
+Dates: 2026-12-22
+Rows appended: 44  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261222_130248PT
+
+dailyfaceoff: 22 rows  confirmed=15  unconfirmed/blank-status=3  empty-goalie=0
+    Confirmed: 15
+    Likely: 4
+    Unconfirmed: 3
+gamedaytweets: 22 rows  confirmed=17  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 17
+    Guess: back to back: 3
+    Guess: starter: 2
+
+Example rows:
+  2026-12-22 BOS dailyfaceoff   Michael DiPietro     Unconfirmed        src=-  lead=- min
+  2026-12-22 BOS gamedaytweets  Jeremy Swayman       Guess: starter     src=-  lead=- min
+  2026-12-22 BUF dailyfaceoff   Colten Ellis         Likely             src=Paul Hamilton  lead=478 min
+  2026-12-22 BUF gamedaytweets  Colten Ellis         Confirmed          src=pham1717  lead=- min
+  2026-12-22 CBJ dailyfaceoff   Jet Greaves          Unconfirmed        src=-  lead=- min
+  2026-12-22 CBJ gamedaytweets  Jet Greaves          Guess: back to back src=-  lead=- min
+  2026-12-22 DET dailyfaceoff   Michal Postava       Confirmed          src=Helene St. James  lead=1855 min
+  2026-12-22 DET gamedaytweets  Michal Postava       Confirmed          src=AnsarKhanMLive  lead=- min

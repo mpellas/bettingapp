@@ -1,0 +1,169 @@
+{
+  "slate": "2026-11-30 NHL",
+  "bookmaker": "pinnacle+30",
+  "market": "player shots on goal (result, incl. overtime)",
+  "snapshots_pt": [
+    "2026-11-30 12:45:00 PT",
+    "2026-11-30 15:45:00 PT"
+  ],
+  "games_in_fixtures": 6,
+  "games": [
+    {
+      "fixture_id": "id1500023472909712",
+      "game": "Nashville Predators at Ottawa Senators",
+      "start_time_pt": "2026-11-30 10:00:00 PT",
+      "start_time_utc": "2026-11-30T18:00:00+00:00"
+    },
+    {
+      "fixture_id": "id1500023472909702",
+      "game": "New York Rangers at Carolina Hurricanes",
+      "start_time_pt": "2026-11-30 16:00:00 PT",
+      "start_time_utc": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "fixture_id": "id1500023472909704",
+      "game": "Pittsburgh Penguins at Columbus Blue Jackets",
+      "start_time_pt": "2026-11-30 16:00:00 PT",
+      "start_time_utc": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "fixture_id": "id1500023472909706",
+      "game": "Toronto Maple Leafs at Philadelphia Flyers",
+      "start_time_pt": "2026-11-30 16:30:00 PT",
+      "start_time_utc": "2026-12-01T00:30:00+00:00"
+    },
+    {
+      "fixture_id": "id1500023472909708",
+      "game": "Winnipeg Jets at Chicago Blackhawks",
+      "start_time_pt": "2026-11-30 16:30:00 PT",
+      "start_time_utc": "2026-12-01T00:30:00+00:00"
+    },
+    {
+      "fixture_id": "id1500023472909710",
+      "game": "Utah Mammoth at Montreal Canadiens",
+      "start_time_pt": "2026-11-30 18:30:00 PT",
+      "start_time_utc": "2026-12-01T02:30:00+00:00"
+    }
+  ],
+  "hist_pulls": [
+    {
+      "fixtureId": "id1500023472909712",
+      "game": "NSH at OTT",
+      "ok": true,
+      "status_code": 200,
+      "saved": "/workspace/nhl-sog/oddspapi_test/betprops_xcheck_20261130/raw/hist_20261130_NSH_at_OTT_id1500023472909712.json",
+      "n_markets": 103,
+      "elapsed_s": 0.923,
+      "error": null
+    },
+    {
+      "fixtureId": "id1500023472909702",
+      "game": "NYR at CAR",
+      "ok": true,
+      "status_code": 200,
+      "saved": "/workspace/nhl-sog/oddspapi_test/betprops_xcheck_20261130/raw/hist_20261130_NYR_at_CAR_id1500023472909702.json",
+      "n_markets": 120,
+      "elapsed_s": 0.566,
+      "error": null
+    },
+    {
+      "fixtureId": "id1500023472909704",
+      "game": "PIT at CBJ",
+      "ok": true,
+      "status_code": 200,
+      "saved": "/workspace/nhl-sog/oddspapi_test/betprops_xcheck_20261130/raw/hist_20261130_PIT_at_CBJ_id1500023472909704.json",
+      "n_markets": 102,
+      "elapsed_s": 0.562,
+      "error": null
+    },
+    {
+      "fixtureId": "id1500023472909706",
+      "game": "TOR at PHI",
+      "ok": true,
+      "status_code": 200,
+      "saved": "/workspace/nhl-sog/oddspapi_test/betprops_xcheck_20261130/raw/hist_20261130_TOR_at_PHI_id1500023472909706.json",
+      "n_markets": 110,
+      "elapsed_s": 0.642,
+      "error": null
+    },
+    {
+      "fixtureId": "id1500023472909708",
+      "game": "WPG at CHI",
+      "ok": true,
+      "status_code": 200,
+      "saved": "/workspace/nhl-sog/oddspapi_test/betprops_xcheck_20261130/raw/hist_20261130_WPG_at_CHI_id1500023472909708.json",
+      "n_markets": 109,
+      "elapsed_s": 0.301,
+      "error": null
+    },
+    {
+      "fixtureId": "id1500023472909710",
+      "game": "UTA at MTL",
+      "ok": true,
+      "status_code": 200,
+      "saved": "/workspace/nhl-sog/oddspapi_test/betprops_xcheck_20261130/raw/hist_20261130_UTA_at_MTL_id1500023472909710.json",
+      "n_markets": 111,
+      "elapsed_s": 0.558,
+      "error": null
+    }
+  ],
+  "games_with_pinnacle_sog": 6,
+  "player_lines": 86,
+  "tick_rows": 762,
+  "snapshot_rows": 86,
+  "player_lines_with_both_sides_at_1245pm_pt": 84,
+  "player_lines_with_any_side_at_1245pm_pt": 84,
+  "player_lines_with_both_sides_at_345pm_pt": 84,
+  "player_lines_with_any_side_at_345pm_pt": 84,
+  "player_ids_missing_name_in_directory": 2,
+  "player_ids_missing_team_in_directory": 2,
+  "account_before": {
+    "plan": "free",
+    "request_count": 0,
+    "request_limit": 250,
+    "remaining": 250,
+    "saved_at": "2026-12-01T17:07:06.802643+00:00",
+    "status_code": 200
+  },
+  "account_after": {
+    "plan": "free",
+    "request_count": 0,
+    "request_limit": 250,
+    "remaining": 250,
+    "saved_at": "2026-12-01T17:07:35.841077+00:00",
+    "status_code": 200
+  },
+  "requests_used_after_minus_before": 0,
+  "csv_ticks": "/workspace/nhl-sog/oddspapi_test/betprops_xcheck_20261130/pinnacle_sog_ticks.csv",
+  "csv_snapshots": "/workspace/nhl-sog/oddspapi_test/betprops_xcheck_20261130/pinnacle_sog_snapshots_1245_and_1545_pt.csv",
+  "notes": [
+    "Prices are as returned by OddsPapi (decimal). American is a conversion of that decimal; blank if decimal is missing or <= 1.",
+    "Snapshot prices are the last active historical tick at or before that instant (12:45 PM PT and 3:45 PM PT on Nov 30, 2026). Missing prices are left blank; nothing was filled or backfilled.",
+    "Game is written as away at home (participant1 at participant2).",
+    "Player names come from 07_players_sport15.json (OddsPapi directory). Unmapped player ids have a blank player name.",
+    "The 10:00 AM PT Nashville at Ottawa game is included because the pull covers every Nov 30 NHL game; it is not in the BetProps 12:46/15:50 snapshots."
+  ],
+  "unmapped_player_ids": [
+    {
+      "player_id": "1403077",
+      "game": "Toronto Maple Leafs at Philadelphia Flyers",
+      "line": 2.5,
+      "name": null,
+      "team": null,
+      "reason": "Not in 07_players_sport15.json (pulled 2026-11-30 00:33 UTC). Left name and team blank.",
+      "first_active_tick_pt": "2026-11-30 16:20:29 PT",
+      "snapshot_prices": "blank at both 12:45 PM and 3:45 PM PT because no tick existed yet"
+    },
+    {
+      "player_id": "2487595",
+      "game": "Utah Mammoth at Montreal Canadiens",
+      "line": 1.5,
+      "name": null,
+      "team": null,
+      "reason": "Not in 07_players_sport15.json (pulled 2026-11-30 00:33 UTC). Left name and team blank.",
+      "first_active_tick_pt": "2026-11-30 16:18:46 PT",
+      "snapshot_prices": "blank at both 12:45 PM and 3:45 PM PT because no tick existed yet"
+    }
+  ],
+  "account_note": "OddsPapi /v4/account reported request_count=0 and request_limit=250 both before and after. Eight HTTP calls were made in this run (account, 6 historical-odds, account). The same request_count field did increment on 2026-11-30 (0 then 4 then 6). No extra pulls were made. Floor check used the reported remaining (250) minus 7 planned, which stayed well above 50."
+}

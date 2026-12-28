@@ -1,0 +1,20 @@
+Goalie snapshot at 2026-12-11 12:40:14 PT
+Dates: 2026-12-11
+Rows appended: 16  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261211_124014PT
+
+dailyfaceoff: 8 rows  confirmed=4  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 4
+    Likely: 4
+gamedaytweets: 8 rows  confirmed=8  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 8
+
+Example rows:
+  2026-12-11 CAR dailyfaceoff   Brandon Bussi        Likely             src=Cory Lavalette  lead=512 min
+  2026-12-11 CAR gamedaytweets  Brandon Bussi        Confirmed          src=AGrossNewsday  lead=- min
+  2026-12-11 CGY dailyfaceoff   Devin Cooley         Confirmed          src=Adam Kimelman  lead=401 min
+  2026-12-11 CGY gamedaytweets  Devin Cooley         Confirmed          src=NHLAdamK  lead=- min
+  2026-12-11 DET dailyfaceoff   Daniil Tarasov       Confirmed          src=Michael Whitaker  lead=1791 min
+  2026-12-11 DET gamedaytweets  Daniil Tarasov       Confirmed          src=mwhitaker_89  lead=- min
+  2026-12-11 NYI dailyfaceoff   Semyon Varlamov      Confirmed          src=Stefen Rosner  lead=611 min
+  2026-12-11 NYI gamedaytweets  Semyon Varlamov      Confirmed          src=AGrossNewsday  lead=- min

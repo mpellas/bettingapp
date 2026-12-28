@@ -14,3 +14,11 @@ This is the slim public review export created on December 28, 2026 (America/Los_
 - **Unrelated projects:** workout projects, browser profiles, and other unrelated local files.
 
 The exclusions are also listed in .gitignore.
+
+## Season data added December 28, 2026
+
+The subsequent season-data export added previously omitted historical game logs
+and current-season data under [data/](data/README.md), including compressed
+captures and snapshots. The categories above describe the initial slim export.
+Novig data, secrets, private records, and non-redistributable MoneyPuck data
+remain excluded.

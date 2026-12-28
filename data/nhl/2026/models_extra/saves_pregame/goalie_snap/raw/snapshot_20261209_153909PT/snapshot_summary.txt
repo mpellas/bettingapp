@@ -1,0 +1,20 @@
+Goalie snapshot at 2026-12-09 15:39:09 PT
+Dates: 2026-12-09
+Rows appended: 12  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261209_153909PT
+
+dailyfaceoff: 6 rows  confirmed=4  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 4
+    Likely: 2
+gamedaytweets: 6 rows  confirmed=6  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 6
+
+Example rows:
+  2026-12-09 DET dailyfaceoff   Daniil Tarasov       Confirmed          src=Helene St. James  lead=1848 min
+  2026-12-09 DET gamedaytweets  Daniil Tarasov       Confirmed          src=mikemorrealeNHL  lead=- min
+  2026-12-09 NJD dailyfaceoff   Connor Hellebuyck    Confirmed          src=Amanda Stein  lead=29 min
+  2026-12-09 NJD gamedaytweets  Connor Hellebuyck    Confirmed          src=mikemorrealeNHL  lead=- min
+  2026-12-09 DAL dailyfaceoff   Jake Oettinger       Confirmed          src=Lia Assimakopoulos  lead=516 min
+  2026-12-09 DAL gamedaytweets  Jake Oettinger       Confirmed          src=lukefoxjukebox  lead=- min
+  2026-12-09 TOR dailyfaceoff   Sergei Bobrovsky     Confirmed          src=Anna Dua  lead=427 min
+  2026-12-09 TOR gamedaytweets  Sergei Bobrovsky     Confirmed          src=lukefoxjukebox  lead=- min

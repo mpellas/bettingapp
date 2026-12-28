@@ -1,0 +1,23 @@
+Goalie snapshot at 2026-12-28 12:37:58 PT
+Dates: 2026-12-28
+Rows appended: 28  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261228_123758PT
+
+dailyfaceoff: 14 rows  confirmed=9  unconfirmed/blank-status=3  empty-goalie=0
+    Confirmed: 9
+    Unconfirmed: 3
+    Likely: 2
+gamedaytweets: 14 rows  confirmed=10  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 10
+    Guess: starter: 3
+    Guess: alternating: 1
+
+Example rows:
+  2026-12-28 MIN dailyfaceoff   Filip Gustavsson     Confirmed          src=Joe Smith  lead=1453 min
+  2026-12-28 MIN gamedaytweets  Filip Gustavsson     Confirmed          src=DylanLoucks4  lead=- min
+  2026-12-28 VGK dailyfaceoff   Carter Hart          Confirmed          src=Dylan Loucks  lead=29 min
+  2026-12-28 VGK gamedaytweets  Carter Hart          Confirmed          src=DylanLoucks4  lead=- min
+  2026-12-28 BUF dailyfaceoff   Colten Ellis         Confirmed          src=Paul Hamilton  lead=223 min
+  2026-12-28 BUF gamedaytweets  Colten Ellis         Confirmed          src=MatthewFairburn  lead=- min
+  2026-12-28 CAR dailyfaceoff   Pyotr Kochetkov      Unconfirmed        src=-  lead=- min
+  2026-12-28 CAR gamedaytweets  Brandon Bussi        Guess: alternating src=-  lead=- min

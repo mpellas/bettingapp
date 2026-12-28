@@ -1,0 +1,22 @@
+Goalie snapshot at 2026-12-16 13:32:10 PT
+Dates: 2026-12-16
+Rows appended: 16  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261216_133210PT
+
+dailyfaceoff: 8 rows  confirmed=5  unconfirmed/blank-status=1  empty-goalie=0
+    Confirmed: 5
+    Likely: 2
+    Unconfirmed: 1
+gamedaytweets: 8 rows  confirmed=6  unconfirmed/blank-status=0  empty-goalie=1
+    Confirmed: 6
+    Guess: back to back: 2
+
+Example rows:
+  2026-12-16 NYR dailyfaceoff   Dylan Garand         Likely             src=Jim Cerny  lead=377 min
+  2026-12-16 NYR gamedaytweets  Dylan Garand         Guess: back to back src=-  lead=- min
+  2026-12-16 PHI dailyfaceoff   Joseph Woll          Confirmed          src=Jordan Hall  lead=488 min
+  2026-12-16 PHI gamedaytweets  Joseph Woll          Confirmed          src=JHallNBCS  lead=- min
+  2026-12-16 ANA dailyfaceoff   Ville Husso          Confirmed          src=Derek Lee  lead=474 min
+  2026-12-16 ANA gamedaytweets  Ville Husso          Confirmed          src=Derek_Lee27  lead=- min
+  2026-12-16 COL dailyfaceoff   Ilya Nabokov         Confirmed          src=Conor McGahey  lead=449 min
+  2026-12-16 COL gamedaytweets  (none)               Confirmed          src=FerPucksSake  lead=- min

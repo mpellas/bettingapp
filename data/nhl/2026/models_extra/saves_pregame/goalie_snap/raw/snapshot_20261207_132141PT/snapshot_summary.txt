@@ -1,0 +1,22 @@
+Goalie snapshot at 2026-12-07 13:21:41 PT
+Dates: 2026-12-07
+Rows appended: 16  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261207_132141PT
+
+dailyfaceoff: 8 rows  confirmed=6  unconfirmed/blank-status=1  empty-goalie=0
+    Confirmed: 6
+    Likely: 1
+    Unconfirmed: 1
+gamedaytweets: 8 rows  confirmed=7  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 7
+    Guess: starter: 1
+
+Example rows:
+  2026-12-07 COL dailyfaceoff   Ilya Nabokov         Confirmed          src=Conor McGahey  lead=116 min
+  2026-12-07 COL gamedaytweets  Ilya Nabokov         Confirmed          src=brennan_vogt  lead=- min
+  2026-12-07 NYI dailyfaceoff   Ilya Sorokin         Confirmed          src=Stefen Rosner  lead=113 min
+  2026-12-07 NYI gamedaytweets  Ilya Sorokin         Confirmed          src=stefen_rosner  lead=- min
+  2026-12-07 CBJ dailyfaceoff   Jet Greaves          Confirmed          src=Dave Maetzold  lead=384 min
+  2026-12-07 CBJ gamedaytweets  Jet Greaves          Confirmed          src=DMaetzMedia  lead=- min
+  2026-12-07 NJD dailyfaceoff   Connor Hellebuyck    Confirmed          src=Amanda Stein  lead=500 min
+  2026-12-07 NJD gamedaytweets  Connor Hellebuyck    Confirmed          src=amandacstein  lead=- min

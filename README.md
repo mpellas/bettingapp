@@ -1,5 +1,7 @@
 # Slim review export — December 28, 2026
 
+Season data added December 28, 2026: prior-season game logs and additional current-season data are now in [data/](data/README.md). See that folder for the season layout, formats, and file manifest.
+
 This public repository starts with a fresh, single-commit history. It contains
 the code, documentation, frozen models and pins, NHL results and paper-test
 records, and NFL pregame, graded, and sidecar picks needed for review.

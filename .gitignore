@@ -263,3 +263,20 @@ nhl-sog/picks/*novig*
 !nfl-props/.env.example
 *.pem
 *.key
+
+# Season data export, 2026-12-28 (scanned before publication).
+!/data/**/
+!/data/**
+
+# Keep sensitive data excluded inside this export as well.
+/data/**/*[Nn][Oo][Vv][Ii][Gg]*
+/data/**/secrets/**
+/data/**/user_bets/**
+/data/**/.env
+/data/**/.env.*
+/data/**/*.pem
+/data/**/*.key
+/data/**/fills.csv
+/data/**/api_fills.csv
+/data/**/trader_log.csv
+/data/**/quotes_log.csv
