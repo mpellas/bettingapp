@@ -10,7 +10,7 @@ saved Odds API pull) with the evidence block from add_evidence.py (7 signals, ag
   * prints the room-ready "Majority pass (5 of 7 or better)" section and writes it to majority/wk<N>_<group>_room.txt.
 Membership = agrees_n >= 5 of 7 only (the 4 extra display tests are shown, never used for membership).
 Prices come ONLY from the price-shop file. ESPN's DraftKings prop feed has no prices, so with --dlines (fallback, no
-price-shop run) every price is blank and in/out-of-band is 'no price'; nothing is assumed. 0 Odds API credits.
+price-shop run) every price is blank; nothing is assumed. 0 Odds API credits.
 --group HHMM[,HHMM] = kickoff time(s) in PT (e.g. 1000, 1305, 1325, 1720); omitted = all games of the week."""
 import argparse, datetime as dt, glob, json, os, re, subprocess, sys
 from zoneinfo import ZoneInfo
@@ -26,7 +26,8 @@ XSIGS = ['hit', 'books', 'pace', 'rest']
 MKT = {'pass_yds': 'pass_yds', 'rush_yds': 'rush_yds', 'rec_yds': 'rec_yds', 'reception_yds': 'rec_yds'}
 SHORT = {'pass_yds': 'pass', 'rush_yds': 'rush', 'rec_yds': 'rec'}
 PROP = {'pass_yds': 'passing yards', 'rush_yds': 'rushing yards', 'rec_yds': 'receiving yards'}
-BAND_WORST = -150                # outside the band = worse than -150 (plus prices are fine)
+# 2026-12-28: the user removed the price band. The stored band column is a descriptive record only.
+BAND_WORST = -150
 NODATA = re.compile(r'n/a|no model coverage|no no-vig price|no two-sided|unavailable', re.I)
 KEYCOLS = ['season', 'week', 'game_id', 'player_id', 'market', 'side', 'line', 'book']
 TEAMS = dict(ARI='Arizona Cardinals', ATL='Atlanta Falcons', BAL='Baltimore Ravens', BUF='Buffalo Bills', CAR='Carolina Panthers', CHI='Chicago Bears',
@@ -93,8 +94,15 @@ def names_map():
     p = pd.read_parquet(os.path.join(ROOT, 'data', 'cache', 'raw', 'players.parquet'))
     return dict(zip(p.gsis_id, p.display_name))
 
+import importlib.util as _bd_util
+_bd_spec = _bd_util.spec_from_file_location("book_display", "/workspace/nhl-sog/ops/book_display.py")
+_bd = _bd_util.module_from_spec(_bd_spec)
+_bd_spec.loader.exec_module(_bd)
+
 def normalise(df, S, W, KO, src, names, dlines=False):
     d = df.copy()
+    if _bd.paused() and 'book' in d:
+        d = d[~d.book.astype(str).str.lower().eq('fliff')].copy()
     d = d[d.game_id.astype(str).str.startswith(f'{S}_{W:02d}_')] if 'game_id' in d else d.iloc[0:0]
     if d.empty: return d
     d['market'] = d.market.map(MKT); d = d[d.market.notna()]
@@ -172,10 +180,9 @@ def reasons_extra(r):
 def side_block(i, r):
     tot = int(r.tests_all_n) if pd.notna(r.tests_all_n) else len(SIGS) + len(XSIGS)
     price = fmt_price(r.dk_price) if pd.notna(r.dk_price) else 'none in captures'
-    band = {'in': 'in band', 'out': 'OUT of band (worse than -150)'}.get(r.band, 'band unknown')
     card = 'on the official card' if r.on_card else 'not on the official card: ' + (r.why_not or 'no reason logged')
     h = (f"{i}. {r.player} ({r.team}), {r.game} {r.kick_pt}, {r.side} {r.line:g} {r.prop_type}: {int(r.agrees_n)} of 7 ({int(r.n_data)} of 7 had data); "
-         f"{int(r.agrees_all_n)} of {tot} with extra tests ({int(r.n_data_all)} of {tot} had data). DK {price}, {band}; {card}.")
+         f"{int(r.agrees_all_n)} of {tot} with extra tests ({int(r.n_data_all)} of {tot} had data). DK {price}; {card}.")
     return [h, '   core: ' + reasons_core(r), '   extra (display only): ' + reasons_extra(r)]
 
 def build_text(S, W, grp, S_all, KO, srcs, scored_dk, dlines):
@@ -185,16 +192,12 @@ def build_text(S, W, grp, S_all, KO, srcs, scored_dk, dlines):
     dk = scored_dk
     cnt = dk.agrees_n.astype(int).value_counts().to_dict()
     maj = dk[dk.agrees_n >= 5].copy()
-    if dlines: lines.append('NO PRICE-SHOP FILE for this group: DK prices are blank (nothing assumed). Run the price-shop first for in-band/official-card status.')
+    if dlines: lines.append('NO PRICE-SHOP FILE for this group: DK prices are blank (nothing assumed). Run the price-shop first for official-card status.')
     if maj.empty: lines.append('No side passed 5 of 7.')
     else:
-        maj['_b'] = maj.band.map({'in': 0, 'no price': 1, 'out': 2}).fillna(1); maj['_k'] = maj.kick_utc
-        ins = maj[maj._b < 2].sort_values(['agrees_n', '_b', '_k', 'player'], ascending=[False, True, True, True])
+        maj['_b'] = maj.dk_price.isna().astype(int); maj['_k'] = maj.kick_utc
+        ins = maj.sort_values(['agrees_n', '_b', '_k', 'player'], ascending=[False, True, True, True])
         for i, (_, r) in enumerate(ins.iterrows(), 1): lines += side_block(i, r)
-        outs = maj[maj._b == 2].sort_values(['agrees_n', 'player'], ascending=[False, True])
-        if len(outs):
-            lines.append(f'Outside the band (worse than -150), logged only: ' + '; '.join(
-                f"{r.player} ({r.team}) {r.side} {r.line:g} {SHORT[r.market]} {int(r.agrees_n)}/7 ({int(r.n_data)} w/ data) {fmt_price(r.dk_price)}" for _, r in outs.iterrows()) + '.')
     lines.append(f"Official card in this group: {int(dk.on_card.sum())} DraftKings side(s)" + ('' if not dlines else ' (not evaluated: no price-shop)') + '.')
     n4 = int((dk.agrees_n == 4).sum())
     lines.append(f"At 4 of 7: {n4} sides (logged only, not listed). Scored DraftKings sides by agrees_n: " + ', '.join(f'{k}:{cnt.get(k, 0)}' for k in range(8)) + f'; {len(dk)} scored.')

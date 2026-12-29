@@ -5,8 +5,8 @@ Usage: python3 sidecars/champion_leans.py <list_id>      e.g. 20261214_1537
 
 A champion lean = a side where the frozen champion c3ab760178 gives P(side) at
 least 5.0 points above DraftKings' no-vig probability for that side, AND the
-side's actual posted price (Fliff if offered for this list, else DK) is not
-worse than -150 (plus prices are fine). Same 5.0-pt floor as build_sheet.py
+side has an actual posted price (Fliff if offered for this list, else DK),
+at any price (price band removed by the user on 2026-12-28). Same 5.0-pt floor as build_sheet.py
 assign_status (NOTES.md, commit 3f24324).
 
 Inputs (never re-runs predict.py):
@@ -27,7 +27,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 PT = ZoneInfo("America/Los_Angeles")
 EDGE_FLOOR = 5.0
-BAND_MIN = -150
 LOG = os.path.join("sidecars", "champion_leans_forward.csv")
 COLS = ["list_id", "written_utc", "game_id", "start_utc", "written_before_start", "player", "team",
         "side", "line", "model_p", "novig_p", "edge_pts", "dk_price", "fliff_price", "card_status"]
@@ -101,7 +100,14 @@ def parse_utc(s):
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
 
 
+import importlib.util as _bd_util
+_bd_spec = _bd_util.spec_from_file_location("book_display", "/workspace/nhl-sog/ops/book_display.py")
+_bd = _bd_util.module_from_spec(_bd_spec)
+_bd_spec.loader.exec_module(_bd)
+
 def fliff_for(day, list_id, player, side, line):
+    if _bd.list_paused(list_id):
+        return False, None, ""
     """Return (checked, offered_price_or_None, status)."""
     checked, price, status = False, None, ""
     for f in sorted(glob.glob(f"fliff_prices/{day}_*.csv")):
@@ -171,7 +177,7 @@ def main():
         dk = amer(p["dk_price"])
         checked, fp, fst = fliff_for(day, list_id, player, side, line)
         band_price = fp if fp is not None else dk
-        if band_price is None or band_price < BAND_MIN:
+        if band_price is None:
             continue
         team = (g or {}).get("team_dfo", "").strip()
         event = (g or {}).get("event", "")
@@ -198,9 +204,14 @@ def main():
             fl = f", Fliff checked: {x['fliff_status']}"
         else:
             fl = ", Fliff not checked"
+        if _bd.paused():
+            fl = ""
+            card = _bd.clean_line(x["card"])
+        else:
+            card = x["card"]
         out.append(f"- {x['player']} ({tm}), {x['game'].replace(' at ', ' @ ')}, {stxt}, {x['side']} {x['line']}, "
                    f"model {x['model_p']*100:.1f}% vs no-vig {x['novig_p']*100:.1f}% (+{x['edge']:.1f} pts), "
-                   f"DK {fmt_price(x['dk'])}{fl}, {x['card']}")
+                   f"DK {fmt_price(x['dk'])}{fl}, {card}")
     for w in warn:
         out.append(f"  [note] {w}")
     txt = "\n".join(out) + "\n"

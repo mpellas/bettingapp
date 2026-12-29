@@ -21,12 +21,19 @@ import pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 PT = ZoneInfo('America/Los_Angeles'); BASE = 'https://api.the-odds-api.com/v4/sports/icehockey_nhl'
 
+import importlib.util as _bd_util
+_bd_spec = _bd_util.spec_from_file_location("book_display", "/workspace/nhl-sog/ops/book_display.py")
+_bd = _bd_util.module_from_spec(_bd_spec)
+_bd_spec.loader.exec_module(_bd)
+
 def key():  # same source as props-finder/find.py
+    if _bd.paused(): raise RuntimeError('This price pull is temporarily disabled.')
     k = os.environ.get('ODDS_API_KEY')
     if not k: k = open('/workspace/nfl-props/data/secrets/odds_api_key').read().strip()
     return k
 
 def get(url):
+    if _bd.paused(): raise RuntimeError('This price pull is temporarily disabled.')
     with urllib.request.urlopen(url, timeout=30) as r:
         return json.load(r), {k.lower(): v for k, v in r.headers.items()}
 
@@ -71,6 +78,9 @@ def spent(log):
     return sum(int(float(x['cost'] or 0)) for x in r), (int(float(r[-1]['cost'])) if r else None)
 
 def main():
+    if _bd.paused():
+        print('Secondary price pull skipped: temporarily disabled; no credits used.')
+        return
     ap = argparse.ArgumentParser(); ap.add_argument('date'); ap.add_argument('list')
     ap.add_argument('--mock'); ap.add_argument('--cap', type=int, default=10); ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--log-dir', default='.', help='where fliff_credits_<date>.csv lives (testing only)')
@@ -142,10 +152,9 @@ def main():
     print(f'Fliff prices, NHL shots on goal, {date} ({now.strftime("%-I:%M %p")} PT):')
     for x in out:
         if x['fliff_status'] == 'offered':
-            v = 'beats' if x['beats_shop_at'] else 'worse than'
-            print(f"- {x['player']} {x['side']} {x['line']:g}: Fliff {x['fliff_price']:+d}, {v} shop-at {x['fliff_shop_at']:+d} (DK {x['dk_price_list']:+d})")
+            print(f"- {x['player']} {x['side']} {x['line']:g}: Fliff {x['fliff_price']:+d} (DK {x['dk_price_list']:+d})")
         elif x['fliff_status'] == 'different line':
-            print(f"- {x['player']} {x['side']} {x['line']:g}: different line on Fliff ({x['side']} {x['fliff_line']:g} at {x['fliff_price']:+d}); shop-at {x['fliff_shop_at']:+d} does not apply")
+            print(f"- {x['player']} {x['side']} {x['line']:g}: different line on Fliff ({x['side']} {x['fliff_line']:g} at {x['fliff_price']:+d})")
         else: print(f"- {x['player']} {x['side']} {x['line']:g}: {x['fliff_status']}")
     for n in notes: print('  note:', n)
     print(f'Credits: {tot} of {a.cap} used today; {rem} remaining on the account.  csv -> {fn}')

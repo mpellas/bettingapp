@@ -11,11 +11,11 @@ Sections (rules fixed here and in IDEAS.md, so the weekly numbers can't be tuned
      position and shooter volume. A group is flagged when |model - actual| >= 3 standard errors.
      Log loss, last 28 days: model minus DK and 25/75 blend minus DK, game-clustered 95% range.
   2. Closing-line value (DK no-vig at close minus at D, points toward the side, same line only), last 6 weeks:
-     5+ of 7 in-band sides, and every side the 25/75 blend (25% model, 75% DK no-vig) favors by >= 1 pt.
+     5+ of 7 sides, and every side the 25/75 blend (25% model, 75% DK no-vig) favors by >= 1 pt.
   3. Candidate inputs (the fixed list below): effect on shots beyond the live model mean (Poisson, offset log mu) and on
      the over beyond DK no-vig (logistic, offset logit nv), game-clustered standard errors. Flagged only at |z| >= 3.
   4. Paper tests: standings from ../docs/data.json.
-  5. Majority list: the week's 5+ of 7 in-band record."""
+  5. Majority list: the week's 5+ of 7 record."""
 import glob, json, os, sys, time, urllib.request, datetime as dt
 import numpy as np, pandas as pd
 
@@ -103,7 +103,7 @@ edge = C.p_blend - C.nv_over
 C['clv_blend'] = np.where(edge > 0, 1, -1) * (C.nv_over_C - C.nv_over) * 100
 B = C[edge.abs() >= 0.01]
 M = pd.read_csv('majority/graded_sides.csv'); M['date'] = M.date.astype(str)
-M = M[(M.agrees_n >= 5) & (M.in_band.astype(str) == 'True') & M.result.isin(['W', 'L'])]
+M = M[(M.agrees_n >= 5) & M.result.isin(['W', 'L'])]  # 2026-12-28: all prices
 MJ = M.merge(C[['slate', 'nhl_id', 'line', 'nv_over', 'nv_over_C', 'wk']], left_on=['date', 'nhl_id', 'line'], right_on=['slate', 'nhl_id', 'line'])
 MJ['clv'] = np.where(MJ.side.str.upper() == 'OVER', 1, -1) * (MJ.nv_over_C - MJ.nv_over) * 100
 wks = sorted(C.wk.unique())[-6:]
@@ -115,7 +115,7 @@ def wkline(X, col):
     return ' · '.join(parts)
 card.append('*Closing-line value by week* (pts toward side; week starting):')
 md += ['', '## 2. Closing-line value (DK no-vig at close minus at D, points toward the side; same line only; by week starting)']
-for X, col, lab in ((MJ, 'clv', '5+ of 7 in band'), (B, 'clv_blend', 'Blend favors by ≥1 pt')):
+for X, col, lab in ((MJ, 'clv', '5+ of 7'), (B, 'clv_blend', 'Blend favors by ≥1 pt')):
     lo, hi = boot_ci(X[col], X.gameId) if len(X) else (None, None)
     season = f'season {X[col].mean():+.2f} ({lo:+.2f} to {hi:+.2f}, n {len(X):,})' if lo is not None else 'n/a'
     card.append(f'• {lab}: {season}'); card.append(f'   {wkline(X, col)}')
@@ -190,8 +190,8 @@ for t in T:
 W = M[(M.date >= week_from) & (M.date <= day)]
 u = W.units.dropna()
 wk_line = f"{int((W.result == 'W').sum())}-{int((W.result == 'L').sum())}, {u.sum():+.1f}u" if len(W) else 'no sides'
-card.append(f'*5+ of 7 in band, {iso(week_from)} to {iso(day)}:* {wk_line}')
-md += ['', f'## 5. Majority list, 5+ of 7 in band, {iso(week_from)} to {iso(day)}', '', wk_line]
+card.append(f'*5+ of 7, {iso(week_from)} to {iso(day)}:* {wk_line}')
+md += ['', f'## 5. Majority list, 5+ of 7, {iso(week_from)} to {iso(day)}', '', wk_line]
 
 # ---------- output ----------
 head = f'*NHL weekly report · through {iso(day)}* · ' + (f'⚠️ {len(flags)} flag' + ('s' if len(flags) != 1 else '') if flags else '✅ no flags')

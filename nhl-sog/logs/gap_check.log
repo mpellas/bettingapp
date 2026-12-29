@@ -1,0 +1,2686 @@
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+  File "/usr/lib/python3.13/http/client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/util.py", line 39, in reraise
+    raise value
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 542, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, f"Read timed out. (read timeout={timeout_value})"
+    ) from err
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Read timed out. (read timeout=30)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 27, in <module>
+    b = requests.get(f'https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore', timeout=30).json()['playerByGameStats']
+        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Read timed out. (read timeout=30)
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-03..2026-10-17 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-04..2026-10-18 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-04..2026-10-18 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-04..2026-10-18 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-04..2026-10-18 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-04..2026-10-18 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-04..2026-10-18 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-04..2026-10-18 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-04..2026-10-18 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-04..2026-10-18 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-04..2026-10-18 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-04..2026-10-18 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-04..2026-10-18 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020129: shots differ from boxscore for 2 players [8482073, 8479323]
+gap check 2026-10-05..2026-10-19 (excl.): 97 completed games, 97 checked vs boxscore, 1 problems
+GAP CHECK FAILED:
+  game 2026020129: shots differ from boxscore for 2 players [8482073, 8479323]
+gap check 2026-10-05..2026-10-19 (excl.): 97 completed games, 97 checked vs boxscore, 1 problems
+gap check 2026-10-05..2026-10-19 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020135: shots differ from boxscore for 1 players [8474567]
+gap check 2026-10-05..2026-10-19 (excl.): 97 completed games, 97 checked vs boxscore, 1 problems
+gap check 2026-10-05..2026-10-19 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-05..2026-10-19 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-05..2026-10-19 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-05..2026-10-19 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-05..2026-10-19 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-05..2026-10-19 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-05..2026-10-19 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-05..2026-10-19 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-06..2026-10-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-06..2026-10-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-06..2026-10-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-06..2026-10-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-06..2026-10-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-06..2026-10-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-06..2026-10-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-06..2026-10-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-10..2026-10-24 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-10..2026-10-24 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-10..2026-10-24 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-10..2026-10-24 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-10..2026-10-24 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-10..2026-10-24 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-10..2026-10-24 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-10..2026-10-24 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-10..2026-10-24 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-10..2026-10-24 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-10..2026-10-24 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-11..2026-10-25 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-11..2026-10-25 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-11..2026-10-25 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-11..2026-10-25 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-11..2026-10-25 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-11..2026-10-25 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-11..2026-10-25 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-11..2026-10-25 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-11..2026-10-25 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-12..2026-10-26 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020171: shots differ from boxscore for 1 players [8476459]
+  game 2026020178: shots differ from boxscore for 1 players [8482078]
+  game 2026020180: shots differ from boxscore for 1 players [8477409]
+  game 2026020181: shots differ from boxscore for 1 players [8481601]
+gap check 2026-10-12..2026-10-26 (excl.): 98 completed games, 98 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  game 2026020181: shots differ from boxscore for 1 players [8481601]
+gap check 2026-10-12..2026-10-26 (excl.): 98 completed games, 98 checked vs boxscore, 1 problems
+gap check 2026-10-12..2026-10-26 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-12..2026-10-26 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-12..2026-10-26 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-12..2026-10-26 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-12..2026-10-26 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-12..2026-10-26 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-12..2026-10-26 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-12..2026-10-26 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-12..2026-10-26 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-12..2026-10-26 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-13..2026-10-27 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-13..2026-10-27 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-13..2026-10-27 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-13..2026-10-27 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-13..2026-10-27 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-13..2026-10-27 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-13..2026-10-27 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-13..2026-10-27 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020195: shots differ from boxscore for 1 players [8476874]
+gap check 2026-10-14..2026-10-28 (excl.): 93 completed games, 93 checked vs boxscore, 1 problems
+GAP CHECK FAILED:
+  game 2026020195: shots differ from boxscore for 1 players [8476874]
+gap check 2026-10-14..2026-10-28 (excl.): 93 completed games, 93 checked vs boxscore, 1 problems
+GAP CHECK FAILED:
+  game 2026020195: shots differ from boxscore for 1 players [8476874]
+gap check 2026-10-14..2026-10-28 (excl.): 93 completed games, 93 checked vs boxscore, 1 problems
+GAP CHECK FAILED:
+  game 2026020195: shots differ from boxscore for 1 players [8476874]
+gap check 2026-10-14..2026-10-28 (excl.): 93 completed games, 93 checked vs boxscore, 1 problems
+GAP CHECK FAILED:
+  game 2026020191: shots differ from boxscore for 1 players [8476875]
+  game 2026020195: shots differ from boxscore for 1 players [8476874]
+  game 2026020198: shots differ from boxscore for 1 players [8480839]
+gap check 2026-10-14..2026-10-28 (excl.): 93 completed games, 93 checked vs boxscore, 3 problems
+gap check 2026-10-14..2026-10-28 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-14..2026-10-28 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-14..2026-10-28 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-14..2026-10-28 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-14..2026-10-28 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-15..2026-10-29 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-17..2026-10-31 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-17..2026-10-31 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-17..2026-10-31 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-17..2026-10-31 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-17..2026-10-31 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-17..2026-10-31 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-17..2026-10-31 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-17..2026-10-31 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-18..2026-11-01 (excl.): 92 completed games, 92 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-18..2026-11-01 (excl.): 92 completed games, 92 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-18..2026-11-01 (excl.): 92 completed games, 92 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-18..2026-11-01 (excl.): 92 completed games, 92 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-18..2026-11-01 (excl.): 92 completed games, 92 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-18..2026-11-01 (excl.): 92 completed games, 92 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-18..2026-11-01 (excl.): 92 completed games, 92 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-18..2026-11-01 (excl.): 92 completed games, 92 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-19..2026-11-02 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-19..2026-11-02 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020220: shots differ from boxscore for 1 players [8476454]
+  game 2026020224: shots differ from boxscore for 2 players [8478498, 8479425]
+  game 2026020226: shots differ from boxscore for 1 players [8477492]
+  game 2026020228: shots differ from boxscore for 1 players [8485702]
+  game 2026020230: shots differ from boxscore for 3 players [8482073, 8480803, 8482157]
+  game 2026020231: shots differ from boxscore for 1 players [8480188]
+gap check 2026-10-19..2026-11-02 (excl.): 95 completed games, 95 checked vs boxscore, 6 problems
+gap check 2026-10-19..2026-11-02 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-19..2026-11-02 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-19..2026-11-02 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-19..2026-11-02 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-19..2026-11-02 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-19..2026-11-02 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-19..2026-11-02 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-20..2026-11-03 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-20..2026-11-03 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-20..2026-11-03 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-20..2026-11-03 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-20..2026-11-03 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-20..2026-11-03 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-20..2026-11-03 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-20..2026-11-03 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-20..2026-11-03 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-21..2026-11-04 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-21..2026-11-04 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-21..2026-11-04 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-21..2026-11-04 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-21..2026-11-04 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-21..2026-11-04 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-21..2026-11-04 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-21..2026-11-04 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-21..2026-11-04 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-21..2026-11-04 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-22..2026-11-05 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-22..2026-11-05 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-22..2026-11-05 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-22..2026-11-05 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-22..2026-11-05 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-25..2026-11-08 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-25..2026-11-08 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-25..2026-11-08 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-25..2026-11-08 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-25..2026-11-08 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-25..2026-11-08 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-25..2026-11-08 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-25..2026-11-08 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-26..2026-11-09 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020272: shots differ from boxscore for 1 players [8474102]
+  game 2026020276: shots differ from boxscore for 1 players [8482055]
+  game 2026020277: shots differ from boxscore for 2 players [8479325, 8477935]
+  game 2026020280: shots differ from boxscore for 1 players [8486025]
+gap check 2026-10-26..2026-11-09 (excl.): 98 completed games, 98 checked vs boxscore, 4 problems
+gap check 2026-10-26..2026-11-09 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-26..2026-11-09 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-26..2026-11-09 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-26..2026-11-09 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-26..2026-11-09 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-26..2026-11-09 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-26..2026-11-09 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-26..2026-11-09 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-26..2026-11-09 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-26..2026-11-09 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-27..2026-11-10 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020285: shots differ from boxscore for 2 players [8485402, 8486103]
+gap check 2026-10-27..2026-11-10 (excl.): 98 completed games, 98 checked vs boxscore, 1 problems
+gap check 2026-10-27..2026-11-10 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-27..2026-11-10 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-27..2026-11-10 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-27..2026-11-10 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-27..2026-11-10 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-27..2026-11-10 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-27..2026-11-10 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-27..2026-11-10 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-27..2026-11-10 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-27..2026-11-10 (excl.): 98 completed games, 98 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-28..2026-11-11 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020290: shots differ from boxscore for 1 players [8479992]
+gap check 2026-10-28..2026-11-11 (excl.): 94 completed games, 94 checked vs boxscore, 1 problems
+gap check 2026-10-28..2026-11-11 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-28..2026-11-11 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-28..2026-11-11 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-28..2026-11-11 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-28..2026-11-11 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-28..2026-11-11 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-28..2026-11-11 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-28..2026-11-11 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-28..2026-11-11 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-10-28..2026-11-11 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020295: shots differ from boxscore for 1 players [8478569]
+  game 2026020298: shots differ from boxscore for 1 players [8482475]
+gap check 2026-10-29..2026-11-12 (excl.): 96 completed games, 96 checked vs boxscore, 2 problems
+gap check 2026-10-29..2026-11-12 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-01..2026-11-15 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-01..2026-11-15 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-01..2026-11-15 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-01..2026-11-15 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-01..2026-11-15 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-01..2026-11-15 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+  File "/usr/lib/python3.13/http/client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 305, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+                             " response")
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+  File "/usr/lib/python3.13/http/client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 305, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+                             " response")
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 27, in <module>
+    b = requests.get(f'https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore', timeout=30).json()['playerByGameStats']
+        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 711, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+gap check 2026-11-01..2026-11-15 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-01..2026-11-15 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020313: shots differ from boxscore for 2 players [8479661, 8477365]
+  game 2026020318: shots differ from boxscore for 3 players [8476474, 8478399, 8478911]
+gap check 2026-11-02..2026-11-16 (excl.): 99 completed games, 99 checked vs boxscore, 2 problems
+gap check 2026-11-02..2026-11-16 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020316: shots differ from boxscore for 2 players [8476453, 8475753]
+  game 2026020317: shots differ from boxscore for 1 players [8484759]
+  game 2026020330: shots differ from boxscore for 3 players [8477498, 8475200, 8474600]
+gap check 2026-11-02..2026-11-16 (excl.): 99 completed games, 99 checked vs boxscore, 3 problems
+gap check 2026-11-02..2026-11-16 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-02..2026-11-16 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-02..2026-11-16 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-02..2026-11-16 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-02..2026-11-16 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-02..2026-11-16 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-02..2026-11-16 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-02..2026-11-16 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-02..2026-11-16 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-02..2026-11-16 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-03..2026-11-17 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-03..2026-11-17 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-03..2026-11-17 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-03..2026-11-17 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-03..2026-11-17 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-03..2026-11-17 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-03..2026-11-17 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-03..2026-11-17 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-03..2026-11-17 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+  File "/usr/lib/python3.13/http/client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/util.py", line 39, in reraise
+    raise value
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 542, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, f"Read timed out. (read timeout={timeout_value})"
+    ) from err
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.nhle.com', port=443): Read timed out. (read timeout=60)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.nhle.com', port=443): Read timed out. (read timeout=60)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+  File "/usr/lib/python3.13/http/client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/util.py", line 39, in reraise
+    raise value
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 542, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, f"Read timed out. (read timeout={timeout_value})"
+    ) from err
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.nhle.com', port=443): Read timed out. (read timeout=60)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.nhle.com', port=443): Read timed out. (read timeout=60)
+gap check 2026-11-03..2026-11-17 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-04..2026-11-18 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-04..2026-11-18 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-04..2026-11-18 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-04..2026-11-18 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-04..2026-11-18 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-04..2026-11-18 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-04..2026-11-18 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-04..2026-11-18 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-04..2026-11-18 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-04..2026-11-18 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-04..2026-11-18 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-05..2026-11-19 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-05..2026-11-19 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-05..2026-11-19 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-05..2026-11-19 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-05..2026-11-19 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-05..2026-11-19 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-05..2026-11-19 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-05..2026-11-19 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-05..2026-11-19 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-05..2026-11-19 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-05..2026-11-19 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020349: shots differ from boxscore for 1 players [8482655]
+gap check 2026-11-06..2026-11-20 (excl.): 97 completed games, 97 checked vs boxscore, 1 problems
+GAP CHECK FAILED:
+  game 2026020349: shots differ from boxscore for 1 players [8482655]
+gap check 2026-11-06..2026-11-20 (excl.): 97 completed games, 97 checked vs boxscore, 1 problems
+GAP CHECK FAILED:
+  game 2026020349: shots differ from boxscore for 1 players [8482655]
+  game 2026020351: shots differ from boxscore for 1 players [8482896]
+  game 2026020354: shots differ from boxscore for 3 players [8476419, 8482110, 8477504]
+  game 2026020355: shots differ from boxscore for 1 players [8476399]
+  game 2026020356: shots differ from boxscore for 2 players [8482178, 8485400]
+  game 2026020357: shots differ from boxscore for 1 players [8482259]
+gap check 2026-11-06..2026-11-20 (excl.): 97 completed games, 97 checked vs boxscore, 6 problems
+gap check 2026-11-06..2026-11-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-06..2026-11-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-06..2026-11-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-06..2026-11-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-06..2026-11-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-06..2026-11-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-06..2026-11-20 (excl.): 97 completed games, 97 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-07..2026-11-21 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-07..2026-11-21 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-07..2026-11-21 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-07..2026-11-21 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-07..2026-11-21 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-07..2026-11-21 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-07..2026-11-21 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-07..2026-11-21 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-07..2026-11-21 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-07..2026-11-21 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-07..2026-11-21 (excl.): 94 completed games, 94 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-08..2026-11-22 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020362: shots differ from boxscore for 1 players [8474578]
+  game 2026020372: shots differ from boxscore for 3 players [8481554, 8482858, 8478975]
+gap check 2026-11-08..2026-11-22 (excl.): 96 completed games, 96 checked vs boxscore, 2 problems
+gap check 2026-11-08..2026-11-22 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-08..2026-11-22 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-08..2026-11-22 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-08..2026-11-22 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-08..2026-11-22 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-08..2026-11-22 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-08..2026-11-22 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-08..2026-11-22 (excl.): 96 completed games, 96 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-09..2026-11-23 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020375: shots differ from boxscore for 1 players [8480842]
+gap check 2026-11-09..2026-11-23 (excl.): 95 completed games, 95 checked vs boxscore, 1 problems
+gap check 2026-11-09..2026-11-23 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-09..2026-11-23 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-09..2026-11-23 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-09..2026-11-23 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-09..2026-11-23 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-09..2026-11-23 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-09..2026-11-23 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-09..2026-11-23 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-09..2026-11-23 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-09..2026-11-23 (excl.): 95 completed games, 95 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020380: shots differ from boxscore for 1 players [8482165]
+  game 2026020382: shots differ from boxscore for 1 players [8475314]
+  game 2026020384: shots differ from boxscore for 1 players [8478864]
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 3 problems
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-10..2026-11-24 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-11..2026-11-25 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-11..2026-11-25 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-11..2026-11-25 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-11..2026-11-25 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-11..2026-11-25 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-11..2026-11-25 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-11..2026-11-25 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-11..2026-11-25 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-11..2026-11-25 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-11..2026-11-25 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-11..2026-11-25 (excl.): 93 completed games, 93 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020379/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 27, in <module>
+    b = requests.get(f'https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore', timeout=30).json()['playerByGameStats']
+        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 727, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020379/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+gap check 2026-11-12..2026-11-26 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-12..2026-11-26 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-12..2026-11-26 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-12..2026-11-26 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-12..2026-11-26 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-12..2026-11-26 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-12..2026-11-26 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-12..2026-11-26 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-13..2026-11-27 (excl.): 90 completed games, 90 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-13..2026-11-27 (excl.): 90 completed games, 90 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-13..2026-11-27 (excl.): 90 completed games, 90 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-13..2026-11-27 (excl.): 90 completed games, 90 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-13..2026-11-27 (excl.): 90 completed games, 90 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-13..2026-11-27 (excl.): 90 completed games, 90 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-13..2026-11-27 (excl.): 90 completed games, 90 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-13..2026-11-27 (excl.): 90 completed games, 90 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-13..2026-11-27 (excl.): 90 completed games, 90 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-13..2026-11-27 (excl.): 90 completed games, 90 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-13..2026-11-27 (excl.): 90 completed games, 90 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-14..2026-11-28 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020426: shots differ from boxscore for 1 players [8482155]
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 1 problems
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-15..2026-11-29 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020331/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 27, in <module>
+    b = requests.get(f'https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore', timeout=30).json()['playerByGameStats']
+        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 727, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020331/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020418: shots differ from boxscore for 1 players [8478398]
+  game 2026020420: shots differ from boxscore for 1 players [8477939]
+  game 2026020421: shots differ from boxscore for 1 players [8482702]
+  game 2026020422: shots differ from boxscore for 1 players [8482111]
+  game 2026020424: shots differ from boxscore for 1 players [8478449]
+  game 2026020426: shots differ from boxscore for 1 players [8473986]
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 6 problems
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020415/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 27, in <module>
+    b = requests.get(f'https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore', timeout=30).json()['playerByGameStats']
+        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 727, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020415/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+  File "/usr/lib/python3.13/http/client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/util.py", line 39, in reraise
+    raise value
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 542, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, f"Read timed out. (read timeout={timeout_value})"
+    ) from err
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.nhle.com', port=443): Read timed out. (read timeout=60)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.nhle.com', port=443): Read timed out. (read timeout=60)
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-16..2026-11-30 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-17..2026-12-01 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020402/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 27, in <module>
+    b = requests.get(f'https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore', timeout=30).json()['playerByGameStats']
+        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 727, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020402/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+gap check 2026-11-17..2026-12-01 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-17..2026-12-01 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-17..2026-12-01 (excl.): 103 completed games, 103 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 12, in <module>
+    g = pd.DataFrame(requests.get('https://api.nhle.com/stats/rest/en/game', params={'cayenneExp': f'gameType=2 and gameDate>="{start}" and gameDate<"{today}"'}, timeout=60).json()['data'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'data'
+gap check 2026-11-23..2026-12-07 (excl.): 104 completed games, 104 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-24..2026-12-08 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-25..2026-12-09 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-26..2026-12-10 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020505: shots differ from boxscore for 2 players [8477501, 8474716]
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 1 problems
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-27..2026-12-11 (excl.): 110 completed games, 110 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020510: shots differ from boxscore for 1 players [8482877]
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 1 problems
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-28..2026-12-12 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-29..2026-12-13 (excl.): 99 completed games, 99 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020513: shots differ from boxscore for 1 players [8479675]
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 1 problems
+GAP CHECK FAILED:
+  game 2026020513: shots differ from boxscore for 1 players [8479675]
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 1 problems
+GAP CHECK FAILED:
+  game 2026020513: shots differ from boxscore for 1 players [8479675]
+  game 2026020515: shots differ from boxscore for 1 players [8478851]
+  game 2026020525: shots differ from boxscore for 1 players [8476469]
+  game 2026020528: shots differ from boxscore for 1 players [8483485]
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 4 problems
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020529/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/nhl-sog/check_gaps.py", line 40, in <module>
+    b = requests.get(f'https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore', timeout=30).json()['playerByGameStats']
+        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/requests/adapters.py", line 727, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api-web.nhle.com', port=443): Max retries exceeded with url: /v1/gamecenter/2026020529/boxscore (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-11-30..2026-12-14 (excl.): 101 completed games, 101 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-01..2026-12-15 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-01..2026-12-15 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-01..2026-12-15 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-01..2026-12-15 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-01..2026-12-15 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-01..2026-12-15 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-01..2026-12-15 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-01..2026-12-15 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-01..2026-12-15 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-01..2026-12-15 (excl.): 100 completed games, 100 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-02..2026-12-16 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020543: shots differ from boxscore for 1 players [8476887]
+gap check 2026-12-02..2026-12-16 (excl.): 102 completed games, 102 checked vs boxscore, 1 problems
+gap check 2026-12-02..2026-12-16 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-02..2026-12-16 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-02..2026-12-16 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-02..2026-12-16 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-02..2026-12-16 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-02..2026-12-16 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-02..2026-12-16 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-02..2026-12-16 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-02..2026-12-16 (excl.): 102 completed games, 102 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  2026-12-16 game 2026020547: NO box-score rows
+  2026-12-16 game 2026020548: NO box-score rows
+  2026-12-16 game 2026020549: NO box-score rows
+  2026-12-16 game 2026020550: NO box-score rows
+gap check 2026-12-03..2026-12-17 (excl.): 103 completed games, 99 checked vs boxscore, 4 problems
+GAP CHECK FAILED:
+  game 2026020552: shots differ from boxscore for 1 players [8481624]
+  game 2026020554: shots differ from boxscore for 1 players [8475287]
+  game 2026020556: shots differ from boxscore for 2 players [8484166, 8478460]
+gap check 2026-12-04..2026-12-18 (excl.): 99 completed games, 99 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020552: shots differ from boxscore for 1 players [8481624]
+  game 2026020554: shots differ from boxscore for 1 players [8475287]
+  game 2026020556: shots differ from boxscore for 2 players [8484166, 8478460]
+gap check 2026-12-04..2026-12-18 (excl.): 99 completed games, 99 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 1 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 1 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+gap check 2026-12-07..2026-12-21 (excl.): 103 completed games, 103 checked vs boxscore, 3 problems
+GAP CHECK FAILED:
+  2026-12-21 game 2026020588: NO box-score rows
+  2026-12-21 game 2026020589: NO box-score rows
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 5 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+gap check 2026-12-08..2026-12-22 (excl.): 104 completed games, 104 checked vs boxscore, 6 problems
+GAP CHECK FAILED:
+  2026-12-22 game 2026020596: NO box-score rows
+  2026-12-22 game 2026020597: NO box-score rows
+  2026-12-22 game 2026020598: NO box-score rows
+  2026-12-22 game 2026020600: NO box-score rows
+  2026-12-22 game 2026020599: NO box-score rows
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 100 checked vs boxscore, 12 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 105 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 105 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 105 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 105 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 105 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 105 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 105 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 105 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 105 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 105 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 105 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 105 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-09..2026-12-23 (excl.): 105 completed games, 105 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-10..2026-12-24 (excl.): 102 completed games, 102 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-11..2026-12-25 (excl.): 91 completed games, 91 checked vs boxscore, 7 problems
+GAP CHECK FAILED:
+  game 2026020563: shots differ from boxscore for 2 players [8475810, 8471675]
+  game 2026020573: shots differ from boxscore for 2 players [8477451, 8480800]
+  game 2026020577: shots differ from boxscore for 1 players [8481568]
+  game 2026020579: shots differ from boxscore for 2 players [8475287, 8482730]
+  game 2026020583: shots differ from boxscore for 1 players [8478421]
+  game 2026020586: shots differ from boxscore for 1 players [8483463]
+  game 2026020593: shots differ from boxscore for 1 players [8475810]
+gap check 2026-12-11..2026-12-25 (excl.): 91 completed games, 91 checked vs boxscore, 7 problems
+gap check 2026-12-11..2026-12-25 (excl.): 91 completed games, 91 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-11..2026-12-25 (excl.): 91 completed games, 91 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-11..2026-12-25 (excl.): 91 completed games, 91 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-11..2026-12-25 (excl.): 91 completed games, 91 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-11..2026-12-25 (excl.): 91 completed games, 91 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-11..2026-12-25 (excl.): 91 completed games, 91 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-12..2026-12-26 (excl.): 87 completed games, 87 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-12..2026-12-26 (excl.): 87 completed games, 87 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-12..2026-12-26 (excl.): 87 completed games, 87 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-12..2026-12-26 (excl.): 87 completed games, 87 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-12..2026-12-26 (excl.): 87 completed games, 87 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-12..2026-12-26 (excl.): 87 completed games, 87 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-12..2026-12-26 (excl.): 87 completed games, 87 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-12..2026-12-26 (excl.): 87 completed games, 87 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-12..2026-12-26 (excl.): 87 completed games, 87 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-12..2026-12-26 (excl.): 87 completed games, 87 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-13..2026-12-27 (excl.): 85 completed games, 85 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-13..2026-12-27 (excl.): 85 completed games, 85 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-13..2026-12-27 (excl.): 85 completed games, 85 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-13..2026-12-27 (excl.): 85 completed games, 85 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-13..2026-12-27 (excl.): 85 completed games, 85 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-13..2026-12-27 (excl.): 85 completed games, 85 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-13..2026-12-27 (excl.): 85 completed games, 85 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-13..2026-12-27 (excl.): 85 completed games, 85 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-13..2026-12-27 (excl.): 85 completed games, 85 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-13..2026-12-27 (excl.): 85 completed games, 85 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-14..2026-12-28 (excl.): 88 completed games, 88 checked vs boxscore, 0 problems
+gap check OK
+GAP CHECK FAILED:
+  game 2026020608: shots differ from boxscore for 2 players [8478493, 8474716]
+  game 2026020611: shots differ from boxscore for 1 players [8484803]
+  game 2026020613: shots differ from boxscore for 1 players [8483432]
+gap check 2026-12-14..2026-12-28 (excl.): 88 completed games, 88 checked vs boxscore, 3 problems
+gap check 2026-12-14..2026-12-28 (excl.): 88 completed games, 88 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-14..2026-12-28 (excl.): 88 completed games, 88 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-14..2026-12-28 (excl.): 88 completed games, 88 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-14..2026-12-28 (excl.): 88 completed games, 88 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-14..2026-12-28 (excl.): 88 completed games, 88 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-14..2026-12-28 (excl.): 88 completed games, 88 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-14..2026-12-28 (excl.): 88 completed games, 88 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-14..2026-12-28 (excl.): 88 completed games, 88 checked vs boxscore, 0 problems
+gap check OK
+gap check 2026-12-14..2026-12-28 (excl.): 88 completed games, 88 checked vs boxscore, 0 problems
+gap check OK

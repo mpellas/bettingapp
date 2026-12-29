@@ -131,8 +131,7 @@ def main(argv):
             lines.append(f"O1.5 majority highlight (5+ of 7, OVER 1.5, display only): {len(o15)} sides")
             if len(o15):
                 for _, r in o15.iterrows():
-                    band_tag = "in band" if (pd.notna(r.get("dk_price")) and float(r["dk_price"]) >= -150) else "outside band"
-                    lines.append(_fmt(r, d) + f" ({band_tag})")
+                    lines.append(_fmt(r, d))
             else:
                 lines.append("- none")
             lines.append("")

@@ -31,7 +31,7 @@ def grade():
     w, l = int((g.result == 'win').sum()), int((g.result == 'loss').sum())
     u = float(g.units.astype(float).sum()); be = g.price.map(L.am2p).mean()
     return (f'puckline forward (pregame, paper): {w}-{l}-{n-w-l} ({w/n:.1%}) {u:+.2f}u ROI {u/n:.1%} vs BE {be:.1%} '
-            f'n={n}; {pend} pending; bar n={n}/{BAR} forward in-band' + (' REACHED: review' if n >= BAR else ''))
+            f'n={n}; {pend} pending; bar n={n}/{BAR} forward' + (' REACHED: review' if n >= BAR else ''))
 
 
 def update_last_run(line):

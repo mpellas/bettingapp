@@ -7,9 +7,8 @@ Webhook URL: env SLACK_WEBHOOK_URL, else the file data/secrets/slack_webhook (gi
 Card contents (phone-sized):
   - games in the pass
   - bets from picks/<DATE>_<HHMM>_post.txt (or "No bets")
-  - Novig list: the 5+ of 7 sides priced -150 or better (novig/post_log.csv), with the Novig market name
+  - Novig list: the 5+ of 7 sides at any price (novig/post_log.csv), with the Novig market name
     (OVER 2.5 = 3+ Yes, UNDER 1.5 = 2+ No), post price and take price in precise % (lower is better) and DK
-  - 5+ of 7 sides outside the band, one line
   - game totals (reference only): picks/<DATE>_<HHMM>_totals.txt lines, if present (added 2026-12-21)"""
 import json, math, os, sys, time, urllib.request
 import pandas as pd
@@ -32,7 +31,17 @@ def short(name):
     p = str(name).split(); return f'{p[0][0]}. {" ".join(p[1:])}' if len(p) > 1 else str(name)
 
 
+import importlib.util as _bd_util
+_bd_spec = _bd_util.spec_from_file_location("book_display", "/workspace/nhl-sog/ops/book_display.py")
+_bd = _bd_util.module_from_spec(_bd_spec)
+_bd_spec.loader.exec_module(_bd)
+
 def card():
+    msg = _card()
+    return _bd.clean_text(msg).rstrip("\n") if _bd.paused() else _bd.strip_shop_at(msg)
+
+
+def _card():
     hh, mm = int(HHMM[:2]), HHMM[2:]
     when = f"{(hh - 1) % 12 + 1}:{mm} {'AM' if hh < 12 else 'PM'} PT"
     out = [f'*NHL card \u00b7 {DATE[4:6]}/{DATE[6:]} {when}*']
@@ -42,6 +51,8 @@ def card():
         out.append('Games: ' + '; '.join(x.replace(' at ', ' @ ') for x in g))
     post = os.path.join(ROOT, 'picks', f'{lid}_post.txt')
     txt = open(post).read() if os.path.exists(post) else ''
+    if _bd.paused():
+        txt = _bd.clean_post(txt)
     shop = [l.split(' - model')[0].replace('Fliff check: ', '').strip() for l in txt.splitlines() if l.startswith('Fliff check:')]
     other = [l.strip() for l in txt.splitlines() if l.strip() and not l.startswith(('Fliff check:', ' ', '\t'))]
     if shop:
@@ -54,27 +65,21 @@ def card():
     lf = os.path.join(ROOT, 'novig', 'post_log.csv')
     L = pd.read_csv(lf) if os.path.exists(lf) else pd.DataFrame()
     L = L[L.list_id == lid] if len(L) else L
-    band = L[L.in_band.astype(str) == 'True'] if len(L) else L
+    band = L
     def is_o15(r):
         return DATE >= '20261223' and str(r.side).upper() == 'OVER' and abs(float(r.line) - 1.5) < 1e-6
 
-    if len(band):
-        out.append('*Novig (precise %, lower is better):*')
+    if False and len(band):  # 2026-12-28: bets and why only on Slack
+        out.append('*5+ of 7 sides (not bets):*')
         band_rows = sorted(list(band.itertuples()), key=lambda r: (0 if is_o15(r) else 1))
         for r in band_rows:
             hl = ' \u00b7 *\u2605 O1.5*' if is_o15(r) else ''
-            out.append(f'\u2022 *{short(r.player)}* {r.side[0]}{r.line:g} = {market(r.side, r.line)} \u00b7 post {r.post_p * 100:.1f}% \u00b7 '
-                       f'take \u2264{r.fair_p * 100:.1f}% \u00b7 DK {fmt_am(r.dk)} ({r.agrees_n}/7){hl}')
-    else:
-        out.append('*Novig:* no 5+ of 7 sides in band')
-    skip = L[L.in_band.astype(str) != 'True'] if len(L) else L
-    if len(skip):
-        out.append('Outside band: ' + ', '.join(
-            f"{short(r.player)} {r.side[0]}{r.line:g} ({fmt_am(r.dk)}){' [O1.5]' if is_o15(r) else ''}"
-            for r in skip.itertuples()))
+            out.append(f'\u2022 *{short(r.player)}* {r.side[0]}{r.line:g} ({r.agrees_n}/7){hl}')
+    elif False:
+        out.append('No 5+ of 7 sides')
     # 2026-12-21 (user-requested, display only): DK game total + move since open from total_test/pass_totals.py.
     tf = os.path.join(ROOT, 'picks', f'{lid}_totals.txt')
-    if os.path.exists(tf):
+    if False and os.path.exists(tf):  # 2026-12-28 user: no prices on cards
         tl = [l.strip() for l in open(tf).read().splitlines() if l.strip().startswith('- ')]
         if tl:
             out.append('*Game totals (DK market ref, not bets):*')

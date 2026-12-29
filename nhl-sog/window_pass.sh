@@ -20,6 +20,10 @@ for a in "$@"; do case "$a" in
 [ -n "$DATE" ] || { sed -n 2,13p "$0"; exit 2; }
 [ -n "$T" ] || T=$(TZ=America/Los_Angeles date +%H%M)
 PY=${PYTHON:-python3}
+BOOK_PAUSED=0
+BOOK_STATE=$($PY ops/book_display.py status) || { echo "FAILED: cannot read book settings"; exit 1; }
+[ "$BOOK_STATE" = paused ] && BOOK_PAUSED=1
+[ "$BOOK_PAUSED" = 1 ] && FLIFF=0
 mkdir -p logs; LOG=logs/window_${DATE}_${T}.log
 P=picks/${DATE}_D_${T}.csv; G=picks/${DATE}_D_${T}_GATE.csv
 S=sheets/${DATE}_D_${T}_picks.xlsx; POST=picks/${DATE}_${T}_post.txt
@@ -36,7 +40,7 @@ run(){ # run NAME FATAL(1/0) CMD...
   fi
 }
 need(){ [ $DRY = 1 ] || [ -s "$1" ] || { say "FAILED: expected output $1 missing"; exit 4; }; }
-say "window pass $DATE tag $T (dry_run=$DRY fliff=$FLIFF)"
+if [ "$BOOK_PAUSED" = 1 ]; then say "window pass $DATE tag $T (dry_run=$DRY)"; else say "window pass $DATE tag $T (dry_run=$DRY fliff=$FLIFF)"; fi
 run verify_freeze 1 $PY verify_freeze.py   # Tester2 hash lock: exit 1 "HASH MISMATCH" stops the pass, no picks
 run freshness 1 $PY ops/check_freshness.py   # pre-flight: halt loudly if game logs / live copy / blocks are stale
 run predict 1 $PY predict.py "$DATE" --window-only --hhmm "$T"; need "$P"
@@ -49,15 +53,20 @@ run challenger_v6 0 $PY challenger_v6/score_v6.py "$DATE" "$T"
 run points_test 0 $PY points_test/score_pt.py "$DATE" "$T"
 run shop_gate 1 $PY shop_gate.py "$DATE" "D_$T"; need "$G"
 run recent_form 1 $PY recent_form.py "$P"
-run build_sheet 1 $PY build_sheet.py "$P" "$G" "$S" --post "$POST"; need "$S"
-if [ $FLIFF = 1 ]; then run fliff_prices 1 $PY fliff_prices.py "$DATE" "$POST"; else say "SKIP fliff_prices (--no-fliff)"; fi
+if [ "$BOOK_PAUSED" = 1 ]; then
+  run build_sheet 1 $PY ops/book_display.py build "$P" "$G" "$S" --post "$POST"; need "$S"
+else
+  run build_sheet 1 $PY build_sheet.py "$P" "$G" "$S" --post "$POST"; need "$S"
+  if [ $FLIFF = 1 ]; then run fliff_prices 1 $PY fliff_prices.py "$DATE" "$POST"; else say "SKIP fliff_prices (--no-fliff)"; fi
+  # 2026-12-28 (user-requested): remove shop-at display text and retain the original internally for grading.
+  run clean_post 1 $PY ops/book_display.py clean-new-post "$POST"
+fi
 # 2026-12-06 (user-approved, display only): flag tags for the majority list -> picks/<date>_<HHMM>_majority_flags.txt + majority/flags_log.csv (dates >= 20261207). Non-fatal; no pick/gate effect.
 run majority_flags 0 $PY majority/majority_flags.py "$DATE" "$T"
 # 2026-12-19 (user-requested, display only): Novig price list for the 5+ of 7 sides in band -> picks/<date>_<HHMM>_novig.txt + novig/post_log.csv. Non-fatal; no pick/gate effect.
 run novig_post 0 $PY novig/novig_post.py "$DATE" "$T"
 # 2026-12-25 (user-approved, local only): decision-time Novig public quote snapshot -> novig/quotes_log.csv (gitignored). Non-fatal.
 run novig_quotes 0 $PY novig/capture_novig_quotes.py --league NHL --gamelines || true
-run novig_trader 0 $PY novig/trader.py trade "$DATE" "$T"   # Paper only; skips itself until data/secrets has a trading key
 # 2026-12-25 (user-approved, paper only): c3ab760178+cal1 recalibration sidecar -> sidecars/cal1/forward_picks.csv. Non-fatal; never changes official picks or gates.
 run cal1_paper 0 $PY sidecars/cal1/log_cal1.py "$DATE" "$T" || true
 # 2026-12-20 (user-requested, display only): blended probability reference (Dec 20 audit 25/75 calibrated-champion blend) -> picks/<date>_<HHMM>_blend.txt. Non-fatal; no pick/gate effect.
@@ -66,4 +75,8 @@ run blend_ref 0 $PY blend_ref/blend_ref.py "$DATE" "$T" || true
 run pass_totals 0 $PY total_test/pass_totals.py "$DATE" "$T" || true
 # 2026-12-20 (user-requested, display only): post the card to Slack #nhl-cards via webhook (SLACK_WEBHOOK_URL or data/secrets/slack_webhook). Non-fatal.
 run send_cards 0 $PY ops/send_cards.py "$DATE" "$T" || true
-say "DONE: picks $P, gate $G, sheet $S, post $POST"
+if [ "$BOOK_PAUSED" = 1 ]; then
+  say "DONE: picks $P, gate $G, sheet $S (internal), display sheet sheets/display/${DATE}_D_${T}_picks.xlsx, post $POST"
+else
+  say "DONE: picks $P, gate $G, sheet $S, post $POST"
+fi

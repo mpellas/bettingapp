@@ -67,12 +67,11 @@ def collect(date):
     return S.reset_index(drop=True)
 
 AGREE_MIN = 3          # room 2-of-7 rule: a side with only 2 (or fewer) of 7 signals agreeing is skipped
-SHOP_FLOOR = -150      # price band: a shop-at price below -150 can never be bet
 ROOM_AGREE = re.compile(r'^-\s*(.+?)\s+(over|under)\s+([\d.]+)\s.*?(\d+) of 7 agree', re.I)
 
 def gate_failures(date, S, X):
     """Every gate except the Fliff price, from recorded data: sheet status (edge floor, vetoes, lineup/stale gates),
-    agreement count (room text, which records manual adjustments, else sheet agrees_n), shop-at band.
+    agreement count (room text, which records manual adjustments, else sheet agrees_n), recorded shop-at price.
     Returns '' for a real candidate, else 'skipped: failed <gate>; ...'."""
     room = {}
     for f in sorted(glob.glob(f'picks/{date}_*_room.txt')):
@@ -89,12 +88,14 @@ def gate_failures(date, S, X):
         if n is None or pd.isna(n): why.append('agreement (no agrees_n recorded)')
         elif int(n) < AGREE_MIN: why.append(f'2-of-7 agreement rule ({int(n)} of 7 agree)')
         shop = s.get('fliff_shop_at')
-        if pd.isna(shop): why.append('price band (no shop-at recorded)')
-        elif shop < SHOP_FLOOR: why.append(f'price band (shop-at {int(shop):+d} below {SHOP_FLOOR})')
+        if pd.isna(shop): why.append('missing price (no shop-at recorded)')
         out.append('skipped: failed ' + '; '.join(why) if why else '')
     return out
 
 def main():
+    if fp._bd.paused():
+        print('Secondary price pull skipped: temporarily disabled; no credits used.')
+        return
     ap = argparse.ArgumentParser(); ap.add_argument('date', nargs='?')
     ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--now'); ap.add_argument('--cap', type=int, default=10)
     ap.add_argument('--mock'); ap.add_argument('--min', type=int, default=50); ap.add_argument('--max', type=int, default=75)
@@ -169,10 +170,10 @@ def main():
             else:
                 st = 'offered'; beats = pd.notna(shop) and fp.dec(f[2]) >= fp.dec(shop)
             shop_s = f'{int(shop):+d}' if pd.notna(shop) else '?'
-            if st == 'offered': txt = f"Fliff {f[2]:+d}, {'beats' if beats else 'worse than'} shop-at {shop_s}"
-            elif st == 'different line': txt = f'different line on Fliff ({s.side} {f[1]:g} at {f[2]:+d}); shop-at {shop_s} does not apply'
+            if st == 'offered': txt = f"Fliff {f[2]:+d}"
+            elif st == 'different line': txt = f'different line on Fliff ({s.side} {f[1]:g} at {f[2]:+d})'
             elif s.skip: txt = st
-            else: txt = f'{st} (shop-at {shop_s})'
+            else: txt = f'{st}'
             lines.append(f"- {s.player} {s.side.lower()} {s.line:g}: {txt}")
             out.append(dict(run_time_pt=now.isoformat(timespec='seconds'), date=date, player=s.player, game=game, side=s.side, line=s.line,
                             gameId=s.gameId, odds_event=ev, puck_drop_pt=s.puck.isoformat(), mins_to_drop=round(s.mins),

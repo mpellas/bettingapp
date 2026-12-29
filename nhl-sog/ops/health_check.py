@@ -10,7 +10,7 @@ Checks:
      points-test box scores (points_test/player_box.csv) and the MoneyPuck cache, against the latest slate that has a pass file.
   2. Locks: verify_freeze.py, plus the FROZEN.sha1 pins of challenger_v5, challenger_v6 and points_test.
   3. Yesterday's grading: graded/<date>.csv statuses and the majority list's graded sides.
-  4. 5+ of 7 in band: W-L, units and ROI (game-clustered 95% range), season and last 7 days.
+  4. 5+ of 7 (all prices): W-L, units and ROI (game-clustered 95% range), season and last 7 days.
   5. Closing-line value of 5+ sides: DK no-vig at close minus at D, in points toward the side (same line only).
   6. Drift: last 14 days, mean predicted over rate (model, DK) vs actual, by line; warns at |model - actual| >= 3 SE.
   7. Paper tests: progress and interim primary comparison (from ../docs/data.json, built by site/build_site.py;
@@ -344,12 +344,12 @@ except FileNotFoundError:
 # 4 + 5. majority list record and closing-line value
 try:
     S = pd.read_csv('majority/graded_sides.csv'); S['date'] = S.date.astype(str)
-    S = S[S.result.isin(['W', 'L'])]; M = S[(S.agrees_n >= 5) & (S.in_band.astype(str) == 'True')]
+    S = S[S.result.isin(['W', 'L'])]; M = S[S.agrees_n >= 5]  # 2026-12-28: all prices, band removed
     def rec(X, label):
         u = X[X.units.notna()]; lo, hi = boot_ci(u.units, u.gameId) if len(u) else (None, None)
         w, l = int((X.result == 'W').sum()), int((X.result == 'L').sum())
         lines.append(f'\u2022 {label}: {w}-{l}, {u.units.sum():+.1f}u, ROI {pct(u.units.mean() if len(u) else None)} (95% {pct(lo)} to {pct(hi)})')
-    lines.append('*5+ of 7, in band:*')
+    lines.append('*5+ of 7:*')
     rec(M, 'Season'); wk = (pd.Timestamp(iso(day)) - pd.Timedelta(days=6)).strftime('%Y%m%d'); rec(M[M.date >= wk], 'Last 7 days')
     rec(M[M.date == day], iso(day))
     # CLV: join each 5+ side to its slate's graded file (D and close no-vig at the same line)

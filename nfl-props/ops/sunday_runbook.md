@@ -26,6 +26,7 @@ C-WINDOW (inside the 30 min before kickoff): CAPTURE every ~5 min (sleep 280 bet
 PRICE-SHOP (Sunday 8:50 and 11:50 AM; Odds API credits; floor 250 enforced by find.py):
   cd props-finder && ODDS_API_KEY=$(cat ~/.secrets/odds_api_key) bash run_sunday.sh 5 40 2>&1 | sed "s/$(cat ~/.secrets/odds_api_key)/[key]/g" | tail -40
   Send Mike the final-call list (analysis/<date>/...list.md or the printed FINAL CALL). Never print the key.
+  While /workspace/nhl-sog/ops/book_settings.json has fliff_enabled set to false, recommend and show only Novig and DraftKings. Starting Dec 28, 2026, do not show shop-at prices or shop-at skip notes for any book; keep the existing DraftKings display rules. Since Dec 28, 2026 6:27 PM PT, the -150 price band no longer blocks or separates sides; list sides at every price together in full, and keep all other gates. Separate paper-experiment definitions are unchanged. Clean new lists and room posts with python3 /workspace/nhl-sog/ops/book_display.py clean <file> before sending. Leave historical lists unchanged.
 
 END OF DAY: nothing to grade tonight (track week 15 runs Tuesday after MNF). Commit NFL captures/lines/predictions with the
   Monday morning push (never data/secrets, never the key).
