@@ -1,0 +1,24 @@
+{
+ "start": "20270105",
+ "arm1": {
+  "name": "O15_5plus",
+  "rule": "majority/graded_sides.csv: side OVER, line 1.5, agrees_n >= 5, first list it appeared on",
+  "n_sides": 350,
+  "min_games": 120,
+  "futility_after": 150,
+  "deadline": "20270415"
+ },
+ "arm2": {
+  "name": "model_edge_4",
+  "rule": "graded/<slate>.csv status OK: side the live champion favors, p_model_side - DK no-vig side >= 0.04",
+  "edge_cut": 0.04,
+  "n_sides": 1000,
+  "min_games": 120,
+  "deadline": "20270331"
+ },
+ "alpha_one_sided_each_arm": 0.0125,
+ "bootstrap_draws": 2000,
+ "seed": 5,
+ "edge_statuses": ["OK", "VOID_noC"],
+ "fixed_note": "Frozen by PREREG.md on 2026-12-30. Thresholds and sizes are not refit."
+}

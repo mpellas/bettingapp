@@ -1,0 +1,31 @@
+{
+ "layer": "c3ab760178+blk+cal2",
+ "formula": "mu_cal2 = exp(b0 + b1*ln(mu) + b2*ln(mu_pool/mu)); mu = logged live mean in graded/<slate>.csv",
+ "b0": 0.0605,
+ "b1": 0.9188,
+ "b2": 0.4521,
+ "k": 21.864496795480857,
+ "pool": {
+  "half_life_games": 50,
+  "season_weight": 0.7,
+  "prior_hours": 2.0,
+  "rate_floor": 0.1,
+  "toi_games": 5,
+  "tier_games": 10,
+  "tier_cuts_min": {"F": [12, 15, 18], "D": [17, 20, 23]},
+  "prior_season": 2025,
+  "prior_rate_by_tier": {"F": [5.454899, 5.947443, 6.852810, 7.643364], "D": [3.474160, 3.492924, 3.976460, 4.937099]},
+  "prior_rate_no_tier": {"F": 6.676627, "D": 3.955396},
+  "seasons_used": [2021, 2022, 2023, 2024, 2025, 2026],
+  "applies_to_season": 2026
+ },
+ "start": "20270105",
+ "n_lines": 4000,
+ "min_games": 200,
+ "min_lines_if_cut_short": 2000,
+ "min_games_if_cut_short": 100,
+ "deadline": "20270331",
+ "bootstrap_draws": 2000,
+ "seed": 5,
+ "fit_note": "b0-b2: Poisson regression of actual shots on [1, ln(mu), ln(mu_pool/mu)], 5,433 status-OK live-slate lines Oct 17-Dec 27, 2026 (343 games), with mu = mu_raw x blocking factor rebuilt point-in-time (equals the logged mu from Dec 19). Pool settings were tuned on 2022-25 only (Dec 29 rate review, variant V7). In-sample; these lines never count. Frozen by PREREG.md on 2026-12-30."
+}
