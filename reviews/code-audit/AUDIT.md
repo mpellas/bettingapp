@@ -1,10 +1,73 @@
 # Code and process audit (current)
 
-**As of:** Dec 25, 2026, 6 PM PT, `main` at `6696ff12` plus this update. Git history was rewritten on Dec 25 to remove the Novig files, so commit IDs quoted below from before that (for example `2a37614f`, `7d1000fe`, `90bf6420`) no longer resolve. The repo now starts at Nov 11 with 44 commits.
+**As of:** Dec 29, 2026, `main` at `ba87ec5` plus this update. The repo was deleted and recreated as a slim export on Dec 28 (first commit `7f178b6`). Commit IDs quoted further down come from the old repository and no longer exist.
 
-This is the only audit file. Each new audit replaces it, and earlier versions are in git history. Audits so far: Nov 11, Nov 20, Nov 22, Nov 28, Nov 29, Dec 14, Dec 20, Dec 25.
+This is the only audit file. Each new audit replaces it, and earlier versions are in git history (from Dec 28 on). Audits so far: Nov 11, Nov 20, Nov 22, Nov 28, Nov 29, Dec 14, Dec 20, Dec 25, Dec 27 (an independent review, merged here), Dec 29.
 
 Units are 1u flat at the captured price. "Range" means a game-clustered 95% bootstrap interval. Everything is paper except two small Novig orders on Dec 19 (off-list lines, logged privately).
+
+## Bottom line (Dec 29)
+- **The integrity checks all pass:**
+  - **Freeze lock:** 56 of 56 files.
+  - **Paper-test pins:** v5, v6, points, puckline and saves all match.
+  - **Graded results:** 0 mismatches against the official counts across 6,694 rows.
+  - **Majority record:** recomputes exactly, with no duplicates.
+- **Predictions reproduce from data available before each slate.** Dec 27: all 99 within 1%. The largest gap is 0.9%, from NHL stat corrections applied after the pass. That isn't look-ahead.
+- **Privacy is clean:** no secrets, in plain files or inside the compressed bundles, and no Novig prices, fills or bet logs tracked.
+- **The main change is money-facing.** On Dec 28 the DK −150 price band was removed from the Novig list and from the 5+ of 7 record. The season data says the band was doing real work:
+
+| 5+ of 7 sides | Record | Units | ROI (95% range) |
+| --- | --- | --- | --- |
+| In band (−150 or better), season | 217-186 | +11.5 | +2.9% (−6 to +12) |
+| Outside band (worse than −150), season | 156-104 | −15.4 | −5.9% (−16 to +4) |
+| In band, since Dec 14 | 61-57 | −1.7 | −1.5% |
+| Outside band, since Dec 14 | 51-30 | −1.2 | −1.5% |
+| Over 1.5, in band, season | 71-42 | +17.2 | +15.3% |
+| Over 1.5, outside band, season | 83-47 | −0.2 | −0.1% |
+
+  - Dropping the band adds the group that lost money over the season.
+  - The Over 1.5 result comes entirely from in-band prices.
+  - The health card and weekly report now show the all-prices record: season 373-290, −3.9u. It isn't comparable with cards from before Dec 28.
+  - The price policy is the owner's call. Recommendation: keep the band for Over 1.5, or show the in-band and all-prices records side by side.
+
+### New on Dec 29
+1. **`ops/book_settings.json` isn't in the repo, and `window_pass.sh` stops at its first step without it.** `book_display.py status` raises FileNotFoundError, so any fresh clone or rebuilt box can't run a pass. It holds no secret. Fix: commit it, or treat a missing file as "not paused".
+2. **New code hard-codes the box's `/workspace` path.**
+   - `fliff_prices.py` loads `/workspace/nhl-sog/ops/book_display.py` when it starts.
+   - 4 such lines across `fliff_prices.py`, `fliff_repull.py`, `book_display.py` and `champion_leans.py`.
+   - These break anywhere except the box. Fix: use paths relative to the file.
+3. **The slot-veto overs tracker is backfilled from Oct 11, so its numbers are in-sample.**
+   - It reports vetoed overs at 171-154, −2.5u.
+   - Among those with a model edge of 5+ points it reports 36-27, +4.07u, on 63 sides.
+   - Treat these as exploratory, not evidence, unless a forward start date is fixed.
+4. **The Paper trader step was removed from the window pass.** No issue: it was inactive.
+5. **This snapshot lags the box by a day.** Game logs end Dec 27, so `check_freshness.py` reports STALE on the repo copy only. That's expected for a snapshot.
+
+### Dec 27 open items, rechecked Dec 29
+| Item | Status |
+| --- | --- |
+| Odds API credits could stop every pass | **Partly mitigated.** While the book pause is on, the Fliff step is skipped. With the pause off it's still a stopping step with no credit floor. |
+| Novig list record shown only as the season number | **Open, and now changed.** The list has no price band and the cards show the all-prices record. No "since Dec 14" or in-band view. |
+| Challenger team data counts shootout goals from Dec 14 | **Open.** `challenger/fetch_team.py` is unchanged. |
+| IDEAS rows 30–31 queue new features for R1 | **Open.** Both still say "Candidate feature for Feb 1, 2027 R1 retrain". |
+| R1 scorer due by Jan 31 (`retrain/score_candidate.py`) | **Open.** No `retrain/` folder, and it isn't in the decision queue. |
+| NFL spread grader overrides pinned `dlines._amer` | **Open.** `nfl-props/sidecars/spread_model/grade_shadow.py:55-59`. |
+| `fetch_extra_stats.py` can write empty caches | **Open.** Unchanged. |
+| cal1 has no pre-registration or pins | **Open.** Forward rows keep accumulating without rules. |
+| Silent failures (a failed challenger turns "5+ of 7" into 5+ of 6) | **Open.** |
+| Health card probes the dead NHL stats API | **Open.** 2 references in `ops/health_check.py`. |
+| Dated audit file `reviews/audits/2026-12-27-repo-and-process-audit.md` | **Merged here and removed.** The verified items are in the tables above and in the Dec 27 notes below. |
+
+### Dec 27 independent review (merged)
+A separate reviewer checked the box's Dec 27 dated audit claim by claim. The dated audit was mostly accurate.
+- **Over-rated:** two of its Highs, the points/saves fetch and the NFL injury snapshot, are really Medium.
+- **Kept as High, for a different reason:** credits. The Fliff step is fatal and has no credit floor.
+- **It missed:** the challenger shootout goals, IDEAS rows 30–31, the R1 prerequisites and the NFL override.
+- **The reviewer's own Highs:**
+  - Novig prices were still downloadable from the old repo. That's resolved, because the repo was deleted.
+  - The money-facing list rests on the weeks used to choose it.
+  - The credit crash risk.
+- **Confirmed fine:** the pins, no look-ahead, the graded results and the majority ledger.
 
 ## Bottom line (Dec 25, 6 PM)
 - **Most open items are closed, and the fixes check out.** Verified in this update:
