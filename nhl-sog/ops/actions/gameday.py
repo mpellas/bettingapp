@@ -127,6 +127,13 @@ def main():
             commit(f"pipeline - {date} {hhmm} PT capture")
             prc, pout = window_pass(date, hhmm)
             status(f'window pass {hhmm}: exit {prc}' + (' (nothing new)' if prc == 3 else ''))
+            if prc != 3:   # keep the pass log (logs/ is git-ignored) and flag any non-fatal step that failed
+                lf = os.path.join(NHL, 'logs', f'window_{date}_{hhmm}.log')
+                if os.path.exists(lf):
+                    txt = open(lf).read(); open(os.path.join(STATUS_DIR, f'window_{date}_{hhmm}.log.txt'), 'w').write(txt)
+                    warns = re.findall(r'WARN step (\w+) exit (\d+)', txt)
+                    if warns:
+                        status('pass steps failed (non-fatal): ' + ', '.join(f'{n} (exit {c})' for n, c in warns))
             if prc == 0:
                 did.append('pass')
                 run([sys.executable, 'models_extra/saves_pregame/score_today.py', date], timeout=600)
