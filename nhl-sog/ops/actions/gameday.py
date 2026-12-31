@@ -20,6 +20,7 @@ REPO = os.path.dirname(NHL)
 MAX_MIN = float(os.environ.get('MAX_MINUTES', '340'))
 IDLE_EXIT_MIN = 300
 T0 = time.time()
+REFRESHED = False   # the data refresh runs at most once per job
 
 
 STATUS_DIR = os.path.join(NHL, 'ops', 'actions', 'status')
@@ -45,7 +46,8 @@ def run(cmd, timeout=900, cwd=NHL):
         rc = p.returncode
     except subprocess.TimeoutExpired as e:
         out, rc = f'TIMEOUT after {timeout}s\n{e.stdout or ""}', 124
-    tail = '\n'.join(out.strip().splitlines()[-25:])
+    keep = 400 if any('refresh_data' in c or 'probe' in c for c in cmd) else 25
+    tail = '\n'.join(out.strip().splitlines()[-keep:])
     if tail:
         print(tail, flush=True)
     log(f'exit {rc}')
@@ -62,8 +64,10 @@ def capture():
 
 def window_pass(date, hhmm):
     rc, out = run(['bash', 'window_pass.sh', date, hhmm], timeout=1500)
-    if rc == 1 and 'STALE' in out:
-        log('inputs stale: running the data refresh, then retrying the pass')
+    global REFRESHED
+    if rc == 1 and 'STALE' in out and not REFRESHED:
+        REFRESHED = True
+        status('pass found stale inputs: running the data refresh once, then retrying')
         run(['bash', 'ops/actions/refresh_data.sh'], timeout=3000)
         rc, out = run(['bash', 'window_pass.sh', date, hhmm], timeout=1500)
     return rc, out
@@ -77,12 +81,17 @@ def commit(msg):
 
 def main():
     status(f"job start (run {os.environ.get('GITHUB_RUN_ID', 'local')}, budget {MAX_MIN:.0f} min)")
+    prc, pout = run([sys.executable, 'ops/actions/probe.py'], timeout=300)
+    for l in pout.strip().splitlines():
+        status('probe ' + l[:220])
     rc, out = run([sys.executable, 'ops/check_freshness.py'], timeout=300)
     if rc != 0:
         status('inputs stale at job start: running the data refresh')
         run(['bash', 'ops/actions/refresh_data.sh'], timeout=3000)
         rc, out = run([sys.executable, 'ops/check_freshness.py'], timeout=300)
         status('freshness after refresh: ' + (out.strip().splitlines() or ['?'])[-1][:200])
+    global REFRESHED
+    REFRESHED = True
     commit('pipeline - job start')
     while True:
         now = dt.datetime.now(PT); date, hhmm = now.strftime('%Y%m%d'), now.strftime('%H%M')
