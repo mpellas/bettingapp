@@ -3,6 +3,9 @@ name: NHL morning
 on:
   schedule:
     - cron: '23 12 * * *'   # 4:23 AM PST / 5:23 AM PDT
+  push:            # manual start without the web UI: commit a change to this file on the pipeline branch
+    branches: [pipeline]
+    paths: ['nhl-sog/ops/actions/kick_morning.txt']
   workflow_dispatch:
 concurrency:
   group: nhl-pipeline
