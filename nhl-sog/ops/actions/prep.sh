@@ -6,6 +6,11 @@
 set -euo pipefail
 ROOT=$(pwd)
 if [ "$(readlink -f /workspace 2>/dev/null)" != "$ROOT" ]; then sudo ln -sfn "$ROOT" /workspace 2>/dev/null || ln -sfn "$ROOT" /workspace; fi
+# challenger/select.py shadows the standard 'select' module when a script in challenger/ runs on GitHub's Python, where
+# 'select' is a separate extension (built into the interpreter elsewhere). Import the real one at interpreter start, before
+# the script's folder joins sys.path, for every Python process (including subprocesses). Repo files stay untouched.
+SP=$(python3 -c "import site; print(site.getsitepackages()[0])")
+echo "import select, selectors, socket" > "$SP/zz_bettingapp_preimport.pth" 2>/dev/null || sudo sh -c "echo 'import select, selectors, socket' > '$SP/zz_bettingapp_preimport.pth'"
 cd nhl-sog
 mkdir -p sheets/display logs captures
 python3 - <<'PY'
