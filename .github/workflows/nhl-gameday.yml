@@ -64,6 +64,14 @@ jobs:
       - name: Game-day loop
         working-directory: nhl-sog
         run: python3 ops/actions/gameday.py
+      - name: Save generated data
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            nhl-sog/points_test/data
+            nhl-sog/models_extra/data
+          key: gen-${{ github.run_id }}
       - name: Final commit
         if: always()
         run: |
