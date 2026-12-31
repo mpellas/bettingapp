@@ -120,3 +120,14 @@
 12:15:20 probe novig catalog: HTTP 200, 6879 bytes, 0.1s, starts "{"items":[{"eventId":"01a2ca23-4801-7542-804b-5d5071432937","
 12:15:23 capture rc 0: Colorado Avalanche at Utah Mammoth D 165m 20 lines
 12:15:26 window pass 1215: exit 3 (nothing new)
+12:18:22 job start (run 53031983111, budget 340 min)
+12:18:23 probe nhl api-web schedule: HTTP 200, 101332 bytes, 0.1s, starts "{"nextStartDate":"2027-01-07","previousStartDate":"2026-12-2"
+12:18:23 probe nhl api-web boxscore: HTTP 200, 13250 bytes, 0.1s, starts "{"id":2026020641,"season":20262027,"gameType":2,"limitedScor"
+12:18:23 probe nhl.com TOI report: HTTP 200, 216110 bytes, 0.3s, starts "<html>
+12:18:23 probe  <head>
+12:18:23 probe  <META http-equiv="Content-Type" content="tex"
+12:18:23 probe nhl player search: HTTP 200, 379 bytes, 0.1s, starts "[{"playerId":"8477493","name":"Aleksander Barkov","positionC"
+12:18:23 probe espn scoreboard: HTTP 200, 150131 bytes, 0.1s, starts "{"leagues":[{"id":"90","uid":"s:70~l:90","name":"National Ho"
+12:18:23 probe dailyfaceoff lines: HTTP 200, 241552 bytes, 0.1s, starts "<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8" d"
+12:18:23 probe moneypuck: HTTP 200, 3038576 bytes, 0.2s, starts "playerId,season,name,team,position,situation,games_played,ic"
+12:18:23 probe novig catalog: HTTP 200, 6879 bytes, 0.2s, starts "{"items":[{"eventId":"01a2ca23-4801-7542-804b-5d5071432937","
