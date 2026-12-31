@@ -4,9 +4,9 @@
  "home": "Vegas Golden Knights",
  "away": "St. Louis Blues",
  "start_utc": "2026-12-31T20:00Z",
- "captured_utc": "2026-12-31T17:12:18.777494+00:00",
+ "captured_utc": "2026-12-31T17:19:25.338046+00:00",
  "tag": "D",
- "minutes_to_start": 167.7,
+ "minutes_to_start": 160.6,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
   {
@@ -27,11 +27,11 @@
    "player": "William Karlsson",
    "nhl_id": 8476448,
    "line": 2.5,
-   "over": "+125",
-   "under": "-170",
+   "over": "+120",
+   "under": "-160",
    "over_open": "+110",
    "under_open": "-150",
-   "nv_over": 0.4138,
+   "nv_over": 0.4248,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -58,8 +58,8 @@
    "over_open": "-150",
    "under_open": "+110",
    "nv_over": 0.5695,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "3042081",
@@ -79,24 +79,24 @@
    "player": "Colton Parayko",
    "nhl_id": 8476892,
    "line": 1.5,
-   "over": "+115",
-   "under": "-155",
+   "over": "+120",
+   "under": "-160",
    "over_open": "+115",
    "under_open": "-155",
-   "nv_over": 0.4335,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "nv_over": 0.4248,
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "3114985",
    "player": "Ivan Barbashev",
    "nhl_id": 8477964,
    "line": 1.5,
-   "over": "-105",
-   "under": "-130",
+   "over": "+110",
+   "under": "-150",
    "over_open": "-105",
    "under_open": "-130",
-   "nv_over": 0.4754,
+   "nv_over": 0.4425,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -149,8 +149,8 @@
    "over_open": "-105",
    "under_open": "-125",
    "nv_over": 0.4853,
-   "side_method": "milestone",
-   "order_matches": true
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "4271732",
@@ -288,7 +288,7 @@
    "nhl_id": 8476448,
    "line": "2.5",
    "target": 2.5,
-   "american": "+125",
+   "american": "+120",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -299,7 +299,7 @@
    "nhl_id": 8476448,
    "line": "2.5",
    "target": 2.5,
-   "american": "-170",
+   "american": "-160",
    "american_open": "-150",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -376,7 +376,7 @@
    "nhl_id": 8476892,
    "line": "1.5",
    "target": 1.5,
-   "american": "+115",
+   "american": "+120",
    "american_open": "+115",
    "lastUpdated": "2026-12-31T18:55Z"
   },
@@ -387,7 +387,7 @@
    "nhl_id": 8476892,
    "line": "1.5",
    "target": 1.5,
-   "american": "-155",
+   "american": "-160",
    "american_open": "-155",
    "lastUpdated": "2026-12-31T18:55Z"
   },
@@ -398,7 +398,7 @@
    "nhl_id": 8477964,
    "line": "1.5",
    "target": 1.5,
-   "american": "-105",
+   "american": "+110",
    "american_open": "-105",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -409,7 +409,7 @@
    "nhl_id": 8477964,
    "line": "1.5",
    "target": 1.5,
-   "american": "-130",
+   "american": "-150",
    "american_open": "-130",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -750,7 +750,7 @@
    "nhl_id": 8476448,
    "line": "2+",
    "target": 2.0,
-   "american": "-225",
+   "american": "-235",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -761,7 +761,7 @@
    "nhl_id": 8476448,
    "line": "3+",
    "target": 3.0,
-   "american": "+125",
+   "american": "+120",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -772,7 +772,7 @@
    "nhl_id": 8476448,
    "line": "4+",
    "target": 4.0,
-   "american": "+310",
+   "american": "+295",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -783,7 +783,7 @@
    "nhl_id": 8476448,
    "line": "5+",
    "target": 5.0,
-   "american": "+750",
+   "american": "+700",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -794,7 +794,7 @@
    "nhl_id": 8476448,
    "line": "6+",
    "target": 6.0,
-   "american": "+1700",
+   "american": "+1600",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -871,7 +871,7 @@
    "nhl_id": 8477447,
    "line": "2+",
    "target": 2.0,
-   "american": "-155",
+   "american": "-160",
    "american_open": "-150",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -894,6 +894,17 @@
    "line": "4+",
    "target": 4.0,
    "american": "+475",
+   "american_open": "-150",
+   "lastUpdated": "2026-12-31T12:24Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3042055",
+   "player": "Shea Theodore",
+   "nhl_id": 8477447,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+1100",
    "american_open": "-150",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -970,7 +981,7 @@
    "nhl_id": 8477964,
    "line": "1+",
    "target": 1.0,
-   "american": "-450",
+   "american": "-380",
    "american_open": "-105",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -981,7 +992,7 @@
    "nhl_id": 8477964,
    "line": "2+",
    "target": 2.0,
-   "american": "-105",
+   "american": "+110",
    "american_open": "-105",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -992,7 +1003,7 @@
    "nhl_id": 8477964,
    "line": "3+",
    "target": 3.0,
-   "american": "+290",
+   "american": "+340",
    "american_open": "-105",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -1003,18 +1014,7 @@
    "nhl_id": 8477964,
    "line": "4+",
    "target": 4.0,
-   "american": "+750",
-   "american_open": "-105",
-   "lastUpdated": "2026-12-31T12:24Z"
-  },
-  {
-   "type": "Shots on Goal Milestones",
-   "espn_id": "3114985",
-   "player": "Ivan Barbashev",
-   "nhl_id": 8477964,
-   "line": "5+",
-   "target": 5.0,
-   "american": "+2000",
+   "american": "+900",
    "american_open": "-105",
    "lastUpdated": "2026-12-31T12:24Z"
   },
@@ -1223,7 +1223,7 @@
    "nhl_id": 8480023,
    "line": "2+",
    "target": 2.0,
-   "american": "-110",
+   "american": "-105",
    "american_open": "-105",
    "lastUpdated": "2026-12-31T12:28Z"
   },
@@ -1234,7 +1234,7 @@
    "nhl_id": 8480023,
    "line": "3+",
    "target": 3.0,
-   "american": "+275",
+   "american": "+280",
    "american_open": "-105",
    "lastUpdated": "2026-12-31T12:28Z"
   },
@@ -1245,7 +1245,18 @@
    "nhl_id": 8480023,
    "line": "4+",
    "target": 4.0,
-   "american": "+700",
+   "american": "+750",
+   "american_open": "-105",
+   "lastUpdated": "2026-12-31T12:28Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4233637",
+   "player": "Robert Thomas",
+   "nhl_id": 8480023,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+2000",
    "american_open": "-105",
    "lastUpdated": "2026-12-31T12:28Z"
   },
@@ -1520,7 +1531,7 @@
    "nhl_id": 8482745,
    "line": "3+",
    "target": 3.0,
-   "american": "+220",
+   "american": "+225",
    "american_open": "-120",
    "lastUpdated": "2026-12-31T12:28Z"
   },
@@ -1531,7 +1542,7 @@
    "nhl_id": 8482745,
    "line": "4+",
    "target": 4.0,
-   "american": "+550",
+   "american": "+600",
    "american_open": "-120",
    "lastUpdated": "2026-12-31T12:28Z"
   },
@@ -1542,7 +1553,7 @@
    "nhl_id": 8482745,
    "line": "5+",
    "target": 5.0,
-   "american": "+1400",
+   "american": "+1500",
    "american_open": "-120",
    "lastUpdated": "2026-12-31T12:28Z"
   },
