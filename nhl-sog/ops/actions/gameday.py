@@ -62,13 +62,24 @@ def capture():
     return rc, out
 
 
+def refresh():
+    """Data refresh; its full output is kept in ops/actions/status/refresh_<date>_<HHMM>.txt for review."""
+    rc, out = run(['bash', 'ops/actions/refresh_data.sh'], timeout=3000)
+    os.makedirs(STATUS_DIR, exist_ok=True); now = dt.datetime.now(PT)
+    open(os.path.join(STATUS_DIR, f'refresh_{now:%Y%m%d_%H%M}.txt'), 'w').write(out)
+    for l in out.splitlines():
+        if l.startswith(('REFRESH:', 'WARN', 'OK:', 'STALE:')):
+            status('refresh ' + l[:220])
+    return rc, out
+
+
 def window_pass(date, hhmm):
     rc, out = run(['bash', 'window_pass.sh', date, hhmm], timeout=1500)
     global REFRESHED
     if rc == 1 and 'STALE' in out and not REFRESHED:
         REFRESHED = True
         status('pass found stale inputs: running the data refresh once, then retrying')
-        run(['bash', 'ops/actions/refresh_data.sh'], timeout=3000)
+        refresh()
         rc, out = run(['bash', 'window_pass.sh', date, hhmm], timeout=1500)
     return rc, out
 
@@ -87,7 +98,7 @@ def main():
     rc, out = run([sys.executable, 'ops/check_freshness.py'], timeout=300)
     if rc != 0:
         status('inputs stale at job start: running the data refresh')
-        run(['bash', 'ops/actions/refresh_data.sh'], timeout=3000)
+        refresh()
         rc, out = run([sys.executable, 'ops/check_freshness.py'], timeout=300)
         status('freshness after refresh: ' + (out.strip().splitlines() or ['?'])[-1][:200])
     global REFRESHED
