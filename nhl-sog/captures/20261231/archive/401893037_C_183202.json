@@ -1,0 +1,2330 @@
+{
+ "event": "401893037",
+ "name": "Montreal Canadiens at Tampa Bay Lightning",
+ "home": "Tampa Bay Lightning",
+ "away": "Montreal Canadiens",
+ "start_utc": "2026-12-31T19:00Z",
+ "captured_utc": "2026-12-31T18:32:02.091644+00:00",
+ "tag": "C",
+ "minutes_to_start": 28.0,
+ "book": "DraftKings (ESPN provider 100)",
+ "sog_lines": [
+  {
+   "espn_id": "5118",
+   "player": "John Carlson",
+   "nhl_id": 8474590,
+   "line": 2.5,
+   "over": "+130",
+   "under": "-175",
+   "over_open": "+110",
+   "under_open": "-150",
+   "nv_over": 0.4059,
+   "side_method": "order_fallback",
+   "order_matches": false
+  },
+  {
+   "espn_id": "5157",
+   "player": "Victor Hedman",
+   "nhl_id": 8475167,
+   "line": 1.5,
+   "over": "+145",
+   "under": "-200",
+   "over_open": "+110",
+   "under_open": "-150",
+   "nv_over": 0.3797,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "5833",
+   "player": "Chris Kreider",
+   "nhl_id": 8475184,
+   "line": 1.5,
+   "over": "+125",
+   "under": "-170",
+   "over_open": "+110",
+   "under_open": "-150",
+   "nv_over": 0.4138,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "2968829",
+   "player": "Zemgus Girgensons",
+   "nhl_id": 8476878,
+   "line": 1.5,
+   "over": "+110",
+   "under": "-150",
+   "over_open": "+105",
+   "under_open": "-145",
+   "nv_over": 0.4425,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "3069687",
+   "player": "Josh Anderson",
+   "nhl_id": 8476981,
+   "line": 1.5,
+   "over": "+115",
+   "under": "-155",
+   "over_open": "+110",
+   "under_open": "-150",
+   "nv_over": 0.4335,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "3151187",
+   "player": "Brayden Point",
+   "nhl_id": 8478010,
+   "line": 2.5,
+   "over": "-105",
+   "under": "-125",
+   "over_open": "+100",
+   "under_open": "-140",
+   "nv_over": 0.4797,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "3941973",
+   "player": "Anthony Cirelli",
+   "nhl_id": 8478519,
+   "line": 1.5,
+   "over": "-145",
+   "under": "+105",
+   "over_open": "-115",
+   "under_open": "-115",
+   "nv_over": 0.5482,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "4233594",
+   "player": "Nick Suzuki",
+   "nhl_id": 8480018,
+   "line": 2.5,
+   "over": "+135",
+   "under": "-185",
+   "over_open": "-190",
+   "under_open": "+140",
+   "nv_over": 0.396,
+   "side_method": "order_fallback",
+   "order_matches": false
+  },
+  {
+   "espn_id": "4233880",
+   "player": "Alexandre Texier",
+   "nhl_id": 8480074,
+   "line": 1.5,
+   "over": "-105",
+   "under": "-130",
+   "over_open": "-115",
+   "under_open": "-115",
+   "nv_over": 0.4754,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "4352732",
+   "player": "Noah Dobson",
+   "nhl_id": 8480865,
+   "line": 1.5,
+   "over": "-160",
+   "under": "+120",
+   "over_open": "-150",
+   "under_open": "+110",
+   "nv_over": 0.5752,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "4422415",
+   "player": "Ilya Mikheyev",
+   "nhl_id": 8481624,
+   "line": 1.5,
+   "over": "-115",
+   "under": "-115",
+   "over_open": "-120",
+   "under_open": "-115",
+   "nv_over": 0.5,
+   "side_method": "order_fallback",
+   "order_matches": false
+  },
+  {
+   "espn_id": "4565236",
+   "player": "Cole Caufield",
+   "nhl_id": 8481540,
+   "line": 2.5,
+   "over": "-125",
+   "under": "-105",
+   "over_open": "-130",
+   "under_open": "-110",
+   "nv_over": 0.5203,
+   "side_method": "order_fallback",
+   "order_matches": false
+  },
+  {
+   "espn_id": "4697470",
+   "player": "Gage Goncalves",
+   "nhl_id": 8482201,
+   "line": 1.5,
+   "over": "-115",
+   "under": "-115",
+   "over_open": "-135",
+   "under_open": "+100",
+   "nv_over": 0.5,
+   "side_method": "order_fallback",
+   "order_matches": false
+  },
+  {
+   "espn_id": "4874734",
+   "player": "Zack Bolduc",
+   "nhl_id": null,
+   "line": 1.5,
+   "over": "-145",
+   "under": "+105",
+   "over_open": "-145",
+   "under_open": "+105",
+   "nv_over": 0.5482,
+   "side_method": "order_fallback",
+   "order_matches": false
+  },
+  {
+   "espn_id": "4874943",
+   "player": "Oliver Kapanen",
+   "nhl_id": 8482775,
+   "line": 1.5,
+   "over": "-110",
+   "under": "-125",
+   "over_open": "-110",
+   "under_open": "-125",
+   "nv_over": 0.4853,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "4997033",
+   "player": "Dominic James",
+   "nhl_id": 8483752,
+   "line": 1.5,
+   "over": "-110",
+   "under": "-125",
+   "over_open": "-110",
+   "under_open": "-120",
+   "nv_over": 0.4853,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "5080230",
+   "player": "Lane Hutson",
+   "nhl_id": 8483457,
+   "line": 1.5,
+   "over": "-140",
+   "under": "+105",
+   "over_open": "-135",
+   "under_open": "+100",
+   "nv_over": 0.5446,
+   "side_method": "milestone",
+   "order_matches": true
+  }
+ ],
+ "saves_lines": [],
+ "raw": [
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5118",
+   "player": "John Carlson",
+   "nhl_id": 8474590,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "+130",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5118",
+   "player": "John Carlson",
+   "nhl_id": 8474590,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-175",
+   "american_open": "-150",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5157",
+   "player": "Victor Hedman",
+   "nhl_id": 8475167,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "+145",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5157",
+   "player": "Victor Hedman",
+   "nhl_id": 8475167,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-200",
+   "american_open": "-150",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5833",
+   "player": "Chris Kreider",
+   "nhl_id": 8475184,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "+125",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:45Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5833",
+   "player": "Chris Kreider",
+   "nhl_id": 8475184,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-170",
+   "american_open": "-150",
+   "lastUpdated": "2026-12-31T18:45Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "2968829",
+   "player": "Zemgus Girgensons",
+   "nhl_id": 8476878,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "+110",
+   "american_open": "+105",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "2968829",
+   "player": "Zemgus Girgensons",
+   "nhl_id": 8476878,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-150",
+   "american_open": "-145",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "3069687",
+   "player": "Josh Anderson",
+   "nhl_id": 8476981,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "+115",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:47Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "3069687",
+   "player": "Josh Anderson",
+   "nhl_id": 8476981,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-155",
+   "american_open": "-150",
+   "lastUpdated": "2026-12-31T18:47Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "3151187",
+   "player": "Brayden Point",
+   "nhl_id": 8478010,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-105",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "3151187",
+   "player": "Brayden Point",
+   "nhl_id": 8478010,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-125",
+   "american_open": "-140",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "3941973",
+   "player": "Anthony Cirelli",
+   "nhl_id": 8478519,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-145",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "3941973",
+   "player": "Anthony Cirelli",
+   "nhl_id": 8478519,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "+105",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4233594",
+   "player": "Nick Suzuki",
+   "nhl_id": 8480018,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "+135",
+   "american_open": "-190",
+   "lastUpdated": "2026-12-31T21:27Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4233594",
+   "player": "Nick Suzuki",
+   "nhl_id": 8480018,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-185",
+   "american_open": "+140",
+   "lastUpdated": "2026-12-31T21:27Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4233880",
+   "player": "Alexandre Texier",
+   "nhl_id": 8480074,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-105",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T18:44Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4233880",
+   "player": "Alexandre Texier",
+   "nhl_id": 8480074,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-130",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T18:44Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4352732",
+   "player": "Noah Dobson",
+   "nhl_id": 8480865,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-160",
+   "american_open": "-150",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4352732",
+   "player": "Noah Dobson",
+   "nhl_id": 8480865,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "+120",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4422415",
+   "player": "Ilya Mikheyev",
+   "nhl_id": 8481624,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-115",
+   "american_open": "-120",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4422415",
+   "player": "Ilya Mikheyev",
+   "nhl_id": 8481624,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-115",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4565236",
+   "player": "Cole Caufield",
+   "nhl_id": 8481540,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-125",
+   "american_open": "-130",
+   "lastUpdated": "2026-12-31T18:00Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4565236",
+   "player": "Cole Caufield",
+   "nhl_id": 8481540,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-105",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4697470",
+   "player": "Gage Goncalves",
+   "nhl_id": 8482201,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-115",
+   "american_open": "-135",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4697470",
+   "player": "Gage Goncalves",
+   "nhl_id": 8482201,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-115",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4874734",
+   "player": "Zack Bolduc",
+   "nhl_id": null,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-145",
+   "american_open": "-145",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4874734",
+   "player": "Zack Bolduc",
+   "nhl_id": null,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "+105",
+   "american_open": "+105",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4874943",
+   "player": "Oliver Kapanen",
+   "nhl_id": 8482775,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-110",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:45Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4874943",
+   "player": "Oliver Kapanen",
+   "nhl_id": 8482775,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-125",
+   "american_open": "-125",
+   "lastUpdated": "2026-12-31T18:45Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4997033",
+   "player": "Dominic James",
+   "nhl_id": 8483752,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-110",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4997033",
+   "player": "Dominic James",
+   "nhl_id": 8483752,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-125",
+   "american_open": "-120",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5080230",
+   "player": "Lane Hutson",
+   "nhl_id": 8483457,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-140",
+   "american_open": "-135",
+   "lastUpdated": "2026-12-31T11:55Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5080230",
+   "player": "Lane Hutson",
+   "nhl_id": 8483457,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "+105",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-31T11:55Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5118",
+   "player": "John Carlson",
+   "nhl_id": 8474590,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-900",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5118",
+   "player": "John Carlson",
+   "nhl_id": 8474590,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-200",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5118",
+   "player": "John Carlson",
+   "nhl_id": 8474590,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+135",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5118",
+   "player": "John Carlson",
+   "nhl_id": 8474590,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+320",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5118",
+   "player": "John Carlson",
+   "nhl_id": 8474590,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+750",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5118",
+   "player": "John Carlson",
+   "nhl_id": 8474590,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+1700",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5157",
+   "player": "Victor Hedman",
+   "nhl_id": 8475167,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-285",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5157",
+   "player": "Victor Hedman",
+   "nhl_id": 8475167,
+   "line": "2+",
+   "target": 2.0,
+   "american": "+145",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5157",
+   "player": "Victor Hedman",
+   "nhl_id": 8475167,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+475",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5157",
+   "player": "Victor Hedman",
+   "nhl_id": 8475167,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+1400",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5833",
+   "player": "Chris Kreider",
+   "nhl_id": 8475184,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-340",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:45Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5833",
+   "player": "Chris Kreider",
+   "nhl_id": 8475184,
+   "line": "2+",
+   "target": 2.0,
+   "american": "+125",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:45Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5833",
+   "player": "Chris Kreider",
+   "nhl_id": 8475184,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+370",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:45Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5833",
+   "player": "Chris Kreider",
+   "nhl_id": 8475184,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+1000",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:45Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2968829",
+   "player": "Zemgus Girgensons",
+   "nhl_id": 8476878,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-380",
+   "american_open": "+105",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2968829",
+   "player": "Zemgus Girgensons",
+   "nhl_id": 8476878,
+   "line": "2+",
+   "target": 2.0,
+   "american": "+110",
+   "american_open": "+105",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2968829",
+   "player": "Zemgus Girgensons",
+   "nhl_id": 8476878,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+330",
+   "american_open": "+105",
+   "lastUpdated": "2026-12-31T21:23Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2968829",
+   "player": "Zemgus Girgensons",
+   "nhl_id": 8476878,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+900",
+   "american_open": "+105",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3069687",
+   "player": "Josh Anderson",
+   "nhl_id": 8476981,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-370",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:47Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3069687",
+   "player": "Josh Anderson",
+   "nhl_id": 8476981,
+   "line": "2+",
+   "target": 2.0,
+   "american": "+115",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:47Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3069687",
+   "player": "Josh Anderson",
+   "nhl_id": 8476981,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+340",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:47Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3069687",
+   "player": "Josh Anderson",
+   "nhl_id": 8476981,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+900",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T18:47Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3151187",
+   "player": "Brayden Point",
+   "nhl_id": 8478010,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-1400",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3151187",
+   "player": "Brayden Point",
+   "nhl_id": 8478010,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-285",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3151187",
+   "player": "Brayden Point",
+   "nhl_id": 8478010,
+   "line": "3+",
+   "target": 3.0,
+   "american": "-105",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3151187",
+   "player": "Brayden Point",
+   "nhl_id": 8478010,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+220",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3151187",
+   "player": "Brayden Point",
+   "nhl_id": 8478010,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+475",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3151187",
+   "player": "Brayden Point",
+   "nhl_id": 8478010,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+1000",
+   "american_open": "+100",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3941973",
+   "player": "Anthony Cirelli",
+   "nhl_id": 8478519,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-650",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3941973",
+   "player": "Anthony Cirelli",
+   "nhl_id": 8478519,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-145",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3941973",
+   "player": "Anthony Cirelli",
+   "nhl_id": 8478519,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+195",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3941973",
+   "player": "Anthony Cirelli",
+   "nhl_id": 8478519,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+500",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3941973",
+   "player": "Anthony Cirelli",
+   "nhl_id": 8478519,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+1300",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4233594",
+   "player": "Nick Suzuki",
+   "nhl_id": 8480018,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-900",
+   "american_open": "+150",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4233594",
+   "player": "Nick Suzuki",
+   "nhl_id": 8480018,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-200",
+   "american_open": "+150",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4233594",
+   "player": "Nick Suzuki",
+   "nhl_id": 8480018,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+140",
+   "american_open": "+150",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4233594",
+   "player": "Nick Suzuki",
+   "nhl_id": 8480018,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+330",
+   "american_open": "+150",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4233594",
+   "player": "Nick Suzuki",
+   "nhl_id": 8480018,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+750",
+   "american_open": "+150",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4233594",
+   "player": "Nick Suzuki",
+   "nhl_id": 8480018,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+1700",
+   "american_open": "+150",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4233880",
+   "player": "Alexandre Texier",
+   "nhl_id": 8480074,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-450",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T18:44Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4233880",
+   "player": "Alexandre Texier",
+   "nhl_id": 8480074,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-105",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T18:44Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4233880",
+   "player": "Alexandre Texier",
+   "nhl_id": 8480074,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+280",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T18:44Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4233880",
+   "player": "Alexandre Texier",
+   "nhl_id": 8480074,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+800",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T18:44Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4233880",
+   "player": "Alexandre Texier",
+   "nhl_id": 8480074,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+2000",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T21:28Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4352732",
+   "player": "Noah Dobson",
+   "nhl_id": 8480865,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-700",
+   "american_open": "-150",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4352732",
+   "player": "Noah Dobson",
+   "nhl_id": 8480865,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-160",
+   "american_open": "-150",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4352732",
+   "player": "Noah Dobson",
+   "nhl_id": 8480865,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+175",
+   "american_open": "-150",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4352732",
+   "player": "Noah Dobson",
+   "nhl_id": 8480865,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+450",
+   "american_open": "-150",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4352732",
+   "player": "Noah Dobson",
+   "nhl_id": 8480865,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+1100",
+   "american_open": "-150",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4422415",
+   "player": "Ilya Mikheyev",
+   "nhl_id": 8481624,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-500",
+   "american_open": "-120",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4422415",
+   "player": "Ilya Mikheyev",
+   "nhl_id": 8481624,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-115",
+   "american_open": "-120",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4422415",
+   "player": "Ilya Mikheyev",
+   "nhl_id": 8481624,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+265",
+   "american_open": "-120",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4422415",
+   "player": "Ilya Mikheyev",
+   "nhl_id": 8481624,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+700",
+   "american_open": "-120",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4422415",
+   "player": "Ilya Mikheyev",
+   "nhl_id": 8481624,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+1800",
+   "american_open": "-120",
+   "lastUpdated": "2026-12-31T11:11Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565236",
+   "player": "Cole Caufield",
+   "nhl_id": 8481540,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-1800",
+   "american_open": "-125",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565236",
+   "player": "Cole Caufield",
+   "nhl_id": 8481540,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-350",
+   "american_open": "-125",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565236",
+   "player": "Cole Caufield",
+   "nhl_id": 8481540,
+   "line": "3+",
+   "target": 3.0,
+   "american": "-130",
+   "american_open": "-125",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565236",
+   "player": "Cole Caufield",
+   "nhl_id": 8481540,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+180",
+   "american_open": "-125",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565236",
+   "player": "Cole Caufield",
+   "nhl_id": 8481540,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+390",
+   "american_open": "-125",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565236",
+   "player": "Cole Caufield",
+   "nhl_id": 8481540,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+800",
+   "american_open": "-125",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565236",
+   "player": "Cole Caufield",
+   "nhl_id": 8481540,
+   "line": "7+",
+   "target": 7.0,
+   "american": "+1700",
+   "american_open": "-125",
+   "lastUpdated": "2026-12-31T11:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565237",
+   "player": "Alex Newhook",
+   "nhl_id": 8481618,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-425",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T11:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565237",
+   "player": "Alex Newhook",
+   "nhl_id": 8481618,
+   "line": "2+",
+   "target": 2.0,
+   "american": "+100",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T11:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565237",
+   "player": "Alex Newhook",
+   "nhl_id": 8481618,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+300",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T11:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565237",
+   "player": "Alex Newhook",
+   "nhl_id": 8481618,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+800",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T11:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4697470",
+   "player": "Gage Goncalves",
+   "nhl_id": 8482201,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-475",
+   "american_open": "-135",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4697470",
+   "player": "Gage Goncalves",
+   "nhl_id": 8482201,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-115",
+   "american_open": "-135",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4697470",
+   "player": "Gage Goncalves",
+   "nhl_id": 8482201,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+250",
+   "american_open": "-135",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4697470",
+   "player": "Gage Goncalves",
+   "nhl_id": 8482201,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+650",
+   "american_open": "-135",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4697470",
+   "player": "Gage Goncalves",
+   "nhl_id": 8482201,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+1600",
+   "american_open": "-135",
+   "lastUpdated": "2026-12-31T11:10Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4874734",
+   "player": "Zack Bolduc",
+   "nhl_id": null,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-500",
+   "american_open": "-145",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4874734",
+   "player": "Zack Bolduc",
+   "nhl_id": null,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-150",
+   "american_open": "-145",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4874734",
+   "player": "Zack Bolduc",
+   "nhl_id": null,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+170",
+   "american_open": "-145",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4874734",
+   "player": "Zack Bolduc",
+   "nhl_id": null,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+370",
+   "american_open": "-145",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4874734",
+   "player": "Zack Bolduc",
+   "nhl_id": null,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+800",
+   "american_open": "-145",
+   "lastUpdated": "2026-12-31T11:51Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4874734",
+   "player": "Zack Bolduc",
+   "nhl_id": null,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+1600",
+   "american_open": "-145",
+   "lastUpdated": "2026-12-31T21:09Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4874943",
+   "player": "Oliver Kapanen",
+   "nhl_id": 8482775,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-450",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:45Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4874943",
+   "player": "Oliver Kapanen",
+   "nhl_id": 8482775,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-110",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:45Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4874943",
+   "player": "Oliver Kapanen",
+   "nhl_id": 8482775,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+270",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:45Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4874943",
+   "player": "Oliver Kapanen",
+   "nhl_id": 8482775,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+700",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:45Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4874943",
+   "player": "Oliver Kapanen",
+   "nhl_id": 8482775,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+2000",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T20:22Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4997033",
+   "player": "Dominic James",
+   "nhl_id": 8483752,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-450",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4997033",
+   "player": "Dominic James",
+   "nhl_id": 8483752,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-110",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4997033",
+   "player": "Dominic James",
+   "nhl_id": 8483752,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+275",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4997033",
+   "player": "Dominic James",
+   "nhl_id": 8483752,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+700",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4997033",
+   "player": "Dominic James",
+   "nhl_id": 8483752,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+1800",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T21:02Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5080230",
+   "player": "Lane Hutson",
+   "nhl_id": 8483457,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-600",
+   "american_open": "-135",
+   "lastUpdated": "2026-12-31T11:55Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5080230",
+   "player": "Lane Hutson",
+   "nhl_id": 8483457,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-140",
+   "american_open": "-135",
+   "lastUpdated": "2026-12-31T11:55Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5080230",
+   "player": "Lane Hutson",
+   "nhl_id": 8483457,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+210",
+   "american_open": "-135",
+   "lastUpdated": "2026-12-31T11:55Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5080230",
+   "player": "Lane Hutson",
+   "nhl_id": 8483457,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+500",
+   "american_open": "-135",
+   "lastUpdated": "2026-12-31T11:55Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5080230",
+   "player": "Lane Hutson",
+   "nhl_id": 8483457,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+1300",
+   "american_open": "-135",
+   "lastUpdated": "2026-12-31T11:55Z"
+  }
+ ],
+ "lineups": {
+  "Tampa Bay Lightning": {
+   "updatedAt": "2026-12-31T03:49:46.395Z",
+   "source": "Projected",
+   "players": [
+    {
+     "name": "Jake Guentzel",
+     "positionIdentifier": "lw",
+     "groupIdentifier": "f1",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": true
+    },
+    {
+     "name": "Brayden Point",
+     "positionIdentifier": "c",
+     "groupIdentifier": "f1",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Gage Goncalves",
+     "positionIdentifier": "rw",
+     "groupIdentifier": "f1",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Ilya Mikheyev",
+     "positionIdentifier": "lw",
+     "groupIdentifier": "f2",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Anthony Cirelli",
+     "positionIdentifier": "c",
+     "groupIdentifier": "f2",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Zemgus Girgensons",
+     "positionIdentifier": "rw",
+     "groupIdentifier": "f2",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Jakob Pelletier",
+     "positionIdentifier": "lw",
+     "groupIdentifier": "f3",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Dominic James",
+     "positionIdentifier": "c",
+     "groupIdentifier": "f3",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Nick Abruzzese",
+     "positionIdentifier": "rw",
+     "groupIdentifier": "f3",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Jeffrey Viel",
+     "positionIdentifier": "lw",
+     "groupIdentifier": "f4",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Lucas Mercuri",
+     "positionIdentifier": "c",
+     "groupIdentifier": "f4",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Scott Sabourin",
+     "positionIdentifier": "rw",
+     "groupIdentifier": "f4",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "J.J. Moser",
+     "positionIdentifier": "ld",
+     "groupIdentifier": "d1",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "John Carlson",
+     "positionIdentifier": "rd",
+     "groupIdentifier": "d1",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Ryan McDonagh",
+     "positionIdentifier": "ld",
+     "groupIdentifier": "d2",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Erik Cernak",
+     "positionIdentifier": "rd",
+     "groupIdentifier": "d2",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Victor Hedman",
+     "positionIdentifier": "ld",
+     "groupIdentifier": "d3",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Maxwell Crozier",
+     "positionIdentifier": "rd",
+     "groupIdentifier": "d3",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Andrei Vasilevskiy",
+     "positionIdentifier": "g1",
+     "groupIdentifier": "g",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Dennis Hildeby",
+     "positionIdentifier": "g2",
+     "groupIdentifier": "g",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Jake Guentzel",
+     "positionIdentifier": "sk1",
+     "groupIdentifier": "pp1",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": true
+    },
+    {
+     "name": "Anthony Cirelli",
+     "positionIdentifier": "sk2",
+     "groupIdentifier": "pp1",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Gage Goncalves",
+     "positionIdentifier": "sk3",
+     "groupIdentifier": "pp1",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Brayden Point",
+     "positionIdentifier": "sk4",
+     "groupIdentifier": "pp1",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "John Carlson",
+     "positionIdentifier": "sk5",
+     "groupIdentifier": "pp1",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Jakob Pelletier",
+     "positionIdentifier": "sk1",
+     "groupIdentifier": "pp2",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Dominic James",
+     "positionIdentifier": "sk2",
+     "groupIdentifier": "pp2",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Ilya Mikheyev",
+     "positionIdentifier": "sk3",
+     "groupIdentifier": "pp2",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "J.J. Moser",
+     "positionIdentifier": "sk4",
+     "groupIdentifier": "pp2",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Victor Hedman",
+     "positionIdentifier": "sk5",
+     "groupIdentifier": "pp2",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Pontus Holmberg",
+     "positionIdentifier": "ir1",
+     "groupIdentifier": "ir",
+     "categoryIdentifier": "oi",
+     "injuryStatus": "ir",
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Conor Geekie",
+     "positionIdentifier": "ir2",
+     "groupIdentifier": "ir",
+     "categoryIdentifier": "oi",
+     "injuryStatus": "ir",
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Emil Lilleberg",
+     "positionIdentifier": "ir3",
+     "groupIdentifier": "ir",
+     "categoryIdentifier": "oi",
+     "injuryStatus": "ir",
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Yanni Gourde",
+     "positionIdentifier": "ir4",
+     "groupIdentifier": "ir",
+     "categoryIdentifier": "oi",
+     "injuryStatus": "out",
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Sam O'Reilly",
+     "positionIdentifier": "ir5",
+     "groupIdentifier": "ir",
+     "categoryIdentifier": "oi",
+     "injuryStatus": "out",
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Brandon Hagel",
+     "positionIdentifier": "ir6",
+     "groupIdentifier": "ir",
+     "categoryIdentifier": "oi",
+     "injuryStatus": "dtd",
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Jake Guentzel",
+     "positionIdentifier": "ir7",
+     "groupIdentifier": "ir",
+     "categoryIdentifier": "oi",
+     "injuryStatus": "dtd",
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Charle-Edouard D'Astous",
+     "positionIdentifier": "ir8",
+     "groupIdentifier": "ir",
+     "categoryIdentifier": "oi",
+     "injuryStatus": "dtd",
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Zemgus Girgensons",
+     "positionIdentifier": "sk1",
+     "groupIdentifier": "pk1",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Ilya Mikheyev",
+     "positionIdentifier": "sk2",
+     "groupIdentifier": "pk1",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Ryan McDonagh",
+     "positionIdentifier": "sk3",
+     "groupIdentifier": "pk1",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Erik Cernak",
+     "positionIdentifier": "sk4",
+     "groupIdentifier": "pk1",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Anthony Cirelli",
+     "positionIdentifier": "sk1",
+     "groupIdentifier": "pk2",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Dominic James",
+     "positionIdentifier": "sk2",
+     "groupIdentifier": "pk2",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "J.J. Moser",
+     "positionIdentifier": "sk3",
+     "groupIdentifier": "pk2",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Maxwell Crozier",
+     "positionIdentifier": "sk4",
+     "groupIdentifier": "pk2",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    }
+   ]
+  },
+  "Montreal Canadiens": {
+   "updatedAt": "2026-12-30T17:57:40.267Z",
+   "source": "Marc-Olivier Cook",
+   "players": [
+    {
+     "name": "Cole Caufield",
+     "positionIdentifier": "lw",
+     "groupIdentifier": "f1",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Nick Suzuki",
+     "positionIdentifier": "c",
+     "groupIdentifier": "f1",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Zack Bolduc",
+     "positionIdentifier": "rw",
+     "groupIdentifier": "f1",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Alexandre Texier",
+     "positionIdentifier": "lw",
+     "groupIdentifier": "f2",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": true
+    },
+    {
+     "name": "Alex Newhook",
+     "positionIdentifier": "c",
+     "groupIdentifier": "f2",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Oliver Kapanen",
+     "positionIdentifier": "rw",
+     "groupIdentifier": "f2",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Chris Kreider",
+     "positionIdentifier": "lw",
+     "groupIdentifier": "f3",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Jake Evans",
+     "positionIdentifier": "c",
+     "groupIdentifier": "f3",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Josh Anderson",
+     "positionIdentifier": "rw",
+     "groupIdentifier": "f3",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Florian Xhekaj",
+     "positionIdentifier": "lw",
+     "groupIdentifier": "f4",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Phillip Danault",
+     "positionIdentifier": "c",
+     "groupIdentifier": "f4",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Owen Beck",
+     "positionIdentifier": "rw",
+     "groupIdentifier": "f4",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Lane Hutson",
+     "positionIdentifier": "ld",
+     "groupIdentifier": "d1",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Noah Dobson",
+     "positionIdentifier": "rd",
+     "groupIdentifier": "d1",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Mike Matheson",
+     "positionIdentifier": "ld",
+     "groupIdentifier": "d2",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Alexandre Carrier",
+     "positionIdentifier": "rd",
+     "groupIdentifier": "d2",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Arber Xhekaj",
+     "positionIdentifier": "ld",
+     "groupIdentifier": "d3",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Adam Engstrom",
+     "positionIdentifier": "rd",
+     "groupIdentifier": "d3",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Jacob Fowler",
+     "positionIdentifier": "g1",
+     "groupIdentifier": "g",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Jakub Dobes",
+     "positionIdentifier": "g2",
+     "groupIdentifier": "g",
+     "categoryIdentifier": "ev",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Chris Kreider",
+     "positionIdentifier": "sk1",
+     "groupIdentifier": "pp1",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Nick Suzuki",
+     "positionIdentifier": "sk2",
+     "groupIdentifier": "pp1",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Zack Bolduc",
+     "positionIdentifier": "sk3",
+     "groupIdentifier": "pp1",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Cole Caufield",
+     "positionIdentifier": "sk4",
+     "groupIdentifier": "pp1",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Lane Hutson",
+     "positionIdentifier": "sk5",
+     "groupIdentifier": "pp1",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Alex Newhook",
+     "positionIdentifier": "sk1",
+     "groupIdentifier": "pp2",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Nick Suzuki",
+     "positionIdentifier": "sk2",
+     "groupIdentifier": "pp2",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Alexandre Texier",
+     "positionIdentifier": "sk3",
+     "groupIdentifier": "pp2",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": true
+    },
+    {
+     "name": "Oliver Kapanen",
+     "positionIdentifier": "sk4",
+     "groupIdentifier": "pp2",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Noah Dobson",
+     "positionIdentifier": "sk5",
+     "groupIdentifier": "pp2",
+     "categoryIdentifier": "pp",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Ivan Demidov",
+     "positionIdentifier": "ir1",
+     "groupIdentifier": "ir",
+     "categoryIdentifier": "oi",
+     "injuryStatus": "out",
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Juraj Slafkovsky",
+     "positionIdentifier": "ir2",
+     "groupIdentifier": "ir",
+     "categoryIdentifier": "oi",
+     "injuryStatus": "ir",
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Dylan Larkin",
+     "positionIdentifier": "ir3",
+     "groupIdentifier": "ir",
+     "categoryIdentifier": "oi",
+     "injuryStatus": "ir",
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Kaiden Guhle",
+     "positionIdentifier": "ir4",
+     "groupIdentifier": "ir",
+     "categoryIdentifier": "oi",
+     "injuryStatus": "out",
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Phillip Danault",
+     "positionIdentifier": "sk1",
+     "groupIdentifier": "pk1",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Jake Evans",
+     "positionIdentifier": "sk2",
+     "groupIdentifier": "pk1",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Mike Matheson",
+     "positionIdentifier": "sk3",
+     "groupIdentifier": "pk1",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Alexandre Carrier",
+     "positionIdentifier": "sk4",
+     "groupIdentifier": "pk1",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Alex Newhook",
+     "positionIdentifier": "sk1",
+     "groupIdentifier": "pk2",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Josh Anderson",
+     "positionIdentifier": "sk2",
+     "groupIdentifier": "pk2",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Arber Xhekaj",
+     "positionIdentifier": "sk3",
+     "groupIdentifier": "pk2",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    },
+    {
+     "name": "Noah Dobson",
+     "positionIdentifier": "sk4",
+     "groupIdentifier": "pk2",
+     "categoryIdentifier": "pk",
+     "injuryStatus": null,
+     "gameTimeDecision": false
+    }
+   ]
+  }
+ }
+}
