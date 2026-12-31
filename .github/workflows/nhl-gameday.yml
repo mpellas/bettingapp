@@ -65,4 +65,5 @@ jobs:
         run: python3 ops/actions/gameday.py
       - name: Final commit
         if: always()
-        run: bash nhl-sog/ops/actions/commit_state.sh "pipeline: game-day job end"
+        run: |
+          bash nhl-sog/ops/actions/commit_state.sh "pipeline - game-day job end"
