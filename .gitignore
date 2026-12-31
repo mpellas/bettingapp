@@ -298,3 +298,5 @@ data/cfb/**/prop-finder/data/cache/records*
 # research kit cache (regenerable)
 nhl-sog/research/kit/.cache/
 __pycache__/
+# live game-log copy, rebuilt from data/s2026.pkl by shadow/gamelog.py (prep.sh)
+nhl-sog/shadow/s2026_live.pkl
