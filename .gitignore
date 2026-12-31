@@ -280,3 +280,10 @@ nhl-sog/picks/*novig*
 /data/**/api_fills.csv
 /data/**/trader_log.csv
 /data/**/quotes_log.csv
+
+# Regenerable caches trimmed 2026-12-31 (model prediction caches, feature caches, box-score caches, prop-finder record caches)
+data/**/cache/preds/
+data/nfl/multi-season/cache/features_*
+data/**/cache/ref_preds_*
+data/**/box_cache/
+data/cfb/**/prop-finder/data/cache/records*

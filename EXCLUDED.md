@@ -22,3 +22,6 @@ and current-season data under [data/](data/README.md), including compressed
 captures and snapshots. The categories above describe the initial slim export.
 Novig data, secrets, private records, and non-redistributable MoneyPuck data
 remain excluded.
+
+## 2026-12-31 cache trim
+Regenerable caches were removed from the tracked tree (about 238 MB): NFL model prediction caches (`data/nfl/*/cache/preds/`, `ref_preds_*`), NFL feature caches (`data/nfl/multi-season/cache/features_*`), box-score caches (`box_cache/`) and the CFB prop-finder record caches. They can be rebuilt from the game logs and scripts. Game logs and raw data (player stats, snap counts, player lists, score files) stay in the repo. Older commits still contain the removed files.
