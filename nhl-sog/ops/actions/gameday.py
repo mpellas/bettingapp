@@ -22,8 +22,19 @@ IDLE_EXIT_MIN = 300
 T0 = time.time()
 
 
+STATUS_DIR = os.path.join(NHL, 'ops', 'actions', 'status')
+
+
 def log(msg):
     print(f"[{dt.datetime.now(PT):%Y-%m-%d %H:%M:%S} PT] {msg}", flush=True)
+
+
+def status(msg):
+    """One line per event in ops/actions/status/<date PT>.txt (committed), so runs can be followed from the branch."""
+    os.makedirs(STATUS_DIR, exist_ok=True); now = dt.datetime.now(PT)
+    with open(os.path.join(STATUS_DIR, f'{now:%Y%m%d}.txt'), 'a') as f:
+        f.write(f'{now:%H:%M:%S} {msg}\n')
+    log('STATUS ' + msg)
 
 
 def run(cmd, timeout=900, cwd=NHL):
@@ -65,30 +76,44 @@ def commit(msg):
 
 
 def main():
+    status(f"job start (run {os.environ.get('GITHUB_RUN_ID', 'local')}, budget {MAX_MIN:.0f} min)")
+    rc, out = run([sys.executable, 'ops/check_freshness.py'], timeout=300)
+    if rc != 0:
+        status('inputs stale at job start: running the data refresh')
+        run(['bash', 'ops/actions/refresh_data.sh'], timeout=3000)
+        rc, out = run([sys.executable, 'ops/check_freshness.py'], timeout=300)
+        status('freshness after refresh: ' + (out.strip().splitlines() or ['?'])[-1][:200])
+    commit('pipeline - job start')
     while True:
         now = dt.datetime.now(PT); date, hhmm = now.strftime('%Y%m%d'), now.strftime('%H%M')
         rc, out = capture()
+        saved = re.findall(r'^(?:saved|archived only \(main kept\)) captures/\d{8}/(\d+)_([DC])\.json (.+?) (\d+)min lines=(\d+)', out, re.M)
+        status(f"capture rc {rc}: " + ('; '.join(f'{n} {t} {m}m {l} lines' for _, t, n, m, l in saved) or 'no D/C games') +
+               (' | CAPTURE GAP' if 'CAPTURE GAP' in out else ''))
         y = (now - dt.timedelta(days=1)).strftime('%Y%m%d')
         run([sys.executable, 'ops/close_watch.py', '--root', NHL, '--out', 'logs', y, date], timeout=180)
         did = []
         if re.search(r'^(saved|archived only \(main kept\)) captures/\d{8}/\d+_D\.json', out, re.M):
+            commit(f"pipeline - {date} {hhmm} PT capture")
             prc, pout = window_pass(date, hhmm)
+            status(f'window pass {hhmm}: exit {prc}' + (' (nothing new)' if prc == 3 else ''))
             if prc == 0:
                 did.append('pass')
                 run([sys.executable, 'models_extra/saves_pregame/score_today.py', date], timeout=600)
                 run([sys.executable, 'sidecars/champion_leans.py', f'{date}_{hhmm}'], timeout=300)
-                run([sys.executable, 'ops/actions/final_call.py', date, hhmm], timeout=120)
+                frc, fout = run([sys.executable, 'ops/actions/final_call.py', date, hhmm], timeout=120)
+                status('final call: ' + ' / '.join(l.strip() for l in fout.splitlines() if l.strip() and not l.startswith('final_call'))[:600])
             elif prc != 3:
                 did.append(f'pass failed {prc}')
-        commit(f"pipeline: {date} {hhmm} PT capture{' + ' + ', '.join(did) if did else ''}")
+        commit(f"pipeline - {date} {hhmm} PT round{' + ' + ', '.join(did) if did else ''}")
         m = re.search(r'NEXT_SLEEP (\d+)', out); sleep = int(m.group(1)) if m else 180
         nxt = re.search(r'next puck drop in (-?\d+) min', out)
         nxt = float(nxt.group(1)) if nxt else None
         used = (time.time() - T0) / 60
         if used + sleep / 60 > MAX_MIN:
-            log(f'time budget used ({used:.0f} min); exiting so the next scheduled job takes over'); break
+            status(f'time budget used ({used:.0f} min); exiting so the next scheduled job takes over'); break
         if nxt is None or nxt > IDLE_EXIT_MIN:
-            log(f'no game within {IDLE_EXIT_MIN} min (next: {nxt}); exiting'); break
+            status(f'no game within {IDLE_EXIT_MIN} min (next: {nxt}); exiting'); break
         log(f'sleeping {sleep}s (next puck drop in {nxt:.0f} min)')
         time.sleep(sleep)
 
