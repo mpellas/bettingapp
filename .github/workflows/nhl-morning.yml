@@ -65,4 +65,5 @@ jobs:
           key: gen-${{ github.run_id }}
       - name: Commit
         if: always()
-        run: bash nhl-sog/ops/actions/commit_state.sh "pipeline: morning $(TZ=America/Los_Angeles date +%Y%m%d)"
+        run: |
+          bash nhl-sog/ops/actions/commit_state.sh "pipeline - morning $(TZ=America/Los_Angeles date +%Y%m%d)"
