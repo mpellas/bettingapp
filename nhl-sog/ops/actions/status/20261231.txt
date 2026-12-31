@@ -47,3 +47,18 @@
 09:12:17 freshness after refresh: STALE: data/s2026.pkl missing 5 completed game(s) from NHL schedule 2026-12-24..2026-12-31 (excl.): 2026-12-30 2026020637, 2026-12-30 2026020638, 2026-12-30 2026020639, 2026-12-30 2026020640, 2026-12-
 09:12:19 capture rc 0: St. Louis Blues at Vegas Golden Knights D 168m 19 lines
 09:12:20 window pass 0912: exit 1
+09:16:23 job start (run 53006540816, budget 340 min)
+09:16:24 probe nhl api-web schedule: HTTP 200, 104835 bytes, 0.1s, starts "{"nextStartDate":"2027-01-07","previousStartDate":"2026-12-2"
+09:16:24 probe nhl api-web boxscore: HTTP 200, 13250 bytes, 0.0s, starts "{"id":2026020641,"season":20262027,"gameType":2,"limitedScor"
+09:16:24 probe nhl.com TOI report: HTTP 200, 216110 bytes, 0.1s, starts "<html>
+09:16:24 probe  <head>
+09:16:24 probe  <META http-equiv="Content-Type" content="tex"
+09:16:24 probe nhl player search: HTTP 200, 379 bytes, 0.0s, starts "[{"playerId":"8477493","name":"Aleksander Barkov","positionC"
+09:16:24 probe espn scoreboard: HTTP 200, 167053 bytes, 0.1s, starts "{"leagues":[{"id":"90","uid":"s:70~l:90","name":"National Ho"
+09:16:24 probe dailyfaceoff lines: HTTP 200, 241553 bytes, 0.1s, starts "<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8" d"
+09:16:24 probe moneypuck: HTTP 200, 3038576 bytes, 0.1s, starts "playerId,season,name,team,position,situation,games_played,ic"
+09:16:24 probe novig catalog: HTTP 200, 6884 bytes, 0.1s, starts "{"items":[{"eventId":"01a2ca23-4801-7542-804b-5d5071432937","
+09:16:24 inputs stale at job start: running the data refresh
+09:19:23 refresh REFRESH: game logs 22895 -> 23075 rows
+09:19:23 refresh OK: NHL SOG inputs fresh for 2026-12-31 PT: 41 completed regular-season games 2026-12-24..2026-12-31 (excl.) all in data/s2026.pkl (23075 rows thru 2026-12-30); shadow/s2026_live.pkl synced (23075 rows thru 2026-12-30); 
+09:19:23 freshness after refresh: OK: NHL SOG inputs fresh for 2026-12-31 PT: 41 completed regular-season games 2026-12-24..2026-12-31 (excl.) all in data/s2026.pkl (23075 rows thru 2026-12-30); shadow/s2026_live.pkl synced (23075 row
