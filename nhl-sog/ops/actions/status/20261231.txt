@@ -155,3 +155,14 @@
 13:37:27 capture rc 0: Winnipeg Jets at Calgary Flames D 203m 21 lines
 13:38:06 window pass 1337: exit 0
 13:38:08 final call: FINAL CALL: NHL 1:37 PM PT / CGY +1.5 puck line, Winnipeg Jets at Calgary Flames, 5:00 PM PT - why: puck line model edge +8.2 pts over no-vig, market 67%; underdog +1.5. / Only the FINAL CALL picks above are bets.
+13:43:45 job start (run 53042951716, budget 340 min)
+13:43:45 probe nhl api-web schedule: HTTP 200, 101471 bytes, 0.0s, starts "{"nextStartDate":"2027-01-07","previousStartDate":"2026-12-2"
+13:43:45 probe nhl api-web boxscore: HTTP 200, 13250 bytes, 0.0s, starts "{"id":2026020641,"season":20262027,"gameType":2,"limitedScor"
+13:43:45 probe nhl.com TOI report: HTTP 200, 216110 bytes, 0.1s, starts "<html>
+13:43:45 probe  <head>
+13:43:45 probe  <META http-equiv="Content-Type" content="tex"
+13:43:45 probe nhl player search: HTTP 200, 379 bytes, 0.1s, starts "[{"playerId":"8477493","name":"Aleksander Barkov","positionC"
+13:43:45 probe espn scoreboard: HTTP 200, 162404 bytes, 0.0s, starts "{"leagues":[{"id":"90","uid":"s:70~l:90","name":"National Ho"
+13:43:45 probe dailyfaceoff lines: HTTP 403, 5165 bytes, 0.1s, starts "<!DOCTYPE html><html lang="en-US"><head><title>Just a moment"
+13:43:45 probe moneypuck: HTTP 200, 3038576 bytes, 0.1s, starts "playerId,season,name,team,position,situation,games_played,ic"
+13:43:45 probe novig catalog: HTTP 200, 7108 bytes, 0.0s, starts "{"items":[{"eventId":"01a2cdc1-2795-75a2-b447-c4502bbe2f3d","
