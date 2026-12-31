@@ -108,7 +108,17 @@ def main():
         now = dt.datetime.now(PT); date, hhmm = now.strftime('%Y%m%d'), now.strftime('%H%M')
         rc, out = capture()
         saved = re.findall(r'^(?:saved|archived only \(main kept\)) captures/\d{8}/(\d+)_([DC])\.json (.+?) (\d+)min lines=(\d+)', out, re.M)
+        dfo_bad = dfo_total = 0
+        for eid, t, *_ in saved:
+            try:
+                import json, glob
+                f = sorted(glob.glob(os.path.join(NHL, 'captures', '*', f'{eid}_{t}.json')))[-1]
+                lu = json.load(open(f)).get('lineups', {})
+                dfo_total += len(lu); dfo_bad += sum(1 for v in lu.values() if v.get('error'))
+            except Exception:
+                pass
         status(f"capture rc {rc}: " + ('; '.join(f'{n} {t} {m}m {l} lines' for _, t, n, m, l in saved) or 'no D/C games') +
+               (f' | DailyFaceoff lineups missing {dfo_bad}/{dfo_total}' if dfo_bad else '') +
                (' | CAPTURE GAP' if 'CAPTURE GAP' in out else ''))
         y = (now - dt.timedelta(days=1)).strftime('%Y%m%d')
         run([sys.executable, 'ops/close_watch.py', '--root', NHL, '--out', 'logs', y, date], timeout=180)
