@@ -59,7 +59,7 @@ After each scored pass, `pass_audit.py` checks the pass before the FINAL CALL is
 7. no game was scored twice;
 8. lineup sources (information only).
 
-The result goes to `status/audit_<date>_<HHMM>.txt` and the status log. On a FAIL, the FINAL CALL becomes a **HOLD**: picks are shown but marked not bets until checked. The hourly Claude alert reports both.
+The result goes to `status/audit_<date>_<HHMM>.txt` and the status log. On a FAIL, the FINAL CALL becomes a **HOLD**: picks are shown but marked not bets until checked. The hourly phone alert reports both.
 
 ## Runner quirks (handled)
 - **NHL API rate limits:** `api-web.nhle.com` answers HTTP 429 to bursts from GitHub's shared IPs. NHL-heavy steps run through `throttle.py`, which uses 2 threads and backs off and retries on 429/5xx, without editing the scripts.

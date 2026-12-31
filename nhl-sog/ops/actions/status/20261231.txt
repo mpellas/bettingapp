@@ -168,3 +168,14 @@
 13:43:45 probe novig catalog: HTTP 200, 7108 bytes, 0.0s, starts "{"items":[{"eventId":"01a2cdc1-2795-75a2-b447-c4502bbe2f3d","
 13:43:47 capture rc 0: Winnipeg Jets at Calgary Flames D 196m 21 lines | DailyFaceoff lineups missing 2/2
 13:43:51 window pass 1343: exit 3 (nothing new)
+13:45:47 job start (run 53043237163, budget 340 min)
+13:45:48 probe nhl api-web schedule: HTTP 200, 101578 bytes, 0.1s, starts "{"nextStartDate":"2027-01-07","previousStartDate":"2026-12-2"
+13:45:48 probe nhl api-web boxscore: HTTP 200, 13250 bytes, 0.0s, starts "{"id":2026020641,"season":20262027,"gameType":2,"limitedScor"
+13:45:48 probe nhl.com TOI report: HTTP 200, 216110 bytes, 0.2s, starts "<html>
+13:45:48 probe  <head>
+13:45:48 probe  <META http-equiv="Content-Type" content="tex"
+13:45:48 probe nhl player search: HTTP 200, 379 bytes, 0.1s, starts "[{"playerId":"8477493","name":"Aleksander Barkov","positionC"
+13:45:48 probe espn scoreboard: HTTP 200, 152585 bytes, 0.1s, starts "{"leagues":[{"id":"90","uid":"s:70~l:90","name":"National Ho"
+13:45:48 probe dailyfaceoff lines: HTTP 200, 241552 bytes, 0.1s, starts "<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8" d"
+13:45:48 probe moneypuck: HTTP 200, 3038576 bytes, 0.1s, starts "playerId,season,name,team,position,situation,games_played,ic"
+13:45:48 probe novig catalog: HTTP 200, 6856 bytes, 0.2s, starts "{"items":[{"eventId":"01a2cdc1-2795-75a2-b447-c4502bbe2f3d","
