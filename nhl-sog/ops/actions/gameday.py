@@ -103,6 +103,8 @@ def main():
         status('freshness after refresh: ' + (out.strip().splitlines() or ['?'])[-1][:200])
     global REFRESHED
     REFRESHED = True
+    if os.path.exists(os.path.join(NHL, 'ops', 'actions', 'diag_challenger.sh')):
+        run(['bash', 'ops/actions/diag_challenger.sh'], timeout=700)
     commit('pipeline - job start')
     while True:
         now = dt.datetime.now(PT); date, hhmm = now.strftime('%Y%m%d'), now.strftime('%H%M')
