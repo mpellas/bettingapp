@@ -4,9 +4,9 @@
  "home": "Tampa Bay Lightning",
  "away": "Montreal Canadiens",
  "start_utc": "2026-12-31T19:00Z",
- "captured_utc": "2026-12-31T18:36:15.620371+00:00",
+ "captured_utc": "2026-12-31T18:40:18.017322+00:00",
  "tag": "C",
- "minutes_to_start": 23.7,
+ "minutes_to_start": 19.7,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
   {
@@ -1611,16 +1611,16 @@
  ],
  "lineups": {
   "Tampa Bay Lightning": {
-   "updatedAt": "2026-12-31T03:49:46.395Z",
-   "source": "Projected",
+   "updatedAt": "2026-12-31T18:37:09.077Z",
+   "source": "Benjamin Pierce",
    "players": [
     {
-     "name": "Jake Guentzel",
+     "name": "Anthony Cirelli",
      "positionIdentifier": "lw",
      "groupIdentifier": "f1",
      "categoryIdentifier": "ev",
      "injuryStatus": null,
-     "gameTimeDecision": true
+     "gameTimeDecision": false
     },
     {
      "name": "Brayden Point",
@@ -1631,7 +1631,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Gage Goncalves",
+     "name": "Jake Guentzel",
      "positionIdentifier": "rw",
      "groupIdentifier": "f1",
      "categoryIdentifier": "ev",
@@ -1647,7 +1647,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Anthony Cirelli",
+     "name": "Zemgus Girgensons",
      "positionIdentifier": "c",
      "groupIdentifier": "f2",
      "categoryIdentifier": "ev",
@@ -1655,7 +1655,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Zemgus Girgensons",
+     "name": "Victor Hedman",
      "positionIdentifier": "rw",
      "groupIdentifier": "f2",
      "categoryIdentifier": "ev",
@@ -1679,7 +1679,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Nick Abruzzese",
+     "name": "Gage Goncalves",
      "positionIdentifier": "rw",
      "groupIdentifier": "f3",
      "categoryIdentifier": "ev",
@@ -1719,7 +1719,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "John Carlson",
+     "name": "Maxwell Crozier",
      "positionIdentifier": "rd",
      "groupIdentifier": "d1",
      "categoryIdentifier": "ev",
@@ -1727,7 +1727,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Ryan McDonagh",
+     "name": "Charle-Edouard D'Astous",
      "positionIdentifier": "ld",
      "groupIdentifier": "d2",
      "categoryIdentifier": "ev",
@@ -1735,7 +1735,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Erik Cernak",
+     "name": "John Carlson",
      "positionIdentifier": "rd",
      "groupIdentifier": "d2",
      "categoryIdentifier": "ev",
@@ -1743,7 +1743,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Victor Hedman",
+     "name": "Ryan McDonagh",
      "positionIdentifier": "ld",
      "groupIdentifier": "d3",
      "categoryIdentifier": "ev",
@@ -1751,7 +1751,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Maxwell Crozier",
+     "name": "Erik Cernak",
      "positionIdentifier": "rd",
      "groupIdentifier": "d3",
      "categoryIdentifier": "ev",
@@ -1780,7 +1780,7 @@
      "groupIdentifier": "pp1",
      "categoryIdentifier": "pp",
      "injuryStatus": null,
-     "gameTimeDecision": true
+     "gameTimeDecision": false
     },
     {
      "name": "Anthony Cirelli",
@@ -1839,7 +1839,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "J.J. Moser",
+     "name": "Charle-Edouard D'Astous",
      "positionIdentifier": "sk4",
      "groupIdentifier": "pp2",
      "categoryIdentifier": "pp",
@@ -1897,22 +1897,6 @@
     {
      "name": "Brandon Hagel",
      "positionIdentifier": "ir6",
-     "groupIdentifier": "ir",
-     "categoryIdentifier": "oi",
-     "injuryStatus": "dtd",
-     "gameTimeDecision": false
-    },
-    {
-     "name": "Jake Guentzel",
-     "positionIdentifier": "ir7",
-     "groupIdentifier": "ir",
-     "categoryIdentifier": "oi",
-     "injuryStatus": "dtd",
-     "gameTimeDecision": false
-    },
-    {
-     "name": "Charle-Edouard D'Astous",
-     "positionIdentifier": "ir8",
      "groupIdentifier": "ir",
      "categoryIdentifier": "oi",
      "injuryStatus": "dtd",
