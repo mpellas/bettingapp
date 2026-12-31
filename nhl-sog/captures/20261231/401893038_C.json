@@ -4,9 +4,9 @@
  "home": "Columbus Blue Jackets",
  "away": "Washington Capitals",
  "start_utc": "2026-12-31T19:00Z",
- "captured_utc": "2026-12-31T18:40:18.017322+00:00",
+ "captured_utc": "2026-12-31T18:44:20.309248+00:00",
  "tag": "C",
- "minutes_to_start": 19.7,
+ "minutes_to_start": 15.7,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
   {
@@ -162,8 +162,8 @@
    "over_open": "-190",
    "under_open": "+140",
    "nv_over": 0.5941,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "4874919",
@@ -171,10 +171,10 @@
    "nhl_id": 8482720,
    "line": 1.5,
    "over": "-120",
-   "under": "-110",
+   "under": "-115",
    "over_open": "-130",
    "under_open": "-105",
-   "nv_over": 0.5101,
+   "nv_over": 0.5049,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -542,7 +542,7 @@
    "nhl_id": 8482720,
    "line": "1.5",
    "target": 1.5,
-   "american": "-110",
+   "american": "-115",
    "american_open": "-105",
    "lastUpdated": "2026-12-31T12:56Z"
   },
@@ -894,7 +894,7 @@
    "nhl_id": 8477501,
    "line": "3+",
    "target": 3.0,
-   "american": "+225",
+   "american": "+220",
    "american_open": "-135",
    "lastUpdated": "2026-12-31T12:56Z"
   },
@@ -916,7 +916,7 @@
    "nhl_id": 8477501,
    "line": "5+",
    "target": 5.0,
-   "american": "+1500",
+   "american": "+1400",
    "american_open": "-135",
    "lastUpdated": "2026-12-31T12:56Z"
   },
@@ -1334,7 +1334,7 @@
    "nhl_id": 8482660,
    "line": "1+",
    "target": 1.0,
-   "american": "-800",
+   "american": "-750",
    "american_open": "+145",
    "lastUpdated": "2026-12-31T12:56Z"
   },
@@ -1345,7 +1345,7 @@
    "nhl_id": 8482660,
    "line": "2+",
    "target": 2.0,
-   "american": "-180",
+   "american": "-175",
    "american_open": "+145",
    "lastUpdated": "2026-12-31T12:56Z"
   },
@@ -1367,7 +1367,7 @@
    "nhl_id": 8482660,
    "line": "4+",
    "target": 4.0,
-   "american": "+400",
+   "american": "+390",
    "american_open": "+145",
    "lastUpdated": "2026-12-31T12:56Z"
   },
@@ -1378,7 +1378,7 @@
    "nhl_id": 8482660,
    "line": "5+",
    "target": 5.0,
-   "american": "+900",
+   "american": "+950",
    "american_open": "+145",
    "lastUpdated": "2026-12-31T12:56Z"
   },
@@ -1411,7 +1411,7 @@
    "nhl_id": 8482720,
    "line": "3+",
    "target": 3.0,
-   "american": "+240",
+   "american": "+245",
    "american_open": "-130",
    "lastUpdated": "2026-12-31T12:56Z"
   },
@@ -1422,7 +1422,7 @@
    "nhl_id": 8482720,
    "line": "4+",
    "target": 4.0,
-   "american": "+600",
+   "american": "+650",
    "american_open": "-130",
    "lastUpdated": "2026-12-31T12:56Z"
   },
@@ -1686,7 +1686,7 @@
    "nhl_id": 8475660,
    "line": "20+",
    "target": 20.0,
-   "american": "-500",
+   "american": "-525",
    "american_open": "+105",
    "lastUpdated": "2026-12-31T19:50Z"
   },
@@ -1697,7 +1697,7 @@
    "nhl_id": 8475660,
    "line": "22+",
    "target": 22.0,
-   "american": "-270",
+   "american": "-275",
    "american_open": "+105",
    "lastUpdated": "2026-12-31T19:50Z"
   },
@@ -1708,7 +1708,7 @@
    "nhl_id": 8475660,
    "line": "24+",
    "target": 24.0,
-   "american": "-155",
+   "american": "-160",
    "american_open": "+105",
    "lastUpdated": "2026-12-31T19:50Z"
   },
@@ -1741,7 +1741,7 @@
    "nhl_id": 8475660,
    "line": "30+",
    "target": 30.0,
-   "american": "+280",
+   "american": "+270",
    "american_open": "+105",
    "lastUpdated": "2026-12-31T19:50Z"
   },
@@ -1752,7 +1752,18 @@
    "nhl_id": 8475660,
    "line": "32+",
    "target": 32.0,
-   "american": "+450",
+   "american": "+425",
+   "american_open": "+105",
+   "lastUpdated": "2026-12-31T19:50Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5734",
+   "player": "Cam Talbot",
+   "nhl_id": 8475660,
+   "line": "38+",
+   "target": 38.0,
+   "american": "+1700",
    "american_open": "+105",
    "lastUpdated": "2026-12-31T19:50Z"
   },

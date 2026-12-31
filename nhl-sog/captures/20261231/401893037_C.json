@@ -4,9 +4,9 @@
  "home": "Tampa Bay Lightning",
  "away": "Montreal Canadiens",
  "start_utc": "2026-12-31T19:00Z",
- "captured_utc": "2026-12-31T18:40:18.017322+00:00",
+ "captured_utc": "2026-12-31T18:44:20.309248+00:00",
  "tag": "C",
- "minutes_to_start": 19.7,
+ "minutes_to_start": 15.7,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
   {
@@ -14,24 +14,24 @@
    "player": "John Carlson",
    "nhl_id": 8474590,
    "line": 2.5,
-   "over": "+130",
-   "under": "-175",
+   "over": "+135",
+   "under": "-180",
    "over_open": "+110",
    "under_open": "-150",
-   "nv_over": 0.4059,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "nv_over": 0.3983,
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "5157",
    "player": "Victor Hedman",
    "nhl_id": 8475167,
    "line": 1.5,
-   "over": "+145",
-   "under": "-200",
+   "over": "+170",
+   "under": "-230",
    "over_open": "+110",
    "under_open": "-150",
-   "nv_over": 0.3797,
+   "nv_over": 0.347,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -53,11 +53,11 @@
    "player": "Zemgus Girgensons",
    "nhl_id": 8476878,
    "line": 1.5,
-   "over": "+110",
-   "under": "-150",
+   "over": "+100",
+   "under": "-135",
    "over_open": "+105",
    "under_open": "-145",
-   "nv_over": 0.4425,
+   "nv_over": 0.4653,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -66,24 +66,24 @@
    "player": "Josh Anderson",
    "nhl_id": 8476981,
    "line": 1.5,
-   "over": "+115",
-   "under": "-155",
+   "over": "+120",
+   "under": "-160",
    "over_open": "+110",
    "under_open": "-150",
-   "nv_over": 0.4335,
-   "side_method": "milestone",
-   "order_matches": true
+   "nv_over": 0.4248,
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "3151187",
    "player": "Brayden Point",
    "nhl_id": 8478010,
    "line": 2.5,
-   "over": "-105",
-   "under": "-125",
+   "over": "+105",
+   "under": "-145",
    "over_open": "+100",
    "under_open": "-140",
-   "nv_over": 0.4797,
+   "nv_over": 0.4518,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -110,19 +110,6 @@
    "over_open": "-190",
    "under_open": "+140",
    "nv_over": 0.396,
-   "side_method": "order_fallback",
-   "order_matches": false
-  },
-  {
-   "espn_id": "4233880",
-   "player": "Alexandre Texier",
-   "nhl_id": 8480074,
-   "line": 1.5,
-   "over": "-105",
-   "under": "-130",
-   "over_open": "-115",
-   "under_open": "-115",
-   "nv_over": 0.4754,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -131,11 +118,11 @@
    "player": "Noah Dobson",
    "nhl_id": 8480865,
    "line": 1.5,
-   "over": "-160",
-   "under": "+120",
+   "over": "-175",
+   "under": "+130",
    "over_open": "-150",
    "under_open": "+110",
-   "nv_over": 0.5752,
+   "nv_over": 0.5941,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -144,24 +131,24 @@
    "player": "Ilya Mikheyev",
    "nhl_id": 8481624,
    "line": 1.5,
-   "over": "-115",
-   "under": "-115",
+   "over": "-125",
+   "under": "-110",
    "over_open": "-120",
    "under_open": "-115",
-   "nv_over": 0.5,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "nv_over": 0.5147,
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "4565236",
    "player": "Cole Caufield",
    "nhl_id": 8481540,
    "line": 2.5,
-   "over": "-125",
+   "over": "-130",
    "under": "-105",
    "over_open": "-130",
    "under_open": "-110",
-   "nv_over": 0.5203,
+   "nv_over": 0.5246,
    "side_method": "order_fallback",
    "order_matches": false
   },
@@ -170,37 +157,37 @@
    "player": "Gage Goncalves",
    "nhl_id": 8482201,
    "line": 1.5,
-   "over": "-115",
-   "under": "-115",
+   "over": "-110",
+   "under": "-125",
    "over_open": "-135",
    "under_open": "+100",
-   "nv_over": 0.5,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "nv_over": 0.4853,
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "4874734",
    "player": "Zack Bolduc",
    "nhl_id": null,
    "line": 1.5,
-   "over": "-145",
+   "over": "-140",
    "under": "+105",
    "over_open": "-145",
    "under_open": "+105",
-   "nv_over": 0.5482,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "nv_over": 0.5446,
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "4874943",
    "player": "Oliver Kapanen",
    "nhl_id": 8482775,
    "line": 1.5,
-   "over": "-110",
-   "under": "-125",
+   "over": "-115",
+   "under": "-120",
    "over_open": "-110",
    "under_open": "-125",
-   "nv_over": 0.4853,
+   "nv_over": 0.4951,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -209,29 +196,56 @@
    "player": "Dominic James",
    "nhl_id": 8483752,
    "line": 1.5,
-   "over": "-110",
-   "under": "-125",
+   "over": "-105",
+   "under": "-130",
    "over_open": "-110",
    "under_open": "-120",
-   "nv_over": 0.4853,
-   "side_method": "milestone",
-   "order_matches": true
+   "nv_over": 0.4754,
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "5080230",
    "player": "Lane Hutson",
    "nhl_id": 8483457,
    "line": 1.5,
-   "over": "-140",
-   "under": "+105",
+   "over": "-120",
+   "under": "-115",
    "over_open": "-135",
    "under_open": "+100",
-   "nv_over": 0.5446,
+   "nv_over": 0.5049,
    "side_method": "milestone",
    "order_matches": true
   }
  ],
- "saves_lines": [],
+ "saves_lines": [
+  {
+   "espn_id": "2976847",
+   "player": "Andrei Vasilevskiy",
+   "nhl_id": 8476883,
+   "line": 23.5,
+   "over": "-105",
+   "under": "-130",
+   "over_open": "-120",
+   "under_open": "-115",
+   "nv_over": 0.4754,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": 24.5,
+   "over": "-120",
+   "under": "-110",
+   "over_open": "-130",
+   "under_open": "-105",
+   "nv_over": 0.5101,
+   "side_method": "order_fallback",
+   "order_matches": false
+  }
+ ],
  "raw": [
   {
    "type": "Total Shots on Goal",
@@ -240,7 +254,7 @@
    "nhl_id": 8474590,
    "line": "2.5",
    "target": 2.5,
-   "american": "+130",
+   "american": "+135",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -251,7 +265,7 @@
    "nhl_id": 8474590,
    "line": "2.5",
    "target": 2.5,
-   "american": "-175",
+   "american": "-180",
    "american_open": "-150",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -262,7 +276,7 @@
    "nhl_id": 8475167,
    "line": "1.5",
    "target": 1.5,
-   "american": "+145",
+   "american": "+170",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T18:52Z"
   },
@@ -273,7 +287,7 @@
    "nhl_id": 8475167,
    "line": "1.5",
    "target": 1.5,
-   "american": "-200",
+   "american": "-230",
    "american_open": "-150",
    "lastUpdated": "2026-12-31T18:52Z"
   },
@@ -306,7 +320,7 @@
    "nhl_id": 8476878,
    "line": "1.5",
    "target": 1.5,
-   "american": "+110",
+   "american": "+100",
    "american_open": "+105",
    "lastUpdated": "2026-12-31T18:52Z"
   },
@@ -317,7 +331,7 @@
    "nhl_id": 8476878,
    "line": "1.5",
    "target": 1.5,
-   "american": "-150",
+   "american": "-135",
    "american_open": "-145",
    "lastUpdated": "2026-12-31T18:52Z"
   },
@@ -328,7 +342,7 @@
    "nhl_id": 8476981,
    "line": "1.5",
    "target": 1.5,
-   "american": "+115",
+   "american": "+120",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T18:47Z"
   },
@@ -339,7 +353,7 @@
    "nhl_id": 8476981,
    "line": "1.5",
    "target": 1.5,
-   "american": "-155",
+   "american": "-160",
    "american_open": "-150",
    "lastUpdated": "2026-12-31T18:47Z"
   },
@@ -350,7 +364,7 @@
    "nhl_id": 8478010,
    "line": "2.5",
    "target": 2.5,
-   "american": "-105",
+   "american": "+105",
    "american_open": "+100",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -361,7 +375,7 @@
    "nhl_id": 8478010,
    "line": "2.5",
    "target": 2.5,
-   "american": "-125",
+   "american": "-145",
    "american_open": "-140",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -396,7 +410,7 @@
    "target": 2.5,
    "american": "+135",
    "american_open": "-190",
-   "lastUpdated": "2026-12-31T21:27Z"
+   "lastUpdated": "2026-12-31T21:40Z"
   },
   {
    "type": "Total Shots on Goal",
@@ -407,29 +421,7 @@
    "target": 2.5,
    "american": "-185",
    "american_open": "+140",
-   "lastUpdated": "2026-12-31T21:27Z"
-  },
-  {
-   "type": "Total Shots on Goal",
-   "espn_id": "4233880",
-   "player": "Alexandre Texier",
-   "nhl_id": 8480074,
-   "line": "1.5",
-   "target": 1.5,
-   "american": "-105",
-   "american_open": "-115",
-   "lastUpdated": "2026-12-31T18:44Z"
-  },
-  {
-   "type": "Total Shots on Goal",
-   "espn_id": "4233880",
-   "player": "Alexandre Texier",
-   "nhl_id": 8480074,
-   "line": "1.5",
-   "target": 1.5,
-   "american": "-130",
-   "american_open": "-115",
-   "lastUpdated": "2026-12-31T18:44Z"
+   "lastUpdated": "2026-12-31T21:40Z"
   },
   {
    "type": "Total Shots on Goal",
@@ -438,7 +430,7 @@
    "nhl_id": 8480865,
    "line": "1.5",
    "target": 1.5,
-   "american": "-160",
+   "american": "-175",
    "american_open": "-150",
    "lastUpdated": "2026-12-31T11:51Z"
   },
@@ -449,7 +441,7 @@
    "nhl_id": 8480865,
    "line": "1.5",
    "target": 1.5,
-   "american": "+120",
+   "american": "+130",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T11:51Z"
   },
@@ -460,7 +452,7 @@
    "nhl_id": 8481624,
    "line": "1.5",
    "target": 1.5,
-   "american": "-115",
+   "american": "-125",
    "american_open": "-120",
    "lastUpdated": "2026-12-31T11:11Z"
   },
@@ -471,7 +463,7 @@
    "nhl_id": 8481624,
    "line": "1.5",
    "target": 1.5,
-   "american": "-115",
+   "american": "-110",
    "american_open": "-115",
    "lastUpdated": "2026-12-31T11:11Z"
   },
@@ -482,7 +474,7 @@
    "nhl_id": 8481540,
    "line": "2.5",
    "target": 2.5,
-   "american": "-125",
+   "american": "-130",
    "american_open": "-130",
    "lastUpdated": "2026-12-31T18:00Z"
   },
@@ -504,7 +496,7 @@
    "nhl_id": 8482201,
    "line": "1.5",
    "target": 1.5,
-   "american": "-115",
+   "american": "-110",
    "american_open": "-135",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -515,7 +507,7 @@
    "nhl_id": 8482201,
    "line": "1.5",
    "target": 1.5,
-   "american": "-115",
+   "american": "-125",
    "american_open": "+100",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -526,7 +518,7 @@
    "nhl_id": null,
    "line": "1.5",
    "target": 1.5,
-   "american": "-145",
+   "american": "-140",
    "american_open": "-145",
    "lastUpdated": "2026-12-31T11:51Z"
   },
@@ -548,7 +540,7 @@
    "nhl_id": 8482775,
    "line": "1.5",
    "target": 1.5,
-   "american": "-110",
+   "american": "-115",
    "american_open": "-110",
    "lastUpdated": "2026-12-31T18:45Z"
   },
@@ -559,7 +551,7 @@
    "nhl_id": 8482775,
    "line": "1.5",
    "target": 1.5,
-   "american": "-125",
+   "american": "-120",
    "american_open": "-125",
    "lastUpdated": "2026-12-31T18:45Z"
   },
@@ -570,7 +562,7 @@
    "nhl_id": 8483752,
    "line": "1.5",
    "target": 1.5,
-   "american": "-110",
+   "american": "-105",
    "american_open": "-110",
    "lastUpdated": "2026-12-31T18:52Z"
   },
@@ -581,7 +573,7 @@
    "nhl_id": 8483752,
    "line": "1.5",
    "target": 1.5,
-   "american": "-125",
+   "american": "-130",
    "american_open": "-120",
    "lastUpdated": "2026-12-31T18:52Z"
   },
@@ -592,7 +584,7 @@
    "nhl_id": 8483457,
    "line": "1.5",
    "target": 1.5,
-   "american": "-140",
+   "american": "-120",
    "american_open": "-135",
    "lastUpdated": "2026-12-31T11:55Z"
   },
@@ -603,9 +595,53 @@
    "nhl_id": 8483457,
    "line": "1.5",
    "target": 1.5,
-   "american": "+105",
+   "american": "-115",
    "american_open": "+100",
    "lastUpdated": "2026-12-31T11:55Z"
+  },
+  {
+   "type": "Total Saves",
+   "espn_id": "2976847",
+   "player": "Andrei Vasilevskiy",
+   "nhl_id": 8476883,
+   "line": "23.5",
+   "target": 23.5,
+   "american": "-105",
+   "american_open": "-120",
+   "lastUpdated": "2026-12-31T21:40Z"
+  },
+  {
+   "type": "Total Saves",
+   "espn_id": "2976847",
+   "player": "Andrei Vasilevskiy",
+   "nhl_id": 8476883,
+   "line": "23.5",
+   "target": 23.5,
+   "american": "-130",
+   "american_open": "-115",
+   "lastUpdated": "2026-12-31T21:40Z"
+  },
+  {
+   "type": "Total Saves",
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": "24.5",
+   "target": 24.5,
+   "american": "-120",
+   "american_open": "-130",
+   "lastUpdated": "2026-12-31T21:39Z"
+  },
+  {
+   "type": "Total Saves",
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": "24.5",
+   "target": 24.5,
+   "american": "-110",
+   "american_open": "-105",
+   "lastUpdated": "2026-12-31T21:39Z"
   },
   {
    "type": "Shots on Goal Milestones",
@@ -625,7 +661,7 @@
    "nhl_id": 8474590,
    "line": "2+",
    "target": 2.0,
-   "american": "-200",
+   "american": "-205",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -647,7 +683,7 @@
    "nhl_id": 8474590,
    "line": "4+",
    "target": 4.0,
-   "american": "+320",
+   "american": "+330",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -680,7 +716,7 @@
    "nhl_id": 8475167,
    "line": "1+",
    "target": 1.0,
-   "american": "-285",
+   "american": "-255",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T18:52Z"
   },
@@ -691,7 +727,7 @@
    "nhl_id": 8475167,
    "line": "2+",
    "target": 2.0,
-   "american": "+145",
+   "american": "+170",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T18:52Z"
   },
@@ -702,7 +738,7 @@
    "nhl_id": 8475167,
    "line": "3+",
    "target": 3.0,
-   "american": "+475",
+   "american": "+550",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T18:52Z"
   },
@@ -713,7 +749,7 @@
    "nhl_id": 8475167,
    "line": "4+",
    "target": 4.0,
-   "american": "+1400",
+   "american": "+1600",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T18:52Z"
   },
@@ -724,7 +760,7 @@
    "nhl_id": 8475184,
    "line": "1+",
    "target": 1.0,
-   "american": "-340",
+   "american": "-330",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T18:45Z"
   },
@@ -746,7 +782,7 @@
    "nhl_id": 8475184,
    "line": "3+",
    "target": 3.0,
-   "american": "+370",
+   "american": "+380",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T18:45Z"
   },
@@ -768,7 +804,7 @@
    "nhl_id": 8476878,
    "line": "1+",
    "target": 1.0,
-   "american": "-380",
+   "american": "-400",
    "american_open": "+105",
    "lastUpdated": "2026-12-31T18:52Z"
   },
@@ -779,7 +815,7 @@
    "nhl_id": 8476878,
    "line": "2+",
    "target": 2.0,
-   "american": "+110",
+   "american": "+100",
    "american_open": "+105",
    "lastUpdated": "2026-12-31T18:52Z"
   },
@@ -790,7 +826,7 @@
    "nhl_id": 8476878,
    "line": "3+",
    "target": 3.0,
-   "american": "+330",
+   "american": "+290",
    "american_open": "+105",
    "lastUpdated": "2026-12-31T21:23Z"
   },
@@ -801,7 +837,7 @@
    "nhl_id": 8476878,
    "line": "4+",
    "target": 4.0,
-   "american": "+900",
+   "american": "+800",
    "american_open": "+105",
    "lastUpdated": "2026-12-31T18:52Z"
   },
@@ -812,7 +848,7 @@
    "nhl_id": 8476981,
    "line": "1+",
    "target": 1.0,
-   "american": "-370",
+   "american": "-350",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T18:47Z"
   },
@@ -834,7 +870,7 @@
    "nhl_id": 8476981,
    "line": "3+",
    "target": 3.0,
-   "american": "+340",
+   "american": "+360",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T18:47Z"
   },
@@ -845,7 +881,7 @@
    "nhl_id": 8476981,
    "line": "4+",
    "target": 4.0,
-   "american": "+900",
+   "american": "+950",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T18:47Z"
   },
@@ -856,7 +892,7 @@
    "nhl_id": 8478010,
    "line": "1+",
    "target": 1.0,
-   "american": "-1400",
+   "american": "-1200",
    "american_open": "+100",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -867,7 +903,7 @@
    "nhl_id": 8478010,
    "line": "2+",
    "target": 2.0,
-   "american": "-285",
+   "american": "-255",
    "american_open": "+100",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -878,7 +914,7 @@
    "nhl_id": 8478010,
    "line": "3+",
    "target": 3.0,
-   "american": "-105",
+   "american": "+105",
    "american_open": "+100",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -889,7 +925,7 @@
    "nhl_id": 8478010,
    "line": "4+",
    "target": 4.0,
-   "american": "+220",
+   "american": "+255",
    "american_open": "+100",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -900,7 +936,7 @@
    "nhl_id": 8478010,
    "line": "5+",
    "target": 5.0,
-   "american": "+475",
+   "american": "+550",
    "american_open": "+100",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -911,7 +947,7 @@
    "nhl_id": 8478010,
    "line": "6+",
    "target": 6.0,
-   "american": "+1000",
+   "american": "+1200",
    "american_open": "+100",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -944,7 +980,7 @@
    "nhl_id": 8478519,
    "line": "3+",
    "target": 3.0,
-   "american": "+195",
+   "american": "+200",
    "american_open": "-115",
    "lastUpdated": "2026-12-31T11:11Z"
   },
@@ -988,7 +1024,7 @@
    "nhl_id": 8480018,
    "line": "2+",
    "target": 2.0,
-   "american": "-200",
+   "american": "-205",
    "american_open": "+150",
    "lastUpdated": "2026-12-31T11:48Z"
   },
@@ -999,7 +1035,7 @@
    "nhl_id": 8480018,
    "line": "3+",
    "target": 3.0,
-   "american": "+140",
+   "american": "+135",
    "american_open": "+150",
    "lastUpdated": "2026-12-31T11:48Z"
   },
@@ -1010,7 +1046,7 @@
    "nhl_id": 8480018,
    "line": "4+",
    "target": 4.0,
-   "american": "+330",
+   "american": "+320",
    "american_open": "+150",
    "lastUpdated": "2026-12-31T11:48Z"
   },
@@ -1038,67 +1074,12 @@
   },
   {
    "type": "Shots on Goal Milestones",
-   "espn_id": "4233880",
-   "player": "Alexandre Texier",
-   "nhl_id": 8480074,
-   "line": "1+",
-   "target": 1.0,
-   "american": "-450",
-   "american_open": "-115",
-   "lastUpdated": "2026-12-31T18:44Z"
-  },
-  {
-   "type": "Shots on Goal Milestones",
-   "espn_id": "4233880",
-   "player": "Alexandre Texier",
-   "nhl_id": 8480074,
-   "line": "2+",
-   "target": 2.0,
-   "american": "-105",
-   "american_open": "-115",
-   "lastUpdated": "2026-12-31T18:44Z"
-  },
-  {
-   "type": "Shots on Goal Milestones",
-   "espn_id": "4233880",
-   "player": "Alexandre Texier",
-   "nhl_id": 8480074,
-   "line": "3+",
-   "target": 3.0,
-   "american": "+280",
-   "american_open": "-115",
-   "lastUpdated": "2026-12-31T18:44Z"
-  },
-  {
-   "type": "Shots on Goal Milestones",
-   "espn_id": "4233880",
-   "player": "Alexandre Texier",
-   "nhl_id": 8480074,
-   "line": "4+",
-   "target": 4.0,
-   "american": "+800",
-   "american_open": "-115",
-   "lastUpdated": "2026-12-31T18:44Z"
-  },
-  {
-   "type": "Shots on Goal Milestones",
-   "espn_id": "4233880",
-   "player": "Alexandre Texier",
-   "nhl_id": 8480074,
-   "line": "5+",
-   "target": 5.0,
-   "american": "+2000",
-   "american_open": "-115",
-   "lastUpdated": "2026-12-31T21:28Z"
-  },
-  {
-   "type": "Shots on Goal Milestones",
    "espn_id": "4352732",
    "player": "Noah Dobson",
    "nhl_id": 8480865,
    "line": "1+",
    "target": 1.0,
-   "american": "-700",
+   "american": "-750",
    "american_open": "-150",
    "lastUpdated": "2026-12-31T11:51Z"
   },
@@ -1109,7 +1090,7 @@
    "nhl_id": 8480865,
    "line": "2+",
    "target": 2.0,
-   "american": "-160",
+   "american": "-175",
    "american_open": "-150",
    "lastUpdated": "2026-12-31T11:51Z"
   },
@@ -1120,7 +1101,7 @@
    "nhl_id": 8480865,
    "line": "3+",
    "target": 3.0,
-   "american": "+175",
+   "american": "+165",
    "american_open": "-150",
    "lastUpdated": "2026-12-31T11:51Z"
   },
@@ -1131,7 +1112,7 @@
    "nhl_id": 8480865,
    "line": "4+",
    "target": 4.0,
-   "american": "+450",
+   "american": "+425",
    "american_open": "-150",
    "lastUpdated": "2026-12-31T11:51Z"
   },
@@ -1142,7 +1123,7 @@
    "nhl_id": 8480865,
    "line": "5+",
    "target": 5.0,
-   "american": "+1100",
+   "american": "+1000",
    "american_open": "-150",
    "lastUpdated": "2026-12-31T11:51Z"
   },
@@ -1153,7 +1134,7 @@
    "nhl_id": 8481624,
    "line": "1+",
    "target": 1.0,
-   "american": "-500",
+   "american": "-550",
    "american_open": "-120",
    "lastUpdated": "2026-12-31T11:11Z"
   },
@@ -1164,7 +1145,7 @@
    "nhl_id": 8481624,
    "line": "2+",
    "target": 2.0,
-   "american": "-115",
+   "american": "-125",
    "american_open": "-120",
    "lastUpdated": "2026-12-31T11:11Z"
   },
@@ -1175,7 +1156,7 @@
    "nhl_id": 8481624,
    "line": "3+",
    "target": 3.0,
-   "american": "+265",
+   "american": "+235",
    "american_open": "-120",
    "lastUpdated": "2026-12-31T11:11Z"
   },
@@ -1186,7 +1167,7 @@
    "nhl_id": 8481624,
    "line": "4+",
    "target": 4.0,
-   "american": "+700",
+   "american": "+600",
    "american_open": "-120",
    "lastUpdated": "2026-12-31T11:11Z"
   },
@@ -1197,7 +1178,7 @@
    "nhl_id": 8481624,
    "line": "5+",
    "target": 5.0,
-   "american": "+1800",
+   "american": "+1500",
    "american_open": "-120",
    "lastUpdated": "2026-12-31T11:11Z"
   },
@@ -1208,7 +1189,7 @@
    "nhl_id": 8481540,
    "line": "1+",
    "target": 1.0,
-   "american": "-1800",
+   "american": "-1600",
    "american_open": "-125",
    "lastUpdated": "2026-12-31T11:48Z"
   },
@@ -1219,7 +1200,7 @@
    "nhl_id": 8481540,
    "line": "2+",
    "target": 2.0,
-   "american": "-350",
+   "american": "-340",
    "american_open": "-125",
    "lastUpdated": "2026-12-31T11:48Z"
   },
@@ -1230,7 +1211,7 @@
    "nhl_id": 8481540,
    "line": "3+",
    "target": 3.0,
-   "american": "-130",
+   "american": "-125",
    "american_open": "-125",
    "lastUpdated": "2026-12-31T11:48Z"
   },
@@ -1274,7 +1255,7 @@
    "nhl_id": 8481540,
    "line": "7+",
    "target": 7.0,
-   "american": "+1700",
+   "american": "+1600",
    "american_open": "-125",
    "lastUpdated": "2026-12-31T11:48Z"
   },
@@ -1285,7 +1266,7 @@
    "nhl_id": 8481618,
    "line": "1+",
    "target": 1.0,
-   "american": "-425",
+   "american": "-450",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T11:52Z"
   },
@@ -1296,7 +1277,7 @@
    "nhl_id": 8481618,
    "line": "2+",
    "target": 2.0,
-   "american": "+100",
+   "american": "-105",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T11:52Z"
   },
@@ -1307,7 +1288,7 @@
    "nhl_id": 8481618,
    "line": "3+",
    "target": 3.0,
-   "american": "+300",
+   "american": "+280",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T11:52Z"
   },
@@ -1318,9 +1299,20 @@
    "nhl_id": 8481618,
    "line": "4+",
    "target": 4.0,
-   "american": "+800",
+   "american": "+750",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T11:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565237",
+   "player": "Alex Newhook",
+   "nhl_id": 8481618,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+2000",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:34Z"
   },
   {
    "type": "Shots on Goal Milestones",
@@ -1329,7 +1321,7 @@
    "nhl_id": 8482201,
    "line": "1+",
    "target": 1.0,
-   "american": "-475",
+   "american": "-450",
    "american_open": "-135",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -1340,7 +1332,7 @@
    "nhl_id": 8482201,
    "line": "2+",
    "target": 2.0,
-   "american": "-115",
+   "american": "-110",
    "american_open": "-135",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -1351,7 +1343,7 @@
    "nhl_id": 8482201,
    "line": "3+",
    "target": 3.0,
-   "american": "+250",
+   "american": "+255",
    "american_open": "-135",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -1373,7 +1365,7 @@
    "nhl_id": 8482201,
    "line": "5+",
    "target": 5.0,
-   "american": "+1600",
+   "american": "+1700",
    "american_open": "-135",
    "lastUpdated": "2026-12-31T11:10Z"
   },
@@ -1384,7 +1376,7 @@
    "nhl_id": null,
    "line": "1+",
    "target": 1.0,
-   "american": "-500",
+   "american": "-475",
    "american_open": "-145",
    "lastUpdated": "2026-12-31T11:51Z"
   },
@@ -1395,7 +1387,7 @@
    "nhl_id": null,
    "line": "2+",
    "target": 2.0,
-   "american": "-150",
+   "american": "-140",
    "american_open": "-145",
    "lastUpdated": "2026-12-31T11:51Z"
   },
@@ -1417,7 +1409,7 @@
    "nhl_id": null,
    "line": "4+",
    "target": 4.0,
-   "american": "+370",
+   "american": "+380",
    "american_open": "-145",
    "lastUpdated": "2026-12-31T11:51Z"
   },
@@ -1439,7 +1431,7 @@
    "nhl_id": null,
    "line": "6+",
    "target": 6.0,
-   "american": "+1600",
+   "american": "+1700",
    "american_open": "-145",
    "lastUpdated": "2026-12-31T21:09Z"
   },
@@ -1450,7 +1442,7 @@
    "nhl_id": 8482775,
    "line": "1+",
    "target": 1.0,
-   "american": "-450",
+   "american": "-475",
    "american_open": "-110",
    "lastUpdated": "2026-12-31T18:45Z"
   },
@@ -1461,7 +1453,7 @@
    "nhl_id": 8482775,
    "line": "2+",
    "target": 2.0,
-   "american": "-110",
+   "american": "-115",
    "american_open": "-110",
    "lastUpdated": "2026-12-31T18:45Z"
   },
@@ -1472,7 +1464,7 @@
    "nhl_id": 8482775,
    "line": "3+",
    "target": 3.0,
-   "american": "+270",
+   "american": "+260",
    "american_open": "-110",
    "lastUpdated": "2026-12-31T18:45Z"
   },
@@ -1483,7 +1475,7 @@
    "nhl_id": 8482775,
    "line": "4+",
    "target": 4.0,
-   "american": "+700",
+   "american": "+650",
    "american_open": "-110",
    "lastUpdated": "2026-12-31T18:45Z"
   },
@@ -1492,66 +1484,66 @@
    "espn_id": "4874943",
    "player": "Oliver Kapanen",
    "nhl_id": 8482775,
-   "line": "5+",
-   "target": 5.0,
-   "american": "+2000",
-   "american_open": "-110",
-   "lastUpdated": "2026-12-31T20:22Z"
-  },
-  {
-   "type": "Shots on Goal Milestones",
-   "espn_id": "4997033",
-   "player": "Dominic James",
-   "nhl_id": 8483752,
-   "line": "1+",
-   "target": 1.0,
-   "american": "-450",
-   "american_open": "-110",
-   "lastUpdated": "2026-12-31T18:52Z"
-  },
-  {
-   "type": "Shots on Goal Milestones",
-   "espn_id": "4997033",
-   "player": "Dominic James",
-   "nhl_id": 8483752,
-   "line": "2+",
-   "target": 2.0,
-   "american": "-110",
-   "american_open": "-110",
-   "lastUpdated": "2026-12-31T18:52Z"
-  },
-  {
-   "type": "Shots on Goal Milestones",
-   "espn_id": "4997033",
-   "player": "Dominic James",
-   "nhl_id": 8483752,
-   "line": "3+",
-   "target": 3.0,
-   "american": "+275",
-   "american_open": "-110",
-   "lastUpdated": "2026-12-31T18:52Z"
-  },
-  {
-   "type": "Shots on Goal Milestones",
-   "espn_id": "4997033",
-   "player": "Dominic James",
-   "nhl_id": 8483752,
-   "line": "4+",
-   "target": 4.0,
-   "american": "+700",
-   "american_open": "-110",
-   "lastUpdated": "2026-12-31T18:52Z"
-  },
-  {
-   "type": "Shots on Goal Milestones",
-   "espn_id": "4997033",
-   "player": "Dominic James",
-   "nhl_id": 8483752,
    "line": "5+",
    "target": 5.0,
    "american": "+1800",
    "american_open": "-110",
-   "lastUpdated": "2026-12-31T21:02Z"
+   "lastUpdated": "2026-12-31T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4997033",
+   "player": "Dominic James",
+   "nhl_id": 8483752,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-425",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4997033",
+   "player": "Dominic James",
+   "nhl_id": 8483752,
+   "line": "2+",
+   "target": 2.0,
+   "american": "+100",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4997033",
+   "player": "Dominic James",
+   "nhl_id": 8483752,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+295",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4997033",
+   "player": "Dominic James",
+   "nhl_id": 8483752,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+750",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T18:52Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4997033",
+   "player": "Dominic James",
+   "nhl_id": 8483752,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+2000",
+   "american_open": "-110",
+   "lastUpdated": "2026-12-31T21:38Z"
   },
   {
    "type": "Shots on Goal Milestones",
@@ -1560,7 +1552,7 @@
    "nhl_id": 8483457,
    "line": "1+",
    "target": 1.0,
-   "american": "-600",
+   "american": "-500",
    "american_open": "-135",
    "lastUpdated": "2026-12-31T11:55Z"
   },
@@ -1571,7 +1563,7 @@
    "nhl_id": 8483457,
    "line": "2+",
    "target": 2.0,
-   "american": "-140",
+   "american": "-120",
    "american_open": "-135",
    "lastUpdated": "2026-12-31T11:55Z"
   },
@@ -1582,7 +1574,7 @@
    "nhl_id": 8483457,
    "line": "3+",
    "target": 3.0,
-   "american": "+210",
+   "american": "+245",
    "american_open": "-135",
    "lastUpdated": "2026-12-31T11:55Z"
   },
@@ -1593,7 +1585,7 @@
    "nhl_id": 8483457,
    "line": "4+",
    "target": 4.0,
-   "american": "+500",
+   "american": "+650",
    "american_open": "-135",
    "lastUpdated": "2026-12-31T11:55Z"
   },
@@ -1604,9 +1596,240 @@
    "nhl_id": 8483457,
    "line": "5+",
    "target": 5.0,
-   "american": "+1300",
+   "american": "+1700",
    "american_open": "-135",
    "lastUpdated": "2026-12-31T11:55Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "2976847",
+   "player": "Andrei Vasilevskiy",
+   "nhl_id": 8476883,
+   "line": "20+",
+   "target": 20.0,
+   "american": "-330",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:40Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "2976847",
+   "player": "Andrei Vasilevskiy",
+   "nhl_id": 8476883,
+   "line": "22+",
+   "target": 22.0,
+   "american": "-180",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:40Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "2976847",
+   "player": "Andrei Vasilevskiy",
+   "nhl_id": 8476883,
+   "line": "24+",
+   "target": 24.0,
+   "american": "-105",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:40Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "2976847",
+   "player": "Andrei Vasilevskiy",
+   "nhl_id": 8476883,
+   "line": "26+",
+   "target": 26.0,
+   "american": "+160",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:40Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "2976847",
+   "player": "Andrei Vasilevskiy",
+   "nhl_id": 8476883,
+   "line": "28+",
+   "target": 28.0,
+   "american": "+270",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:40Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "2976847",
+   "player": "Andrei Vasilevskiy",
+   "nhl_id": 8476883,
+   "line": "30+",
+   "target": 30.0,
+   "american": "+425",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:40Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "2976847",
+   "player": "Andrei Vasilevskiy",
+   "nhl_id": 8476883,
+   "line": "32+",
+   "target": 32.0,
+   "american": "+700",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:40Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "2976847",
+   "player": "Andrei Vasilevskiy",
+   "nhl_id": 8476883,
+   "line": "34+",
+   "target": 34.0,
+   "american": "+1200",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:40Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "2976847",
+   "player": "Andrei Vasilevskiy",
+   "nhl_id": 8476883,
+   "line": "36+",
+   "target": 36.0,
+   "american": "+2000",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:40Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "2976847",
+   "player": "Andrei Vasilevskiy",
+   "nhl_id": 8476883,
+   "line": "38+",
+   "target": 38.0,
+   "american": "+3000",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:40Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": "20+",
+   "target": 20.0,
+   "american": "-500",
+   "american_open": "+130",
+   "lastUpdated": "2026-12-31T21:31Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": "22+",
+   "target": 22.0,
+   "american": "-270",
+   "american_open": "+130",
+   "lastUpdated": "2026-12-31T21:31Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": "24+",
+   "target": 24.0,
+   "american": "-155",
+   "american_open": "+130",
+   "lastUpdated": "2026-12-31T21:31Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": "26+",
+   "target": 26.0,
+   "american": "+105",
+   "american_open": "+130",
+   "lastUpdated": "2026-12-31T21:31Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": "28+",
+   "target": 28.0,
+   "american": "+175",
+   "american_open": "+130",
+   "lastUpdated": "2026-12-31T21:31Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": "30+",
+   "target": 30.0,
+   "american": "+280",
+   "american_open": "+130",
+   "lastUpdated": "2026-12-31T21:31Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": "32+",
+   "target": 32.0,
+   "american": "+450",
+   "american_open": "+130",
+   "lastUpdated": "2026-12-31T21:31Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": "34+",
+   "target": 34.0,
+   "american": "+750",
+   "american_open": "+130",
+   "lastUpdated": "2026-12-31T21:31Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": "36+",
+   "target": 36.0,
+   "american": "+1200",
+   "american_open": "+130",
+   "lastUpdated": "2026-12-31T21:31Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": "38+",
+   "target": 38.0,
+   "american": "+1900",
+   "american_open": "+130",
+   "lastUpdated": "2026-12-31T21:31Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5188437",
+   "player": "Jacob Fowler",
+   "nhl_id": 8484170,
+   "line": "40+",
+   "target": 40.0,
+   "american": "+2800",
+   "american_open": "+130",
+   "lastUpdated": "2026-12-31T21:31Z"
   }
  ],
  "lineups": {
