@@ -15,7 +15,8 @@ on:
         default: '340'
 concurrency:
   group: nhl-pipeline
-  cancel-in-progress: false
+  # a manual kick (push to the kick file) restarts the pipeline with the latest code; scheduled runs never cancel
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 permissions:
   contents: write
 jobs:
