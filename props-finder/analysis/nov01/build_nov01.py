@@ -19,7 +19,7 @@ def recheck(ko):
     t = {'1:05 PM': '11:35 AM', '1:25 PM': '11:55 AM', '5:20 PM': '3:50 PM'}
     for k, v in t.items():
         if k in ko: return (f'Recheck before betting: prices are from the ~7:32 AM PT pull. Check the official inactives '
-                            f'(out about {v} PT) and confirm the app price is still at or better than the shop-at price.')
+                            f'(out about {v} PT).')
     return 'Recheck before betting.'
 def status_dk(r):
     st = inj.get(r.player)

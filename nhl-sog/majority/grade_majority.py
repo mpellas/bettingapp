@@ -240,7 +240,14 @@ def load_fliff(day: str) -> pd.DataFrame:
     return F
 
 
+import importlib.util as _bd_util
+_bd_spec = _bd_util.spec_from_file_location("book_display", "/workspace/nhl-sog/ops/book_display.py")
+_bd = _bd_util.module_from_spec(_bd_spec)
+_bd_spec.loader.exec_module(_bd)
+
 def fliff_for(F: pd.DataFrame, list_id: str, player: str, side: str, line: float):
+    if _bd.list_paused(list_id):
+        return np.nan, ""
     """Return (price, status) from the capture tied to this list, if any."""
     empty = (np.nan, "")
     if F is None or F.empty:

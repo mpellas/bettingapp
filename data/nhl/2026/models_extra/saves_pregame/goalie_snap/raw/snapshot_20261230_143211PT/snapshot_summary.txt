@@ -1,0 +1,23 @@
+Goalie snapshot at 2026-12-30 14:32:11 PT
+Dates: 2026-12-30
+Rows appended: 20  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261230_143211PT
+
+dailyfaceoff: 10 rows  confirmed=6  unconfirmed/blank-status=2  empty-goalie=0
+    Confirmed: 6
+    Likely: 2
+    Unconfirmed: 2
+gamedaytweets: 10 rows  confirmed=7  unconfirmed/blank-status=0  empty-goalie=1
+    Confirmed: 7
+    Guess: back to back: 2
+    Guess: starter: 1
+
+Example rows:
+  2026-12-30 NYI dailyfaceoff   Ilya Sorokin         Confirmed          src=Stefen Rosner  lead=86 min
+  2026-12-30 NYI gamedaytweets  Ilya Sorokin         Confirmed          src=stefen_rosner  lead=- min
+  2026-12-30 WSH dailyfaceoff   Logan Thompson       Confirmed          src=Sammi Silber  lead=1690 min
+  2026-12-30 WSH gamedaytweets  Logan Thompson       Confirmed          src=TomGulittiNHL  lead=- min
+  2026-12-30 BUF dailyfaceoff   Ukko-Pekka Luukkonen Confirmed          src=Mike Harrington  lead=421 min
+  2026-12-30 BUF gamedaytweets  (none)               Confirmed          src=ByMHarrington  lead=- min
+  2026-12-30 FLA dailyfaceoff   Jacob Markstrom      Confirmed          src=Florida Panthers  lead=489 min
+  2026-12-30 FLA gamedaytweets  Jacob Markstrom      Confirmed          src=GeorgeRichards  lead=- min

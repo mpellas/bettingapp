@@ -322,17 +322,20 @@ player_id,player_name,market,line_D,pred_file,in_scope,out_of_scope,void,status,
 00-0041100,Josh Cameron,rec_yds,16.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,True,False,False,settled,36.4236816676241,0.0,WR,14,in scope
 00-0040719,Bhayshul Tuten,rec_yds,13.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,False,True,False,settled,14.194538573813373,0.0,RB,28,public projection < 20 yds
 00-0039410,Ryan Flournoy,rec_yds,30.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,True,False,False,settled,34.977530924531266,0.0,WR,28,in scope
-00-0033106,Jared Goff,pass_yds,258.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,True,False,False,pending,281.0962786984026,1.0,QB,31,in scope
-00-0039923,J.J. McCarthy,pass_yds,223.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,True,False,False,pending,183.30308394060378,1.0,QB,20,in scope
-00-0033106,Jared Goff,rush_yds,2.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,False,True,False,pending,4.484049129768929,1.0,QB,31,QB rushing (always out of scope)
-00-0039384,Tyrone Tracy Jr.,rush_yds,23.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,True,False,False,pending,27.181061369748626,0.0,RB,24,in scope
-00-0039139,Jahmyr Gibbs,rush_yds,107.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,True,False,False,pending,117.42327983786666,0.0,RB,30,in scope
-00-0039923,J.J. McCarthy,rush_yds,13.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,False,True,False,pending,13.046338562181544,1.0,QB,20,QB rushing (always out of scope)
-00-0040715,Cam Skattebo,rush_yds,47.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,True,False,False,pending,67.07448230728887,0.0,RB,19,in scope
-00-0039384,Tyrone Tracy Jr.,rec_yds,8.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,False,True,False,pending,11.453133306777211,0.0,RB,24,public projection < 20 yds
-00-0037838,Isaiah Likely,rec_yds,55.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,True,False,False,pending,46.91258779739367,0.0,TE,26,in scope
-00-0036963,Amon-Ra St. Brown,rec_yds,69.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,True,False,False,pending,83.66395059462846,0.0,WR,31,in scope
-00-0039139,Jahmyr Gibbs,rec_yds,35.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,True,False,False,pending,48.416142021970494,0.0,RB,30,in scope
-00-0039337,Malik Nabers,rec_yds,69.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,True,False,False,pending,70.59921036763137,0.0,WR,18,in scope
-00-0041042,Malachi Fields,rec_yds,37.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,True,False,False,pending,33.64250400724294,0.0,WR,14,in scope
-00-0040715,Cam Skattebo,rec_yds,9.5,data/predictions/2026_wk16/pregame_20261228T001825Z.parquet,False,True,False,pending,12.338794676523827,0.0,RB,19,public projection < 20 yds
+00-0033106,Jared Goff,pass_yds,262.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,True,False,False,settled,281.0962786984026,1.0,QB,31,in scope
+00-0039923,J.J. McCarthy,pass_yds,224.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,True,False,False,settled,183.30308394060378,1.0,QB,20,in scope
+00-0033106,Jared Goff,rush_yds,3.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,False,True,False,settled,4.484049129768929,1.0,QB,31,QB rushing (always out of scope)
+00-0039384,Tyrone Tracy Jr.,rush_yds,22.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,True,False,False,settled,27.181061369748626,0.0,RB,24,in scope
+00-0039139,Jahmyr Gibbs,rush_yds,107.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,True,False,False,settled,117.42327983786666,0.0,RB,30,in scope
+00-0039923,J.J. McCarthy,rush_yds,13.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,False,True,False,settled,13.046338562181544,1.0,QB,20,QB rushing (always out of scope)
+00-0040715,Cam Skattebo,rush_yds,45.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,True,False,False,settled,67.07448230728887,0.0,RB,19,in scope
+00-0039384,Tyrone Tracy Jr.,rec_yds,9.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,False,True,False,settled,11.453133306777211,0.0,RB,24,public projection < 20 yds
+00-0037838,Isaiah Likely,rec_yds,53.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,True,False,False,settled,46.91258779739367,0.0,TE,26,in scope
+00-0036963,Amon-Ra St. Brown,rec_yds,66.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,True,False,False,settled,83.66395059462846,0.0,WR,31,in scope
+00-0037240,Jameson Williams,rec_yds,71.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,True,False,False,settled,81.98793337875178,0.0,WR,31,in scope
+00-0039139,Jahmyr Gibbs,rec_yds,36.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,True,False,False,settled,48.416142021970494,0.0,RB,30,in scope
+00-0039065,Sam LaPorta,rec_yds,46.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,True,False,False,settled,37.66550715551206,0.0,TE,23,in scope
+00-0039337,Malik Nabers,rec_yds,75.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,True,False,False,settled,70.59921036763137,0.0,WR,18,in scope
+00-0041042,Malachi Fields,rec_yds,35.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,True,False,False,settled,33.64250400724294,0.0,WR,14,in scope
+00-0038938,Jalin Hyatt,rec_yds,2.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,False,True,False,settled,1.4899775079924589,0.0,WR,10,public projection < 20 yds
+00-0040715,Cam Skattebo,rec_yds,8.5,data/predictions/2026_wk16/pregame_20261229T001754Z.parquet,False,True,False,settled,12.338794676523827,0.0,RB,19,public projection < 20 yds

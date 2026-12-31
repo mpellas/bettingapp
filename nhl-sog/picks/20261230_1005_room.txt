@@ -1,0 +1,75 @@
+NHL shots pass started 10:05 AM PT.
+
+Hold about 10 minutes for the testers' cross-check before betting.
+
+**NO BETS**
+
+**Official card**
+NONE
+
+Champion leans (informational, not bets): 5
+- Simon Holmstrom (NYI), Washington Capitals @ New York Islanders, 1:00 PM PT, UNDER 1.5, model 51.8% vs no-vig 42.2% (+9.6 pts), DK +120, skipped: recent form does not beat no-vig
+- Aliaksei Protas (WSH), Washington Capitals @ New York Islanders, 1:00 PM PT, UNDER 1.5, model 47.1% vs no-vig 39.6% (+7.5 pts), DK +135, skipped: side not from milestone prices
+- Tom Wilson (WSH), Washington Capitals @ New York Islanders, 1:00 PM PT, OVER 1.5, model 54.6% vs no-vig 47.5% (+7.1 pts), DK -105, skipped: recent form does not beat no-vig
+- Mathew Barzal (NYI), Washington Capitals @ New York Islanders, 1:00 PM PT, UNDER 2.5, model 65.6% vs no-vig 58.6% (+6.9 pts), DK -170, skipped: recent form does not beat no-vig
+- Ryan Leonard (WSH), Washington Capitals @ New York Islanders, 1:00 PM PT, UNDER 2.5, model 52.2% vs no-vig 46.5% (+5.6 pts), DK +100, skipped: role changed (promotion: history F_3rd+PP1, today f2/pp1), under skipped
+
+NHL shots on goal, Wed Dec 30 early window pass (run 10:05–10:06 AM PT, list 20261230_1005). Paper only.
+
+Game scored (1): Washington Capitals at New York Islanders (1:00 PM PT, 174 min out at the 10:05 AM PT check). D snapshot captures/20261230/401893030_D.json, taken 9:58 AM PT (181.5 min out). No earlier pass today had scored this game. No missed games.
+
+Later today, not yet in the window: Buffalo Sabres at Florida Panthers (4:00 PM PT); Edmonton Oilers at Boston Bruins (4:30 PM PT); Seattle Kraken at Vancouver Canucks (6:30 PM PT); Toronto Maple Leafs at Los Angeles Kings (7:00 PM PT).
+
+Model freeze c3ab760178 verified (56 files). Freshness check OK: game logs through 2026-12-29. 15 lines, 30 sides: all 30 skipped, 0 On the card. Challengers 3386583f18, v5 and v6 scored all 15 lines; challenger v5 and v6 confirmed theirs were scored before puck drop.
+Tester note: the internal raw sheet retains its original status labels. The official card is picks/20261230_1005_card.txt: NONE (NO BETS). picks/20261230_1005_post.txt is empty, as in earlier passes, because it is the unchanged internal output.
+
+**Paper (not bets)**
+none
+
+Lineups:
+- Washington Capitals: DailyFaceoff older than 12 hours, last-game NHL.com fallback used (updated Dec 29, 6:53 AM PT).
+- New York Islanders: DailyFaceoff older than 12 hours, last-game NHL.com fallback used (updated Dec 29, 8:14 AM PT).
+Role changes: 1 promotion, 2 demotions, 0 mixed.
+- Demotion (overs skipped): Dylan Strome (Washington Capitals); Matthew Schaefer (New York Islanders).
+- Promotion (unders skipped): Ryan Leonard (Washington Capitals).
+- Mixed: none.
+
+Correlation: no official picks. Among the 5 of 7 or better sides, these are all Washington Capitals overs in Washington Capitals at New York Islanders and are correlated: Ilya Protas OVER 1.5, Pierre-Luc Dubois OVER 1.5, Ryan Leonard OVER 2.5.
+
+Spreadsheet: sheets/display/20261230_D_1005_picks.xlsx. The colors only work in Excel or Google Sheets.
+
+5 of 7 or better: 3 sides. 0 on the official card.
+**O1.5 majority highlight (display only)**: 2 sides
+- [O1.5 HIGHLIGHT] Pierre-Luc Dubois (Washington Capitals), Washington Capitals at New York Islanders, OVER 1.5
+- [O1.5 HIGHLIGHT] Ilya Protas (Washington Capitals), Washington Capitals at New York Islanders, OVER 1.5
+
+- [O1.5 HIGHLIGHT] Pierre-Luc Dubois (Washington Capitals), Washington Capitals at New York Islanders, OVER 1.5, 6 of 7; 7 of 12 with new tests, DK -115 [flags: MODEL_AHEAD]. Not on the card: recent form does not beat no-vig. Evidence: Pierre-Luc Dubois O1.5: agrees 6 of 7 (champion +1.0 pts; challenger +3.9 pts; TOI last 5 18.5 vs this season 16.7 (+1.8 min); last 30 incl. last season 16.9 (reference only); opponent allows +3% to F_top6+PP1; on PP1; no-vig moved 4.3 pts toward side since open); against: shrunk form -7.7 pts. New tests: with new tests: agrees 7 of 12 (new: DK game total 6.5 (open)); new against: over 1.5 hit 13 of 31 this season (42%), 2 of 10 last 10 (20%) vs no-vig 50%; shot attempts: att/60 last10 5.5 vs base 11.2 (-51%); SOG/att last10 0.50 vs base 0.54 (regression +8%); n/a: books. Extra test signals (+ agrees, - against, 0 neutral or n/a): hit rate -, books 0, rest 0, shot attempts -, game total +.
+- [O1.5 HIGHLIGHT] Ilya Protas (Washington Capitals), Washington Capitals at New York Islanders, OVER 1.5, 6 of 7; 8 of 12 with new tests, DK +130 [CLEAN]. Not on the card: edge below 5-pt floor (model +3.7 pts vs no-vig). Evidence: Ilya Protas O1.5: agrees 6 of 7 (champion +3.7 pts; challenger +5.6 pts; shrunk form +8.5 pts; TOI last 5 16.4 vs this season 13.4 (+3.0 min); last 30 incl. last season 13.8 (reference only); opponent allows +3% to F_top6+PP1; on PP1); against: no-vig moved 3.7 pts away from side since open. New tests: with new tests: agrees 8 of 12 (new: shot attempts: att/60 last10 14.0 vs base 8.0 (+74%); SOG/att last10 0.57 vs base 0.58 (regression +2%); DK game total 6.5 (open)); n/a: books. Extra test signals (+ agrees, - against, 0 neutral or n/a): hit rate 0, books 0, rest 0, shot attempts +, game total +.
+- Ryan Leonard (Washington Capitals), Washington Capitals at New York Islanders, OVER 2.5, 5 of 7; 7 of 12 with new tests, DK -135 [flags: O25(F)]. Not on the card: model not above no-vig. Evidence: Ryan Leonard O2.5: agrees 5 of 7 (shrunk form +3.3 pts; TOI last 5 15.9 vs this season 14.7 (+1.2 min); last 30 incl. last season 14.9 (reference only); opponent allows +3% to F_3rd+PP1; on PP1; no-vig moved 1.0 pts toward side since open); against: champion -5.6 pts; challenger -6.8 pts. New tests: with new tests: agrees 7 of 12 (new: shot attempts: att/60 last10 24.4 vs base 18.7 (+30%); SOG/att last10 0.43 vs base 0.50 (regression +18%); DK game total 6.5 (open)); n/a: books. Extra test signals (+ agrees, - against, 0 neutral or n/a): hit rate 0, books 0, rest 0, shot attempts +, game total +.
+
+Count check: 3 sheet rows at 5+ of 7 = 3 listed.
+Flags are display-only and tracked forward from Dec 7; they never change the card.
+
+Pass scores (5 of 7 or better):
+- Pierre-Luc Dubois (Washington Capitals), Washington Capitals at New York Islanders, OVER 1.5: 6 of 7.
+- Ilya Protas (Washington Capitals), Washington Capitals at New York Islanders, OVER 1.5: 6 of 7.
+- Ryan Leonard (Washington Capitals), Washington Capitals at New York Islanders, OVER 2.5: 5 of 7.
+
+Blended probability (25/75 audit blend, reference only, not bets)
+- Ilya Protas (WSH) OVER 1.5, Washington Capitals at New York Islanders, 6 of 7, DK +130: blended 41.9% vs DK no-vig 40.6% (+1.3 pts); model 44.3%
+- Pierre-Luc Dubois (WSH) OVER 1.5, Washington Capitals at New York Islanders, 6 of 7, DK -115: blended 49.9% vs DK no-vig 49.5% (+0.4 pts); model 50.5%
+- Ryan Leonard (WSH) OVER 2.5, Washington Capitals at New York Islanders, 5 of 7, DK -135: blended 51.3% vs DK no-vig 53.5% (-2.1 pts); model 47.8%
+
+Game totals (reference only, not bets):
+- WSH @ NYI: DK 5.5 (O -130 / U +110; open O +102 / U -122, open total 6.5, moved toward Under (total 6.5 -> 5.5)) [snapshot 9:58 AM PT, 181.5 min to puck drop]
+DK = DraftKings total via ESPN (market reference; Novig game totals are not captured). Display only, never changes the card.
+
+[Novig price list omitted from public export]
+
+Puck line (paper): no side cleared the rule
+
+Total saves (paper, pregame): no side locked. The pregame saves scorer wrote nothing because goalie stats are stale (through 2026-12-27; needs 2026-12-28 or later).
+
+Files: picks/20261230_D_1005.csv, picks/20261230_D_1005_GATE.csv, sheets/display/20261230_D_1005_picks.xlsx, picks/20261230_1005_card.txt, picks/20261230_1005_paper_unders.txt, picks/20261230_1005_paper_puck.txt, picks/20261230_1005_post.txt, picks/20261230_1005_majority_flags.txt, picks/20261230_1005_leans.txt, picks/20261230_1005_blend.txt, picks/20261230_1005_totals.txt, picks/20261230_1005_novig.txt, picks/20261230_1005_room.txt.
+
+Paper only.

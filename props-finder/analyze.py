@@ -55,7 +55,10 @@ def load_readonly(first, last):
 # ---------------------------------------------------------------- candidates
 def cands_from_raw(rawdir, books):
     events = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(rawdir, "*.json")))]
-    allow = set(books.split(","))
+    events = F._bd.filter_events(events)
+    allow = set(F.active_books(books).split(",")) if F.active_books(books) else set()
+    if books and not allow:
+        sys.exit("No active book remains in --books.")
     pick = []; rows = F.analyze(events, allow, pick=pick)
     c = [dict(r, source="ev_best_price") for r in rows if r["ev_pct"] > 0]
     c += [dict(r, source="prizepicks_leg") for r in pick if r["fair_prob"] > 0.542 and r["book"] == "prizepicks"]

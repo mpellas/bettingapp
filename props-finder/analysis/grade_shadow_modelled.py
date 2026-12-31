@@ -380,6 +380,28 @@ def void_or_zero(meta: dict, team: str, player: str, event_id: str):
     return pl, "ESPN gamelog"
 
 
+def _snap_void(slate_date, market, player, team):
+    """Snap-count void reason (2026-12-31) or None. Week from the slate date via the nflverse schedule."""
+    try:
+        import sys as _sys
+        _sys.path.insert(0, "/workspace/nfl-props/sidecars/grading_fixes")
+        import snap_participation as _sp
+        import pandas as _pd
+        sch = _pd.read_parquet("/workspace/nfl-props/data/cache/schedules.parquet")
+        sch = sch[sch["season"] == 2026]
+        t = ABMAP.get(team, team)
+        dt = _pd.Timestamp(slate_date)
+        g = _pd.to_datetime(sch["gameday"])
+        c = sch[(g >= dt - _pd.Timedelta(days=1)) & (g <= dt + _pd.Timedelta(days=1)) & ((sch["home_team"] == t) | (sch["away_team"] == t))]
+        if not len(c):
+            return None
+        mk = "rec_yds" if market == "reception_yds" else market
+        return _sp.offensive_prop_void_reason(int(c["week"].iloc[0]), mk, player_name=player, name=player, team=t)
+    except Exception as e:
+        print(f"WARN snap participation check {player}: {e}", file=sys.stderr)
+        return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--analysis-root", default="/workspace/props-finder/analysis")
@@ -514,6 +536,13 @@ def main():
                         res = "push"
                     else:
                         res = "win" if (act > line) == (r["side"] == "Over") else "loss"
+                if res in ("win", "loss", "push"):
+                    # 2026-12-31 snap-count participation check (user approved Dec 31, 2026; paper only): void an offensive
+                    # prop only when nflverse snap counts show 0 offensive, defensive and special-teams snaps.
+                    # nfl-props/sidecars/grading_fixes/snap_participation.py
+                    _vr = _snap_void(slate, r["market"], r["player"], r["team"])
+                    if _vr:
+                        res, act = "void", ""
                 u = {"win": payout(pr), "loss": -1.0}.get(res, 0.0)
                 mp = float(r["model_p"])
                 rec = dict(

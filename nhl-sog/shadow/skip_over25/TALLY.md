@@ -1,15 +1,15 @@
 # Paper shadow: majority list minus OVER 2.5 sides
 
 Paper only, forward from 20261130. Majority list = 4+ of 7 on the window sheets, deduped to the earliest pass, price = posted Fliff price when captured else DK list price (same as majority/grade_majority.py). Graded from free NHL.com boxscores. Built by /workspace/nhl-sog/challenger_v3/forward_v3.py; not a rule change; goal ~100 graded sides.
-Updated 2026-12-26 23:37 PT.
+Updated 2026-12-30 23:41 PT.
 
 ## Running tally (same dates, all three lists)
 
 | list                         |   graded | W-L     |   units |   in_band_graded | in_band_W-L   |   in_band_units |   void |   pending |
 |:-----------------------------|---------:|:--------|--------:|-----------------:|:--------------|----------------:|-------:|----------:|
-| majority (baseline, 4+ of 7) |     1239 | 656-583 |  -61.8  |              846 | 407-439       |          -60.69 |      4 |         0 |
-| skip_over25                  |      992 | 535-457 |  -51.84 |              626 | 303-323       |          -50.17 |      4 |         0 |
-| skip_home_under              |      916 | 488-428 |  -37.74 |              633 | 302-331       |          -47.81 |      4 |         0 |
+| majority (baseline, 4+ of 7) |     1489 | 797-692 |  -60.21 |             1013 | 493-520       |          -62.36 |      5 |         0 |
+| skip_over25                  |     1196 | 651-545 |  -53.8  |              753 | 368-385       |          -54.99 |      5 |         0 |
+| skip_home_under              |     1107 | 596-511 |  -36.31 |              758 | 366-392       |          -49.37 |      5 |         0 |
 
 ## By day
 
@@ -39,3 +39,7 @@ Updated 2026-12-26 23:37 PT.
 | 20261221 |   9 |  15 |   -9.61 |      -39.64 |
 | 20261222 |  39 |  37 |   -7.74 |      -47.38 |
 | 20261226 |  30 |  26 |   -4.44 |      -51.82 |
+| 20261227 |  25 |  22 |   -3.5  |      -55.32 |
+| 20261228 |  21 |  13 |    2.04 |      -53.28 |
+| 20261229 |  56 |  38 |    3.51 |      -49.77 |
+| 20261230 |  14 |  15 |   -4    |      -53.77 |

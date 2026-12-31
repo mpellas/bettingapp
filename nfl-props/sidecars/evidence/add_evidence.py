@@ -15,6 +15,10 @@ import numpy as np, pandas as pd, requests
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(ROOT, 'src'))
 import nfl_evidence as E
+import importlib.util as _bd_util
+_bd_spec = _bd_util.spec_from_file_location("book_display", "/workspace/nhl-sog/ops/book_display.py")
+_bd = _bd_util.module_from_spec(_bd_spec)
+_bd_spec.loader.exec_module(_bd)
 from nflprops.snapshot import parse_items   # read-only reuse of the pinned parser
 SNAP = os.path.join(ROOT, 'data', 'snapshots'); PF = '/workspace/props-finder/analysis'
 SUM = 'https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary'
@@ -105,6 +109,10 @@ def main():
             if not fs: sys.exit(f'no live analysis CSV for {S} wk{W} in {PF}; use --analysis <path> or --dlines')
             path = fs[-1]
         A, src = pd.read_csv(path, dtype={'player_id': str}), os.path.basename(path); base = os.path.splitext(path)[0]
+    if _bd.paused() and 'book' in A:
+        A = A[~A.book.astype(str).str.lower().eq('fliff')].copy()
+        if 'source' in A:
+            A['source'] = A['source'].replace({'DK/Fliff': 'DK'})
     out = a.out or base + '_evidence'
     os.makedirs(os.path.dirname(out), exist_ok=True)
     D = E.load(); G = D['games'].set_index('game_id')

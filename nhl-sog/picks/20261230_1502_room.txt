@@ -1,0 +1,73 @@
+NHL shots pass started 3:02 PM PT.
+
+Hold about 10 minutes for the testers' cross-check before betting.
+
+**Official card**
+- VAN +1.5 puck line, Seattle Kraken at Vancouver Canucks, 6:30 PM PT, model edge +6.2 pts, market 69%
+
+Champion leans (informational, not bets): 5
+- Liam Ohgren (VAN), Seattle Kraken @ Vancouver Canucks, 6:30 PM PT, UNDER 2.5, model 68.6% vs no-vig 57.8% (+10.8 pts), DK -165, not on card: only 3 of 7 agreed; SOG unders are paper only (model +10.8 pts vs no-vig; recent +8.7 pts)
+- Linus Karlsson (VAN), Seattle Kraken @ Vancouver Canucks, 6:30 PM PT, UNDER 1.5, model 51.7% vs no-vig 41.4% (+10.4 pts), DK +125, skipped: role changed (promotion: history F_3rd, today f2/pp2), under skipped
+- Ty Mueller (VAN), Seattle Kraken @ Vancouver Canucks, 6:30 PM PT, UNDER 1.5, model 71.9% vs no-vig 63.3% (+8.6 pts), DK -210, not on card: only 4 of 7 agreed; SOG unders are paper only (model +8.6 pts vs no-vig; recent +3.8 pts)
+- Marco Rossi (VAN), Seattle Kraken @ Vancouver Canucks, 6:30 PM PT, UNDER 1.5, model 51.3% vs no-vig 44.2% (+7.1 pts), DK +110, skipped: side not from milestone prices
+- Mackie Samoskevich (SEA), Seattle Kraken @ Vancouver Canucks, 6:30 PM PT, UNDER 1.5, model 53.2% vs no-vig 46.5% (+6.7 pts), DK +100, skipped: side not from milestone prices
+
+NHL shots on goal, Wed Dec 30 window pass (run 3:02–3:03 PM PT, list 20261230_1502). Paper only.
+
+Game scored (1): Seattle Kraken at Vancouver Canucks (6:30 PM PT, 207 min out at the 3:02 PM PT check). D snapshot captures/20261231/401893033_D.json, taken 3:00 PM PT (209.9 min out). No earlier pass today had scored this game. No missed games. Washington Capitals at New York Islanders was already scored by the 10:05 AM PT pass, Buffalo Sabres at Florida Panthers by the 12:35 PM PT pass and Edmonton Oilers at Boston Bruins by the 1:06 PM PT pass; none was rescored.
+
+Later today, not yet in the window: Toronto Maple Leafs at Los Angeles Kings (7:00 PM PT).
+
+Model freeze c3ab760178 verified (56 files). Freshness check OK: game logs through 2026-12-29. 16 lines, 32 sides: 0 SOG sides on the card, 2 other sides cleared the remaining gates but agreed on only 3 of 7 and 4 of 7, 30 skipped. Challengers 3386583f18, v5 and v6 scored all 16 lines; challenger v5 and v6 confirmed theirs were scored before puck drop.
+Tester note: the internal raw sheet retains its original status labels. The official card is picks/20261230_1502_card.txt, shown exactly above. picks/20261230_1502_post.txt is empty, as in earlier passes, because the original builder output remains internal.
+
+**Paper (not bets)**
+none
+
+Lineups:
+- Seattle Kraken: last-game lineup (2026-12-29), per the capture; Seattle is on a back-to-back. DailyFaceoff was updated Dec 30, 7:09 AM PT.
+- Vancouver Canucks: DailyFaceoff fresh (updated Dec 30, 10:04 AM PT).
+Role changes: 1 promotion, 0 demotions, 0 mixed.
+- Demotion (overs skipped): none.
+- Promotion (unders skipped): Linus Karlsson (Vancouver Canucks).
+- Mixed: none.
+
+Correlation: one official pick, VAN +1.5 puck line in Seattle Kraken at Vancouver Canucks. The two 5 of 7 or better sides, Filip Hronek and Jordan Eberle OVER 1.5 (neither on the card), are on opposing teams in the same game as the official puck line pick.
+
+Spreadsheet: sheets/display/20261230_D_1502_picks.xlsx. The colors only work in Excel or Google Sheets.
+
+**5 of 7 or better**: 2 sides. 0 on the official card.
+**O1.5 majority highlight (display only)**: 2 sides
+- [O1.5 HIGHLIGHT] Filip Hronek (Vancouver Canucks), Seattle Kraken at Vancouver Canucks, OVER 1.5
+- [O1.5 HIGHLIGHT] Jordan Eberle (Seattle Kraken), Seattle Kraken at Vancouver Canucks, OVER 1.5
+
+- [O1.5 HIGHLIGHT] Filip Hronek (Vancouver Canucks), Seattle Kraken at Vancouver Canucks, OVER 1.5, 5 of 7; 7 of 12 with new tests, DK -135 [flags: MODEL_AHEAD]. Not on the card: side not from milestone prices. Evidence: Filip Hronek O1.5: agrees 5 of 7 (champion +0.8 pts; challenger +1.2 pts; TOI last 5 28.4 vs this season 27.3 (+1.2 min); last 30 incl. last season 27.9 (reference only); opponent allows +8% to D+PP1; on PP1); against: shrunk form -11.0 pts; no-vig moved 1.9 pts away from side since open. New tests: agrees 7 of 12 (new: rest: opponent on a back-to-back, his team rested; DK game total 6.5 (open)); new against: over 1.5 hit 15 of 41 this season (37%), 4 of 10 last 10 (40%) vs no-vig 53%; n/a: books. Extra test signals (+ agrees, - against, 0 neutral or n/a): hit rate -, books 0, rest +, shot attempts 0, game total +.
+- [O1.5 HIGHLIGHT] Jordan Eberle (Seattle Kraken), Seattle Kraken at Vancouver Canucks, OVER 1.5, 5 of 7; 6 of 12 with new tests, DK -150 [flags: HOT]. Not on the card: edge below 5-pt floor (model +2.7 pts vs no-vig). Evidence: Jordan Eberle O1.5: agrees 5 of 7 (champion +2.7 pts; shrunk form +3.9 pts; opponent allows +5% to F_top6+PP1; on PP1; no-vig moved 16.9 pts toward side since open); nothing against. New tests: agrees 6 of 12 (new: DK game total 6.5 (open)); new against: rest: his team on a back-to-back, opponent rested; shot attempts: att/60 last10 10.4 vs base 12.4 (-16%); SOG/att last10 0.67 vs base 0.54 (regression -19%); n/a: books. Extra test signals (+ agrees, - against, 0 neutral or n/a): hit rate 0, books 0, rest -, shot attempts -, game total +.
+
+Count check: 2 sheet rows at 5+ of 7 = 2 listed.
+Flags are display-only and tracked forward from Dec 7; they never change the card.
+
+Pass scores (5 of 7 or better):
+- Filip Hronek (Vancouver Canucks), Seattle Kraken at Vancouver Canucks, OVER 1.5: 5 of 7.
+- Jordan Eberle (Seattle Kraken), Seattle Kraken at Vancouver Canucks, OVER 1.5: 5 of 7.
+
+Blended probability (25/75 audit blend, reference only, not bets)
+- Filip Hronek (VAN) OVER 1.5, Seattle Kraken at Vancouver Canucks, 5 of 7, DK -135: blended 54.3% vs DK no-vig 53.5% (+0.8 pts); model 54.2%
+- Jordan Eberle (SEA) OVER 1.5, Seattle Kraken at Vancouver Canucks, 5 of 7, DK -150: blended 56.1% vs DK no-vig 55.8% (+0.4 pts); model 58.5%
+
+Game totals (reference only, not bets):
+- SEA @ VAN: DK 6.5 (O -115 / U -105; open O -105 / U -115, moved toward Over) [snapshot 3:00 PM PT, 209.9 min to puck drop]
+DK = DraftKings total via ESPN (market reference; Novig game totals are not captured). Display only, never changes the card.
+
+[Novig price list omitted from public export]
+
+Puck line (paper):
+- VAN +1.5, Seattle Kraken at Vancouver Canucks, 6:30 PM PT, model edge +6.2 pts: on the card (tracked in shadow/card_puck_edge_only/forward.csv)
+
+Total saves (paper, pregame):
+- Leevi Merilainen (VAN), Seattle Kraken at Vancouver Canucks, UNDER 22.5 saves, DK -115, model saves, starter confirmed
+- Leevi Merilainen (VAN), Seattle Kraken at Vancouver Canucks, UNDER 22.5 saves, DK -115, model saves_bc, starter confirmed
+
+Files: picks/20261230_D_1502.csv, picks/20261230_D_1502_GATE.csv, sheets/display/20261230_D_1502_picks.xlsx, picks/20261230_1502_card.txt, picks/20261230_1502_paper_unders.txt, picks/20261230_1502_paper_puck.txt, picks/20261230_1502_post.txt, picks/20261230_1502_majority_flags.txt, picks/20261230_1502_leans.txt, picks/20261230_1502_blend.txt, picks/20261230_1502_totals.txt, picks/20261230_1502_novig.txt, picks/20261230_1502_room.txt.
+
+Paper only.

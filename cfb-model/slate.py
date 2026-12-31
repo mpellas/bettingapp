@@ -5,6 +5,10 @@ Usage: python3 slate.py --reuse /workspace/cfb/oddsapi_X.json   (0 credits)
        add --refresh to re-pull CFBD games for current season first (CFBD, not Odds API)."""
 import sys, os, json, csv, datetime as dt, urllib.request
 from model import *
+import importlib.util as _bd_util
+_bd_spec = _bd_util.spec_from_file_location("book_display", "/workspace/nhl-sog/ops/book_display.py")
+_bd = _bd_util.module_from_spec(_bd_spec)
+_bd_spec.loader.exec_module(_bd)
 NOW = dt.datetime.now(dt.timezone.utc); Y = NOW.year
 def cfbd(path):
     rq = urllib.request.Request('https://api.collegefootballdata.com' + path, headers={'Authorization': 'Bearer ' + os.environ['CFBD_API_KEY']})
@@ -12,7 +16,7 @@ def cfbd(path):
 if '--refresh' in sys.argv:
     json.dump(cfbd(f'/games?year={Y}&seasonType=both'), open(f'{D}/games_{Y}.json', 'w'))
 if '--live' in sys.argv:
-    url = f"https://api.the-odds-api.com/v4/sports/americanfootball_ncaaf/odds?apiKey={os.environ['ODDS_API_KEY']}&regions=us&markets=spreads,totals&bookmakers=draftkings,fliff&oddsFormat=american"
+    url = f"https://api.the-odds-api.com/v4/sports/americanfootball_ncaaf/odds?apiKey={os.environ['ODDS_API_KEY']}&regions=us&markets=spreads,totals&bookmakers={('draftkings' if _bd.paused() else 'draftkings,fliff')}&oddsFormat=american"
     r = urllib.request.urlopen(url, timeout=60); odds = json.load(r)
     rem = r.headers.get('x-requests-remaining'); used = r.headers.get('x-requests-last')
     os.makedirs(f'{D}/odds', exist_ok=True); fn = f"{D}/odds/oddsapi_{NOW.astimezone().strftime('%Y%m%d_%H%M')}.json"
@@ -43,7 +47,7 @@ for o in odds:
     lv = sorted([level(g['homeConference'], g['homeClassification'], g['homeTeam']), level(g['awayConference'], g['awayClassification'], g['awayTeam'])])
     lvl = 'P4' if lv == ['P4', 'P4'] else ('G5' if set(lv) <= {'P4', 'G5'} else '/'.join(lv)); thr = 3 if lvl == 'P4' else 5
     ng = min(m['n'].get(g['homeTeam'], 0), m['n'].get(g['awayTeam'], 0))
-    for b in o.get('bookmakers', []):
+    for b in _bd.filter_events([o])[0].get('bookmakers', []):
         for mk in b['markets']:
             for oc in mk['outcomes']:
                 if mk['key'] == 'spreads':

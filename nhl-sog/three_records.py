@@ -34,6 +34,11 @@ def shots(date, name):
     if not nid and len(hits) > 1: print(f'WARN ambiguous name {name} {date}', file=sys.stderr)
     return hits[0] if hits else (None, False, None)
 def dec(a): return 1 + (a / 100 if a > 0 else 100 / -a)
+import importlib.util as _bd_util
+_bd_spec = _bd_util.spec_from_file_location("book_display", "/workspace/nhl-sog/ops/book_display.py")
+_bd = _bd_util.module_from_spec(_bd_spec)
+_bd_spec.loader.exec_module(_bd)
+
 def posts(dates):
     fs = sorted(glob.glob('picks/2026????_post.txt') + glob.glob('picks/2026????_????_post.txt'))
     return [f for f in fs if os.path.basename(f)[:8] in dates] if dates else fs
@@ -42,7 +47,7 @@ def build(dates):
     R = []
     for pf in posts(dates):
         b = os.path.basename(pf); date = b[:8]; lst = b[:13] if b[8] == '_' and b[9:13].isdigit() else date + '_post'
-        for ln in open(pf):
+        for ln in open(_bd.tracking_post(pf)):
             m = PAT.match(ln)
             if not m: continue
             pl, side, line, dk = m.group(1), m.group(2), float(m.group(3)), int(m.group(4))

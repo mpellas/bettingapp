@@ -67,3 +67,9 @@ A helper at `.export-meta/redact_on_export.py` (gitignored export scaffolding, n
   reference each, preserving their original published content and checksums.
 - The historical redaction notes above describe earlier exports; some of the
   files they mention are not part of this slim export.
+
+## 2026-12-31 sync
+
+- Removed embedded Novig price-list sections from newly exported NHL room posts, using the same replacements as before.
+- Kept existing redactions in copied notes and kept assistant-product references out of newly copied documentation and comments.
+- Left out newly collected gameday-tweet web pages that the credential scan flagged.

@@ -15,7 +15,9 @@ PP_LEGS_ARG = sys.argv[3] if len(sys.argv) >= 4 else os.environ.get('PICKEM_LEGS
 PP_QUAL_ARG = sys.argv[4] if len(sys.argv) >= 5 else os.environ.get('PICKEM_QUAL_CSV')
 # find.py defines SHARP = {"pinnacle": 3} only; FanDuel and Circa added per the room decision (Circa is not in this pull)
 SHARPS = {'pinnacle', 'fanduel'}
-BET = {'draftkings', 'fliff'}; MK = {'player_pass_yds': 'pass_yds', 'player_rush_yds': 'rush_yds', 'player_reception_yds': 'reception_yds'}
+BET = {'draftkings', 'fliff'}
+if F._bd.paused(): BET = {'draftkings'}
+MK = {'player_pass_yds': 'pass_yds', 'player_rush_yds': 'rush_yds', 'player_reception_yds': 'reception_yds'}
 NICK = {'joshua': 'josh', 'jacob': 'jake', 'matthew': 'matt', 'michael': 'mike', 'christopher': 'chris', 'william': 'will',
         'robert': 'rob', 'kenneth': 'ken', 'nicholas': 'nick', 'daniel': 'dan', 'gabriel': 'gabe', 'cameron': 'cam', 'joseph': 'joe'}
 def norm_name(n):
@@ -57,7 +59,7 @@ def model_p(nk, mk, line, side):
             return (p if ok else 0.0), r.team, True
     p = p_over if side == 'Over' else 1.0 - p_over
     return p, r.team, True
-events = [json.load(open(f)) for f in sorted(glob.glob(RAW + '/*.json'))]
+events = F._bd.filter_events([json.load(open(f)) for f in sorted(glob.glob(RAW + '/*.json'))])
 props, dfs, gm = {}, {}, {}
 for ev in events:
     gm[ev['id']] = f"{ev['away_team']} @ {ev['home_team']}"
@@ -84,7 +86,7 @@ for k in props:
         c = [(b, s[side]) for b, s in two.items() if b in BET]
         if not c: continue
         b, pr = max(c, key=lambda x: F.dec(x[1])); fp = fo if side == 'Over' else 1 - fo
-        out.append(dict(src='DK/Fliff', key=k, side=side, book=b, price=pr, fp=fp, ev=(fp * F.dec(pr) - 1) * 100, n=len(two), sh=sh, need=.55, bar='ev>=2'))
+        out.append(dict(src=('DK' if F._bd.paused() else 'DK/Fliff'), key=k, side=side, book=b, price=pr, fp=fp, ev=(fp * F.dec(pr) - 1) * 100, n=len(two), sh=sh, need=.55, bar='ev>=2'))
 def _find_pickem(prefix, explicit_path):
     if explicit_path:
         return explicit_path

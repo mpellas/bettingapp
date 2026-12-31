@@ -4,9 +4,9 @@
  "home": "Vancouver Canucks",
  "away": "Los Angeles Kings",
  "start_utc": "2026-12-29T02:30Z",
- "captured_utc": "2026-12-28T23:32:10.796363+00:00",
+ "captured_utc": "2026-12-28T23:56:26.434919+00:00",
  "tag": "D",
- "minutes_to_start": 177.8,
+ "minutes_to_start": 153.6,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
   {
@@ -53,13 +53,13 @@
    "player": "Adrian Kempe",
    "nhl_id": 8477960,
    "line": 2.5,
-   "over": "-150",
-   "under": "+110",
+   "over": "-145",
+   "under": "+105",
    "over_open": "-130",
    "under_open": "-105",
-   "nv_over": 0.5575,
-   "side_method": "milestone",
-   "order_matches": true
+   "nv_over": 0.5482,
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "3891952",
@@ -216,8 +216,8 @@
    "over_open": "-120",
    "under_open": "-115",
    "nv_over": 0.5306,
-   "side_method": "milestone",
-   "order_matches": true
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "4341584",
@@ -307,7 +307,7 @@
    "nhl_id": 8477960,
    "line": "2.5",
    "target": 2.5,
-   "american": "-150",
+   "american": "-145",
    "american_open": "-130",
    "lastUpdated": "2026-12-28T17:11Z"
   },
@@ -318,7 +318,7 @@
    "nhl_id": 8477960,
    "line": "2.5",
    "target": 2.5,
-   "american": "+110",
+   "american": "+105",
    "american_open": "-105",
    "lastUpdated": "2026-12-28T17:11Z"
   },
@@ -1066,7 +1066,7 @@
    "nhl_id": 8481024,
    "line": "3+",
    "target": 3.0,
-   "american": "+200",
+   "american": "+195",
    "american_open": "-135",
    "lastUpdated": "2026-12-28T13:10Z"
   },
@@ -1077,7 +1077,7 @@
    "nhl_id": 8481024,
    "line": "4+",
    "target": 4.0,
-   "american": "+475",
+   "american": "+500",
    "american_open": "-135",
    "lastUpdated": "2026-12-28T13:10Z"
   },
@@ -1517,7 +1517,7 @@
    "nhl_id": 8476341,
    "line": "20+",
    "target": 20.0,
-   "american": "-235",
+   "american": "-230",
    "american_open": "+110",
    "lastUpdated": "2026-12-28T22:49Z"
   },
@@ -1528,7 +1528,7 @@
    "nhl_id": 8476341,
    "line": "22+",
    "target": 22.0,
-   "american": "-130",
+   "american": "-135",
    "american_open": "+110",
    "lastUpdated": "2026-12-28T22:49Z"
   },
@@ -1550,7 +1550,7 @@
    "nhl_id": 8476341,
    "line": "26+",
    "target": 26.0,
-   "american": "+220",
+   "american": "+215",
    "american_open": "+110",
    "lastUpdated": "2026-12-28T22:49Z"
   },
@@ -1561,7 +1561,7 @@
    "nhl_id": 8476341,
    "line": "28+",
    "target": 28.0,
-   "american": "+370",
+   "american": "+350",
    "american_open": "+110",
    "lastUpdated": "2026-12-28T22:49Z"
   },
@@ -1583,7 +1583,7 @@
    "nhl_id": 8476341,
    "line": "32+",
    "target": 32.0,
-   "american": "+950",
+   "american": "+1000",
    "american_open": "+110",
    "lastUpdated": "2026-12-28T22:49Z"
   },

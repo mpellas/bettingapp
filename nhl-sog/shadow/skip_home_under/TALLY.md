@@ -1,15 +1,15 @@
 # Paper shadow: majority list minus UNDER sides of home-team players (all lines)
 
 Paper only, forward from 20261130. Majority list = 4+ of 7 on the window sheets, deduped to the earliest pass, price = posted Fliff price when captured else DK list price (same as majority/grade_majority.py). Graded from free NHL.com boxscores. Built by /workspace/nhl-sog/challenger_v3/forward_v3.py; not a rule change; goal ~100 graded sides.
-Updated 2026-12-26 23:37 PT.
+Updated 2026-12-30 23:41 PT.
 
 ## Running tally (same dates, all three lists)
 
 | list                         |   graded | W-L     |   units |   in_band_graded | in_band_W-L   |   in_band_units |   void |   pending |
 |:-----------------------------|---------:|:--------|--------:|-----------------:|:--------------|----------------:|-------:|----------:|
-| majority (baseline, 4+ of 7) |     1239 | 656-583 |  -61.8  |              846 | 407-439       |          -60.69 |      4 |         0 |
-| skip_over25                  |      992 | 535-457 |  -51.84 |              626 | 303-323       |          -50.17 |      4 |         0 |
-| skip_home_under              |      916 | 488-428 |  -37.74 |              633 | 302-331       |          -47.81 |      4 |         0 |
+| majority (baseline, 4+ of 7) |     1489 | 797-692 |  -60.21 |             1013 | 493-520       |          -62.36 |      5 |         0 |
+| skip_over25                  |     1196 | 651-545 |  -53.8  |              753 | 368-385       |          -54.99 |      5 |         0 |
+| skip_home_under              |     1107 | 596-511 |  -36.31 |              758 | 366-392       |          -49.37 |      5 |         0 |
 
 ## By day
 
@@ -39,3 +39,7 @@ Updated 2026-12-26 23:37 PT.
 | 20261221 |  10 |  13 |   -5.43 |      -33.89 |
 | 20261222 |  37 |  34 |   -3.18 |      -37.07 |
 | 20261226 |  35 |  28 |   -0.66 |      -37.73 |
+| 20261227 |  22 |  19 |   -2.18 |      -39.91 |
+| 20261228 |  26 |  18 |    3.49 |      -36.42 |
+| 20261229 |  42 |  34 |   -2.32 |      -38.74 |
+| 20261230 |  18 |  12 |    2.44 |      -36.3  |

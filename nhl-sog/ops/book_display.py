@@ -244,10 +244,110 @@ def remove_price_band_display(text):
         out.append(s + nl)
     return "".join(out)
 
-def clean_text(text):
+# 2026-12-29 (user: "Drop the dk no vig test" / "Yes turn it on"): the DraftKings blended-EV list is no longer a gate.
+# The official card comes from picks/<list_id>_card.txt (ops/select_card.py). Display only: removes the old
+# "Not listed" / "not on the DraftKings list" / "no positive blended EV at DraftKings" wording and shows the real reason;
+# sides on the card show "On the card". Never edits picks/<list_id>_post.txt or the sheets by itself.
+_CARD_CACHE = {}
+
+def _card_sides(list_id):
+    """{(player, SIDE, line)} on the card, or None if no card file."""
+    if not list_id:
+        return None
+    if list_id in _CARD_CACHE:
+        return _CARD_CACHE[list_id]
+    p = os.path.join(ROOT, "picks", f"{list_id}_card.txt")
+    res = None
+    if os.path.exists(p):
+        res = set()
+        for ln in open(p):
+            m = re.match(r"^- (.+?) \([^)]*\), (.+?), (?:\d{1,2}:\d\d [AP]M PT|start time n/a|[^,]+), (OVER|UNDER) ([\d.]+), agrees (\d+) of 7", ln.strip())
+            if m:
+                res.add((m.group(1).strip(), m.group(3), float(m.group(4))))
+    if res is not None and _card_is_error(p):
+        res = None
+    _CARD_CACHE[list_id] = res
+    return res
+
+def _card_is_error(p):
+    try:
+        with open(p) as f:
+            return f.read().lstrip().upper().startswith("ERROR")
+    except Exception:
+        return False
+
+def _list_id_from_name(path):
+    if not path:
+        return None
+    b = os.path.basename(str(path))
+    m = re.match(r"(?:finalcall_draft_)?(\d{8})(?:_D)?_(\d{4})", b)
+    if m:
+        return f"{m.group(1)}_{m.group(2)}"
+    return None
+
+def _side_on_line(line):
+    m = re.search(r"\b(OVER|UNDER)\s+([\d.]+)", line)
+    pm = re.search(r"^(?:[-*•]\s*)?(?:\[[^\]]*\]\s*)?([^,()\[\]]+?)\s+\(", line.strip())
+    if not pm:
+        pm = re.search(r"^(?:[-*•]\s*)?(?:\[[^\]]*\]\s*)?(.+?)\s+(?:OVER|UNDER)\s+[\d.]+", line.strip())
+    if not m or not pm:
+        return None
+    return (pm.group(1).strip(), m.group(1), float(m.group(2)))
+
+def _agrees_on_line(line):
+    m = re.search(r"\b(\d) of 7\b", line)
+    return int(m.group(1)) if m else None
+
+def drop_dk_list_wording(text, list_id=None):
+    if not text or not re.search(r"not listed|draftkings list|draftkings-listable|positive blended EV at DraftKings|not a DraftKings bet", text, re.I):
+        return text
+    card = _card_sides(list_id)
+    out = []
+    for line in text.splitlines(keepends=True):
+        s = line
+        side = _side_on_line(s)
+        on_card = card is not None and side is not None and side in card
+        n = _agrees_on_line(s)
+        # summary counts
+        s = re.sub(r"(\d+) Not listed, \d+ DraftKings-listable", r"\1 cleared the other gates", s)
+        if card:
+            s = re.sub(r"^(\s*)DraftKings list: none\.\s*Official card: none\.", lambda m: m.group(1) + f"Official card: {len(card)} side{"s" if len(card) != 1 else ""} (picks/{list_id}_card.txt).", s)
+        else:
+            s = re.sub(r"^(\s*)DraftKings list: none\.\s*Official card: none\.", r"\1Official card: none.", s)
+        s = re.sub(r"^(\s*)DraftKings list:\s*", r"\1Official card: ", s)
+        s = re.sub(r"^(\s*)Not listed: (\d+) sides?, none on the official card\.",
+                   lambda m: f"{m.group(1)}Cleared every other gate: {m.group(2)} side{'s' if m.group(2) != '1' else ''} (see each line for the card or the reason).", s)
+        # per-side reasons
+        if on_card:
+            s = re.sub(r"Not listed:\s*", "On the card: ", s)
+            s = re.sub(r"not on card: not on the DraftKings list\s*\(([^)]*)\)", r"On the card (\1)", s, flags=re.I)
+            s = re.sub(r"Not on the card: not on the DraftKings list\s*\(([^)]*)\)", r"On the card (\1)", s, flags=re.I)
+            s = re.sub(r"not on card: not on the DraftKings list", "On the card", s, flags=re.I)
+            s = re.sub(r"Not on the card: not on the DraftKings list", "On the card", s, flags=re.I)
+        else:
+            if n is not None and n < 5:
+                why = f"only {n} of 7 agree (need 5)"
+            elif card is None:
+                why = "see picks/<list_id>_card.txt for the official card"
+            else:
+                why = "not on the official card"
+            s = re.sub(r"Not listed:\s*", f"cleared the other gates, but {why}: ", s)
+            s = re.sub(r"not on card: not on the DraftKings list", f"not on card: {why}", s, flags=re.I)
+            s = re.sub(r"Not on the card: not on the DraftKings list", f"Not on the card: {why}", s, flags=re.I)
+        s = re.sub(r";\s*no positive blended EV at DraftKings", "", s, flags=re.I)
+        s = re.sub(r"no positive blended EV at DraftKings;?\s*", "", s, flags=re.I)
+        s = re.sub(r";\s*positive blended EV at DraftKings but ([^;\n]*?), not listed", r"; \1", s, flags=re.I)
+        s = re.sub(r"not on the DraftKings list", "cleared the other gates", s, flags=re.I)
+        s = re.sub(r"\bNot listed\b", "cleared the other gates", s)
+        s = re.sub(r"not a DraftKings bet", "cleared the other gates", s, flags=re.I)
+        out.append(s)
+    return "".join(out)
+
+
+def clean_text(text, list_id=None):
     if text is None:
         return text
-    return remove_price_band_display(strip_shop_at(_clean_books_text(strip_shop_at(text))))
+    return drop_dk_list_wording(remove_price_band_display(strip_shop_at(_clean_books_text(strip_shop_at(text)))), list_id)
 
 def _clean_books_text(text):
     lines = text.splitlines()
@@ -297,7 +397,7 @@ def _clean_books_text(text):
         result += "\n"
     return result
 
-def clean_post(text):
+def clean_post(text, list_id=None):
     out = []
     skip = False
     for line in text.splitlines():
@@ -306,6 +406,57 @@ def clean_post(text):
         if not skip:
             out.append(line)
     return clean_text("\n".join(out) + "\n")
+
+def add_post_market(text, post, data_path=None):
+    """2026-12-30 3:00 PM PT: display-only market probability for newly generated internal posts.
+    The archived original post remains unchanged for paper tracking."""
+    b = os.path.basename(str(post))
+    m = re.fullmatch(r"(\d{8})(?:_(\d{4}))?_post\.txt", b)
+    if not text or not text.strip() or not (m or data_path):
+        return text
+    if not data_path:
+        name = f"{m.group(1)}_D_{m.group(2)}.csv" if m.group(2) else f"{m.group(1)}_D.csv"
+        data_path = os.path.join(ROOT, "picks", name)
+    from decimal import Decimal, ROUND_HALF_UP
+    try:
+        with open(data_path, newline="") as f:
+            rows = list(csv.DictReader(f))
+    except Exception as e:
+        print(f"book_display: WARN market probabilities unavailable ({type(e).__name__})", file=sys.stderr)
+        rows = []
+    out = []
+    for raw in text.splitlines(keepends=True):
+        line = raw.rstrip("\r\n")
+        ending = raw[len(line):]
+        if line and not line[0].isspace() and ": " in line:
+            edge = re.search(r"model [+\-\u2212]?\d+(?:\.\d+)? pts vs no-vig", line)
+            if edge and not line[edge.end():].startswith(", market "):
+                head = line.split(": ", 1)[1]
+                hits = []
+                for r in rows:
+                    player = r.get("player", "")
+                    for side in ("OVER", "UNDER"):
+                        mm = re.match(re.escape(player + " " + side + " ") + r"([\d.]+)(?=\s|,|\()", head)
+                        if player and mm:
+                            try:
+                                if abs(float(mm.group(1)) - float(r["line"])) < 1e-9:
+                                    nv = Decimal(r["nv_over"])
+                                    if not nv.is_finite() or not 0 <= nv <= 1:
+                                        raise ValueError("invalid probability")
+                                    hits.append(nv if side == "OVER" else 1 - nv)
+                            except Exception:
+                                hits.append(None)
+                vals = set(hits)
+                if len(vals) == 1 and None not in vals:
+                    n = int((hits[0] * 100).quantize(Decimal("1"), rounding=ROUND_HALF_UP))
+                    market = f", market {n}%"
+                else:
+                    market = ", market n/a"
+                    print("book_display: WARN market probability missing or ambiguous for a post line", file=sys.stderr)
+                line = line[:edge.end()] + market + line[edge.end():]
+        out.append(line + ending)
+    return "".join(out)
+
 
 def atomic_text(path, text):
     d = os.path.dirname(os.path.abspath(path))
@@ -363,12 +514,33 @@ def make_display_sheet(sheet, out=None):
     cols = [c.value for c in ws[1]]
     for i, c in enumerate(cols, 1):
         ws.column_dimensions[get_column_letter(i)].width = widths.get(c, 14)
+    card = _card_sides(_list_id_from_name(sheet))
+    ci = {c: i for i, c in enumerate(cols)}
     for row in ws.iter_rows(min_row=2):
+        st = row[ci["status"]].value if "status" in ci else None
+        if st in ("Fliff check", "Not listed", "DK bet") or (
+                st == "Skipped" and "status_reason" in ci and str(row[ci["status_reason"]].value or "").startswith("passes all checks but outside top")):
+            key = None
+            try:
+                key = (str(row[ci["player"]].value).strip(), str(row[ci["side"]].value).upper(), float(row[ci["line"]].value))
+            except Exception:
+                key = None
+            try:
+                n_ag = int(row[ci["agrees_n"]].value)
+            except Exception:
+                n_ag = None
+            if card is not None and key in card:
+                row[ci["status"]].value = "On the card"
+            elif st != "Skipped":
+                row[ci["status"]].value = "Cleared other gates"
+                if "status_reason" in ci and n_ag is not None and n_ag < 5:
+                    rr = str(row[ci["status_reason"]].value or "")
+                    row[ci["status_reason"]].value = (rr + "; " if rr else "") + f"not on card: only {n_ag} of 7 agree (need 5)"
         for cell in row:
             v = cell.value
             if isinstance(v, str):
                 if re.search("fliff", v, re.I):
-                    v2 = v.replace("Fliff check", "Not listed")
+                    v2 = v.replace("Fliff check", "Cleared other gates")
                     v2 = re.sub(r"book agreement n/a \((?:no Fliff pull before the pass|bad Fliff price)\)", "book agreement n/a", v2, flags=re.I)
                     v = clean_line(v2)
                 cell.value = _strip_shop_line(v)
@@ -380,7 +552,7 @@ def make_display_sheet(sheet, out=None):
             if name in hidden or name == "(formatting note)":
                 k.delete_rows(r, 1)
             elif name == "status":
-                k.cell(r, 2).value = "'DK bet' = positive blended EV at the DraftKings price, subject to the existing gates. 'Not listed' = not a DraftKings bet. 'Skipped' = did not pass the existing gates."
+                k.cell(r, 2).value = "'On the card' = official card: 5+ of 7, model edge at least 5 pts over DK no-vig, and every other gate passed (picks/<list_id>_card.txt). 'Cleared other gates' = passed the other gates but is under 5 of 7. 'Skipped' = did not pass the existing gates."
             else:
                 for c in (1, 2):
                     v = k.cell(r, c).value
@@ -399,7 +571,7 @@ def render(sheet, post=None, out=None, gate=None, archive=False):
             a = archive_path(post)
             os.makedirs(os.path.dirname(a), exist_ok=True)
             shutil.copy2(post, a)
-            atomic_text(post, clean_post(original))
+            atomic_text(post, add_post_market(clean_post(original, _list_id_from_name(post)), post))
     return disp
 
 def build(argv):
@@ -456,8 +628,10 @@ def main():
         print("paused" if paused() else "enabled")
         return 0
     if cmd == "clean":
-        text = open(sys.argv[2]).read() if len(sys.argv) > 2 else sys.stdin.read()
-        sys.stdout.write(clean_text(text) if paused() else remove_price_band_display(strip_shop_at(text)))
+        path = sys.argv[2] if len(sys.argv) > 2 else None
+        text = open(path).read() if path else sys.stdin.read()
+        lid = _list_id_from_name(path)
+        sys.stdout.write(clean_text(text, lid) if paused() else drop_dk_list_wording(remove_price_band_display(strip_shop_at(text)), lid))
         return 0
     if cmd == "strip-band":
         text = open(sys.argv[2]).read() if len(sys.argv) > 2 else sys.stdin.read()
@@ -476,7 +650,7 @@ def main():
         os.makedirs(os.path.dirname(a), exist_ok=True)
         if not os.path.exists(a):
             shutil.copy2(post, a)
-        atomic_text(post, strip_shop_at(original))
+        atomic_text(post, add_post_market(drop_dk_list_wording(strip_shop_at(original), _list_id_from_name(post)), post))
         return 0
     if cmd == "render":
         ap = argparse.ArgumentParser()

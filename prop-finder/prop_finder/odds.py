@@ -20,6 +20,10 @@ from pathlib import Path
 import requests
 
 from .net import ROOT
+import importlib.util as _bd_util
+_bd_spec = _bd_util.spec_from_file_location("book_display", "/workspace/nhl-sog/ops/book_display.py")
+_bd = _bd_util.module_from_spec(_bd_spec)
+_bd_spec.loader.exec_module(_bd)
 
 CORE = "https://sports.core.api.espn.com/v2/sports/football/leagues/{lg}"
 LG = {"nfl": "nfl", "ncaaf": "college-football"}
@@ -181,7 +185,7 @@ def odds_api_props(league: str, games: list[dict], max_events: int = 20, regions
                 "apiKey": key, "regions": regions, "markets": ",".join(ODDS_API_MARKETS), "oddsFormat": "american"})
             remaining = r.headers.get("x-requests-remaining", remaining)
             r.raise_for_status()
-            data = r.json()
+            data = _bd.filter_events([r.json()])[0]
         except Exception as e:  # noqa: BLE001
             print(f"[odds-api] event {match['id']} failed: {_redact(e)}", file=sys.stderr)
             continue

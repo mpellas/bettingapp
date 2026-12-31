@@ -9,6 +9,11 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 FLOOR_FROM = '20261020_1513'
 PAT = re.compile(r'^Fliff check: (.+?) (OVER|UNDER) ([\d.]+) \(DK ([+-]?\d+), Fliff at ([+-]?\d+) or better\)')
 dec = lambda a: 1 + (a / 100 if a > 0 else 100 / -a)
+import importlib.util as _bd_util
+_bd_spec = _bd_util.spec_from_file_location("book_display", "/workspace/nhl-sog/ops/book_display.py")
+_bd = _bd_util.module_from_spec(_bd_spec)
+_bd_spec.loader.exec_module(_bd)
+
 def rows(dates):
     R = []
     for d in dates:
@@ -18,7 +23,7 @@ def rows(dates):
         F = pd.concat([pd.read_csv(f) for f in glob.glob(f'fliff_prices/{d}_*.csv')] or [pd.DataFrame()], ignore_index=True)
         for pf in sorted(glob.glob(f'picks/{d}_*_post.txt')):
             stamp = os.path.basename(pf)[:13]
-            for ln in open(pf):
+            for ln in open(_bd.tracking_post(pf)):
                 m = PAT.match(ln)
                 if not m: continue
                 pl, side, line, dk, shop = m.group(1), m.group(2), float(m.group(3)), int(m.group(4)), int(m.group(5))

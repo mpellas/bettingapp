@@ -61,6 +61,18 @@ else
   # 2026-12-28 (user-requested): remove shop-at display text and retain the original internally for grading.
   run clean_post 1 $PY ops/book_display.py clean-new-post "$POST"
 fi
+# 2026-12-29 (user-approved: "Drop the dk no vig test" / "Yes turn it on"): official card without the DraftKings blended-EV check.
+# Reads the sheet only; writes picks/<date>_<HHMM>_card.txt (or NONE) + picks/<date>_<HHMM>_card.csv. Never rewrites the post or sheets. Non-fatal.
+# 2026-12-30 6:39 AM PT (user: "Only overs and underdog puck lines"): score the paper puck line model for the date BEFORE card
+# selection so its underdog +1.5 picks can go on the card. Idempotent: a game's first valid evaluation is final and already
+# evaluated games are skipped, so the routine's later score_today.py call adds nothing twice. Model and rule unchanged. Non-fatal.
+run puckline_score 0 $PY models_extra/puckline/score_today.py "$DATE" || true
+# 2026-12-30: card = SOG overs passing every gate + puck line model underdog +1.5 picks for this pass's games (not repeated from an
+# earlier card today). Qualifying SOG unders go to picks/<list_id>_paper_unders.txt + shadow/card_unders_paper/forward.csv (paper).
+# Puck line picks for this pass with card status -> picks/<list_id>_paper_puck.txt.
+run select_card 0 $PY ops/select_card.py "$DATE" "$T" || true
+# Re-render the display copy (sheets/display/) so card sides show "On the card". Display copy only; the internal sheet and post are not touched. Non-fatal.
+if [ "$BOOK_PAUSED" = 1 ]; then run display_card 0 $PY ops/book_display.py render "$S" || true; fi
 # 2026-12-06 (user-approved, display only): flag tags for the majority list -> picks/<date>_<HHMM>_majority_flags.txt + majority/flags_log.csv (dates >= 20261207). Non-fatal; no pick/gate effect.
 run majority_flags 0 $PY majority/majority_flags.py "$DATE" "$T"
 # 2026-12-19 (user-requested, display only): Novig price list for the 5+ of 7 sides in band -> picks/<date>_<HHMM>_novig.txt + novig/post_log.csv. Non-fatal; no pick/gate effect.
@@ -68,7 +80,8 @@ run novig_post 0 $PY novig/novig_post.py "$DATE" "$T"
 # 2026-12-25 (user-approved, local only): decision-time Novig public quote snapshot -> novig/quotes_log.csv (gitignored). Non-fatal.
 run novig_quotes 0 $PY novig/capture_novig_quotes.py --league NHL --gamelines || true
 # 2026-12-25 (user-approved, paper only): c3ab760178+cal1 recalibration sidecar -> sidecars/cal1/forward_picks.csv. Non-fatal; never changes official picks or gates.
-run cal1_paper 0 $PY sidecars/cal1/log_cal1.py "$DATE" "$T" || true
+# 2026-12-30 3:00 PM PT: disabled; cal1 is retired and its output is ignored.
+# run cal1_paper 0 $PY sidecars/cal1/log_cal1.py "$DATE" "$T" || true
 # 2026-12-20 (user-requested, display only): blended probability reference (Dec 20 audit 25/75 calibrated-champion blend) -> picks/<date>_<HHMM>_blend.txt. Non-fatal; no pick/gate effect.
 run blend_ref 0 $PY blend_ref/blend_ref.py "$DATE" "$T" || true
 # 2026-12-21 (user-requested, display only): DK game total at decision time + move since open -> picks/<date>_<HHMM>_totals.txt + total_test/forward_totals.csv. Non-fatal; no pick/gate effect.

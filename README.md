@@ -2,6 +2,15 @@
 
 Season data added December 28, 2026: prior-season game logs and additional current-season data are now in [data/](data/README.md). See that folder for the season layout, formats, and file manifest.
 
+## 2026-12-31: changes since the last sync
+
+- The NHL card now carries shots-on-goal overs that pass every gate, plus underdog +1.5 puck lines when the model's edge is at least 5 percentage points.
+- Each card line shows the market percentage.
+- The DraftKings blended expected-value gate and the price band were removed.
+- Goalie and team statistics now fall back to NHL box scores when the usual statistics data is unavailable.
+- Two pre-registered paper tests start on January 5, 2027: nhl-sog/pick_rule_test/ and nhl-sog/sidecars/cal2/.
+- Code, grading records, game logs, captures, and snapshots were refreshed. Capture and other runtime log files are no longer tracked; see [EXCLUDED.md](EXCLUDED.md).
+
 This public repository starts with a fresh, single-commit history. It contains
 the code, documentation, frozen models and pins, NHL results and paper-test
 records, and NFL pregame, graded, and sidecar picks needed for review.

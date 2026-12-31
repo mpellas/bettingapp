@@ -49,18 +49,32 @@ def _card():
     if os.path.exists(pf):
         g = pd.read_csv(pf).game.dropna().unique().tolist()
         out.append('Games: ' + '; '.join(x.replace(' at ', ' @ ') for x in g))
-    post = os.path.join(ROOT, 'picks', f'{lid}_post.txt')
-    txt = open(post).read() if os.path.exists(post) else ''
-    if _bd.paused():
-        txt = _bd.clean_post(txt)
-    shop = [l.split(' - model')[0].replace('Fliff check: ', '').strip() for l in txt.splitlines() if l.startswith('Fliff check:')]
-    other = [l.strip() for l in txt.splitlines() if l.strip() and not l.startswith(('Fliff check:', ' ', '\t'))]
+    # 2026-12-29 (user-approved): bets come from the official card picks/<list_id>_card.txt (ops/select_card.py), no prices.
+    cf = os.path.join(ROOT, 'picks', f'{lid}_card.txt')
+    CARD_FAILED = (not os.path.exists(cf)) or open(cf).read().lstrip().upper().startswith('ERROR')
+    if CARD_FAILED:
+        shop, other = [], []
+    elif os.path.exists(cf):
+        cl = [l.strip() for l in open(cf).read().splitlines() if l.strip()]
+        if cl and cl != ['NONE']:
+            out.append('*Bets:*')
+            out += [l if l.startswith('•') else '• ' + l.lstrip('- ').strip() for l in cl]
+        else:
+            out.append('*Bets:* none')
+        shop, other = [], []
+    else:
+        post = os.path.join(ROOT, 'picks', f'{lid}_post.txt')
+        txt = open(post).read() if os.path.exists(post) else ''
+        if _bd.paused():
+            txt = _bd.clean_post(txt, lid)
+        shop = [l.split(' - model')[0].replace('Fliff check: ', '').strip() for l in txt.splitlines() if l.startswith('Fliff check:')]
+        other = [l.strip() for l in txt.splitlines() if l.strip() and not l.startswith(('Fliff check:', ' ', '\t'))]
     if shop:
         out.append('*Fliff shop list* (bet only at the shown Fliff price or better):')
         out += [f'\u2022 {s}' for s in shop]
     elif other:
         out += other[:6]
-    else:
+    elif not os.path.exists(cf):
         out.append('*Bets:* none')
     lf = os.path.join(ROOT, 'novig', 'post_log.csv')
     L = pd.read_csv(lf) if os.path.exists(lf) else pd.DataFrame()
@@ -92,6 +106,19 @@ def main():
         msg = card()
     except Exception as e:
         print(f'send_cards: could not build card ({e}); skipped'); return
+    # 2026-12-29 only (user-requested): passes post just a processing notice; the FINAL CALL card follows separately.
+    import datetime as _dt
+    _cf = os.path.join(ROOT, 'picks', f'{lid}_card.txt')
+    _failed = (not os.path.exists(_cf)) or open(_cf).read().lstrip().upper().startswith('ERROR')
+    _t = _dt.datetime.strptime(lid[-4:], '%H%M').strftime('%-I:%M %p')
+    _held = f'Card selection failed for NHL pass {_t} PT - final card held, checking'
+    if _dt.datetime.now().strftime('%Y%m%d') == '20261229':
+        games = [l for l in msg.splitlines() if '@' in l and not l.lower().startswith('bets')]
+        msg = 'Processing NHL pass ' + _dt.datetime.strptime(lid[-4:], '%H%M').strftime('%-I:%M %p') + ' PT' + (' - ' + '; '.join(g.strip('\u2022 ').strip().replace('Games: ', '') for g in games) if games else '') + '. Final card to follow.'
+        if _failed:
+            msg += ' ' + _held + '.'
+    elif _failed:
+        msg = _held
     if DRY:
         print(msg); return
     url = os.environ.get('SLACK_WEBHOOK_URL', '').strip()

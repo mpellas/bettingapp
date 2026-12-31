@@ -1,0 +1,71 @@
+NHL shots pass started 3:11 PM PT.
+
+Hold about 10 minutes for the testers' cross-check before betting.
+
+**NO BETS**
+
+NHL shots on goal, Mon Dec 28 window pass (run 3:11 PM PT, list 20261228_1511). Paper only.
+
+The 3:08 PM PT attempt stopped on the freshness check: this morning's Vegas Golden Knights at Minnesota Wild result was in the game logs, but the live copy and the blocked-shots file had not been updated to include it. Those two files were refreshed, and this rerun scored the game inside the window. The first scoring attempt then stopped because Trey Fix-Wolansky (Vancouver Canucks) has no NHL games in the last two seasons, and the frozen slot check cannot handle that. He was left out of this scoring only; the saved snapshot was put back unchanged afterward. The frozen model was not changed.
+
+Game scored (1), 6:30 PM PT, about 199 min out at the 3:11 PM check; D snapshot captures/20261229/401893018_D.json, taken 3:08 PM PT (201 min out): Los Angeles Kings at Vancouver Canucks. No earlier pass today had scored this game. San Jose Sharks at Winnipeg Jets was already logged and reported missed at 1:39 PM PT. No newly missed games.
+
+Model freeze c3ab760178 verified (56 files). Freshness check OK: game logs through 2026-12-28. 14 lines, 28 sides: 25 Skipped, 3 Not listed, 0 DraftKings-listable. Trey Fix-Wolansky (Vancouver Canucks) OVER/UNDER 1.5 was on the DraftKings snapshot and was not scored, because he has no NHL games in the last two seasons. DailyFaceoff last-game fallback (DFO older than 12 hours, last-game NHL.com fallback used): Vancouver Canucks (updated Dec 27, 12:32 PM PT). Los Angeles Kings lineups were fresh (updated Dec 28, 12:20 PM PT). Role changes: demotion on Artemi Panarin (Los Angeles Kings), over skipped; promotion on Linus Karlsson (Vancouver Canucks), under skipped.
+
+DraftKings list: none. Official card: none.
+
+Not listed: 3 sides, none on the official card.
+- Trevor Moore (Los Angeles Kings), Los Angeles Kings at Vancouver Canucks (6:30 PM PT), OVER 1.5 shots on goal. DK -120, shop-at -103. 4 of 7. Not listed: model +9.6 pts vs no-vig; recent +5.2 pts.
+- Kevin Fiala (Los Angeles Kings), Los Angeles Kings at Vancouver Canucks (6:30 PM PT), OVER 2.5 shots on goal. DK +120, shop-at +136. 3 of 7. Not listed: model +5.8 pts vs no-vig; recent +16.3 pts.
+- Marco Rossi (Vancouver Canucks), Los Angeles Kings at Vancouver Canucks (6:30 PM PT), UNDER 1.5 shots on goal. DK +105, shop-at +118. 4 of 7. Not listed: model +6.8 pts vs no-vig; recent +10.3 pts.
+
+Correlation: no official picks. Among the 5 of 7 or better sides, all three are Los Angeles Kings overs in Los Angeles Kings at Vancouver Canucks: Alex Laferriere OVER 2.5, Adrian Kempe OVER 2.5, and Mats Zuccarello OVER 1.5. Same team, same direction.
+
+Spreadsheet: sheets/display/20261228_D_1511_picks.xlsx. The colors only work in Excel or Google Sheets.
+
+Champion leans (informational, not bets): 6
+- Trevor Moore (LA), Los Angeles Kings @ Vancouver Canucks, 6:30 PM PT, OVER 1.5, model 60.1% vs no-vig 50.5% (+9.6 pts), DK -120, not on card: not on the DraftKings list (model +9.6 pts vs no-vig; recent +5.2 pts)
+- Artemi Panarin (LA), Los Angeles Kings @ Vancouver Canucks, 6:30 PM PT, OVER 2.5, model 56.0% vs no-vig 47.5% (+8.4 pts), DK -105, skipped: lineup: off PP1, today pp2; role changed (demotion: history F_top6+PP1, today f1/pp2), over skipped; no positive blended EV at DraftKings
+- Linus Karlsson (VAN), Los Angeles Kings @ Vancouver Canucks, 6:30 PM PT, UNDER 1.5, model 53.5% vs no-vig 45.5% (+8.0 pts), DK +105, skipped: role changed (promotion: history F_3rd, today f2/pp2), under skipped; no positive blended EV at DraftKings
+- Marco Rossi (VAN), Los Angeles Kings @ Vancouver Canucks, 6:30 PM PT, UNDER 1.5, model 52.3% vs no-vig 45.5% (+6.8 pts), DK +105, not on card: not on the DraftKings list (model +6.8 pts vs no-vig; recent +10.3 pts)
+- Quinton Byfield (LA), Los Angeles Kings @ Vancouver Canucks, 6:30 PM PT, UNDER 2.5, model 61.9% vs no-vig 55.8% (+6.1 pts), DK -150, skipped: only 2 of 7 agree (need 3)
+- Kevin Fiala (LA), Los Angeles Kings @ Vancouver Canucks, 6:30 PM PT, OVER 2.5, model 48.0% vs no-vig 42.2% (+5.8 pts), DK +120, not on card: not on the DraftKings list (model +5.8 pts vs no-vig; recent +16.3 pts)
+
+5 of 7 or better: 3 sides (3 in band, 0 outside the price band). None cleared every gate, so none made the card.
+**O1.5 majority highlight (display only)**: 1 side, Mats Zuccarello (Los Angeles Kings) OVER 1.5, Los Angeles Kings at Vancouver Canucks, in band.
+
+- Alex Laferriere (Los Angeles Kings), Los Angeles Kings at Vancouver Canucks, OVER 2.5, 6 of 7; 8 of 12 with new tests, DK -125, shop-at -109 [flags: O25(F), HOT]. Not on the card: edge below 5-pt floor (model +3.1 pts vs no-vig). New: over 2.5 hit 22 of 36 this season (61%), 8 of 10 last 10 (80%) vs no-vig 52%; DK game total 6.5 (open); n/a: books.
+- Adrian Kempe (Los Angeles Kings), Los Angeles Kings at Vancouver Canucks, OVER 2.5, 5 of 7; 7 of 12 with new tests, DK -150, shop-at -127 [flags: O25(F), HOT]. Not on the card: edge below 5-pt floor (model +4.6 pts vs no-vig). New: over 2.5 hit 23 of 35 this season (66%), 8 of 10 last 10 (80%) vs no-vig 56%; DK game total 6.5 (open); new against: shot attempts: att/60 last10 19.8 vs base 18.2 (+9%); SOG/att last10 0.63 vs base 0.46 (regression -27%); n/a: books.
+- [O1.5 HIGHLIGHT] Mats Zuccarello (Los Angeles Kings), Los Angeles Kings at Vancouver Canucks, OVER 1.5, 5 of 7; 6 of 12 with new tests, DK +105, shop-at +120 [flags: HOT]. Not on the card: recent form does not beat no-vig; no positive blended EV at DraftKings. New: DK game total 6.5 (open); new against: shot attempts: att/60 last10 8.3 vs base 13.2 (-37%); SOG/att last10 0.54 vs base 0.49 (regression -10%); n/a: books.
+
+Count check: 3 sheet rows at 5+ of 7 = 3 in band + 0 outside the price band. 4-of-7 sides were logged on the spreadsheet and not sent.
+Flags are display-only and tracked forward from Dec 7; they never change the card.
+
+Blended probability (25/75 audit blend, reference only, not bets)
+- Alex Laferriere (LAK) OVER 2.5, Los Angeles Kings at Vancouver Canucks, 6 of 7, DK -125: blended 51.6% vs DK no-vig 52.0% (-0.5 pts); model 55.2%
+- Adrian Kempe (LAK) OVER 2.5, Los Angeles Kings at Vancouver Canucks, 5 of 7, DK -150: blended 55.5% vs DK no-vig 55.8% (-0.3 pts); model 60.4%
+- Mats Zuccarello (LAK) OVER 1.5, Los Angeles Kings at Vancouver Canucks, 5 of 7, DK +105: blended 45.8% vs DK no-vig 45.5% (+0.3 pts); model 46.2%
+
+[Novig price list omitted from public export]
+
+Shop-at prices (DraftKings and Novig; reference only, not bets). Skip any price worse than the shop-at price.
+- Mats Zuccarello (Los Angeles Kings), Los Angeles Kings at Vancouver Canucks, OVER 1.5, 5 of 7: DK +105, shop-at +120 or better for DraftKings/Novig
+- Adrian Kempe (Los Angeles Kings), Los Angeles Kings at Vancouver Canucks, OVER 2.5, 5 of 7: DK -150, shop-at -127 or better for DraftKings/Novig
+- Alex Laferriere (Los Angeles Kings), Los Angeles Kings at Vancouver Canucks, OVER 2.5, 6 of 7: DK -125, shop-at -109 or better for DraftKings/Novig
+
+Game totals (reference only, not bets):
+- LA @ VAN: DK 6.5 (O +102 / U -122; open O -108 / U -112, moved toward Under) [snapshot 3:08 PM PT, 201.3 min to puck drop]
+DK = DraftKings total via ESPN (market reference; Novig game totals are not captured). Display only, never changes the card.
+
+Puck line (paper): 1 new paper pick.
+- Los Angeles Kings at Vancouver Canucks: Vancouver Canucks +1.5, DK -130, model edge +15.2 pts.
+
+Total saves (paper, pregame): 4 new paper sides.
+- Anton Forsberg (Los Angeles Kings), Los Angeles Kings at Vancouver Canucks, OVER 21.5 saves, DK -130, model saves, starter projected.
+- Anton Forsberg (Los Angeles Kings), Los Angeles Kings at Vancouver Canucks, OVER 21.5 saves, DK -130, model saves_bc, starter projected.
+- Kevin Lankinen (Vancouver Canucks), Los Angeles Kings at Vancouver Canucks, UNDER 24.5 saves, DK -115, model saves, starter confirmed.
+- Kevin Lankinen (Vancouver Canucks), Los Angeles Kings at Vancouver Canucks, UNDER 24.5 saves, DK -115, model saves_bc, starter confirmed.
+
+Files: picks/20261228_D_1511.csv, picks/20261228_D_1511_GATE.csv, sheets/display/20261228_D_1511_picks.xlsx, picks/20261228_1511_post.txt, picks/20261228_1511_majority_flags.txt, picks/20261228_1511_leans.txt, picks/20261228_1511_blend.txt, picks/20261228_1511_totals.txt, picks/20261228_1511_novig.txt, picks/20261228_1511_shop_at.txt, picks/20261228_1511_room.txt.
+
+Paper only.

@@ -1,5 +1,12 @@
 """CFB Saturday price check: one Odds API call (spreads,totals; draftkings,fliff). Daily cap 20 credits."""
 import json, os, sys, csv, math, datetime as dt, urllib.request, difflib
+import importlib.util as _bd_util
+_bd_spec = _bd_util.spec_from_file_location("book_display", "/workspace/nhl-sog/ops/book_display.py")
+_bd = _bd_util.module_from_spec(_bd_spec)
+_bd_spec.loader.exec_module(_bd)
+if _bd.paused():
+    print('College football comparison skipped: temporarily disabled; no credits used.')
+    sys.exit(0)
 HHMM = sys.argv[1]; DATE = os.environ.get('CFB_DATE') or dt.datetime.now().strftime('%Y%m%d'); CAP = 20
 if not (len(HHMM) == 4 and HHMM.isdigit()): print('usage: price_check.py HHMM [--reuse oddsfile]'); sys.exit(1)
 REUSE = sys.argv[sys.argv.index('--reuse') + 1] if '--reuse' in sys.argv else None

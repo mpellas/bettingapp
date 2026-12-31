@@ -1,0 +1,75 @@
+NHL shots pass started 1:06 PM PT.
+
+Hold about 10 minutes for the testers' cross-check before betting.
+
+**Official card**
+- BOS +1.5 puck line, Edmonton Oilers at Boston Bruins, 4:30 PM PT, model edge +5.1 pts
+
+Champion leans (informational, not bets): 7
+- David Pastrnak (BOS), Edmonton Oilers @ Boston Bruins, 4:30 PM PT, OVER 2.5, model 70.6% vs no-vig 58.6% (+12.0 pts), DK -170, skipped: model more than 12 points from no-vig
+- Fraser Minten (BOS), Edmonton Oilers @ Boston Bruins, 4:30 PM PT, UNDER 1.5, model 62.3% vs no-vig 53.5% (+8.8 pts), DK -135, not on card: only 4 of 7 agreed (model +8.8 pts vs no-vig; recent +25.5 pts)
+- Kasperi Kapanen (EDM), Edmonton Oilers @ Boston Bruins, 4:30 PM PT, UNDER 1.5, model 60.0% vs no-vig 52.0% (+7.9 pts), DK -125, skipped: recent form does not beat no-vig
+- Casey Mittelstadt (BOS), Edmonton Oilers @ Boston Bruins, 4:30 PM PT, UNDER 1.5, model 65.1% vs no-vig 57.8% (+7.3 pts), DK -165, not on card: only 3 of 7 agreed (model +7.3 pts vs no-vig; recent +12.4 pts)
+- Pavel Zacha (BOS), Edmonton Oilers @ Boston Bruins, 4:30 PM PT, OVER 1.5, model 54.6% vs no-vig 48.0% (+6.6 pts), DK -105, skipped: side not from milestone prices
+- Vasily Podkolzin (EDM), Edmonton Oilers @ Boston Bruins, 4:30 PM PT, UNDER 1.5, model 49.0% vs no-vig 43.4% (+5.6 pts), DK +115, skipped: side not from milestone prices
+- Colton Dach (EDM), Edmonton Oilers @ Boston Bruins, 4:30 PM PT, UNDER 1.5, model 62.0% vs no-vig 56.6% (+5.3 pts), DK -155, skipped: role changed (promotion: history F_3rd, today f2/pp2), under skipped
+
+NHL shots on goal, Wed Dec 30 window pass (run 1:06–1:07 PM PT, list 20261230_1306). Paper only.
+
+Game scored (1): Edmonton Oilers at Boston Bruins (4:30 PM PT, 203 min out at the 1:06 PM PT check). D snapshot captures/20261231/401893032_D.json, taken 1:06 PM PT (203.9 min out). No earlier pass today had scored this game. No missed games. Washington Capitals at New York Islanders was already scored by the 10:05 AM PT pass and Buffalo Sabres at Florida Panthers by the 12:35 PM PT pass; neither was rescored.
+
+Later today, not yet in the window: Seattle Kraken at Vancouver Canucks (6:30 PM PT); Toronto Maple Leafs at Los Angeles Kings (7:00 PM PT).
+
+Model freeze c3ab760178 verified (56 files). Freshness check OK: game logs through 2026-12-29. 15 lines, 30 sides: 0 SOG sides on the card, 2 other sides cleared the remaining gates but agreed on only 3 of 7 and 4 of 7, 28 skipped. Challengers 3386583f18, v5 and v6 scored all 15 lines; challenger v5 and v6 confirmed theirs were scored before puck drop.
+Tester note: the internal raw sheet retains its original status labels. The official card is picks/20261230_1306_card.txt, shown exactly above. picks/20261230_1306_post.txt is empty, as in earlier passes, because the original builder output remains internal.
+
+**Paper (not bets)**
+none
+
+Lineups:
+- Edmonton Oilers: DailyFaceoff fresh (updated Dec 30, 9:52 AM PT).
+- Boston Bruins: DailyFaceoff older than 12 hours, last-game NHL.com fallback used (updated Dec 29, 7:57 AM PT).
+Role changes: 1 promotion, 2 demotions, 0 mixed.
+- Demotion (overs skipped): Casey Mittelstadt (Boston Bruins), Fraser Minten (Boston Bruins).
+- Promotion (unders skipped): Colton Dach (Edmonton Oilers).
+- Mixed: none.
+
+Correlation: one official pick, BOS +1.5 puck line in Edmonton Oilers at Boston Bruins. The two 5 of 7 or better sides, Leon Draisaitl and Connor McDavid OVER 2.5 (neither on the card), are both Edmonton Oilers overs in the same game, so those two are correlated with each other and are in the same game as the official puck line pick.
+
+Spreadsheet: sheets/display/20261230_D_1306_picks.xlsx. The colors only work in Excel or Google Sheets.
+
+**5 of 7 or better**: 2 sides. 0 on the official card.
+**O1.5 majority highlight (display only)**: none
+
+- Leon Draisaitl (Edmonton Oilers), Edmonton Oilers at Boston Bruins, OVER 2.5, 6 of 7; 8 of 12 with new tests, DK -175 [flags: O25(F), HOT]. Not on the card: edge below 5-pt floor (model +1.1 pts vs no-vig). Evidence: Leon Draisaitl O2.5: agrees 6 of 7 (champion +1.1 pts; challenger +1.2 pts; shrunk form +11.0 pts; opponent allows +4% to F_top6+PP1; on PP1; no-vig moved 17.2 pts toward side since open); nothing against. New tests: agrees 8 of 12 (new: over 2.5 hit 30 of 41 this season (73%), 7 of 10 last 10 (70%) vs no-vig 59%; DK game total 6.5 (open)); n/a: books. Extra test signals (+ agrees, - against, 0 neutral or n/a): hit rate +, books 0, rest 0, shot attempts 0, game total +.
+- Connor McDavid (Edmonton Oilers), Edmonton Oilers at Boston Bruins, OVER 2.5, 5 of 7; 6 of 12 with new tests, DK -150 [flags: O25(F), HOT]. Not on the card: edge below 5-pt floor (model +2.5 pts vs no-vig). Evidence: Connor McDavid O2.5: agrees 5 of 7 (champion +2.5 pts; challenger +0.9 pts; shrunk form +1.5 pts; opponent allows +4% to F_top6+PP1; on PP1); against: no-vig moved 2.9 pts away from side since open. New tests: agrees 6 of 12 (new: DK game total 6.5 (open)); new against: shot attempts: att/60 last10 12.7 vs base 15.4 (-17%); SOG/att last10 0.63 vs base 0.59 (regression -5%); n/a: books. Extra test signals (+ agrees, - against, 0 neutral or n/a): hit rate 0, books 0, rest 0, shot attempts -, game total +.
+
+Count check: 2 sheet rows at 5+ of 7 = 2 listed.
+Flags are display-only and tracked forward from Dec 7; they never change the card.
+
+Pass scores (5 of 7 or better):
+- Leon Draisaitl (Edmonton Oilers), Edmonton Oilers at Boston Bruins, OVER 2.5: 6 of 7.
+- Connor McDavid (Edmonton Oilers), Edmonton Oilers at Boston Bruins, OVER 2.5: 5 of 7.
+
+Blended probability (25/75 audit blend, reference only, not bets)
+- Leon Draisaitl (EDM) OVER 2.5, Edmonton Oilers at Boston Bruins, 6 of 7, DK -175: blended 59.0% vs DK no-vig 59.4% (-0.4 pts); model 60.5%
+- Connor McDavid (EDM) OVER 2.5, Edmonton Oilers at Boston Bruins, 5 of 7, DK -150: blended 55.8% vs DK no-vig 55.8% (+0.1 pts); model 58.2%
+
+Game totals (reference only, not bets):
+- EDM @ BOS: DK 6.5 (O +110 / U -130; open O +100 / U -120, moved toward Under) [snapshot 1:06 PM PT, 203.9 min to puck drop]
+DK = DraftKings total via ESPN (market reference; Novig game totals are not captured). Display only, never changes the card.
+
+[Novig price list omitted from public export]
+
+Puck line (paper):
+- BOS +1.5, Edmonton Oilers at Boston Bruins, 4:30 PM PT, model edge +5.1 pts: on the card (tracked in shadow/card_puck_edge_only/forward.csv)
+
+Total saves (paper, pregame):
+- Michael DiPietro (BOS), Edmonton Oilers at Boston Bruins, UNDER 23.5 saves, DK -125, model saves, starter confirmed
+- Michael DiPietro (BOS), Edmonton Oilers at Boston Bruins, UNDER 23.5 saves, DK -125, model saves_bc, starter confirmed
+- Devon Levi (EDM), Edmonton Oilers at Boston Bruins, UNDER 23.5 saves, DK -125, model saves, starter projected
+- Devon Levi (EDM), Edmonton Oilers at Boston Bruins, UNDER 23.5 saves, DK -125, model saves_bc, starter projected
+
+Files: picks/20261230_D_1306.csv, picks/20261230_D_1306_GATE.csv, sheets/display/20261230_D_1306_picks.xlsx, picks/20261230_1306_card.txt, picks/20261230_1306_paper_unders.txt, picks/20261230_1306_paper_puck.txt, picks/20261230_1306_post.txt, picks/20261230_1306_majority_flags.txt, picks/20261230_1306_leans.txt, picks/20261230_1306_blend.txt, picks/20261230_1306_totals.txt, picks/20261230_1306_novig.txt, picks/20261230_1306_room.txt.
+
+Paper only.

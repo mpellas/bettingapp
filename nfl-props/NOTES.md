@@ -133,3 +133,13 @@ Weeks 10 and 11 each exceed the prereg kill criterion of 20% of lines voided for
 - 2026-12-20 NFL C window for 1:05/1:25 games: captures 12:40, 12:45, 12:50, 12:56, 1:02, 1:07, 1:12, 1:17, 1:22 PM PT.
 - 2026-12-20 2:15 PM PT D capture; 2:21 PM D-LOCK for DET@MIN (D 2:15): pregame_20261220T222133Z, spread 1 new paper pick, totals 0; catchup 0 missed.
 - 2026-12-20 SNF C window: captures 4:52, 4:57, 5:02, 5:07, 5:12 PM PT. Nothing to grade tonight (track week 15 runs after MNF).
+
+## 2026-12-31 NFL paper grading fixes (user approved Dec 31, 2026)
+Paper only. No live gates, models, or frozen files changed. No Odds API credits.
+
+- Snap-count check added for future grading: sidecars/grading_fixes/snap_participation.py, called from sidecars/extra_markets/grade_extra_nfl.py, sidecars/evidence/majority/grade_majority_nfl.py, and /workspace/props-finder/analysis/grade_shadow_modelled.py. An offensive prop is void by this check ONLY when nflverse snap counts show 0 snaps of every kind (offense, defense and special teams). Unknown snap lookups keep the existing grade. This 0-total-snap void affects future rows only; no past row had 0 total snaps.
+- Special-teams-only and defense-only players stay graded normally, per the rule approved Dec 15, 2026: a side is void only when the game is missing from the player's ESPN gamelog; a player who played but has no stat row (kick returns only, defense, zero touches) grades normally at 0. The special-teams-only rows briefly changed to void earlier today were restored to their prior graded results.
+- Max Hurleman: Dec 14 shadow OVER 7.5 reception yards stays a loss at 0 (he had 8 offensive snaps). Week 12 track rec_yds 0.5 stays settled at 0.
+- J.K. Dobbins week 14 rush_yds 15.5 stays void. The void comes from frozen pregame.py using his last played team (DEN). He played for JAX and gained 47 yards; the row is out of scope and has no model side.
+- Travis Hunter: unchanged; his existing ledger grades are as before.
+- Corrections: sidecars/grading_fixes/corrections_20261231.csv. Backups use suffix .bak_20261231_nflfix.

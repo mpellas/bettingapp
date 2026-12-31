@@ -70,6 +70,15 @@ def played_per_gamelog(espn_athlete, espn_event):
     if not isinstance(d, dict) or 'events' not in d: return None
     return str(espn_event) in {str(x) for x in (d.get('events') or {})}
 
+def _snap_void(week, market, player, team, espn_id):
+    """Snap-count void reason (2026-12-31) or None. See sidecars/grading_fixes/snap_participation.py."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'sidecars', 'grading_fixes'))
+        import snap_participation as _sp
+        return _sp.offensive_prop_void_reason(week, market, player_name=player, espn_id=espn_id, name=player, team=team)
+    except Exception as e:
+        print(f'[grade] snap participation check {player}: {e}'); return None
+
 def nflverse_stats(S):
     p = os.path.join(EVD, 'cache', f'stats_player_week_{S}.parquet')
     return pd.read_parquet(p) if os.path.exists(p) else pd.DataFrame(columns=['player_id', 'week', 'season_type'])
@@ -127,6 +136,11 @@ def main():
         elif act == r.line: res, u = 'P', 0.0
         else:
             win = (act > r.line) if r.side == 'OVER' else (act < r.line); res, u = ('W', payout(r.dk_price)) if win else ('L', -1.0)
+        if res in ('W', 'L', 'P'):
+            # 2026-12-31 snap-count participation check (user approved Dec 31, 2026; paper only): void an offensive prop when
+            # nflverse snap counts show 0 offensive, defensive and special-teams snaps.
+            _vr = _snap_void(W, r.market, r.player, r.team, eid)
+            if _vr: res, u, src = 'V', 0.0, src + f' ({_vr}: void)'
         new.append(dict(season=S, week=W, group=r.group, game_id=r.game_id, game=r.game, team=r.team, player=r.player, player_id=r.player_id, market=r.market,
                         prop_type=r.prop_type, line=r.line, side=r.side, book=r.book, dk_price=r.dk_price, band=r.band, agrees_n=int(r.agrees_n),
                         disagrees_n=r.disagrees_n, n_data=r.n_data, agrees_all_n=r.agrees_all_n, tests_all_n=r.tests_all_n, n_data_all=r.n_data_all,

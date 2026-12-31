@@ -1,0 +1,24 @@
+Goalie snapshot at 2026-12-29 15:03:01 PT
+Dates: 2026-12-29
+Rows appended: 44  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261229_150301PT
+
+dailyfaceoff: 22 rows  confirmed=14  unconfirmed/blank-status=4  empty-goalie=0
+    Confirmed: 14
+    Likely: 4
+    Unconfirmed: 4
+gamedaytweets: 22 rows  confirmed=17  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 17
+    Guess: back to back: 3
+    Guess: alternating: 1
+    Guess: starter: 1
+
+Example rows:
+  2026-12-29 CAR dailyfaceoff   Brandon Bussi        Likely             src=Walt Ruff  lead=656 min
+  2026-12-29 CAR gamedaytweets  Brandon Bussi        Guess: back to back src=-  lead=- min
+  2026-12-29 CBJ dailyfaceoff   Jet Greaves          Confirmed          src=Dave Maetzold  lead=367 min
+  2026-12-29 CBJ gamedaytweets  Jet Greaves          Confirmed          src=-  lead=- min
+  2026-12-29 DAL dailyfaceoff   Jake Oettinger       Confirmed          src=Mike Heika  lead=396 min
+  2026-12-29 DAL gamedaytweets  Jake Oettinger       Confirmed          src=BruceLeVinePuck  lead=- min
+  2026-12-29 DET dailyfaceoff   Daniil Tarasov       Confirmed          src=Helene St. James  lead=80 min
+  2026-12-29 DET gamedaytweets  Daniil Tarasov       Confirmed          src=HeleneStJames  lead=- min

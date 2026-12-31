@@ -183,6 +183,16 @@ def played_in_gamelog(aid,ev):
     if ok: _played[k]=True; PLAYED_CACHE.write_text(json.dumps(_played))
     else: _neg[k]=False
     return ok
+sys.path.insert(0, str(ROOT/'sidecars'/'grading_fixes'))
+try:
+    import snap_participation as _sp
+except Exception as _e:  # helper missing: keep previous grading behaviour
+    _sp=None; print(f'snap participation helper unavailable: {_e}')
+def _snap_void(week, mk, aid, player, team):
+    if _sp is None: return None
+    try: return _sp.offensive_prop_void_reason(week, mk, player_name=player, espn_id=aid, name=player, team=team)
+    except Exception as e:
+        print(f'snap participation check failed {aid} wk{week}: {e}'); return None
 def ats(margin, line):
     """cover / push / loss from (team_score - opp_score) and the team's spread line."""
     if margin is None or line is None: return None
@@ -235,6 +245,13 @@ def main(season,week):
                         if y is None: r['status']='VOID_dnp'
                         else:
                             r['actual']=y; r['status']='OK' if r['status']=='PENDING' else r['status']
+                    if r['status'] in ('OK','pulled_before_close') and r['actual'] is not None:
+                        # 2026-12-31 snap-count participation check (user approved Dec 31, 2026; paper only):
+                        # offensive props are void only when snap counts show 0 offensive, defensive and special-teams snaps.
+                        # See sidecars/grading_fixes/snap_participation.py.
+                        _vr=_snap_void(R[0]['week'], mk, aid, r['player'], r['team'])
+                        if _vr:
+                            r['status']='VOID_dnp'; r['actual']=None
                     for tag in ('D','close'):
                         ln=r[f'line_{tag}']; y=r['actual']
                         r[f'result_{tag}']=None if ln is None or y is None or r['status'].startswith('VOID') else ('over' if y>ln else 'under' if y<ln else 'push')

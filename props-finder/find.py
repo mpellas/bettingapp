@@ -14,6 +14,20 @@ DEFAULT_BOOKS = "draftkings,fliff"
 # 10 books = billed as 1 region. williamhill_us (Caesars) is paid-plan only, so betrivers instead.
 DEFAULT_BOOKMAKERS = "draftkings,fanduel,betmgm,betrivers,pinnacle,fliff,prizepicks,betonlineag,bovada,espnbet"
 HERE = os.path.dirname(os.path.abspath(__file__))
+import importlib.util as _bd_util
+_bd_spec = _bd_util.spec_from_file_location("book_display", "/workspace/nhl-sog/ops/book_display.py")
+_bd = _bd_util.module_from_spec(_bd_spec)
+_bd_spec.loader.exec_module(_bd)
+
+if _bd.paused():
+    DEFAULT_BOOKS = ",".join(b for b in DEFAULT_BOOKS.split(",") if b != "fliff")
+    DEFAULT_BOOKMAKERS = ",".join(b for b in DEFAULT_BOOKMAKERS.split(",") if b != "fliff")
+
+def active_books(value):
+    parts = [b.strip() for b in value.split(",") if b.strip()]
+    if _bd.paused():
+        parts = [b for b in parts if b.lower() != "fliff"]
+    return ",".join(parts)
 LOG = os.path.join(HERE, "bets_log.csv")
 LOG_COLS = ["logged_at_utc","sport","event_id","game","kickoff_pt","player","market","line","side","book","price","fair_prob","fair_price","ev_pct","n_books","close_price","close_fair_prob","clv_pct"]
 
@@ -34,7 +48,9 @@ def amer(p):
     if p <= 0 or p >= 1: return None
     return round(-100 * p / (1 - p)) if p >= .5 else round(100 * (1 - p) / p)
 
-def analyze(events, books_allow=None, min_books=3, pick=None):
+def analyze(events, books_allow=None, min_books=3, pick=None, historical=False):
+    if not historical:
+        events = _bd.filter_events(events)
     rows = []
     pick = [] if pick is None else pick
     for ev in events:
@@ -89,6 +105,9 @@ def tilt_filter(events, books_allow=None, lo=22, hi=28, min_p=-150, max_p=100):
     DraftKings/Fliff): the best user-book line for that side (Over: lowest line, Under: highest; then best price).
     Dropped if no user book has the player/market or the user-book line is worse for that side than the trigger line."""
     allow = books_allow or set(DEFAULT_BOOKS.split(","))
+    if _bd.paused():
+        events = _bd.filter_events(events)
+        allow = {b for b in allow if b.lower() != "fliff"}
     out, seen = [], set()
     for ev in events:
         game = f"{ev['away_team']} @ {ev['home_team']}"
@@ -161,7 +180,7 @@ def fill_close(raw_dir, path=LOG):
     n = 0
     for r in rows:
         if r["close_price"] or r["event_id"] not in evs: continue
-        for c in analyze([evs[r["event_id"]]], books_allow={r["book"]}, min_books=1):
+        for c in analyze([evs[r["event_id"]]], books_allow={r["book"]}, min_books=1, historical=True):
             if (c["player"], c["market"], c["line"], c["side"]) == (r["player"], r["market"], float(r["line"]), r["side"]):
                 r["close_price"], r["close_fair_prob"] = c["price"], c["fair_prob"]
                 r["clv_pct"] = round((c["fair_prob"] * dec(float(r["price"])) - 1) * 100, 2); n += 1
@@ -188,7 +207,14 @@ def main():
     ap.add_argument("--fill-close", help="dir of raw close-capture JSONs to fill closing prices in the log")
     a = ap.parse_args()
     if a.fill_close: return fill_close(a.fill_close)
-    allow = set(filter(None, a.books.split(","))) or None
+    requested_books = set(filter(None, a.books.split(",")))
+    allow = set(filter(None, active_books(a.books).split(","))) or None
+    if requested_books and allow is None:
+        sys.exit("No active book remains in --books; nothing pulled.")
+    requested_makers = [x for x in a.bookmakers.split(",") if x]
+    a.bookmakers = active_books(a.bookmakers)
+    if requested_makers and not a.bookmakers:
+        sys.exit("No active book remains in --bookmakers; nothing pulled.")
     sport = SPORTS[a.sport]
     mkts = BASE_MKTS + (COUNT_MKTS if a.counts else (["player_receptions"] if a.receptions else []))
     if a.offline:
@@ -213,9 +239,11 @@ def main():
         for e in sorted(evs, key=lambda e: e["commence_time"]):
             if spent + per > budget: print(f"Stopping: budget reached ({spent} spent)"); break
             d, h = get(f"https://api.the-odds-api.com/v4/sports/{sport}/events/{e['id']}/odds?apiKey={k}&{sel}&markets={','.join(mkts)}&oddsFormat=american")
+            d = _bd.filter_events([d])[0]
             spent += int(h.get("x-requests-last", per)); events.append(d)
             json.dump(d, open(os.path.join(rawdir, e["id"] + ".json"), "w"))
         print(f"Spent {spent} credits; remaining {h.get('x-requests-remaining')}; raw saved in {rawdir}")
+    events = _bd.filter_events(events)
     pick = []
     rows = analyze(events, allow, pick=pick)
     books = sorted({b["key"] for e in events for b in e.get("bookmakers", [])})

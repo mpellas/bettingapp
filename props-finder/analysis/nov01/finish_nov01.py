@@ -19,14 +19,12 @@ for r in ev.dropna(subset=['evidence_summary']).itertuples():
     A.loc[m, 'evidence'] = r.evidence_summary
 A.loc[A.evidence == '', 'evidence'] = 'not run (not a candidate)'
 A['shop_at'] = ''
-for pl, txt in {'Jared Goff': 'DK 259.5 Under, shop at -119 or better (DK now -113). Fliff only 255.5 (-120), no.',
-                'Aaron Jones': 'DK 29.5 Under, shop at -115 or better (DK now -114). Fliff 28.5 Under -125, no.'}.items():
-    A.loc[(A.player == pl) & (A.status == 'PASS'), 'shop_at'] = txt
 for pl, txt in {}.items():
     A.loc[(A.player == pl) & (A.status == 'PASS') & (A.book == 'prizepicks'), 'shop_at'] = txt
 A = A.sort_values(['status', 'ev_pct'], ascending=[True, False], key=lambda s: s.map({'PASS': 0, 'skip': 1, 'fail': 2}) if s.name == 'status' else s)
 cols = ['status', 'source', 'game', 'kickoff_pt', 'player', 'market', 'line', 'side', 'book', 'price', 'fair_prob', 'fair_price', 'ev_pct', 'n_books',
         'pp_types', 'injury', 'reason', 'shop_at', 'movement', 'recheck', 'evidence', 'alt_lines', 'event_id']
+cols = [c for c in cols if c != 'shop_at']
 with pd.ExcelWriter('analysis/nov01/nfl_wk8_nov01_priceshop.xlsx') as w:
     A[A.status == 'PASS'][cols].to_excel(w, sheet_name='Picks', index=False)
     A[cols].to_excel(w, sheet_name='All sides considered', index=False)

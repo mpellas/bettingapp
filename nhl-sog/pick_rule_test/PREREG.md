@@ -59,3 +59,5 @@ Fitted vote models and performance-weighted votes were worse than DK out of samp
 
 ## Running it
 `python3 pick_rule_test/grade_pick_rule.py` after the nightly grade. It writes `pick_rule_test/forward_summary.md`. Interim looks are report only.
+
+- 2026-12-30: Live majority/grade_majority.py differed from the recorded WATCH.sha1 hash (41d27c40 -> e842e982; the live copy includes handling for paused lists). The hash was re-recorded in WATCH.sha1 before the Jan 5, 2027 start. evidence.py and models/CURRENT matched and were left as recorded.

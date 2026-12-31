@@ -25,6 +25,11 @@ K = 21.864496795480857     # champion c3ab760178 NB dispersion
 HEADER = 'Blended probability (25/75 audit blend, reference only, not bets)'
 NONE = 'No 5+ of 7 or card sides this pass.'
 CARD_STATUS = {'DK bet', 'Fliff check'}
+import importlib.util as _bd_util
+_bd_spec = _bd_util.spec_from_file_location("book_display", "/workspace/nhl-sog/ops/book_display.py")
+_bd = _bd_util.module_from_spec(_bd_spec)
+_bd_spec.loader.exec_module(_bd)
+
 
 
 def parse_args(argv):
@@ -72,7 +77,8 @@ def main():
     S = pd.read_excel(sf, sheet_name='Picks')
     S['side'] = S.side.astype(str).str.upper()
     n7 = pd.to_numeric(S.agrees_n, errors='coerce').fillna(0)
-    keep = S.status.astype(str).isin(CARD_STATUS) | (n7 >= 5)
+    card_status = {'DK bet'} if _bd.paused() else CARD_STATUS
+    keep = S.status.astype(str).isin(card_status) | (n7 >= 5)
     L = S[keep].copy(); L['n7'] = n7[keep].astype(int)
     lines = [HEADER]
     if L.empty:
@@ -94,6 +100,8 @@ def main():
             tm = teams.get(m.nhl_id)
             tag = f' ({tm})' if isinstance(tm, str) else ''
             label = '' if str(r.status) in ('Skipped', 'nan') else f' [{r.status}]'
+            if _bd.paused() and str(r.status) == 'Fliff check':
+                label = ''
             edge = (pb - nv) * 100
             lines.append(f'- {r.player}{tag} {r.side} {float(r.line):g}, {r.game}, {r.n7} of 7, DK {fmt_dk(r.dk_price)}: '
                          f'blended {pb * 100:.1f}% vs DK no-vig {nv * 100:.1f}% ({edge:+.1f} pts); model {pm * 100:.1f}%{label}')

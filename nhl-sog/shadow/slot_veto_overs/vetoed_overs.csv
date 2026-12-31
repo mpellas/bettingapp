@@ -370,13 +370,25 @@ date,player,game,line,over_price,nv_over,model_p,model_edge_pts,ev_over,also_fai
 20261227,Alexandre Texier,Dallas Stars at Montreal Canadiens,1.5,-120,0.5049,0.3672175904282275,-13.8,-0.086970887544079,True,F_3rd,0.87,1.0,loss,-1.0
 20261227,Tristan Luneau,Colorado Avalanche at Anaheim Ducks,1.5,130,0.4035,0.3890235310029444,-1.4,-0.0736147939346614,True,D,0.912,3.0,win,1.3
 20261227,Stian Solberg,Colorado Avalanche at Anaheim Ducks,1.5,-125,0.5147,0.515933883081436,0.1,-0.0734289505226707,True,D,0.912,3.0,win,0.8
-20261228,Alex Ovechkin,Edmonton Oilers at Washington Capitals,1.5,-165,0.578,0.5904308342234837,1.2,-0.0706987360396294,True,F_3rd,0.888,,PENDING,0.0
-20261228,Justin Sourdif,Edmonton Oilers at Washington Capitals,1.5,115,0.4335,0.3642683060674787,-6.9,-0.075417407097746,True,F_3rd,0.888,,PENDING,0.0
-20261228,John Carlson,Tampa Bay Lightning at Carolina Hurricanes,1.5,-190,0.6113,0.6488340156053656,3.8,-0.064098719861696,True,D+PP1,0.833,,PENDING,0.0
-20261228,Taylor Hall,Tampa Bay Lightning at Carolina Hurricanes,1.5,-115,0.4951,0.5595473131902879,6.4,-0.0683538381148209,True,F_top6,0.918,,PENDING,0.0
-20261228,Nikita Kucherov,Tampa Bay Lightning at Carolina Hurricanes,2.5,-125,0.5147,0.5670325183201042,5.2,-0.0688300733511905,True,F_top6+PP1,0.886,,PENDING,0.0
-20261228,Jake Guentzel,Tampa Bay Lightning at Carolina Hurricanes,2.5,130,0.4059,0.4666593561845411,6.1,-0.0594426740387779,True,F_top6+PP1,0.886,,PENDING,0.0
-20261228,Nikolaj Ehlers,Tampa Bay Lightning at Carolina Hurricanes,2.5,135,0.3983,0.4495928174280257,5.1,-0.0579680939522069,True,F_top6,0.918,,PENDING,0.0
-20261228,Brayden Point,Tampa Bay Lightning at Carolina Hurricanes,1.5,-145,0.5541,0.6584326245785288,10.4,-0.0549477610269862,True,F_top6+PP1,0.886,,PENDING,0.0
-20261228,Seth Jarvis,Tampa Bay Lightning at Carolina Hurricanes,2.5,120,0.4248,0.4229869106258334,-0.2,-0.0656394398311582,True,F_top6,0.918,,PENDING,0.0
-20261228,Logan Stankoven,Tampa Bay Lightning at Carolina Hurricanes,2.5,115,0.4335,0.4064196642198909,-2.7,-0.0708861360963617,True,F_top6,0.918,,PENDING,0.0
+20261228,Alex Ovechkin,Edmonton Oilers at Washington Capitals,1.5,-165,0.578,0.5904308342234837,1.2,-0.0706987360396294,True,F_3rd,0.888,3.0,win,0.6060606060606061
+20261228,Justin Sourdif,Edmonton Oilers at Washington Capitals,1.5,115,0.4335,0.3642683060674787,-6.9,-0.075417407097746,True,F_3rd,0.888,1.0,loss,-1.0
+20261228,John Carlson,Tampa Bay Lightning at Carolina Hurricanes,1.5,-190,0.6113,0.6488340156053656,3.8,-0.064098719861696,True,D+PP1,0.833,0.0,loss,-1.0
+20261228,Taylor Hall,Tampa Bay Lightning at Carolina Hurricanes,1.5,-115,0.4951,0.5595473131902879,6.4,-0.0683538381148209,True,F_top6,0.918,3.0,win,0.8695652173913043
+20261228,Nikita Kucherov,Tampa Bay Lightning at Carolina Hurricanes,2.5,-125,0.5147,0.5670325183201042,5.2,-0.0688300733511905,True,F_top6+PP1,0.886,0.0,loss,-1.0
+20261228,Jake Guentzel,Tampa Bay Lightning at Carolina Hurricanes,2.5,130,0.4059,0.4666593561845411,6.1,-0.0594426740387779,True,F_top6+PP1,0.886,0.0,loss,-1.0
+20261228,Nikolaj Ehlers,Tampa Bay Lightning at Carolina Hurricanes,2.5,135,0.3983,0.4495928174280257,5.1,-0.0579680939522069,True,F_top6,0.918,1.0,loss,-1.0
+20261228,Brayden Point,Tampa Bay Lightning at Carolina Hurricanes,1.5,-145,0.5541,0.6584326245785288,10.4,-0.0549477610269862,True,F_top6+PP1,0.886,0.0,loss,-1.0
+20261228,Seth Jarvis,Tampa Bay Lightning at Carolina Hurricanes,2.5,120,0.4248,0.4229869106258334,-0.2,-0.0656394398311582,True,F_top6,0.918,3.0,win,1.2
+20261228,Logan Stankoven,Tampa Bay Lightning at Carolina Hurricanes,2.5,115,0.4335,0.4064196642198909,-2.7,-0.0708861360963617,True,F_top6,0.918,1.0,loss,-1.0
+20261229,Fabian Zetterlund,Dallas Stars at Ottawa Senators,1.5,135,0.396,0.4189216865390399,2.3,-0.0667067018316628,True,F_3rd,0.869,2.0,win,1.35
+20261229,Joel Kiviranta,Dallas Stars at Ottawa Senators,1.5,140,0.3909,0.235330435007641,-15.6,-0.0805083477990831,True,F_4th,0.856,0.0,loss,-1.0
+20261229,Sidney Crosby,Carolina Hurricanes at Pittsburgh Penguins,1.5,-195,0.6134,0.7120482563546289,9.9,-0.0645740421475344,True,F_top6+PP1,0.88,2.0,win,0.5128205128205128
+20261229,Evgeni Malkin,Carolina Hurricanes at Pittsburgh Penguins,2.5,130,0.4059,0.3658454462948297,-4.0,-0.0710362736760946,True,F_top6+PP1,0.88,1.0,loss,-1.0
+20261229,Kris Letang,Carolina Hurricanes at Pittsburgh Penguins,1.5,125,0.4138,0.5276838096611,11.4,-0.0561380714131263,True,D,0.795,2.0,win,1.25
+20261229,Erik Karlsson,Carolina Hurricanes at Pittsburgh Penguins,1.5,-150,0.5575,0.6623267256726131,10.5,-0.0620977728606156,True,D+PP1,0.828,0.0,loss,-1.0
+20261229,Bryan Rust,Carolina Hurricanes at Pittsburgh Penguins,1.5,-190,0.6113,0.6313727793144155,2.0,-0.0654312878944264,True,F_top6+PP1,0.88,1.0,loss,-1.0
+20261229,Tommy Novak,Carolina Hurricanes at Pittsburgh Penguins,1.5,-135,0.5347,0.5118792867573928,-2.3,-0.0712121731896345,True,F_top6+PP1,0.88,4.0,win,0.7407407407407407
+20261229,Nick Robertson,Carolina Hurricanes at Pittsburgh Penguins,1.5,-105,0.4797,0.3817757311814551,-9.8,-0.0730021310037151,True,F_3rd,0.904,3.0,win,0.9523809523809523
+20261229,Ben Kindel,Carolina Hurricanes at Pittsburgh Penguins,1.5,-160,0.5752,0.5696719425022834,-0.6,-0.0657491546716894,True,F_top6+PP1,0.88,2.0,win,0.625
+20261229,Evan Rodrigues,New Jersey Devils at Utah Mammoth,1.5,120,0.4248,0.4362584481156798,1.1,-0.064179570707275,True,F_3rd,0.892,0.0,loss,-1.0
+20261230,Jiri Kulich,Buffalo Sabres at Florida Panthers,1.5,-125,0.5147,0.5412511528746956,2.7,-0.0711503962412771,True,F_top6,0.914,,PENDING,0.0

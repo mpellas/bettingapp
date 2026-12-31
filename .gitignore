@@ -287,3 +287,10 @@ data/nfl/multi-season/cache/features_*
 data/**/cache/ref_preds_*
 data/**/box_cache/
 data/cfb/**/prop-finder/data/cache/records*
+
+# Capture, loop, and other runtime logs stay local (2026-12-31).
+*/logs/*.log
+**/logs/**/*.log
+/logs/*.log
+*.log
+*.LOG

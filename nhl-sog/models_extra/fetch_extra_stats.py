@@ -224,3 +224,101 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+# 2026-12-30 (Tester2 report): api.nhle.com/stats/rest now answers every seasonId / gameDate filter with
+# HTTP 400 "Unsupported request", so goalie and team rows stopped at 2026-12-27. Fallback: rebuild goalie and
+# team game rows from api-web.nhle.com boxscores (finished regular-season games only). Skater rows have no
+# boxscore source for ppPoints/evPoints, so skaters keep using the stats API only.
+_NAME_CACHE = {}
+
+
+def _toi_sec(s):
+    try:
+        m, x = str(s).split(':'); return int(m) * 60 + int(x)
+    except Exception:
+        return 0
+
+
+def _full_name(pid, short):
+    if pid in _NAME_CACHE:
+        return _NAME_CACHE[pid]
+    name = short
+    try:
+        j = requests.get(f'https://api-web.nhle.com/v1/player/{pid}/landing', timeout=30).json()
+        name = f"{j['firstName']['default']} {j['lastName']['default']}"
+    except Exception:
+        pass
+    _NAME_CACHE[pid] = name
+    return name
+
+
+def _team_name(t):
+    place = (t.get('placeName') or {}).get('default', '')
+    common = (t.get('commonName') or {}).get('default', '')
+    return f'{place} {common}'.strip() or None
+
+
+def boxscore_rows(kind, a, b):
+    """Goalie or team rows for finished regular-season games with a <= date < b (YYYY-MM-DD, local game date)."""
+    d0, end = dt.date.fromisoformat(a), dt.date.fromisoformat(b)
+    rows = []
+    while d0 < end:
+        try:
+            games = requests.get(f'https://api-web.nhle.com/v1/score/{d0.isoformat()}', timeout=30).json().get('games', [])
+        except Exception as x:
+            print(f'  boxscore fallback {d0}: score fetch failed ({x})', flush=True); games = []
+        for g in games:
+            if g.get('gameType') != 2 or g.get('gameState') not in ('OFF', 'FINAL') or g.get('gameDate') != d0.isoformat():
+                continue
+            bx = requests.get(f"https://api-web.nhle.com/v1/gamecenter/{g['id']}/boxscore", timeout=30).json()
+            last = ((bx.get('gameOutcome') or {}).get('lastPeriodType') or 'REG')
+            sides = {'homeTeam': ('H', 'awayTeam'), 'awayTeam': ('R', 'homeTeam')}
+            for side, (hr, opp) in sides.items():
+                t, o = bx[side], bx[opp]
+                won = t['score'] > o['score']
+                if kind == 'team':
+                    rows.append({
+                        'gameId': bx['id'], 'gameDate': bx['gameDate'], 'teamAbbrev': t['abbrev'], 'teamFullName': _team_name(t),
+                        'teamId': t['id'], 'opponentTeamAbbrev': o['abbrev'], 'homeRoad': hr,
+                        'goalsFor': t['score'], 'goalsAgainst': o['score'],
+                        'shotsForPerGame': float(t['sog']), 'shotsAgainstPerGame': float(o['sog']),
+                        'wins': int(won), 'losses': int(not won and last == 'REG'), 'otLosses': int(not won and last != 'REG'),
+                        'winsInRegulation': int(won and last == 'REG'), 'winsInShootout': int(won and last == 'SO'),
+                        'regulationAndOtWins': int(won and last != 'SO'),
+                    })
+                else:
+                    for gl in bx['playerByGameStats'][side]['goalies']:
+                        toi = _toi_sec(gl.get('toi'))
+                        if toi <= 0:
+                            continue
+                        dec = gl.get('decision')
+                        sa, sv = int(gl.get('shotsAgainst') or 0), int(gl.get('saves') or 0)
+                        rows.append({
+                            'playerId': gl['playerId'], 'gameId': bx['id'], 'gameDate': bx['gameDate'],
+                            'goalieFullName': _full_name(gl['playerId'], gl['name']['default']),
+                            'teamAbbrev': t['abbrev'], 'opponentTeamAbbrev': o['abbrev'], 'homeRoad': hr,
+                            'saves': sv, 'shotsAgainst': sa, 'goalsAgainst': int(gl.get('goalsAgainst') or 0), 'timeOnIce': toi,
+                            'gamesStarted': int(bool(gl.get('starter'))), 'savePct': (sv / sa) if sa else None,
+                            'wins': int(dec == 'W'), 'losses': int(dec == 'L'), 'otLosses': int(dec == 'O'),
+                            'shutouts': int(dec == 'W' and o['score'] == 0 and toi >= 3600 - 1),
+                        })
+        d0 += dt.timedelta(1)
+    return rows
+
+
+_fetch_season_api = fetch_season
+
+
+def fetch_season(kind, rep, cols, season, a, b, label):
+    df = _fetch_season_api(kind, rep, cols, season, a, b, label)
+    if len(df) or kind not in ('goalie', 'team') or rep != 'summary':
+        return df
+    end = (dt.date.fromisoformat(b) + dt.timedelta(1)).isoformat()
+    rows = boxscore_rows(kind, a, end)
+    print(f'  {label} {season} {a}..{end} stats API empty; boxscore fallback +{len(rows)}', flush=True)
+    df = pd.DataFrame([{k: r.get(k) for k in cols} for r in rows])
+    if len(df):
+        df = df.drop_duplicates(dedupe_key(kind, df))
+    df['season'] = season
+    return df

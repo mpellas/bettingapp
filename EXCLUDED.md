@@ -25,3 +25,7 @@ remain excluded.
 
 ## 2026-12-31 cache trim
 Regenerable caches were removed from the tracked tree (about 238 MB): NFL model prediction caches (`data/nfl/*/cache/preds/`, `ref_preds_*`), NFL feature caches (`data/nfl/multi-season/cache/features_*`), box-score caches (`box_cache/`) and the CFB prop-finder record caches. They can be rebuilt from the game logs and scripts. Game logs and raw data (player stats, snap counts, player lists, score files) stay in the repo. Older commits still contain the removed files.
+
+## 2026-12-31 runtime logs
+
+All capture, loop, window-pass, and other .log files were removed from tracking (48 files), including nhl-sog/logs/capture_loop.log, nfl-props/logs/snapshot_loop.log, and nfl-props/logs/ensure_capture.log. Runtime .log files, including those in nested logs/ directories, are excluded through .gitignore. The nfl-props/logs/snapshot_loop.log file is also large (about 23 MB). Original logs remain local and unchanged. Older commits still contain the removed files.
