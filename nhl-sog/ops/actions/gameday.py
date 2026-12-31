@@ -138,6 +138,11 @@ def main():
                 did.append('pass')
                 run([sys.executable, 'models_extra/saves_pregame/score_today.py', date], timeout=600)
                 run([sys.executable, 'sidecars/champion_leans.py', f'{date}_{hhmm}'], timeout=300)
+                arc, aout = run([sys.executable, 'ops/actions/pass_audit.py', date, hhmm], timeout=600)
+                al = aout.strip().splitlines()
+                head = next((l for l in al if l.startswith(('PASS', 'WARN', 'FAIL'))), 'FAIL pass audit did not run')
+                bad = [l for l in al if l.startswith(('FAIL ', 'WARN ')) and 'pass audit' not in l]
+                status('audit: ' + head.split(' pass audit')[0] + (' | ' + ' | '.join(b[5:].strip() for b in bad))[:500] if bad else 'audit: ' + head.split(' pass audit')[0])
                 frc, fout = run([sys.executable, 'ops/actions/final_call.py', date, hhmm], timeout=120)
                 status('final call: ' + ' / '.join(l.strip() for l in fout.splitlines() if l.strip() and not l.startswith('final_call'))[:600])
             elif prc != 3:

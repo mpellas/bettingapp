@@ -48,6 +48,19 @@ The repo is public, so Actions minutes are free.
    - drop the "use main's code" step;
    - merge `pipeline` into `main` once.
 
+## Self-check on every pass (replaces the box's Tester1/Tester2 cross-check)
+After each scored pass, `pass_audit.py` checks the pass before the FINAL CALL is written:
+1. the model lock verified;
+2. no step failed (a failed challenger is a FAIL, because it lowers every vote count);
+3. every line has a challenger probability;
+4. the D snapshots were 150–215 min before puck drop and taken before the pass;
+5. the 7 votes match an independent rebuild (`research/kit/votes.py`, which matched 2,325 of 2,325 historical sides);
+6. the shots card equals the card rule applied to the sheet;
+7. no game was scored twice;
+8. lineup sources (information only).
+
+The result goes to `status/audit_<date>_<HHMM>.txt` and the status log. On a FAIL, the FINAL CALL becomes a **HOLD**: picks are shown but marked not bets until checked. The hourly Claude alert reports both.
+
 ## Runner quirks (handled)
 - **NHL API rate limits:** `api-web.nhle.com` answers HTTP 429 to bursts from GitHub's shared IPs. NHL-heavy steps run through `throttle.py`, which uses 2 threads and backs off and retries on 429/5xx, without editing the scripts.
 - **DailyFaceoff blocks some runner requests** with a Cloudflare challenge (HTTP 403).
