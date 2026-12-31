@@ -13,3 +13,35 @@
 09:06:39 freshness after refresh: STALE: data/s2026.pkl missing 5 completed game(s) from NHL schedule 2026-12-24..2026-12-31 (excl.): 2026-12-30 2026020637, 2026-12-30 2026020638, 2026-12-30 2026020639, 2026-12-30 2026020640, 2026-12-
 09:06:43 capture rc 0: St. Louis Blues at Vegas Golden Knights D 173m 19 lines
 09:06:45 window pass 0906: exit 1
+09:10:37 job start (run 53005716714, budget 340 min)
+09:10:38 probe nhl api-web schedule: HTTP 200, 104835 bytes, 0.1s, starts "{"nextStartDate":"2027-01-07","previousStartDate":"2026-12-2"
+09:10:38 probe nhl api-web boxscore: HTTP 200, 13250 bytes, 0.0s, starts "{"id":2026020641,"season":20262027,"gameType":2,"limitedScor"
+09:10:38 probe nhl.com TOI report: HTTP 200, 216110 bytes, 0.2s, starts "<html>
+09:10:38 probe  <head>
+09:10:38 probe  <META http-equiv="Content-Type" content="tex"
+09:10:38 probe nhl player search: HTTP 200, 379 bytes, 0.2s, starts "[{"playerId":"8477493","name":"Aleksander Barkov","positionC"
+09:10:38 probe espn scoreboard: HTTP 200, 167053 bytes, 0.2s, starts "{"leagues":[{"id":"90","uid":"s:70~l:90","name":"National Ho"
+09:10:38 probe dailyfaceoff lines: HTTP 200, 241553 bytes, 0.1s, starts "<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8" d"
+09:10:38 probe moneypuck: HTTP 200, 3038576 bytes, 0.1s, starts "playerId,season,name,team,position,situation,games_played,ic"
+09:10:38 probe novig catalog: HTTP 200, 6884 bytes, 0.1s, starts "{"items":[{"eventId":"01a2ca23-4801-7542-804b-5d5071432937","
+09:10:38 inputs stale at job start: running the data refresh
+09:12:17 refresh WARN retry game 2026020617 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020617/play-by-play; sleeping 2s
+09:12:17 refresh WARN retry game 2026020618 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020618/play-by-play; sleeping 2s
+09:12:17 refresh WARN retry game 2026020619 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020619/boxscore; sleeping 2s
+09:12:17 refresh WARN retry game 2026020620 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020620/boxscore; sleeping 2s
+09:12:17 refresh WARN retry game 2026020621 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020621/boxscore; sleeping 2s
+09:12:17 refresh WARN retry game 2026020622 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020622/boxscore; sleeping 2s
+09:12:17 refresh WARN retry game 2026020617 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020617/boxscore; sleeping 4s
+09:12:17 refresh WARN retry game 2026020618 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020618/boxscore; sleeping 4s
+09:12:17 refresh WARN retry game 2026020619 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020619/boxscore; sleeping 4s
+09:12:17 refresh WARN retry game 2026020620 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020620/boxscore; sleeping 4s
+09:12:17 refresh WARN retry game 2026020621 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020621/boxscore; sleeping 4s
+09:12:17 refresh WARN retry game 2026020622 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020622/boxscore; sleeping 4s
+09:12:17 refresh WARN retry game 2026020623 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020623/boxscore; sleeping 2s
+09:12:17 refresh WARN retry game 2026020623 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020623/boxscore; sleeping 4s
+09:12:17 refresh WARN refresh step fetch failed (exit 1)
+09:12:17 refresh REFRESH: fetch failed or lost rows (exit 1, rows 22895 -> 21995); data/s2026.pkl restored
+09:12:17 refresh WARN refresh step team_games failed (exit 1)
+09:12:17 refresh WARN refresh step gap_check failed (exit 1)
+09:12:17 refresh STALE: data/s2026.pkl missing 5 completed game(s) from NHL schedule 2026-12-24..2026-12-31 (excl.): 2026-12-30 2026020637, 2026-12-30 2026020638, 2026-12-30 2026020639, 2026-12-30 2026020640, 2026-12-30 2026020641
+09:12:17 freshness after refresh: STALE: data/s2026.pkl missing 5 completed game(s) from NHL schedule 2026-12-24..2026-12-31 (excl.): 2026-12-30 2026020637, 2026-12-30 2026020638, 2026-12-30 2026020639, 2026-12-30 2026020640, 2026-12-

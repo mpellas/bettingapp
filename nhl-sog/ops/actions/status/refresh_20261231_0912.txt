@@ -1,0 +1,148 @@
+dropped ['2026-12-27', '2026-12-28', '2026-12-29'] for re-pull
+::group::fetch
+WARN retry game 2026020617 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020617/play-by-play; sleeping 2s
+WARN retry game 2026020618 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020618/play-by-play; sleeping 2s
+WARN retry game 2026020619 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020619/boxscore; sleeping 2s
+WARN retry game 2026020620 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020620/boxscore; sleeping 2s
+WARN retry game 2026020621 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020621/boxscore; sleeping 2s
+WARN retry game 2026020622 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020622/boxscore; sleeping 2s
+WARN retry game 2026020617 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020617/boxscore; sleeping 4s
+WARN retry game 2026020618 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020618/boxscore; sleeping 4s
+WARN retry game 2026020619 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020619/boxscore; sleeping 4s
+WARN retry game 2026020620 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020620/boxscore; sleeping 4s
+WARN retry game 2026020621 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020621/boxscore; sleeping 4s
+WARN retry game 2026020622 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020622/boxscore; sleeping 4s
+WARN retry game 2026020623 attempt 1/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020623/boxscore; sleeping 2s
+WARN retry game 2026020623 attempt 2/3 failed: HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020623/boxscore; sleeping 4s
+::endgroup::
+WARN refresh step fetch failed (exit 1)
+REFRESH: fetch failed or lost rows (exit 1, rows 22895 -> 21995); data/s2026.pkl restored
+::group::live_copy
+22895 rows, 2026-09-29 .. 2026-12-29 -> /home/runner/work/bettingapp/bettingapp/nhl-sog/shadow/s2026_live.pkl
+::endgroup::
+::group::blocks
+team_blocks_2026: 641 games through 2026-12-30 (30 pulled)
+::endgroup::
+::group::blocks_v6
+team_blocks_2026: 641 games through 2026-12-30 (30 pulled)
+::endgroup::
+::group::team_games
+::endgroup::
+WARN refresh step team_games failed (exit 1)
+::group::puckline_teams
+team_all: 14402 rows, 7201 games, through 2026-12-30 (stats-API rows 14180, api-web rows 222) -> /home/runner/work/bettingapp/bettingapp/nhl-sog/models_extra/data/forward/team_all.pkl
+::endgroup::
+::group::points_data
+player_box: 1953 games (30 pulled), through 2026-12-30
+MoneyPuck: games through 20261230
+::endgroup::
+::group::gap_check
+::endgroup::
+WARN refresh step gap_check failed (exit 1)
+STALE: data/s2026.pkl missing 5 completed game(s) from NHL schedule 2026-12-24..2026-12-31 (excl.): 2026-12-30 2026020637, 2026-12-30 2026020638, 2026-12-30 2026020639, 2026-12-30 2026020640, 2026-12-30 2026020641
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import selectors, select, socket, ssl, requests, urllib3, runpy, sys; sys.argv=['fetch.py']; runpy.run_path('fetch.py', run_name='__main__')
+                                                                                                 ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "fetch.py", line 115, in <module>
+    new=pd.DataFrame(fetch_games(todo,s),columns=COLS)
+                     ~~~~~~~~~~~^^^^^^^^
+  File "fetch.py", line 98, in fetch_games
+    for r in ex.map(lambda g: fetch_game_rows_retry(g,season),gids): rows+=r
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 625, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 318, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 460, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/_base.py", line 402, in __get_result
+    raise self._exception
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "fetch.py", line 98, in <lambda>
+    for r in ex.map(lambda g: fetch_game_rows_retry(g,season),gids): rows+=r
+                              ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "fetch.py", line 86, in fetch_game_rows_retry
+    return game_rows(gid,season)
+  File "fetch.py", line 50, in game_rows
+    box=getj(f'{WEB}/gamecenter/{gid}/boxscore'); pb=getj(f'{WEB}/gamecenter/{gid}/play-by-play')
+  File "fetch.py", line 15, in getj
+    r=requests.get(u,timeout=60); r.raise_for_status(); return r.text if text else r.json()
+                                  ~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/gamecenter/2026020617/boxscore
+Traceback (most recent call last):
+  File "/home/runner/work/bettingapp/bettingapp/nhl-sog/challenger/fetch_team.py", line 5, in <module>
+    import datetime as dt, os, time, requests, pandas as pd
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/__init__.py", line 45, in <module>
+    import urllib3
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/__init__.py", line 14, in <module>
+    from . import exceptions
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/exceptions.py", line 3, in <module>
+    import socket
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/socket.py", line 55, in <module>
+    import os, sys, io, selectors
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/selectors.py", line 12, in <module>
+    import select
+  File "/home/runner/work/bettingapp/bettingapp/nhl-sog/challenger/select.py", line 6, in <module>
+    from common import *
+  File "/home/runner/work/bettingapp/bettingapp/nhl-sog/challenger/common.py", line 1, in <module>
+    import os, sys, json, numpy as np, pandas as pd, lightgbm as lgb
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pandas/__init__.py", line 44, in <module>
+    import pandas.core.config_init  # pyright: ignore[reportUnusedImport] # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pandas/core/config_init.py", line 31, in <module>
+    from pandas.errors import Pandas4Warning
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pandas/errors/__init__.py", line 12, in <module>
+    from pandas._libs.tslibs import (
+    ...<3 lines>...
+    )
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pandas/_libs/__init__.py", line 18, in <module>
+    from pandas._libs.interval import Interval
+  File "pandas/_libs/interval.pyx", line 1, in init pandas._libs.interval
+  File "pandas/_libs/hashtable.pyx", line 1, in init pandas._libs.hashtable
+  File "pandas/_libs/missing.pyx", line 1, in init pandas._libs.missing
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pandas/_libs/tslibs/__init__.py", line 41, in <module>
+    from pandas._libs.tslibs.conversion import localize_pydatetime
+  File "pandas/_libs/tslibs/conversion.pyx", line 1, in init pandas._libs.tslibs.conversion
+  File "pandas/_libs/tslibs/offsets.pyx", line 1, in init pandas._libs.tslibs.offsets
+  File "pandas/_libs/tslibs/timestamps.pyx", line 1, in init pandas._libs.tslibs.timestamps
+  File "pandas/_libs/tslibs/timedeltas.pyx", line 94, in init pandas._libs.tslibs.timedeltas
+  File "pandas/_libs/tslibs/fields.pyx", line 25, in init pandas._libs.tslibs.fields
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pandas/_config/localization.py", line 13, in <module>
+    import subprocess
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/subprocess.py", line 251, in <module>
+    _PopenSelector = selectors.SelectSelector
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: partially initialized module 'selectors' from '/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/selectors.py' has no attribute 'SelectSelector' (most likely due to a circular import)
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1116, in json
+    return complexjson.loads(self.text, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/bettingapp/bettingapp/nhl-sog/check_gaps.py", line 40, in <module>
+    b = requests.get(f'https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore', timeout=30).json()['playerByGameStats']
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1120, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
