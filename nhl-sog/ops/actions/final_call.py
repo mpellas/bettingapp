@@ -12,6 +12,7 @@ Formats (match the routine's posts):
   <puck line> - why: puck line model edge +5.3 pts over no-vig, market 62%; underdog +1.5.
   Only the FINAL CALL picks above are bets.
   *FINAL CALL: NO BETS* NHL 10:05 AM PT - nothing cleared every gate
+  *FINAL CALL: HOLD* ... when ops/actions/pass_audit.py failed for this pass (status/audit_<date>_<HHMM>.txt)
 """
 import json, os, re, sys, time, urllib.request
 import pandas as pd
@@ -67,6 +68,12 @@ def build():
         return f'*FINAL CALL: CHECK NEEDED* NHL {when()} - the card step failed ({lines[0][:120]}); no bets from this pass until fixed'
     if not lines or lines == ['NONE']:
         return f'*FINAL CALL: NO BETS* NHL {when()} - nothing cleared every gate'
+    af = os.path.join(ROOT, 'ops', 'actions', 'status', f'audit_{LID}.txt')
+    audit = open(af).read().splitlines() if os.path.exists(af) else []
+    if audit and audit[0].startswith('FAIL'):
+        why = '; '.join(l[4:].strip() for l in audit[1:] if l.startswith('FAIL'))[:300]
+        return (f'*FINAL CALL: HOLD* NHL {when()} - the pipeline self-check failed ({why}). Not bets until checked. '
+                'Card as produced:\n' + '\n'.join(l.lstrip('- ').strip() for l in lines))
     R = reasons(); out = [f'FINAL CALL: NHL {when()}']
     for l in lines:
         out.append(why_puck(l) or why_sog(l, R) or l.lstrip('- ').strip())
