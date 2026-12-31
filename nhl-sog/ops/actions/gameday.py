@@ -108,7 +108,17 @@ def main():
         now = dt.datetime.now(PT); date, hhmm = now.strftime('%Y%m%d'), now.strftime('%H%M')
         rc, out = capture()
         saved = re.findall(r'^(?:saved|archived only \(main kept\)) captures/\d{8}/(\d+)_([DC])\.json (.+?) (\d+)min lines=(\d+)', out, re.M)
+        dfo_bad = dfo_total = 0
+        for eid, t, *_ in saved:
+            try:
+                import json, glob
+                f = sorted(glob.glob(os.path.join(NHL, 'captures', '*', f'{eid}_{t}.json')))[-1]
+                lu = json.load(open(f)).get('lineups', {})
+                dfo_total += len(lu); dfo_bad += sum(1 for v in lu.values() if v.get('error'))
+            except Exception:
+                pass
         status(f"capture rc {rc}: " + ('; '.join(f'{n} {t} {m}m {l} lines' for _, t, n, m, l in saved) or 'no D/C games') +
+               (f' | DailyFaceoff lineups missing {dfo_bad}/{dfo_total}' if dfo_bad else '') +
                (' | CAPTURE GAP' if 'CAPTURE GAP' in out else ''))
         y = (now - dt.timedelta(days=1)).strftime('%Y%m%d')
         run([sys.executable, 'ops/close_watch.py', '--root', NHL, '--out', 'logs', y, date], timeout=180)
@@ -117,6 +127,13 @@ def main():
             commit(f"pipeline - {date} {hhmm} PT capture")
             prc, pout = window_pass(date, hhmm)
             status(f'window pass {hhmm}: exit {prc}' + (' (nothing new)' if prc == 3 else ''))
+            if prc != 3:   # keep the pass log (logs/ is git-ignored) and flag any non-fatal step that failed
+                lf = os.path.join(NHL, 'logs', f'window_{date}_{hhmm}.log')
+                if os.path.exists(lf):
+                    txt = open(lf).read(); open(os.path.join(STATUS_DIR, f'window_{date}_{hhmm}.log.txt'), 'w').write(txt)
+                    warns = re.findall(r'WARN step (\w+) exit (\d+)', txt)
+                    if warns:
+                        status('pass steps failed (non-fatal): ' + ', '.join(f'{n} (exit {c})' for n, c in warns))
             if prc == 0:
                 did.append('pass')
                 run([sys.executable, 'models_extra/saves_pregame/score_today.py', date], timeout=600)

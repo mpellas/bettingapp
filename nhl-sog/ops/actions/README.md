@@ -26,7 +26,10 @@ The repo is public, so Actions minutes are free.
   - Novig prices, which the member agreement bars from redistribution: `.gitignore`, plus `commit_state.sh` refuses them.
   - Secrets.
   - MoneyPuck raw data, which is kept in an Actions cache instead of git.
-- **Logs:** every run is listed under the repo's **Actions** tab, with each step's output.
+- **Logs:**
+  - Every run is listed under the repo's **Actions** tab, with each step's output.
+  - Each job also keeps a one-line-per-event log in `nhl-sog/ops/actions/status/<date>.txt`: source probe, captures, passes, FINAL CALLs and exits. Full data-refresh output goes to `status/refresh_<date>_<HHMM>.txt`.
+  - Both are readable on the `pipeline` branch from a phone.
 
 ## Secrets (repo Settings → Secrets and variables → Actions)
 | Secret | Needed for | Without it |
@@ -44,6 +47,15 @@ The repo is public, so Actions minutes are free.
    - set `STATE_BRANCH: main` and `ref: main` in both workflows;
    - drop the "use main's code" step;
    - merge `pipeline` into `main` once.
+
+## Runner quirks (handled)
+- **NHL API rate limits:** `api-web.nhle.com` answers HTTP 429 to bursts from GitHub's shared IPs. NHL-heavy steps run through `throttle.py`, which uses 2 threads and backs off and retries on 429/5xx, without editing the scripts.
+- **DailyFaceoff blocks some runner requests** with a Cloudflare challenge (HTTP 403).
+  - When it does, the captured lineups are missing and the gates use their last-game fallback (the box notes call this `last_game_fallback`).
+  - The lineup vote is then 0. The Dec 29 vote audit found that vote adds no edge.
+  - The status line counts missing lineups ("DailyFaceoff lineups missing x/y").
+- **Data refresh is non-destructive:** `data/s2026.pkl` is backed up and restored if the re-pull fails or would lose rows. It runs at most once per job.
+- **Manual start:** commit a change to `nhl-sog/ops/actions/kick_gameday.txt` (or `kick_morning.txt`) on the `pipeline` branch. That restarts the job with the latest code.
 
 ## Differences from the box routine
 - **The FINAL CALL is scripted** (`final_call.py`) from the official card and posted right after it. The routine wrote it by hand, 10–20 min later.
