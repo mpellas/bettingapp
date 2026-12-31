@@ -294,3 +294,7 @@ data/cfb/**/prop-finder/data/cache/records*
 /logs/*.log
 *.log
 *.LOG
+
+# research kit cache (regenerable)
+nhl-sog/research/kit/.cache/
+__pycache__/
