@@ -13,8 +13,9 @@ d = pd.read_pickle('data/s2026.pkl'); k = d.gameDate.astype(str).str[:10]
 last3 = sorted(k.unique())[-3:]
 d[~k.isin(last3)].to_pickle('data/s2026.pkl'); print('dropped', last3, 'for re-pull')
 PY
-# pre-import selectors/requests in the main thread (fetch.py imports them lazily inside worker threads)
-step fetch $PY -c "import selectors, select, socket, ssl, requests, urllib3, runpy, sys; sys.argv=['fetch.py']; runpy.run_path('fetch.py', run_name='__main__')"
+# NHL calls go through ops/actions/throttle.py (2 threads, backoff on 429): runner IPs are shared and rate-limited
+T="$PY ops/actions/throttle.py"
+step fetch $T fetch.py
 FRC=$?
 AFTER=$($PY -c "import pandas as pd;print(len(pd.read_pickle('data/s2026.pkl')))" 2>/dev/null || echo 0)
 if [ $FRC -ne 0 ] || [ "$AFTER" -lt "$BEFORE" ]; then
@@ -24,11 +25,11 @@ else
   echo "REFRESH: game logs $BEFORE -> $AFTER rows"
 fi
 step live_copy $PY shadow/gamelog.py
-step blocks $PY fetch_blocks.py
-step blocks_v6 $PY challenger_v6/build_blocks_v6.py
-step team_games $PY challenger/fetch_team.py
-step puckline_teams $PY models_extra/puckline/build_team_all.py
-step points_data $PY points_test/build_data_pt.py
-step gap_check $PY check_gaps.py --days 14 --box
+step blocks $T fetch_blocks.py
+step blocks_v6 $T challenger_v6/build_blocks_v6.py
+step team_games $T challenger/fetch_team.py
+step puckline_teams $T models_extra/puckline/build_team_all.py
+step points_data $T points_test/build_data_pt.py
+step gap_check $T check_gaps.py --days 14 --box
 $PY ops/check_freshness.py || true
 exit 0
