@@ -1,0 +1,31 @@
+Traceback (most recent call last):
+  File "/tmp/diag/nhl-sog/challenger/predict_challenger.py", line 8, in <module>
+    from common import *
+  File "/tmp/diag/nhl-sog/challenger/common.py", line 1, in <module>
+    import os, sys, json, numpy as np, pandas as pd, lightgbm as lgb
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pandas/__init__.py", line 22, in <module>
+    from pandas.compat import (
+        is_numpy_dev as _is_numpy_dev,  # pyright: ignore[reportUnusedImport] # noqa: F401
+    )
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pandas/compat/__init__.py", line 28, in <module>
+    from pandas.compat.pyarrow import (
+    ...<13 lines>...
+    )
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pandas/compat/pyarrow.py", line 12, in <module>
+    import pyarrow as pa
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pyarrow/__init__.py", line 59, in <module>
+    from pyarrow.lib import (BuildInfo, CppBuildInfo, RuntimeInfo, set_timezone_db_path,
+    ...<3 lines>...
+                             io_thread_count, is_opentelemetry_enabled, set_io_thread_count)
+  File "pyarrow/error.pxi", line 30, in init pyarrow.lib
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pyarrow/util.py", line 24, in <module>
+    import socket
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/socket.py", line 55, in <module>
+    import os, sys, io, selectors
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/selectors.py", line 12, in <module>
+    import select
+  File "/tmp/diag/nhl-sog/challenger/select.py", line 7, in <module>
+    df = build(); df = df[df.n_prior >= 5]
+         ^^^^^
+NameError: name 'build' is not defined
+exit 1
