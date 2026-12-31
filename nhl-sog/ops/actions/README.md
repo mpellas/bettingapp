@@ -1,0 +1,59 @@
+# NHL pipeline on GitHub Actions
+
+Runs the NHL shots pipeline on GitHub's servers, with no box:
+- line captures;
+- window passes;
+- the Slack card and the FINAL CALL;
+- the morning data refresh and grading.
+
+The repo is public, so Actions minutes are free.
+
+## Schedule
+| Workflow | When | What |
+| --- | --- | --- |
+| `NHL game day` (`.github/workflows/nhl-gameday.yml`) | Every hour at :07 (UTC) | Loops for up to about 5.7 h while a game starts within 5 h. Each round runs `capture.py`, `ops/close_watch.py`, then `window_pass.sh` when a D snapshot was taken. On a scored pass it also runs the saves paper model, champion leans and `final_call.py`. It commits after every round, about every 10 min (about 4 min near puck drop). It exits when no game starts within 5 h. |
+| `NHL morning` (`.github/workflows/nhl-morning.yml`) | 4:23 AM PST / 5:23 AM PDT | `refresh_data.sh` (game logs with stat corrections, live copy, blocks, team games, puck line and points data, gap check). Then it grades yesterday (`grade.py`, majority, extra markets, v5, v6, points, `pick_rule_test`, `cal2`), rebuilds the site and runs the health check. Monday's health check also runs the weekly report. |
+
+- Both workflows share one concurrency group, so they never overlap.
+- An hourly run that arrives while a job is running waits, then starts right after. Back-to-back coverage survives a skipped or late schedule.
+- GitHub can start scheduled runs 5–15 min late. That's fine for passes (the D window is 60 min). Close captures repeat every ~4 min in the last 30 min before puck drop.
+
+## Where things live
+- **Code:** `main`.
+- **State:** the pipeline's outputs (captures, picks, sheets, graded files, logs) live on the `pipeline` branch.
+- **Pipeline code is copied from main each run.** `sync_code.sh` copies `main`'s code and pin files, so the pipeline always runs the current model and rules.
+- **Not saved:**
+  - Novig prices, which the member agreement bars from redistribution: `.gitignore`, plus `commit_state.sh` refuses them.
+  - Secrets.
+  - MoneyPuck raw data, which is kept in an Actions cache instead of git.
+- **Logs:** every run is listed under the repo's **Actions** tab, with each step's output.
+
+## Secrets (repo Settings → Secrets and variables → Actions)
+| Secret | Needed for | Without it |
+| --- | --- | --- |
+| `SLACK_WEBHOOK_URL` | Posting cards, FINAL CALLs, health and weekly reports to #nhl-cards | Everything still runs and is saved; nothing is posted (shadow mode) |
+| `ODDS_API_KEY` | `fliff_prices.py`, only while Fliff isn't paused (`ops/book_settings.json`) | Fliff prices are skipped (they are today: Fliff is paused) |
+
+## Shadow mode (now) and going live
+**Shadow:** no `SLACK_WEBHOOK_URL` secret. The pipeline runs and saves its cards on `pipeline` (`picks/<date>_<HHMM>_card.txt` and `_final_call.txt`), while Grok keeps posting from the box. Compare the two for a few days.
+
+**Go live:**
+1. Add the `SLACK_WEBHOOK_URL` secret (the same "NHL Cards" webhook the box uses).
+2. Stop Grok's routine and capture loop, so cards aren't posted twice.
+3. Optional, later: move the state to `main`:
+   - set `STATE_BRANCH: main` and `ref: main` in both workflows;
+   - drop the "use main's code" step;
+   - merge `pipeline` into `main` once.
+
+## Differences from the box routine
+- **The FINAL CALL is scripted** (`final_call.py`) from the official card and posted right after it. The routine wrote it by hand, 10–20 min later.
+- **A pass with nothing due posts nothing.** The routine posted "NO BETS - no games were due".
+- **Novig decision-time quotes aren't kept**, since there's no safe place for them in a public repo. The Novig list (display only) is still built.
+- **Missing-close alerts go to the run log.** They aren't relayed to Slack yet.
+
+## Local test
+```
+cd nhl-sog
+NO_COMMIT=1 MAX_MINUTES=1 python3 ops/actions/gameday.py   # one round, no commit
+python3 ops/actions/final_call.py YYYYMMDD HHMM --dry-run   # print a FINAL CALL from an existing card
+```

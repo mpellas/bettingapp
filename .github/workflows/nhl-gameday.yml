@@ -1,0 +1,65 @@
+# NHL shots model: game-day loop (line captures, window passes, cards, FINAL CALL). See nhl-sog/ops/actions/README.md.
+# Runs hourly; a job loops for up to ~5.7 h while games are near and exits when none start within 5 h. Jobs share one
+# concurrency group with the morning job, so they never overlap and a queued run starts as soon as the current one ends.
+name: NHL game day
+on:
+  schedule:
+    - cron: '7 * * * *'
+  workflow_dispatch:
+    inputs:
+      max_minutes:
+        description: 'Loop time budget in minutes'
+        default: '340'
+concurrency:
+  group: nhl-pipeline
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  gameday:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      STATE_BRANCH: pipeline
+      MAX_MINUTES: ${{ github.event.inputs.max_minutes || '340' }}
+      SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+      ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: pipeline
+          fetch-depth: 1
+          sparse-checkout: |
+            nhl-sog
+            data/nhl
+            docs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: nhl-sog/ops/actions/requirements.txt
+      - name: Install packages
+        run: pip install -q -r nhl-sog/ops/actions/requirements.txt
+      - name: Git identity
+        run: |
+          git config user.name "Code Review"
+          git config user.email "code-review@bettingapp.invalid"
+      - name: Shadow mode - use main's code
+        run: bash nhl-sog/ops/actions/sync_code.sh
+      - name: Restore generated data
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            nhl-sog/points_test/data
+            nhl-sog/models_extra/data
+          key: gen-${{ github.run_id }}
+          restore-keys: gen-
+      - name: Prepare
+        run: bash nhl-sog/ops/actions/prep.sh
+      - name: Game-day loop
+        working-directory: nhl-sog
+        run: python3 ops/actions/gameday.py
+      - name: Final commit
+        if: always()
+        run: bash nhl-sog/ops/actions/commit_state.sh "pipeline: game-day job end"
