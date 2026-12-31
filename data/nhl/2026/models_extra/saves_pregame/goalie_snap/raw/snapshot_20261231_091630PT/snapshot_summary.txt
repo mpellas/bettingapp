@@ -1,0 +1,23 @@
+Goalie snapshot at 2026-12-31 09:16:30 PT
+Dates: 2026-12-31
+Rows appended: 32  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261231_091630PT
+
+dailyfaceoff: 16 rows  confirmed=7  unconfirmed/blank-status=8  empty-goalie=0
+    Unconfirmed: 8
+    Confirmed: 7
+    Likely: 1
+gamedaytweets: 16 rows  confirmed=7  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 7
+    Guess: alternating: 6
+    Guess: starter: 3
+
+Example rows:
+  2026-12-31 CAR dailyfaceoff   Pyotr Kochetkov      Unconfirmed        src=-  lead=- min
+  2026-12-31 CAR gamedaytweets  Pyotr Kochetkov      Guess: alternating src=-  lead=- min
+  2026-12-31 CBJ dailyfaceoff   Cam Talbot           Confirmed          src=Wes Minke  lead=151 min
+  2026-12-31 CBJ gamedaytweets  Cam Talbot           Confirmed          src=DMaetzMedia  lead=- min
+  2026-12-31 DET dailyfaceoff   Michal Postava       Unconfirmed        src=-  lead=- min
+  2026-12-31 DET gamedaytweets  Michal Postava       Guess: starter     src=-  lead=- min
+  2026-12-31 MTL dailyfaceoff   Jacob Fowler         Unconfirmed        src=-  lead=- min
+  2026-12-31 MTL gamedaytweets  Jacob Fowler         Guess: alternating src=-  lead=- min

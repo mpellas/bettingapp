@@ -1,0 +1,21 @@
+Goalie snapshot at 2026-12-31 12:04:40 PT
+Dates: 2026-12-31
+Rows appended: 32  -> /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/goalie_log.csv
+Raw saved under: /workspace/nhl-sog/models_extra/saves_pregame/goalie_snap/raw/snapshot_20261231_120440PT
+
+dailyfaceoff: 16 rows  confirmed=14  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 14
+    Likely: 2
+gamedaytweets: 16 rows  confirmed=15  unconfirmed/blank-status=0  empty-goalie=0
+    Confirmed: 15
+    Guess: alternating: 1
+
+Example rows:
+  2026-12-31 CAR dailyfaceoff   Pyotr Kochetkov      Confirmed          src=Carolina Hurricanes  lead=20 min
+  2026-12-31 CAR gamedaytweets  Pyotr Kochetkov      Confirmed          src=AnsarKhanMLive  lead=- min
+  2026-12-31 CBJ dailyfaceoff   Cam Talbot           Confirmed          src=Wes Minke  lead=151 min
+  2026-12-31 CBJ gamedaytweets  Cam Talbot           Confirmed          src=MinkePxP  lead=- min
+  2026-12-31 DET dailyfaceoff   Michal Postava       Confirmed          src=Michael Whitaker  lead=29 min
+  2026-12-31 DET gamedaytweets  Michal Postava       Confirmed          src=HeleneStJames  lead=- min
+  2026-12-31 MTL dailyfaceoff   Jacob Fowler         Confirmed          src=Eric Engels  lead=30 min
+  2026-12-31 MTL gamedaytweets  Jacob Fowler         Confirmed          src=BenjaminJReport  lead=- min

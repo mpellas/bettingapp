@@ -10,7 +10,8 @@ Sections (rules fixed here and in IDEAS.md, so the weekly numbers can't be tuned
   1. Calibration, season (champion era, from Oct 17): mean predicted over rate (model, DK no-vig) vs actual, by line,
      position and shooter volume. A group is flagged when |model - actual| >= 3 standard errors.
      Log loss, last 28 days: model minus DK and 25/75 blend minus DK, game-clustered 95% range.
-  2. Closing-line value (DK no-vig at close minus at D, points toward the side, same line only), last 6 weeks:
+  2. Closing-line value (closing no-vig at close minus at D, points toward the side, same line only), last 6 weeks:
+     2026-12-31 (yinzerduck): no prices and no price groups are listed; win-loss and units, then closing-line value in probability points.
      5+ of 7 sides, and every side the 25/75 blend (25% model, 75% DK no-vig) favors by >= 1 pt.
   3. Candidate inputs (the fixed list below): effect on shots beyond the live model mean (Poisson, offset log mu) and on
      the over beyond DK no-vig (logistic, offset logit nv), game-clustered standard errors. Flagged only at |z| >= 3.
@@ -103,7 +104,7 @@ edge = C.p_blend - C.nv_over
 C['clv_blend'] = np.where(edge > 0, 1, -1) * (C.nv_over_C - C.nv_over) * 100
 B = C[edge.abs() >= 0.01]
 M = pd.read_csv('majority/graded_sides.csv'); M['date'] = M.date.astype(str)
-M = M[(M.agrees_n >= 5) & M.result.isin(['W', 'L'])]  # 2026-12-28: all prices
+M = M[(M.agrees_n >= 5) & M.result.isin(['W', 'L'])]  # 2026-12-28: all 5+ of 7 sides
 MJ = M.merge(C[['slate', 'nhl_id', 'line', 'nv_over', 'nv_over_C', 'wk']], left_on=['date', 'nhl_id', 'line'], right_on=['slate', 'nhl_id', 'line'])
 MJ['clv'] = np.where(MJ.side.str.upper() == 'OVER', 1, -1) * (MJ.nv_over_C - MJ.nv_over) * 100
 wks = sorted(C.wk.unique())[-6:]
@@ -113,13 +114,18 @@ def wkline(X, col):
         x = X[X.wk == w]
         if len(x): parts.append(f'{pd.Timestamp(w):%-m/%-d} {x[col].mean():+.2f} (n {len(x)})')
     return ' · '.join(parts)
-card.append('*Closing-line value by week* (pts toward side; week starting):')
-md += ['', '## 2. Closing-line value (DK no-vig at close minus at D, points toward the side; same line only; by week starting)']
+card.append('*Closing line by week* (win-loss and units; closing no-vig change toward our side, pts; week starting):')
+md += ['', '## 2. Closing line (win-loss and units; closing no-vig at close minus at D, points toward the side; same line only; by week starting)']
+def wl(X):
+    if 'result' not in X or not len(X): return ''
+    u = X.units.dropna() if 'units' in X else []
+    return f"{int((X.result == 'W').sum())}-{int((X.result == 'L').sum())}" + (f', {u.sum():+.1f}u' if len(u) else '')
 for X, col, lab in ((MJ, 'clv', '5+ of 7'), (B, 'clv_blend', 'Blend favors by ≥1 pt')):
     lo, hi = boot_ci(X[col], X.gameId) if len(X) else (None, None)
     season = f'season {X[col].mean():+.2f} ({lo:+.2f} to {hi:+.2f}, n {len(X):,})' if lo is not None else 'n/a'
-    card.append(f'• {lab}: {season}'); card.append(f'   {wkline(X, col)}')
-    md += ['', f'**CLV, {lab}:** {season}', '', wkline(X, col)]
+    rec = wl(X); toward = 'closing no-vig change toward our side'
+    card.append(f'• {lab}: ' + (f'{rec}; ' if rec else '') + f'{toward} {season}'); card.append(f'   {wkline(X, col)}')
+    md += ['', f'**{lab}:** ' + (f'{rec}; ' if rec else '') + f'{toward} {season}', '', wkline(X, col)]
 
 # ---------- 3. candidate inputs ----------
 tg = S26[['teamAbbrev', 'gameDate']].drop_duplicates(); tg['d'] = pd.to_datetime(tg.gameDate)

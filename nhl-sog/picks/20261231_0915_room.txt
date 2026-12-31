@@ -1,0 +1,67 @@
+NHL shots pass started 9:15 AM PT.
+
+Hold about 10 minutes for the testers' cross-check before betting.
+
+**Official card**
+- STL +1.5 puck line, St. Louis Blues at Vegas Golden Knights, 12:00 PM PT, model edge +5.1 pts, market 64%
+
+Champion leans (informational, not bets): 3
+- Jeremy Lauzon (VGK), St. Louis Blues @ Vegas Golden Knights, 12:00 PM PT, UNDER 1.5, model 72.8% vs no-vig 55.8% (+17.0 pts), DK -150, skipped: model more than 12 points from no-vig
+- Mason McTavish (STL), St. Louis Blues @ Vegas Golden Knights, 12:00 PM PT, UNDER 1.5, model 55.5% vs no-vig 48.0% (+7.5 pts), DK -105, skipped: role changed (promotion: history F_3rd, today f2/pp2), under skipped
+- William Karlsson (VGK), St. Louis Blues @ Vegas Golden Knights, 12:00 PM PT, UNDER 2.5, model 63.7% vs no-vig 57.5% (+6.2 pts), DK -160, not on card: only 4 of 7 agreed; SOG unders are paper only (model +6.2 pts vs no-vig; recent +8.8 pts)
+
+NHL shots on goal, Thu Dec 31 early window pass (run 9:15–9:16 AM PT, list 20261231_0915). Paper only.
+
+Game scored (1): St. Louis Blues at Vegas Golden Knights (12:00 PM PT, 165 min out at the 9:15 AM PT check). D snapshot captures/20261231/401893039_D.json, taken 9:06 AM PT (173.5 min out). No earlier pass today had scored this game. No missed games. Pittsburgh Penguins at Ottawa Senators, Carolina Hurricanes at Detroit Red Wings, Montreal Canadiens at Tampa Bay Lightning and Washington Capitals at Columbus Blue Jackets were already scored by the 8:14 AM PT pass; none was rescored.
+
+Later today, not yet in the window and not scored: Colorado Avalanche at Utah Mammoth (3:00 PM PT); Winnipeg Jets at Calgary Flames (5:00 PM PT); New York Rangers at Dallas Stars (6:00 PM PT).
+
+Model freeze c3ab760178 verified (56 files). Freshness check OK: game logs through 2026-12-30. 19 lines, 38 sides: 0 SOG sides on the card, 1 other side cleared the remaining gates but agreed on only 4 of 7, 37 skipped. Challengers 3386583f18, v5 and v6 scored all 19 lines; challenger v5 and v6 confirmed theirs were scored before puck drop.
+Tester note: the internal raw sheet retains its original status labels and some older reason wording. The official card is picks/20261231_0915_card.txt, shown exactly above. picks/20261231_0915_post.txt is empty, as in earlier passes, because the original builder output remains internal.
+
+**Paper (not bets)**
+none
+
+Lineups:
+- St. Louis Blues: DailyFaceoff older than 12 hours, last-game NHL.com fallback used (updated Dec 30, 7:05 AM PT).
+- Vegas Golden Knights: DailyFaceoff older than 12 hours, last-game NHL.com fallback used (updated Dec 30, 7:00 AM PT).
+- Injury/lineup note: no injury status was recorded for the 19 scored players.
+
+Role changes: 2 promotions, 4 demotions, 0 mixed.
+- Demotion (overs skipped): Tomas Hertl (Vegas Golden Knights), Pavel Buchnevich (St. Louis Blues), Pius Suter (St. Louis Blues), Dylan Holloway (St. Louis Blues).
+- Promotion (unders skipped): Connor McMichael (St. Louis Blues), Mason McTavish (St. Louis Blues).
+- Mixed: none.
+
+Correlation: one official pick, STL +1.5 puck line in St. Louis Blues at Vegas Golden Knights. No other official picks or 5 of 7 or better sides are in this game.
+
+Spreadsheet: sheets/display/20261231_D_0915_picks.xlsx. The colors only work in Excel or Google Sheets.
+
+**5 of 7 or better**: 0 sides. 0 on the official card.
+**O1.5 majority highlight (display only)**: none
+
+No side passed 5 of 7.
+
+Count check: 0 sheet rows at 5+ of 7 = 0 listed.
+Flags are display-only and tracked forward from Dec 7; they never change the card.
+
+Pass scores (5 of 7 or better):
+none
+
+Blended probability (25/75 audit blend, reference only, not bets)
+No 5+ of 7 or card sides this pass.
+
+Game totals (reference only, not bets):
+- STL @ VGK: DK 6.5 (O -105 / U -115; open O -105 / U -115, flat since open) [snapshot 9:06 AM PT, 173.5 min to puck drop]
+DK = DraftKings total via ESPN (market reference; Novig game totals are not captured). Display only, never changes the card.
+
+[Novig price list omitted from public export]
+No 5+ of 7 sides on this pass.
+
+Puck line (paper):
+- STL +1.5, St. Louis Blues at Vegas Golden Knights, 12:00 PM PT, DK -198, model edge +5.1 pts: on the card (tracked in shadow/card_puck_edge_only/forward.csv)
+
+Total saves (paper, pregame): no side locked
+
+Files: picks/20261231_D_0915.csv, picks/20261231_D_0915_GATE.csv, sheets/display/20261231_D_0915_picks.xlsx, picks/20261231_0915_card.txt, picks/20261231_0915_paper_unders.txt, picks/20261231_0915_paper_puck.txt, picks/20261231_0915_post.txt, picks/20261231_0915_majority_flags.txt, picks/20261231_0915_leans.txt, picks/20261231_0915_blend.txt, picks/20261231_0915_totals.txt, picks/20261231_0915_novig.txt, picks/20261231_0915_room.txt.
+
+Paper only.

@@ -10,7 +10,7 @@ Usage: python3 predict.py YYYYMMDD [TAG=D] [--out PATH] [--window-only] [--hhmm 
   --now ISO    -> testing: pretend it is this time (UTC if no offset).
 History is always cut at games before the slate date (gameDate < date), so a re-run after the games is point-in-time (no lookahead).
 --out writes elsewhere (used by audit/rebuild_stale.py for the rebuilt Oct 12-16 set; never overwrites the logged D files)."""
-from features import *; import requests,re
+from features import *; import requests,re,os
 from scipy import stats
 if len(sys.argv)<2 or not re.fullmatch(r'\d{8}',sys.argv[1]): print(__doc__); sys.exit(1)
 OUT=sys.argv.pop(sys.argv.index('--out')+1) if '--out' in sys.argv else None
@@ -41,7 +41,50 @@ norm=lambda x:re.sub(r'[^a-z]','',unicodedata.normalize('NFKD',x or '').encode('
 hist=load(); hist=hist[hist.gameDate<iso].reset_index(drop=True); rows=[]; lines=[]  # point-in-time cut (2026-10-17)
 MAIN=f'picks/{date}_{TAG}.csv'; DONE=set() if (OUT or RESCORE) else WN.existing_ids(MAIN)  # games already scored by an earlier pass
 kept_note=[]; win_note=[]
-for f in sorted(glob.glob(f'captures/*/*_{TAG}.json')):
+# 2026-12-31 (yinzerduck approved, input-file selection only): archived-snapshot fallback. The live snapshot of a game is
+# captures/<folder>/<event>_<TAG>.json. When that file is missing or unreadable, or (window passes) was captured after this
+# pass's NOW (the Dec 14 capture-refresh race: "snapshot newer than now"), the game uses the newest archived snapshot
+# captures/<folder>/archive/<event>_<TAG>_HHMMSS.json that is readable, has SOG lines and (window passes) was captured at or
+# before NOW. Otherwise the live file is used exactly as before. Model, features, thresholds and scoring are unchanged.
+def _snap_load(p):
+    try:
+        with open(p) as fh: return json.load(fh)
+    except Exception: return None
+def _snap_files():
+    live={}; arch={}
+    for p in glob.glob(f'captures/*/*_{TAG}.json'):
+        live[(os.path.dirname(p), os.path.basename(p)[:-len(f'_{TAG}.json')])]=p
+    for p in glob.glob(f'captures/*/archive/*_{TAG}_*.json'):
+        mm=re.fullmatch(rf'(.+)_{TAG}_(\d{{6}})\.json', os.path.basename(p))
+        if mm: arch.setdefault((os.path.dirname(os.path.dirname(p)), mm.group(1)), []).append(p)
+    out=[]
+    for k in sorted(set(live)|set(arch), key=lambda k: live.get(k) or min(arch[k])):
+        lp=live.get(k); d=_snap_load(lp) if lp else None; why=None
+        if lp is None: why='live snapshot missing'
+        elif d is None: why='live snapshot unreadable'
+        elif not d.get('sog_lines'): why='live snapshot has no SOG lines'
+        elif WINDOW and WN.ts(d['captured_utc'])>NOW: why='live snapshot newer than now'
+        if why:
+            best=None
+            for ap in arch.get(k, []):
+                ad=_snap_load(ap)
+                if not ad or not ad.get('sog_lines'): continue
+                if WINDOW and WN.ts(ad['captured_utc'])>NOW: continue
+                if best is None or WN.ts(ad['captured_utc'])>WN.ts(best[1]['captured_utc']): best=(ap, ad)
+            if best:
+                msg=(f"SNAPSHOT FALLBACK: {best[1].get('name')} ({k[0]}, event {k[1]}, tag {TAG}): {why}; using archived snapshot "
+                     f"{best[0]} captured {best[1]['captured_utc']} ({len(best[1]['sog_lines'])} SOG lines)")
+                print(msg)
+                try:  # pass log: window_pass.sh tees predict stdout into logs/window_<date>_<HHMM>.log, so append only when not run under it
+                    _par=open(f'/proc/{os.getppid()}/cmdline','rb').read().replace(b'\0',b' ').decode(errors='ignore')
+                    if 'window_pass.sh' not in _par:
+                        os.makedirs('logs', exist_ok=True)
+                        with open(f'logs/window_{date}_{HHMM}.log','a') as fh: fh.write(msg+'\n')
+                except Exception: pass
+                out.append(best[0]); continue
+        if lp: out.append(lp)
+    return out
+for f in _snap_files():
     d=json.load(open(f)); g=gm(d.get('home',''), d.get('away',''))
     if not g or g['startTimeUTC'][:10]!=d['start_utc'][:10] and g['startTimeUTC'][:16]!=d['start_utc'][:16]: continue
     if not d['start_utc'].startswith(iso) and pd.Timestamp(d['start_utc']).tz_convert('America/Los_Angeles').strftime('%Y%m%d')!=date: continue
