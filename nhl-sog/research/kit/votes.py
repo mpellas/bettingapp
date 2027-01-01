@@ -7,7 +7,7 @@ Inputs (all pre-game):
   challenger/shadow/<date>_D_3386583f18[_HHMM].csv: the frozen challenger's p_chal_over;
   game logs strictly before the slate, for the shrunk-form probability and the TOI vote.
 Checked Dec 29: the rebuilt count equals the logged agrees_n on 2,325 of 2,325 graded 5+ sides (selftest re-checks).
-Known gap: the DailyFaceoff injury flag isn't stored; it only matters for the lineup vote without a shop veto.
+The DailyFaceoff injury / GTD flag is read from the shop_veto tokens (dfo_<status>, gtd) that shop_gate writes.
 Votes: champ, chal, shrunk (+-0.5 pt bands vs no-vig), toi (fresh 5-game TOI vs season, +-1 min),
        opp (opponent slot ratio, +-3%), lineup (PP1 / bottom-six / shop veto), move (open-to-D no-vig move, +-0.5 pt).
 """
@@ -91,7 +91,15 @@ def _chal_map(date, hhmm):
 def _lineup(r, o):
     ev = None if pd.isna(r.get('ev_base')) else str(r.get('ev_base'))
     pp = None if pd.isna(r.get('pp_base')) else str(r.get('pp_base'))
-    if ev is None and pp is None:
+    veto = r.get('shop_veto')
+    veto = veto.strip() if isinstance(veto, str) else ''
+    # DailyFaceoff injury / game-time-decision flag, as shop_gate records it in shop_veto ("dfo_<status>", "gtd").
+    # The pipeline (evidence.score_side) scores an injured/GTD player -1 on the over and 0 on the under, before PP1 or
+    # line checks. Without this, an injured PP1 player's under was rebuilt as -1 (2027-01-01 self-check WARNs).
+    inj = any(t == 'gtd' or t.startswith('dfo_') for t in veto.split(';'))
+    if inj and (ev is not None or pp is not None):
+        lv = -1 if o else 0
+    elif ev is None and pp is None:
         lv = 0
     elif pp == 'pp1':
         lv = 1 if o else -1
@@ -99,8 +107,7 @@ def _lineup(r, o):
         lv = -1 if o else 1
     else:
         lv = 0
-    veto = r.get('shop_veto')
-    if isinstance(veto, str) and veto.strip():
+    if veto:
         lv = -1 if o else lv
     return lv
 
