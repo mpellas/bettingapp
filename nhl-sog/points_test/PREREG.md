@@ -43,7 +43,7 @@ The Dec 18 review found that DraftKings under-adjusts its assists and points O/U
   - `data/mp_all_teams.csv`, an untracked cache of MoneyPuck game-by-game team data.
 - **MoneyPuck credit:** data courtesy of MoneyPuck.com, used for non-commercial paper testing. The raw file is not committed. Only the per-line `opp_xga_r20` value goes into the log.
 - **If MoneyPuck fails:** the previous file is kept, and with no file z_xga = 0. Those lines are still logged.
-- **Results:** taken from `extra_markets/graded/nhl_points.csv` and `nhl_assists.csv`, using the "over" row of the same event, ESPN id and line. Voids are excluded.
+- **Results:** taken from `extra_markets/graded/nhl_points.csv` and `nhl_assists.csv`, using the "over" row of the same event, ESPN id and line. Voids are excluded. *(Amended 2027-01-01: results now come from NHL box scores; see the amendment below.)*
 
 ## Forward window
 - **Start:** lines scored at or after 2026-12-19 4:00 AM PT that were written before puck drop.
@@ -62,3 +62,25 @@ Comparisons use the mean per-line log loss difference on the same lines, with a 
 4. **Real money:** any move to real bets needs yinzerduck's approval. The minimum bar is a passing primary and paper-bet ROI with a 95% lower bound above 0.
 
 No changes mid-window. A bug gets a dated amendment in this file.
+
+## Amendment 2027-01-01: results source
+
+Approved by Mike in chat on 2027-01-01.
+
+**Problem.** The results file (`extra_markets/graded/nhl_<market>.csv`) is built from the extra-market line captures, which are
+not in git. After the move to the GitHub pipeline on Dec 31, the results for the Dec 19–30 slates existed only on the old
+runner, so the pipeline's summary counted Dec 31 only (68 lines from 2 games instead of about 2,700).
+
+**Change.** `grade_pt.py` now takes each line's result from NHL box scores: `player_box.csv` (goals and assists per skater-game
+from api-web boxscores, refreshed each morning by `build_data_pt.py`, already part of this test), matched on the player's
+NHL id (`nhl_id`) and the slate date as the game date (lines are scored on game day; a player plays at most one game a
+date). points = goals + assists; assists = assists. A player with no box row did not play and has no result, as a void
+did before. `--results extra` keeps the original source for comparison. Nothing else changes: the forward log, window,
+models, comparisons, bootstrap, paper-bet rule and decision rules are as registered. Only `grade_pt.py` is re-pinned in
+`FROZEN.sha1`: afb6d08f2d2baa9c78a8a421af63b2ff172741f2 -> afcb2cd42ff8468ac00f6e81c1010f1ec5d99eb1.
+
+**Check.** On the old runner's own forward log through the Dec 30 slate, the new source gives 2,632 graded lines from 71
+games (the old summary: 2,631 from 71). Every comparison matches to about four decimals (primary +0.00380 vs +0.00381;
+95% range +0.00108 to +0.00676 vs +0.00107 to +0.00673), and the paper bets are identical (58 bets, 16 wins, −22.17u).
+On Dec 31, where both sources exist, all 130 lines agree, and every matched player's team agrees with the log.
+
