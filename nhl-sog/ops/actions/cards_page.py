@@ -93,6 +93,61 @@ def passes_for(day):
     return sorted(out, key=lambda x: x['t'])
 
 
+MAJ = re.compile(r'^- (?:\[[^\]]*\] )?(?P<player>.+?) \((?P<team>[A-Z]{2,3})\) (?P<side>OVER|UNDER) (?P<line>[\d.]+), '
+                 r'(?P<game>.+? at .+?), (?P<ag>\d) of 7, DK (?P<price>[+-]?\d+)')
+
+
+def also_5plus(day, t, picks):
+    """5+ of 7 sides from the pass's majority list that are not card picks, plus notes lines 'HHMM also: <list line>'."""
+    lines, on = [], False
+    for ln in read(f'picks/{day}_{t}_majority_flags.txt').splitlines():
+        if ln.startswith('5 or more of 7'):
+            on = True; continue
+        if on and not ln.strip():
+            break
+        if on:
+            lines.append(ln.strip())
+    for ln in read(f'{ST}/notes_{day}.txt').splitlines():
+        m = re.match(rf'^{t} also: (.*)$', ln.strip())
+        if m:
+            lines.append(m.group(1) if m.group(1).startswith('- ') else '- ' + m.group(1))
+    taken = {(p['player'], p['side'], p['line']) for p in picks if p['kind'] == 'shots'}
+    D = {}
+    try:
+        for r in csv.DictReader(open(f'picks/{day}_D_{t}.csv', encoding='utf-8')):
+            D[(r.get('player'), float(r.get('line') or 0))] = r
+    except (OSError, ValueError):
+        pass
+    why = {}
+    try:   # the pass's own skip reason, where the card file lists the side
+        for r in csv.DictReader(open(f'picks/{day}_{t}_card.csv', encoding='utf-8')):
+            if r.get('status_reason'):
+                why[(r.get('player'), r.get('side'), float(r.get('line') or 0))] = r['status_reason']
+    except (OSError, ValueError):
+        pass
+    out = []
+    for ln in dict.fromkeys(lines):
+        m = MAJ.match(ln)
+        if not m:
+            continue
+        g = m.groupdict(); g['line'] = float(g['line']); g['ag'] = int(g['ag'])
+        if (g['player'], g['side'], g['line']) in taken:
+            continue
+        r = D.get((g['player'], g['line'])) or {}
+        try:
+            pm, nv = float(r['p_model_over']), float(r['nv_over'])
+            g['edge'] = round(((pm - nv) if g['side'] == 'OVER' else (nv - pm)) * 100, 1)
+            g['mkt'] = round((nv if g['side'] == 'OVER' else 1 - nv) * 100)
+        except (KeyError, ValueError):
+            g['edge'] = g['mkt'] = None
+        g['d'] = str(r.get('slot', '')).startswith('D')
+        g['why'] = why.get((g['player'], g['side'], g['line'])) or ('the card takes overs only' if g['side'] == 'UNDER' else
+                    f"model edge under 5 pts" if g['edge'] is not None and g['edge'] < 5 else
+                    'did not clear the card\'s other checks (price, value or form)')
+        out.append(g)
+    return sorted(out, key=lambda g: (not (g['side'] == 'OVER' and g['line'] == 1.5), -(g['edge'] or 0)))
+
+
 def notes_for(day):
     n = {}
     for ln in read(f'{ST}/notes_{day}.txt').splitlines():
@@ -315,7 +370,10 @@ h2.pass{font-size:18px;margin:22px 0 2px}.passmeta{font-size:14px;color:var(--mu
 .warn{color:var(--warn);font-weight:600}.bad{color:var(--no);font-weight:600}
 .days{display:flex;flex-wrap:wrap;gap:6px;margin:24px 0 0}.days a{padding:6px 10px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
 .days a.on{background:var(--blue);color:#fff;border-color:var(--blue)}
-ul.up{padding-left:18px;margin:6px 0}footer{margin-top:20px;font-size:13px;color:var(--mute)}"""
+ul.up{padding-left:18px;margin:6px 0}
+details.also{margin-top:10px;border:1px dashed var(--line);border-radius:12px;padding:10px 14px}details.also summary{font-weight:600;cursor:pointer;min-height:28px}
+details.also ul{padding-left:18px;margin:8px 0 0}details.also li{margin:0 0 8px;font-size:15px}.mute{color:var(--mute);font-size:13px}
+.o15{color:var(--ok);font-weight:600}footer{margin-top:20px;font-size:13px;color:var(--mute)}"""
 
 
 def page(day, today, now, all_days, rel):
@@ -343,6 +401,7 @@ def page(day, today, now, all_days, rel):
             body.append(f'<div class="note">{E(n)}</div>')
         if not x['picks']:
             body.append('<div class="card"><p class="why">No bets this pass.</p></div>')
+        extra = also_5plus(day, t, x['picks'])
         for p in x['picks']:
             mkt = market_pct(day, t, p)
             v, vt = tester2_for(p, t2.get(t, []))
@@ -374,6 +433,12 @@ def page(day, today, now, all_days, rel):
                 + f'<h3 class="pick">{E(title)}</h3><p class="why">{E(why)}</p>'
                 f'<span class="call {ck}">{E(label)}</span><p class="reason">{E(reason)}</p>{t2html}'
                 + ''.join(f'<div class="note">{E(c)}</div>' for c in ctx) + '</article>')
+        if extra:
+            body.append('<details class="also" open><summary>Also at 5+ of 7, not on the card: ' + str(len(extra)) + '</summary><ul>' + ''.join(
+                f'<li><b>{E(g["player"])}</b> ({E(g["team"])}{", D" if g["d"] else ""}) {E(g["side"])} {g["line"]:g} · {g["ag"]} of 7'
+                + (f' · model {g["edge"]:+.1f}' if g['edge'] is not None else '') + (f' · market {g["mkt"]}%' if g['mkt'] is not None else '')
+                + (' · <span class="o15">Over 1.5</span>' if g['side'] == 'OVER' and g['line'] == 1.5 else '')
+                + f'<br><span class="mute">{E(g["why"])}</span></li>' for g in extra) + '</ul><p class="mute">Display only, not picks.</p></details>')
     if not ps:
         body.append('<div class="card"><p class="why">No cards yet.</p></div>')
     if day == today.strftime('%Y%m%d'):
