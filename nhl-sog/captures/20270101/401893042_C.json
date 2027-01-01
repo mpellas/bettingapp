@@ -4,9 +4,9 @@
  "home": "Nashville Predators",
  "away": "Florida Panthers",
  "start_utc": "2027-01-01T19:00Z",
- "captured_utc": "2027-01-01T18:52:16.393277+00:00",
+ "captured_utc": "2027-01-01T18:56:18.795317+00:00",
  "tag": "C",
- "minutes_to_start": 7.7,
+ "minutes_to_start": 3.7,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
   {
@@ -19,8 +19,60 @@
    "over_open": "-140",
    "under_open": "+100",
    "nv_over": 0.5446,
+   "side_method": "order_fallback",
+   "order_matches": false
+  },
+  {
+   "espn_id": "5037",
+   "player": "Steven Stamkos",
+   "nhl_id": 8474564,
+   "line": 2.5,
+   "over": "+130",
+   "under": "-175",
+   "over_open": "+105",
+   "under_open": "-145",
+   "nv_over": 0.4059,
    "side_method": "milestone",
    "order_matches": true
+  },
+  {
+   "espn_id": "5436",
+   "player": "Roman Josi",
+   "nhl_id": 8474600,
+   "line": 2.5,
+   "over": "-135",
+   "under": "+100",
+   "over_open": "-155",
+   "under_open": "+115",
+   "nv_over": 0.5347,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "2967072",
+   "player": "Jonathan Marchessault",
+   "nhl_id": 8476539,
+   "line": 2.5,
+   "over": "+130",
+   "under": "-175",
+   "over_open": "+115",
+   "under_open": "-155",
+   "nv_over": 0.4059,
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "2968772",
+   "player": "Filip Forsberg",
+   "nhl_id": 8476887,
+   "line": 3.5,
+   "over": "+130",
+   "under": "-175",
+   "over_open": "+120",
+   "under_open": "-160",
+   "nv_over": 0.4059,
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "3041970",
@@ -32,21 +84,21 @@
    "over_open": "-175",
    "under_open": "+130",
    "nv_over": 0.6017,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "3041992",
    "player": "Seth Jones",
    "nhl_id": 8477495,
    "line": 1.5,
-   "over": "-145",
-   "under": "+105",
+   "over": "-150",
+   "under": "+110",
    "over_open": "-150",
    "under_open": "+110",
-   "nv_over": 0.5482,
-   "side_method": "milestone",
-   "order_matches": true
+   "nv_over": 0.5575,
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "3042088",
@@ -58,8 +110,8 @@
    "over_open": "+130",
    "under_open": "-180",
    "nv_over": 0.4059,
-   "side_method": "milestone",
-   "order_matches": true
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "3114722",
@@ -79,26 +131,26 @@
    "player": "Sam Bennett",
    "nhl_id": 8477935,
    "line": 1.5,
-   "over": "-190",
-   "under": "+140",
+   "over": "-195",
+   "under": "+145",
    "over_open": "-190",
    "under_open": "+140",
-   "nv_over": 0.6113,
-   "side_method": "milestone",
-   "order_matches": true
+   "nv_over": 0.6182,
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "3151784",
    "player": "Gustav Forsling",
    "nhl_id": 8478055,
    "line": 1.5,
-   "over": "-105",
-   "under": "-130",
+   "over": "-110",
+   "under": "-125",
    "over_open": "+100",
    "under_open": "-135",
-   "nv_over": 0.4754,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "nv_over": 0.4853,
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "4024854",
@@ -110,8 +162,8 @@
    "over_open": "+120",
    "under_open": "-165",
    "nv_over": 0.4425,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "4319858",
@@ -123,8 +175,21 @@
    "over_open": "+120",
    "under_open": "-165",
    "nv_over": 0.4305,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "side_method": "milestone",
+   "order_matches": true
+  },
+  {
+   "espn_id": "4565263",
+   "player": "Nils Hoglander",
+   "nhl_id": 8481535,
+   "line": 1.5,
+   "over": "+160",
+   "under": "-220",
+   "over_open": "-210",
+   "under_open": "+155",
+   "nv_over": 0.3587,
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "4697395",
@@ -136,11 +201,24 @@
    "over_open": "-170",
    "under_open": "+125",
    "nv_over": 0.5941,
-   "side_method": "milestone",
-   "order_matches": true
+   "side_method": "order_fallback",
+   "order_matches": false
   }
  ],
  "saves_lines": [
+  {
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": 25.5,
+   "over": "-125",
+   "under": "-110",
+   "over_open": "-125",
+   "under_open": "-110",
+   "nv_over": 0.5147,
+   "side_method": "order_fallback",
+   "order_matches": false
+  },
   {
    "espn_id": "4587845",
    "player": "Akira Schmid",
@@ -180,6 +258,94 @@
   },
   {
    "type": "Total Shots on Goal",
+   "espn_id": "5037",
+   "player": "Steven Stamkos",
+   "nhl_id": 8474564,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "+130",
+   "american_open": "+105",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5037",
+   "player": "Steven Stamkos",
+   "nhl_id": 8474564,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-175",
+   "american_open": "-145",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5436",
+   "player": "Roman Josi",
+   "nhl_id": 8474600,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-135",
+   "american_open": "-155",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "5436",
+   "player": "Roman Josi",
+   "nhl_id": 8474600,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "+100",
+   "american_open": "+115",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "2967072",
+   "player": "Jonathan Marchessault",
+   "nhl_id": 8476539,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "+130",
+   "american_open": "+115",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "2967072",
+   "player": "Jonathan Marchessault",
+   "nhl_id": 8476539,
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-175",
+   "american_open": "-155",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "2968772",
+   "player": "Filip Forsberg",
+   "nhl_id": 8476887,
+   "line": "3.5",
+   "target": 3.5,
+   "american": "+130",
+   "american_open": "+120",
+   "lastUpdated": "2027-01-01T21:34Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "2968772",
+   "player": "Filip Forsberg",
+   "nhl_id": 8476887,
+   "line": "3.5",
+   "target": 3.5,
+   "american": "-175",
+   "american_open": "-160",
+   "lastUpdated": "2027-01-01T21:34Z"
+  },
+  {
+   "type": "Total Shots on Goal",
    "espn_id": "3041970",
    "player": "Aleksander Barkov",
    "nhl_id": 8477493,
@@ -207,7 +373,7 @@
    "nhl_id": 8477495,
    "line": "1.5",
    "target": 1.5,
-   "american": "-145",
+   "american": "-150",
    "american_open": "-150",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -218,7 +384,7 @@
    "nhl_id": 8477495,
    "line": "1.5",
    "target": 1.5,
-   "american": "+105",
+   "american": "+110",
    "american_open": "+110",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -273,9 +439,9 @@
    "nhl_id": 8477935,
    "line": "1.5",
    "target": 1.5,
-   "american": "-190",
+   "american": "-195",
    "american_open": "-190",
-   "lastUpdated": "2027-01-01T11:53Z"
+   "lastUpdated": "2027-01-01T21:54Z"
   },
   {
    "type": "Total Shots on Goal",
@@ -284,9 +450,9 @@
    "nhl_id": 8477935,
    "line": "1.5",
    "target": 1.5,
-   "american": "+140",
+   "american": "+145",
    "american_open": "+140",
-   "lastUpdated": "2027-01-01T11:53Z"
+   "lastUpdated": "2027-01-01T21:54Z"
   },
   {
    "type": "Total Shots on Goal",
@@ -295,7 +461,7 @@
    "nhl_id": 8478055,
    "line": "1.5",
    "target": 1.5,
-   "american": "-105",
+   "american": "-110",
    "american_open": "+100",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -306,7 +472,7 @@
    "nhl_id": 8478055,
    "line": "1.5",
    "target": 1.5,
-   "american": "-130",
+   "american": "-125",
    "american_open": "-135",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -356,6 +522,28 @@
   },
   {
    "type": "Total Shots on Goal",
+   "espn_id": "4565263",
+   "player": "Nils Hoglander",
+   "nhl_id": 8481535,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "+160",
+   "american_open": "-210",
+   "lastUpdated": "2027-01-01T21:34Z"
+  },
+  {
+   "type": "Total Shots on Goal",
+   "espn_id": "4565263",
+   "player": "Nils Hoglander",
+   "nhl_id": 8481535,
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-220",
+   "american_open": "+155",
+   "lastUpdated": "2027-01-01T21:34Z"
+  },
+  {
+   "type": "Total Shots on Goal",
    "espn_id": "4697395",
    "player": "Anton Lundell",
    "nhl_id": 8482113,
@@ -375,6 +563,28 @@
    "american": "+130",
    "american_open": "+125",
    "lastUpdated": "2027-01-01T11:53Z"
+  },
+  {
+   "type": "Total Saves",
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": "25.5",
+   "target": 25.5,
+   "american": "-125",
+   "american_open": "-125",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Total Saves",
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": "25.5",
+   "target": 25.5,
+   "american": "-110",
+   "american_open": "-110",
+   "lastUpdated": "2027-01-01T21:37Z"
   },
   {
    "type": "Total Saves",
@@ -416,7 +626,7 @@
    "nhl_id": 8473419,
    "line": "2+",
    "target": 2.0,
-   "american": "-140",
+   "american": "-145",
    "american_open": "-140",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -427,7 +637,18 @@
    "nhl_id": 8473419,
    "line": "3+",
    "target": 3.0,
-   "american": "+200",
+   "american": "+195",
+   "american_open": "-140",
+   "lastUpdated": "2027-01-01T11:53Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3852",
+   "player": "Brad Marchand",
+   "nhl_id": 8473419,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+475",
    "american_open": "-140",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -438,9 +659,295 @@
    "nhl_id": 8473419,
    "line": "5+",
    "target": 5.0,
-   "american": "+1300",
+   "american": "+1200",
    "american_open": "-140",
    "lastUpdated": "2027-01-01T11:53Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5037",
+   "player": "Steven Stamkos",
+   "nhl_id": 8474564,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-900",
+   "american_open": "+105",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5037",
+   "player": "Steven Stamkos",
+   "nhl_id": 8474564,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-210",
+   "american_open": "+105",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5037",
+   "player": "Steven Stamkos",
+   "nhl_id": 8474564,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+130",
+   "american_open": "+105",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5037",
+   "player": "Steven Stamkos",
+   "nhl_id": 8474564,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+310",
+   "american_open": "+105",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5037",
+   "player": "Steven Stamkos",
+   "nhl_id": 8474564,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+700",
+   "american_open": "+105",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5037",
+   "player": "Steven Stamkos",
+   "nhl_id": 8474564,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+1700",
+   "american_open": "+105",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5436",
+   "player": "Roman Josi",
+   "nhl_id": 8474600,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-2000",
+   "american_open": "+155",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5436",
+   "player": "Roman Josi",
+   "nhl_id": 8474600,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-390",
+   "american_open": "+155",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5436",
+   "player": "Roman Josi",
+   "nhl_id": 8474600,
+   "line": "3+",
+   "target": 3.0,
+   "american": "-135",
+   "american_open": "+155",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5436",
+   "player": "Roman Josi",
+   "nhl_id": 8474600,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+170",
+   "american_open": "+155",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5436",
+   "player": "Roman Josi",
+   "nhl_id": 8474600,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+380",
+   "american_open": "+155",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5436",
+   "player": "Roman Josi",
+   "nhl_id": 8474600,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+800",
+   "american_open": "+155",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "5436",
+   "player": "Roman Josi",
+   "nhl_id": 8474600,
+   "line": "7+",
+   "target": 7.0,
+   "american": "+1700",
+   "american_open": "+155",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2967072",
+   "player": "Jonathan Marchessault",
+   "nhl_id": 8476539,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-900",
+   "american_open": "+115",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2967072",
+   "player": "Jonathan Marchessault",
+   "nhl_id": 8476539,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-205",
+   "american_open": "+115",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2967072",
+   "player": "Jonathan Marchessault",
+   "nhl_id": 8476539,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+130",
+   "american_open": "+115",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2967072",
+   "player": "Jonathan Marchessault",
+   "nhl_id": 8476539,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+320",
+   "american_open": "+115",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2967072",
+   "player": "Jonathan Marchessault",
+   "nhl_id": 8476539,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+700",
+   "american_open": "+115",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2967072",
+   "player": "Jonathan Marchessault",
+   "nhl_id": 8476539,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+1600",
+   "american_open": "+115",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2968772",
+   "player": "Filip Forsberg",
+   "nhl_id": 8476887,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-3000",
+   "american_open": "+120",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2968772",
+   "player": "Filip Forsberg",
+   "nhl_id": 8476887,
+   "line": "2+",
+   "target": 2.0,
+   "american": "-550",
+   "american_open": "+120",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2968772",
+   "player": "Filip Forsberg",
+   "nhl_id": 8476887,
+   "line": "3+",
+   "target": 3.0,
+   "american": "-185",
+   "american_open": "+120",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2968772",
+   "player": "Filip Forsberg",
+   "nhl_id": 8476887,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+125",
+   "american_open": "+120",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2968772",
+   "player": "Filip Forsberg",
+   "nhl_id": 8476887,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+270",
+   "american_open": "+120",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2968772",
+   "player": "Filip Forsberg",
+   "nhl_id": 8476887,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+550",
+   "american_open": "+120",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "2968772",
+   "player": "Filip Forsberg",
+   "nhl_id": 8476887,
+   "line": "7+",
+   "target": 7.0,
+   "american": "+1100",
+   "american_open": "+120",
+   "lastUpdated": "2027-01-01T21:37Z"
   },
   {
    "type": "Shots on Goal Milestones",
@@ -460,7 +967,7 @@
    "nhl_id": 8477493,
    "line": "2+",
    "target": 2.0,
-   "american": "-175",
+   "american": "-180",
    "american_open": "+165",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -471,7 +978,7 @@
    "nhl_id": 8477493,
    "line": "3+",
    "target": 3.0,
-   "american": "+165",
+   "american": "+155",
    "american_open": "+165",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -526,7 +1033,7 @@
    "nhl_id": 8477495,
    "line": "3+",
    "target": 3.0,
-   "american": "+200",
+   "american": "+195",
    "american_open": "-150",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -570,7 +1077,7 @@
    "nhl_id": 8477409,
    "line": "2+",
    "target": 2.0,
-   "american": "-210",
+   "american": "-225",
    "american_open": "+130",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -581,7 +1088,7 @@
    "nhl_id": 8477409,
    "line": "3+",
    "target": 3.0,
-   "american": "+130",
+   "american": "+125",
    "american_open": "+130",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -592,7 +1099,7 @@
    "nhl_id": 8477409,
    "line": "4+",
    "target": 4.0,
-   "american": "+320",
+   "american": "+310",
    "american_open": "+130",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -603,7 +1110,7 @@
    "nhl_id": 8477409,
    "line": "5+",
    "target": 5.0,
-   "american": "+750",
+   "american": "+700",
    "american_open": "+130",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -625,7 +1132,7 @@
    "nhl_id": 8477933,
    "line": "1+",
    "target": 1.0,
-   "american": "-1400",
+   "american": "-1600",
    "american_open": "-110",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -636,7 +1143,7 @@
    "nhl_id": 8477933,
    "line": "2+",
    "target": 2.0,
-   "american": "-310",
+   "american": "-320",
    "american_open": "-110",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -702,7 +1209,7 @@
    "nhl_id": 8477935,
    "line": "2+",
    "target": 2.0,
-   "american": "-190",
+   "american": "-200",
    "american_open": "+150",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -713,7 +1220,7 @@
    "nhl_id": 8477935,
    "line": "3+",
    "target": 3.0,
-   "american": "+150",
+   "american": "+145",
    "american_open": "+150",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -724,7 +1231,7 @@
    "nhl_id": 8477935,
    "line": "4+",
    "target": 4.0,
-   "american": "+370",
+   "american": "+360",
    "american_open": "+150",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -738,6 +1245,17 @@
    "american": "+850",
    "american_open": "+150",
    "lastUpdated": "2027-01-01T11:53Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3114732",
+   "player": "Sam Bennett",
+   "nhl_id": 8477935,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+2000",
+   "american_open": "+150",
+   "lastUpdated": "2027-01-01T21:43Z"
   },
   {
    "type": "Shots on Goal Milestones",
@@ -768,7 +1286,7 @@
    "nhl_id": 8478055,
    "line": "3+",
    "target": 3.0,
-   "american": "+285",
+   "american": "+280",
    "american_open": "+100",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -782,6 +1300,17 @@
    "american": "+750",
    "american_open": "+100",
    "lastUpdated": "2027-01-01T11:53Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3151784",
+   "player": "Gustav Forsling",
+   "nhl_id": 8478055,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+2000",
+   "american_open": "+100",
+   "lastUpdated": "2027-01-01T21:44Z"
   },
   {
    "type": "Shots on Goal Milestones",
@@ -801,7 +1330,7 @@
    "nhl_id": 8479314,
    "line": "2+",
    "target": 2.0,
-   "american": "-245",
+   "american": "-255",
    "american_open": "+120",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -812,7 +1341,7 @@
    "nhl_id": 8479314,
    "line": "3+",
    "target": 3.0,
-   "american": "+115",
+   "american": "+110",
    "american_open": "+120",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -823,7 +1352,7 @@
    "nhl_id": 8479314,
    "line": "4+",
    "target": 4.0,
-   "american": "+270",
+   "american": "+265",
    "american_open": "+120",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -845,7 +1374,7 @@
    "nhl_id": 8479314,
    "line": "6+",
    "target": 6.0,
-   "american": "+1300",
+   "american": "+1400",
    "american_open": "+120",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -856,7 +1385,7 @@
    "nhl_id": 8480801,
    "line": "1+",
    "target": 1.0,
-   "american": "-2500",
+   "american": "-3000",
    "american_open": "+120",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -889,7 +1418,7 @@
    "nhl_id": 8480801,
    "line": "4+",
    "target": 4.0,
-   "american": "+120",
+   "american": "+115",
    "american_open": "+120",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -900,7 +1429,7 @@
    "nhl_id": 8480801,
    "line": "5+",
    "target": 5.0,
-   "american": "+250",
+   "american": "+245",
    "american_open": "+120",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -911,7 +1440,7 @@
    "nhl_id": 8480801,
    "line": "6+",
    "target": 6.0,
-   "american": "+475",
+   "american": "+500",
    "american_open": "+120",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -939,6 +1468,50 @@
   },
   {
    "type": "Shots on Goal Milestones",
+   "espn_id": "4565263",
+   "player": "Nils Hoglander",
+   "nhl_id": 8481535,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-265",
+   "american_open": "+205",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565263",
+   "player": "Nils Hoglander",
+   "nhl_id": 8481535,
+   "line": "2+",
+   "target": 2.0,
+   "american": "+160",
+   "american_open": "+205",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565263",
+   "player": "Nils Hoglander",
+   "nhl_id": 8481535,
+   "line": "3+",
+   "target": 3.0,
+   "american": "+500",
+   "american_open": "+205",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4565263",
+   "player": "Nils Hoglander",
+   "nhl_id": 8481535,
+   "line": "4+",
+   "target": 4.0,
+   "american": "+1500",
+   "american_open": "+205",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
    "espn_id": "4697395",
    "player": "Anton Lundell",
    "nhl_id": 8482113,
@@ -955,7 +1528,7 @@
    "nhl_id": 8482113,
    "line": "2+",
    "target": 2.0,
-   "american": "-175",
+   "american": "-180",
    "american_open": "+160",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -966,7 +1539,7 @@
    "nhl_id": 8482113,
    "line": "3+",
    "target": 3.0,
-   "american": "+160",
+   "american": "+155",
    "american_open": "+160",
    "lastUpdated": "2027-01-01T11:53Z"
   },
@@ -988,9 +1561,130 @@
    "nhl_id": 8482113,
    "line": "5+",
    "target": 5.0,
-   "american": "+950",
+   "american": "+900",
    "american_open": "+160",
    "lastUpdated": "2027-01-01T11:53Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": "20+",
+   "target": 20.0,
+   "american": "-750",
+   "american_open": "-125",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": "22+",
+   "target": 22.0,
+   "american": "-380",
+   "american_open": "-125",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": "24+",
+   "target": 24.0,
+   "american": "-215",
+   "american_open": "-125",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": "26+",
+   "target": 26.0,
+   "american": "-130",
+   "american_open": "-125",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": "28+",
+   "target": 28.0,
+   "american": "+130",
+   "american_open": "-125",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": "30+",
+   "target": 30.0,
+   "american": "+215",
+   "american_open": "-125",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": "32+",
+   "target": 32.0,
+   "american": "+340",
+   "american_open": "-125",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": "34+",
+   "target": 34.0,
+   "american": "+550",
+   "american_open": "-125",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": "36+",
+   "target": 36.0,
+   "american": "+900",
+   "american_open": "-125",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": "38+",
+   "target": 38.0,
+   "american": "+1400",
+   "american_open": "-125",
+   "lastUpdated": "2027-01-01T21:37Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4393408",
+   "player": "Justus Annunen",
+   "nhl_id": 8481020,
+   "line": "40+",
+   "target": 40.0,
+   "american": "+2200",
+   "american_open": "-125",
+   "lastUpdated": "2027-01-01T21:37Z"
   },
   {
    "type": "Goalkeeper Saves Milestones",
@@ -1021,7 +1715,7 @@
    "nhl_id": 8481033,
    "line": "24+",
    "target": 24.0,
-   "american": "+110",
+   "american": "+105",
    "american_open": "-105",
    "lastUpdated": "2027-01-01T19:35Z"
   },
@@ -1087,7 +1781,7 @@
    "nhl_id": 8481033,
    "line": "36+",
    "target": 36.0,
-   "american": "+1900",
+   "american": "+2000",
    "american_open": "-105",
    "lastUpdated": "2027-01-01T19:35Z"
   },
