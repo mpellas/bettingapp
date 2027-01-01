@@ -1,0 +1,32 @@
+dropped ['2026-12-28', '2026-12-29', '2026-12-30'] for re-pull
+::group::fetch
+2026 23363 added 38 games
+::endgroup::
+REFRESH: game logs 23075 -> 23363 rows
+::group::live_copy
+23363 rows, 2026-09-29 .. 2026-12-31 -> /home/runner/work/bettingapp/bettingapp/nhl-sog/shadow/s2026_live.pkl
+::endgroup::
+::group::blocks
+team_blocks_2026: 649 games through 2026-12-31 (31 pulled)
+::endgroup::
+::group::blocks_v6
+team_blocks_2026: 649 games through 2026-12-31 (31 pulled)
+::endgroup::
+::group::team_games
+team_games.pkl: 14418 rows (62 fetched 2026-12-28..2026-12-31), range 2021-10-12..2026-12-31
+::endgroup::
+::group::puckline_teams
+team_all: 14418 rows, 7209 games, through 2026-12-31 (stats-API rows 14180, api-web rows 238) -> /home/runner/work/bettingapp/bettingapp/nhl-sog/models_extra/data/forward/team_all.pkl
+::endgroup::
+::group::points_data
+player_box: 1961 games (31 pulled), through 2026-12-31
+MoneyPuck: games through 20261231
+::endgroup::
+::group::gap_check
+gap check 2026-12-18..2027-01-01 (excl.): 91 completed games, 91 checked vs boxscore, 0 problems
+gap check OK
+::endgroup::
+OK: NHL SOG inputs fresh for 2027-01-01 PT: 49 completed regular-season games 2026-12-25..2027-01-01 (excl.) all in data/s2026.pkl (23363 rows thru 2026-12-31); shadow/s2026_live.pkl synced (23363 rows thru 2026-12-31); team_blocks_2026.csv covers 2026-12-31 (649 games thru 2026-12-31)
+throttle: HTTP 429 from https://api-web.nhle.com/v1/gamecenter/2026020628/boxscore; waiting 60s (try 1/8)
+throttle: HTTP 429 from https://api-web.nhle.com/v1/gamecenter/2026020627/play-by-play; waiting 60s (try 1/8)
+throttle: HTTP 429 from https://api-web.nhle.com/v1/gamecenter/2026020612/boxscore; waiting 60s (try 1/8)
