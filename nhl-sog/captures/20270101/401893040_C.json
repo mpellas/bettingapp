@@ -4,9 +4,9 @@
  "home": "Calgary Flames",
  "away": "Winnipeg Jets",
  "start_utc": "2027-01-01T01:00Z",
- "captured_utc": "2027-01-01T00:48:12.316445+00:00",
+ "captured_utc": "2027-01-01T00:52:15.209226+00:00",
  "tag": "C",
- "minutes_to_start": 11.8,
+ "minutes_to_start": 7.7,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
   {
@@ -39,14 +39,14 @@
    "espn_id": "2562632",
    "player": "Mark Scheifele",
    "nhl_id": 8476460,
-   "line": 1.5,
-   "over": "-195",
-   "under": "+145",
+   "line": 2.5,
+   "over": "+140",
+   "under": "-190",
    "over_open": "+140",
    "under_open": "-190",
-   "nv_over": 0.6182,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "nv_over": 0.3887,
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "3042016",
@@ -71,8 +71,8 @@
    "over_open": "-115",
    "under_open": "-120",
    "nv_over": 0.5147,
-   "side_method": "milestone",
-   "order_matches": true
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "3988847",
@@ -149,8 +149,8 @@
    "over_open": "+120",
    "under_open": "-160",
    "nv_over": 0.4248,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "4587843",
@@ -183,11 +183,11 @@
    "player": "Dawson Mercer",
    "nhl_id": 8482110,
    "line": 1.5,
-   "over": "-130",
-   "under": "-105",
+   "over": "-135",
+   "under": "+100",
    "over_open": "-125",
    "under_open": "-110",
-   "nv_over": 0.5246,
+   "nv_over": 0.5347,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -222,11 +222,11 @@
    "player": "Elias Salomonsson",
    "nhl_id": 8483510,
    "line": 1.5,
-   "over": "+135",
-   "under": "-185",
+   "over": "+130",
+   "under": "-175",
    "over_open": "+105",
    "under_open": "-145",
-   "nv_over": 0.396,
+   "nv_over": 0.4059,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -289,11 +289,11 @@
    "player": "Stuart Skinner",
    "nhl_id": 8479973,
    "line": 26.5,
-   "over": "-110",
-   "under": "-120",
+   "over": "-105",
+   "under": "-130",
    "over_open": "-105",
    "under_open": "-130",
-   "nv_over": 0.4899,
+   "nv_over": 0.4754,
    "side_method": "order_fallback",
    "order_matches": false
   },
@@ -361,22 +361,22 @@
    "espn_id": "2562632",
    "player": "Mark Scheifele",
    "nhl_id": 8476460,
-   "line": "1.5",
-   "target": 1.5,
-   "american": "-195",
+   "line": "2.5",
+   "target": 2.5,
+   "american": "+140",
    "american_open": "+140",
-   "lastUpdated": "2026-12-31T23:53Z"
+   "lastUpdated": "2027-01-01T02:28Z"
   },
   {
    "type": "Total Shots on Goal",
    "espn_id": "2562632",
    "player": "Mark Scheifele",
    "nhl_id": 8476460,
-   "line": "1.5",
-   "target": 1.5,
-   "american": "+145",
+   "line": "2.5",
+   "target": 2.5,
+   "american": "-190",
    "american_open": "-190",
-   "lastUpdated": "2026-12-31T23:53Z"
+   "lastUpdated": "2027-01-01T02:28Z"
   },
   {
    "type": "Total Shots on Goal",
@@ -605,7 +605,7 @@
    "nhl_id": 8482110,
    "line": "1.5",
    "target": 1.5,
-   "american": "-130",
+   "american": "-135",
    "american_open": "-125",
    "lastUpdated": "2026-12-31T12:39Z"
   },
@@ -616,7 +616,7 @@
    "nhl_id": 8482110,
    "line": "1.5",
    "target": 1.5,
-   "american": "-105",
+   "american": "+100",
    "american_open": "-110",
    "lastUpdated": "2026-12-31T12:39Z"
   },
@@ -671,7 +671,7 @@
    "nhl_id": 8483510,
    "line": "1.5",
    "target": 1.5,
-   "american": "+135",
+   "american": "+130",
    "american_open": "+105",
    "lastUpdated": "2026-12-31T19:03Z"
   },
@@ -682,7 +682,7 @@
    "nhl_id": 8483510,
    "line": "1.5",
    "target": 1.5,
-   "american": "-185",
+   "american": "-175",
    "american_open": "-145",
    "lastUpdated": "2026-12-31T19:03Z"
   },
@@ -781,7 +781,7 @@
    "nhl_id": 8479973,
    "line": "26.5",
    "target": 26.5,
-   "american": "-110",
+   "american": "-105",
    "american_open": "-105",
    "lastUpdated": "2026-12-31T19:26Z"
   },
@@ -792,7 +792,7 @@
    "nhl_id": 8479973,
    "line": "26.5",
    "target": 26.5,
-   "american": "-120",
+   "american": "-130",
    "american_open": "-130",
    "lastUpdated": "2026-12-31T19:26Z"
   },
@@ -891,7 +891,7 @@
    "nhl_id": 8476456,
    "line": "1+",
    "target": 1.0,
-   "american": "-425",
+   "american": "-450",
    "american_open": "-110",
    "lastUpdated": "2026-12-31T12:36Z"
   },
@@ -968,7 +968,7 @@
    "nhl_id": 8476460,
    "line": "3+",
    "target": 3.0,
-   "american": "+145",
+   "american": "+140",
    "american_open": "+140",
    "lastUpdated": "2026-12-31T12:39Z"
   },
@@ -1067,7 +1067,7 @@
    "nhl_id": 8478398,
    "line": "1+",
    "target": 1.0,
-   "american": "-6000",
+   "american": "-8000",
    "american_open": "-115",
    "lastUpdated": "2026-12-31T12:39Z"
   },
@@ -1089,7 +1089,7 @@
    "nhl_id": 8478398,
    "line": "3+",
    "target": 3.0,
-   "american": "-290",
+   "american": "-300",
    "american_open": "-115",
    "lastUpdated": "2026-12-31T12:39Z"
   },
@@ -1100,7 +1100,7 @@
    "nhl_id": 8478398,
    "line": "4+",
    "target": 4.0,
-   "american": "-125",
+   "american": "-130",
    "american_open": "-115",
    "lastUpdated": "2026-12-31T12:39Z"
   },
@@ -1210,7 +1210,7 @@
    "nhl_id": 8479393,
    "line": "1+",
    "target": 1.0,
-   "american": "-320",
+   "american": "-310",
    "american_open": "+115",
    "lastUpdated": "2026-12-31T19:03Z"
   },
@@ -1232,7 +1232,7 @@
    "nhl_id": 8479393,
    "line": "3+",
    "target": 3.0,
-   "american": "+380",
+   "american": "+390",
    "american_open": "+115",
    "lastUpdated": "2026-12-31T19:03Z"
   },
@@ -1243,7 +1243,7 @@
    "nhl_id": 8479393,
    "line": "4+",
    "target": 4.0,
-   "american": "+1100",
+   "american": "+1000",
    "american_open": "+115",
    "lastUpdated": "2026-12-31T19:03Z"
   },
@@ -1254,7 +1254,7 @@
    "nhl_id": 8480028,
    "line": "1+",
    "target": 1.0,
-   "american": "-425",
+   "american": "-400",
    "american_open": "+100",
    "lastUpdated": "2026-12-31T12:36Z"
   },
@@ -1276,7 +1276,7 @@
    "nhl_id": 8480028,
    "line": "3+",
    "target": 3.0,
-   "american": "+310",
+   "american": "+300",
    "american_open": "+100",
    "lastUpdated": "2026-12-31T12:36Z"
   },
@@ -1287,7 +1287,7 @@
    "nhl_id": 8480028,
    "line": "4+",
    "target": 4.0,
-   "american": "+800",
+   "american": "+850",
    "american_open": "+100",
    "lastUpdated": "2026-12-31T12:36Z"
   },
@@ -1430,7 +1430,7 @@
    "nhl_id": 8481028,
    "line": "2+",
    "target": 2.0,
-   "american": "+115",
+   "american": "+120",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T19:04Z"
   },
@@ -1441,7 +1441,7 @@
    "nhl_id": 8481028,
    "line": "3+",
    "target": 3.0,
-   "american": "+350",
+   "american": "+360",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T19:04Z"
   },
@@ -1452,7 +1452,7 @@
    "nhl_id": 8481028,
    "line": "4+",
    "target": 4.0,
-   "american": "+950",
+   "american": "+1000",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T19:04Z"
   },
@@ -1595,7 +1595,7 @@
    "nhl_id": 8482110,
    "line": "2+",
    "target": 2.0,
-   "american": "-130",
+   "american": "-135",
    "american_open": "-125",
    "lastUpdated": "2026-12-31T12:39Z"
   },
@@ -1606,7 +1606,7 @@
    "nhl_id": 8482110,
    "line": "3+",
    "target": 3.0,
-   "american": "+225",
+   "american": "+215",
    "american_open": "-125",
    "lastUpdated": "2026-12-31T12:39Z"
   },
@@ -1760,7 +1760,7 @@
    "nhl_id": 8483510,
    "line": "2+",
    "target": 2.0,
-   "american": "+135",
+   "american": "+130",
    "american_open": "+105",
    "lastUpdated": "2026-12-31T19:03Z"
   },
@@ -1782,7 +1782,7 @@
    "nhl_id": 8483510,
    "line": "4+",
    "target": 4.0,
-   "american": "+1200",
+   "american": "+1100",
    "american_open": "+105",
    "lastUpdated": "2026-12-31T19:03Z"
   },
@@ -1848,7 +1848,7 @@
    "nhl_id": 8484768,
    "line": "1+",
    "target": 1.0,
-   "american": "-475",
+   "american": "-450",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T12:36Z"
   },
@@ -1870,7 +1870,7 @@
    "nhl_id": 8484768,
    "line": "3+",
    "target": 3.0,
-   "american": "+260",
+   "american": "+270",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T12:36Z"
   },
@@ -1892,7 +1892,7 @@
    "nhl_id": 8484768,
    "line": "5+",
    "target": 5.0,
-   "american": "+1800",
+   "american": "+1700",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T20:19Z"
   },
@@ -2013,7 +2013,7 @@
    "nhl_id": 8479973,
    "line": "20+",
    "target": 20.0,
-   "american": "-800",
+   "american": "-750",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T19:26Z"
   },
@@ -2024,7 +2024,7 @@
    "nhl_id": 8479973,
    "line": "22+",
    "target": 22.0,
-   "american": "-400",
+   "american": "-390",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T19:26Z"
   },
@@ -2035,7 +2035,7 @@
    "nhl_id": 8479973,
    "line": "24+",
    "target": 24.0,
-   "american": "-230",
+   "american": "-225",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T19:26Z"
   },
@@ -2046,7 +2046,7 @@
    "nhl_id": 8479973,
    "line": "26+",
    "target": 26.0,
-   "american": "-140",
+   "american": "-135",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T19:26Z"
   },
@@ -2057,7 +2057,7 @@
    "nhl_id": 8479973,
    "line": "28+",
    "target": 28.0,
-   "american": "+115",
+   "american": "+120",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T19:26Z"
   },
@@ -2068,7 +2068,7 @@
    "nhl_id": 8479973,
    "line": "30+",
    "target": 30.0,
-   "american": "+180",
+   "american": "+185",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T19:26Z"
   },
@@ -2079,7 +2079,7 @@
    "nhl_id": 8479973,
    "line": "32+",
    "target": 32.0,
-   "american": "+285",
+   "american": "+295",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T19:26Z"
   },
@@ -2123,7 +2123,7 @@
    "nhl_id": 8479973,
    "line": "40+",
    "target": 40.0,
-   "american": "+1700",
+   "american": "+1800",
    "american_open": "+120",
    "lastUpdated": "2026-12-31T19:26Z"
   },
@@ -2134,7 +2134,7 @@
    "nhl_id": 8481692,
    "line": "20+",
    "target": 20.0,
-   "american": "-525",
+   "american": "-550",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T21:54Z"
   },
@@ -2145,7 +2145,7 @@
    "nhl_id": 8481692,
    "line": "22+",
    "target": 22.0,
-   "american": "-270",
+   "american": "-280",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T21:54Z"
   },
@@ -2156,7 +2156,7 @@
    "nhl_id": 8481692,
    "line": "24+",
    "target": 24.0,
-   "american": "-155",
+   "american": "-160",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T21:54Z"
   },
@@ -2167,7 +2167,51 @@
    "nhl_id": 8481692,
    "line": "26+",
    "target": 26.0,
-   "american": "+110",
+   "american": "+105",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:54Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4587952",
+   "player": "Dustin Wolf",
+   "nhl_id": 8481692,
+   "line": "30+",
+   "target": 30.0,
+   "american": "+285",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:54Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4587952",
+   "player": "Dustin Wolf",
+   "nhl_id": 8481692,
+   "line": "32+",
+   "target": 32.0,
+   "american": "+450",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:54Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4587952",
+   "player": "Dustin Wolf",
+   "nhl_id": 8481692,
+   "line": "34+",
+   "target": 34.0,
+   "american": "+750",
+   "american_open": "+110",
+   "lastUpdated": "2026-12-31T21:54Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4587952",
+   "player": "Dustin Wolf",
+   "nhl_id": 8481692,
+   "line": "36+",
+   "target": 36.0,
+   "american": "+1200",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T21:54Z"
   },
@@ -2178,7 +2222,7 @@
    "nhl_id": 8481692,
    "line": "38+",
    "target": 38.0,
-   "american": "+2200",
+   "american": "+2000",
    "american_open": "+110",
    "lastUpdated": "2026-12-31T21:54Z"
   }
