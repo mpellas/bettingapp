@@ -17,3 +17,6 @@ WSH@CBJ) had closed. The previous runner scored them in its 8:14 AM pass. To kee
   what was posted; only the vote counts feed the 5+ of 7 record.
 
 Effect: 8 more sides at 5+ of 7 on Dec 31 (7-1).
+
+Also added on Jan 1: the same pass's 146 assists/points paper-test lines (`points_test/forward_log.csv`, list
+`20261231_0814`), copied unchanged from `main` and appended to the log (no game overlap with the pipeline's own lines).

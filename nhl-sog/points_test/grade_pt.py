@@ -1,30 +1,41 @@
 """Grade the points/assists paper test's forward log; writes points_test/forward_summary.md and forward_summary.json.
 Usage (from nhl-sog/, after extra_markets/grade_extra_nhl.py): python3 points_test/grade_pt.py [--log PATH] [--since ISO]
-Counts lines written before puck drop and scored at or after FORWARD_START. Results come from extra_markets/graded/nhl_<market>.csv
-(the 'over' row of the same event, ESPN player id and line; voids and missing results excluded). Log loss of P(over); differences
+Counts lines written before puck drop and scored at or after FORWARD_START. Results come from NHL box scores (player_box.csv, matched on
+the player's NHL id and the slate date; a player with no box row did not play and has no result), per the 2027-01-01 amendment in
+PREREG.md. --results extra uses the original source, extra_markets/graded/nhl_<market>.csv, for comparison. Log loss of P(over); differences
 use a game-clustered bootstrap (2,000 draws, seed 5). Paper bets: market + defense side with edge >= 2 points over the D price's
 implied probability, price -150 or better, 1 unit at the D price. Decision rules are in PREREG.md."""
 import sys, os, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, pandas as pd
-from common_pt import ROOT, am2p
+from common_pt import ROOT, am2p, PB
 HERE = os.path.dirname(os.path.abspath(__file__))
 FORWARD_START = '2026-12-19T12:00:00+00:00'   # 4:00 AM PT Dec 19 (first pass is Saturday's first window pass)
 MIN_LINES, MIN_GAMES, END_DATE, EDGE, BAND = 6000, 200, '20270131', 0.02, -150
 args = sys.argv[1:]
 LOG = args[args.index('--log') + 1] if '--log' in args else os.path.join(HERE, 'forward_log.csv')
 FS = args[args.index('--since') + 1] if '--since' in args else FORWARD_START
+RESULTS = args[args.index('--results') + 1] if '--results' in args else 'box'
 OUTMD, OUTJS = os.path.join(HERE, 'forward_summary.md'), os.path.join(HERE, 'forward_summary.json')
 base = dict(name='Assists/points test: market + defense, player model', start=FS[:10], target_lines=MIN_LINES, target_games=MIN_GAMES, end='2027-01-31', lines=0, games=0)
 if not os.path.exists(LOG): json.dump(base, open(OUTJS, 'w')); sys.exit('no forward log yet')
 L = pd.read_csv(LOG, dtype={'event': str, 'espn_id': str})
 L = L[(L.written_before_start.astype(str) == 'True') & (pd.to_datetime(L.scored_utc, utc=True) >= pd.Timestamp(FS))]
-G = []
-for mk in ('points', 'assists'):
-    E = pd.read_csv(os.path.join(ROOT, 'extra_markets', 'graded', f'nhl_{mk}.csv'), dtype={'event': str, 'espn_id': str})
-    E = E[(E.bet_type == 'ou') & (E.side == 'over') & E.actual.notna() & ~E.result.astype(str).str.lower().str.startswith('void')]
-    G.append(E[['event', 'espn_id', 'line', 'actual']].assign(market=mk))
-M = L.merge(pd.concat(G).drop_duplicates(['event', 'espn_id', 'market', 'line']), on=['event', 'espn_id', 'market', 'line'])
+if RESULTS == 'extra':   # original source (PREREG before the 2027-01-01 amendment)
+    G = []
+    for mk in ('points', 'assists'):
+        E = pd.read_csv(os.path.join(ROOT, 'extra_markets', 'graded', f'nhl_{mk}.csv'), dtype={'event': str, 'espn_id': str})
+        E = E[(E.bet_type == 'ou') & (E.side == 'over') & E.actual.notna() & ~E.result.astype(str).str.lower().str.startswith('void')]
+        G.append(E[['event', 'espn_id', 'line', 'actual']].assign(market=mk))
+    M = L.merge(pd.concat(G).drop_duplicates(['event', 'espn_id', 'market', 'line']), on=['event', 'espn_id', 'market', 'line'])
+else:   # 2027-01-01 amendment: NHL box scores; the slate date is the game date (lines are scored on game day)
+    P = pd.read_csv(PB)
+    P = P.assign(gameDate=P.gameDate.astype(str).str[:10], playerId=pd.to_numeric(P.playerId, errors='coerce'))
+    P = P.dropna(subset=['playerId']).drop_duplicates(['gameDate', 'playerId'], keep='last')
+    P['points'], P['assists'] = P.goals + P.assists, P.assists
+    R = P.melt(id_vars=['gameDate', 'playerId'], value_vars=['points', 'assists'], var_name='market', value_name='actual')
+    L = L.assign(gameDate=pd.to_datetime(L.slate.astype(str)).dt.strftime('%Y-%m-%d'), playerId=pd.to_numeric(L.nhl_id, errors='coerce'))
+    M = L.merge(R.dropna(subset=['actual']), on=['gameDate', 'playerId', 'market'])
 if M.empty: json.dump(base, open(OUTJS, 'w')); sys.exit('no graded lines yet')
 y = (M.actual > M.line).astype(int).values
 def ll(p): p = np.clip(np.asarray(p, float), 1e-4, 1 - 1e-4); return -(y * np.log(p) + (1 - y) * np.log(1 - p))
