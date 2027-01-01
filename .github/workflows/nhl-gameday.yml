@@ -1,5 +1,7 @@
 # NHL shots model: game-day loop (line captures, window passes, cards, FINAL CALL). See nhl-sog/ops/actions/README.md.
-# Runs hourly; a job loops for up to ~5.7 h while games are near and exits when none start within 5 h. Jobs share one
+# Runs hourly (GitHub skips many scheduled starts, so jobs also chain: a job that ends with a game still ahead requests
+# the next run itself, and the morning job requests one when it finishes). A job loops for up to ~5.7 h while games are
+# near, waits inside the job when the next game is 5-9 h away, and exits when none is within 9 h. Jobs share one
 # concurrency group with the morning job, so they never overlap and a queued run starts as soon as the current one ends.
 name: NHL game day
 on:
@@ -19,6 +21,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'push' }}
 permissions:
   contents: write
+  actions: write   # the job requests the next run (workflow_dispatch) when it ends with a game still ahead
 jobs:
   gameday:
     runs-on: ubuntu-latest
@@ -28,8 +31,11 @@ jobs:
       MAX_MINUTES: ${{ github.event.inputs.max_minutes || '340' }}
       SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
       ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+      GH_DISPATCH_TOKEN: ${{ github.token }}
       PYTHONUNBUFFERED: '1'
     steps:
+      - name: Note the start time
+        run: echo "JOB_T0=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
         with:
           ref: pipeline
@@ -62,6 +68,7 @@ jobs:
       - name: Prepare
         run: bash nhl-sog/ops/actions/prep.sh
       - name: Game-day loop
+        id: loop
         working-directory: nhl-sog
         run: python3 ops/actions/gameday.py
       - name: Save generated data
@@ -76,3 +83,16 @@ jobs:
         if: always()
         run: |
           bash nhl-sog/ops/actions/commit_state.sh "pipeline - game-day job end"
+      - name: Restart after a crash
+        if: failure() && steps.loop.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # only after 30+ min of running, so a job that fails at once cannot start a tight loop of runs
+          if [ $(( $(date +%s) - ${JOB_T0:-$(date +%s)} )) -lt 1800 ]; then echo "failed within 30 min of starting; not restarting"; exit 0; fi
+          code=$(curl -s -o /tmp/dispatch.txt -w '%{http_code}' -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/nhl-gameday.yml/dispatches" \
+            -d '{"ref":"main"}')
+          echo "game-day run requested after a crash: HTTP $code"; cat /tmp/dispatch.txt
+          [ "$code" = 204 ] || echo "::warning::game-day restart request returned HTTP $code"
