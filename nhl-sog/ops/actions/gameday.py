@@ -8,9 +8,17 @@ Each iteration (run from nhl-sog/):
      When a pass scores games: the saves paper model, champion leans and the FINAL CALL (ops/actions/final_call.py).
      A pass that stops on stale inputs triggers the data refresh once (refresh_data.sh) and is retried.
   4. Commit and push everything to the state branch (commit_state.sh).
-Sleeps as capture.py asks (NEXT_SLEEP: 10 min normally, ~4 min near puck drop). Exits when the job's time budget
-(MAX_MINUTES, default 340) is nearly used, or when no game starts within 300 min; the hourly schedule starts the next job.
-Local test: NO_COMMIT=1 MAX_MINUTES=1 python3 ops/actions/gameday.py
+Sleeps as capture.py asks (NEXT_SLEEP: 10 min normally, ~4 min near puck drop).
+Job chaining (GitHub skips many scheduled starts, so the day does not depend on the hourly schedule):
+  - next game 300-540 min away: wait inside this job until it is 300 min away (no restart needed), except before
+    8 AM PT while today's morning job hasn't run (it would sit behind this job; it starts game day when it ends);
+  - time budget (MAX_MINUTES, default 340) nearly used while a game is still ahead, or the wait would run past the
+    budget: request the next run (workflow_dispatch with the job's token; it starts as soon as this job ends) and exit;
+  - capture.py gave no schedule (crash): retry in 3 min rather than treating it as "no games" (exit after 10 such
+    rounds in a row, about 30 min, so a broken capture can't chain runs all day);
+  - no game ahead, or the next one is over 540 min away: exit. The morning job, the hourly schedule or the daily
+    watchdog starts the next job.
+Local test: NO_COMMIT=1 MAX_MINUTES=1 python3 ops/actions/gameday.py   (NO_COMMIT also skips the dispatch)
 """
 import datetime as dt, os, re, subprocess, sys, time, zoneinfo
 
@@ -19,8 +27,10 @@ NHL = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(NHL)
 MAX_MIN = float(os.environ.get('MAX_MINUTES', '340'))
 IDLE_EXIT_MIN = 300
+WAIT_MAX_MIN = 540   # next game 300-540 min away: wait in this job instead of exiting
 T0 = time.time()
 REFRESHED = False   # the data refresh runs at most once per job
+BAD_ROUNDS = 0      # rounds in a row where capture.py printed no schedule line
 
 
 STATUS_DIR = os.path.join(NHL, 'ops', 'actions', 'status')
@@ -90,6 +100,51 @@ def commit(msg):
     run(['bash', os.path.join(NHL, 'ops', 'actions', 'commit_state.sh'), msg], timeout=300, cwd=REPO)
 
 
+def next_step(nxt, used, sleep_s, known=True, morning_pending=False):
+    """After a round: ('sleep', seconds), ('wait', minutes) = idle in this job until the next game is 300 min away,
+    ('chain', why) = request the next run and exit, or ('exit', why). nxt = minutes to the next puck drop (None: none);
+    known = capture.py printed its schedule line; morning_pending = before 8 AM PT and today's morning job hasn't run."""
+    if not known:
+        if BAD_ROUNDS >= 10:
+            return 'exit', 'capture gave no schedule 10 rounds in a row'
+        if used + 3 + 5 > MAX_MIN:
+            return 'chain', 'capture gave no schedule at the end of the time budget'
+        return 'sleep', 180
+    if nxt is None:
+        return 'exit', 'no upcoming games'
+    if nxt > IDLE_EXIT_MIN:
+        if nxt > WAIT_MAX_MIN:
+            return 'exit', f'next game {nxt:.0f} min away (over {WAIT_MAX_MIN})'
+        if morning_pending:
+            return 'exit', f'next game {nxt:.0f} min away; the morning job runs first and starts game day when it ends'
+        wait = nxt - IDLE_EXIT_MIN + 1
+        if used + wait + 5 > MAX_MIN:
+            return 'chain', f'next game {nxt:.0f} min away, past this job\'s budget'
+        return 'wait', wait
+    if used + sleep_s / 60 > MAX_MIN:
+        return 'chain', f'time budget used ({used:.0f} min), next game in {nxt:.0f} min'
+    return 'sleep', sleep_s
+
+
+def dispatch_next(why):
+    """Request the next game-day run. A workflow_dispatch made with the job's token creates a run (a push made with it
+    would not); the new run waits in the nhl-pipeline concurrency group and starts as soon as this job ends."""
+    tok, repo = os.environ.get('GH_DISPATCH_TOKEN'), os.environ.get('GITHUB_REPOSITORY')
+    if os.environ.get('NO_COMMIT') or not tok or not repo:
+        status(f'next run not requested ({why}; local test or no token)'); return False
+    import requests
+    try:
+        r = requests.post(f'https://api.github.com/repos/{repo}/actions/workflows/nhl-gameday.yml/dispatches',
+                          headers={'Authorization': f'Bearer {tok}', 'Accept': 'application/vnd.github+json',
+                                   'X-GitHub-Api-Version': '2022-11-28'},
+                          json={'ref': os.environ.get('DISPATCH_REF', 'main')}, timeout=30)
+        ok = r.status_code == 204
+        status(f'next run requested ({why}): HTTP {r.status_code}' + ('' if ok else ' ' + r.text[:200]))
+        return ok
+    except Exception as e:
+        status(f'next run request failed ({why}): {e}'); return False
+
+
 def main():
     status(f"job start (run {os.environ.get('GITHUB_RUN_ID', 'local')}, budget {MAX_MIN:.0f} min)")
     prc, pout = run([sys.executable, 'ops/actions/probe.py'], timeout=300)
@@ -152,12 +207,22 @@ def main():
         nxt = re.search(r'next puck drop in (-?\d+) min', out)
         nxt = float(nxt.group(1)) if nxt else None
         used = (time.time() - T0) / 60
-        if used + sleep / 60 > MAX_MIN:
-            status(f'time budget used ({used:.0f} min); exiting so the next scheduled job takes over'); break
-        if nxt is None or nxt > IDLE_EXIT_MIN:
-            status(f'no game within {IDLE_EXIT_MIN} min (next: {nxt}); exiting'); break
-        log(f'sleeping {sleep}s (next puck drop in {nxt:.0f} min)')
-        time.sleep(sleep)
+        known = bool(re.search(r'NEXT_SLEEP \d+', out))
+        global BAD_ROUNDS
+        BAD_ROUNDS = 0 if known else BAD_ROUNDS + 1
+        morning_pending = now.hour < 8 and not os.path.exists(os.path.join(STATUS_DIR, f'health_{date}.txt'))
+        if not known:
+            status('capture gave no schedule line; retrying in 3 min')
+        act, arg = next_step(nxt, used, sleep, known, morning_pending)
+        if act == 'exit':
+            status(f'{arg}; exiting'); break
+        if act == 'chain':
+            dispatch_next(arg); status(f'{arg}; exiting, the next run takes over'); break
+        if act == 'wait':
+            status(f'next game {nxt:.0f} min away; waiting {arg:.0f} min in this job'); commit('pipeline - waiting')
+            time.sleep(arg * 60); continue
+        log(f'sleeping {arg}s' + (f' (next puck drop in {nxt:.0f} min)' if nxt is not None else ''))
+        time.sleep(arg)
 
 
 if __name__ == '__main__':

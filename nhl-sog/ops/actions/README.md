@@ -11,11 +11,15 @@ The repo is public, so Actions minutes are free.
 ## Schedule
 | Workflow | When | What |
 | --- | --- | --- |
-| `NHL game day` (`.github/workflows/nhl-gameday.yml`) | Every hour at :07 (UTC) | Loops for up to about 5.7 h while a game starts within 5 h. Each round runs `capture.py`, `ops/close_watch.py`, then `window_pass.sh` when a D snapshot was taken. On a scored pass it also runs the saves paper model, champion leans and `final_call.py`. It commits after every round, about every 10 min (about 4 min near puck drop). It exits when no game starts within 5 h. |
-| `NHL morning` (`.github/workflows/nhl-morning.yml`) | 4:23 AM PST / 5:23 AM PDT | `refresh_data.sh` (game logs with stat corrections, live copy, blocks, team games, puck line and points data, gap check). Then it grades yesterday (`grade.py`, majority, extra markets, v5, v6, points, `pick_rule_test`, `cal2`), rebuilds the site and runs the health check. Monday's health check also runs the weekly report. |
+| `NHL game day` (`.github/workflows/nhl-gameday.yml`) | Every hour at :07 (UTC) | Loops for up to about 5.7 h while a game starts within 5 h. Each round runs `capture.py`, `ops/close_watch.py`, then `window_pass.sh` when a D snapshot was taken. On a scored pass it also runs the saves paper model, champion leans and `final_call.py`. It commits after every round, about every 10 min (about 4 min near puck drop). When the next game is 5–9 h away it waits inside the job; when none is within 9 h it exits. |
+| `NHL morning` (`.github/workflows/nhl-morning.yml`) | 4:23 AM PST / 5:23 AM PDT | `refresh_data.sh` (game logs with stat corrections, live copy, blocks, team games, puck line and points data, gap check). Then it grades yesterday (`grade.py`, majority, extra markets, v5, v6, points, `pick_rule_test`, `cal2`), rebuilds the site and runs the health check. Monday's health check also runs the weekly report. When it finishes it requests a game-day run. |
 
 - Both workflows share one concurrency group, so they never overlap.
-- An hourly run that arrives while a job is running waits, then starts right after. Back-to-back coverage survives a skipped or late schedule.
+- An hourly run that arrives while a job is running waits, then starts right after.
+- **GitHub skips many scheduled starts** (on Jan 1, 2027 the morning run never fired and the hourly one fired 3 times in 16 h), so the pipeline also starts itself:
+  - **Chaining:** a game-day job requests the next run itself (`workflow_dispatch` with the job's token, `actions: write`) when it reaches its time budget with a game still ahead, or when waiting for the next game would run past the budget. The new run starts as soon as the current job ends. A job whose loop crashes after 30+ min requests one too (a job that hits GitHub's time limit is cancelled instead; the watchdog covers that). The morning job requests a game-day run when it finishes.
+  - **Waiting:** when the next game is 5–9 h away, the job waits inside itself instead of exiting (except before 8 AM PT while that day's morning job hasn't run, so the morning job isn't stuck behind it).
+  - **Watchdog:** a scheduled check outside GitHub at 5:41, 11:41 and 2:41 PT starts the morning job if it hasn't run that day, and the game-day job if a game is still ahead, but only when nothing is running (a kick push cancels a running job). Together with the waiting rule, the 5:41 check covers first games up to about 2:40 PM and the 11:41 check everything later.
 - GitHub can start scheduled runs 5–15 min late. That's fine for passes (the D window is 60 min). Close captures repeat every ~4 min in the last 30 min before puck drop.
 
 ## Where things live
