@@ -222,6 +222,32 @@ def nhl_id_of(day, t, pick):
     return None
 
 
+_SLOTS = {}
+
+
+def slot_tag(day, t, player, line):
+    """DailyFaceoff slot the pass saw (GATE ev_base) -> (tag text, css class). D pairs 1-2 and bottom-six forwards are
+    marked (IDEAS rows 40-41: display only)."""
+    if (day, t) not in _SLOTS:
+        m = {}
+        try:
+            for r in csv.DictReader(open(f'picks/{day}_D_{t}_GATE.csv', encoding='utf-8')):
+                m[(r.get('player'), float(r.get('line') or 0))] = (r.get('ev_base') or '').strip().lower()
+        except (OSError, ValueError):
+            pass
+        _SLOTS[(day, t)] = m
+    ev = _SLOTS[(day, t)].get((player, float(line)), '')
+    if ev in ('d1', 'd2'):
+        return f'D pair {ev[1]}', 'tg good'
+    if ev == 'd3':
+        return 'D pair 3', 'tg'
+    if ev in ('f3', 'f4'):
+        return f'bottom-six F (line {ev[1]})', 'tg bad'
+    if ev in ('f1', 'f2'):
+        return f'line {ev[1]}', 'tg'
+    return '', ''
+
+
 def market_pct(day, t, pick):
     if pick['kind'] != 'shots':
         m = re.search(r'market (\d+)%', pick['why'])
@@ -373,7 +399,8 @@ h2.pass{font-size:18px;margin:22px 0 2px}.passmeta{font-size:14px;color:var(--mu
 ul.up{padding-left:18px;margin:6px 0}
 details.also{margin-top:10px;border:1px dashed var(--line);border-radius:12px;padding:10px 14px}details.also summary{font-weight:600;cursor:pointer;min-height:28px}
 details.also ul{padding-left:18px;margin:8px 0 0}details.also li{margin:0 0 8px;font-size:15px}.mute{color:var(--mute);font-size:13px}
-.o15{color:var(--ok);font-weight:600}footer{margin-top:20px;font-size:13px;color:var(--mute)}"""
+.o15{color:var(--ok);font-weight:600}
+.tg{font-size:13px;font-weight:600;color:var(--mute)}.tg.good{color:var(--ok)}.tg.bad{color:var(--no)}footer{margin-top:20px;font-size:13px;color:var(--mute)}"""
 
 
 def page(day, today, now, all_days, rel):
@@ -428,14 +455,17 @@ def page(day, today, now, all_days, rel):
             shown.update((t, c) for c in ctx)
             body.append(
                 f'<article class="card"><div class="top"><span>{E(ab)} · {E(p["start"].replace(" PT", ""))}</span>'
-                f'<span>{"corrected pick" if p.get("corrected") else ""}</span></div>'
+                + (lambda tg: f'<span>{"corrected pick · " if p.get("corrected") else ""}'
+                   + (f'<span class="{tg[1]}">{E(tg[0])}</span>' if tg[0] else '') + '</span></div>')(
+                    slot_tag(day, t, p['player'], p['line']) if p['kind'] == 'shots' else ('', ''))
                 + (f'<span class="res {o}">{o}</span>' if o else '')
                 + f'<h3 class="pick">{E(title)}</h3><p class="why">{E(why)}</p>'
                 f'<span class="call {ck}">{E(label)}</span><p class="reason">{E(reason)}</p>{t2html}'
                 + ''.join(f'<div class="note">{E(c)}</div>' for c in ctx) + '</article>')
         if extra:
             body.append('<details class="also" open><summary>Also at 5+ of 7, not on the card: ' + str(len(extra)) + '</summary><ul>' + ''.join(
-                f'<li><b>{E(g["player"])}</b> ({E(g["team"])}{", D" if g["d"] else ""}) {E(g["side"])} {g["line"]:g} · {g["ag"]} of 7'
+                f'<li><b>{E(g["player"])}</b> ({E(g["team"])}) {E(g["side"])} {g["line"]:g} · {g["ag"]} of 7'
+                + (lambda tg: f' · <span class="{tg[1]}">{E(tg[0])}</span>' if tg[0] else (' · D' if g['d'] else ''))(slot_tag(day, t, g['player'], g['line']))
                 + (f' · model {g["edge"]:+.1f}' if g['edge'] is not None else '') + (f' · market {g["mkt"]}%' if g['mkt'] is not None else '')
                 + (' · <span class="o15">Over 1.5</span>' if g['side'] == 'OVER' and g['line'] == 1.5 else '')
                 + f'<br><span class="mute">{E(g["why"])}</span></li>' for g in extra) + '</ul><p class="mute">Display only, not picks.</p></details>')
@@ -462,7 +492,9 @@ def page(day, today, now, all_days, rel):
 <div><b>{recs(rec['ag'])}</b><span>agree picks W-L</span></div></div>
 {''.join(body)}
 <nav class="days">{days}</nav>
-<footer>Updated {E(now.strftime('%b %-d, %-I:%M %p PT'))}. Built from the GitHub pipeline after each pass and tester check.</footer>
+<footer>Updated {E(now.strftime('%b %-d, %-I:%M %p PT'))}. Built from the GitHub pipeline after each pass and tester check.
+Tags: <span class="tg good">D pair 1–2</span> (5+ of 7 defensemen 112-58 this season) and <span class="tg bad">bottom-six F</span>
+(their overs 20-33) are display only, not part of the card rule.</footer>
 </main></body></html>"""
 
 

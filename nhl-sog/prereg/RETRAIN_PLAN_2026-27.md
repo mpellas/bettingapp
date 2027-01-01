@@ -71,6 +71,7 @@ Any change to this plan is a new dated version, and a change can only take effec
   - each model's log loss and Brier score minus DK no-vig, with game-clustered 95% intervals;
   - lean-side W-L and units at 5+ point edges in band;
   - D→C z-CLV, which is noisy while close captures fail.
+  - *(Added 2027-01-01, report only, approved by the owner in chat:)* calibration by line slot: each model's mean predicted shots vs actual for DailyFaceoff lines 1–4 and pairs 1–3 (`ev_base` in each pass's GATE file), with game-clustered 95% intervals. The champion ran about 4.5% high on bottom-six forwards through Dec 31 (z −1.5; IDEAS row 41).
 - **Promoting:**
   - Needs yinzerduck's approval.
   - Copy the candidate's model files into `models/` and point `models/CURRENT` at the new hash.

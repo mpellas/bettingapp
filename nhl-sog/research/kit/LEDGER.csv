@@ -7,3 +7,9 @@ date,study,test,n,effect,z,cleared_bar,note
 2026-12-31,puckline_2026-12-31,T2 beyond close,573,-1.147,-1.25,False,
 2026-12-31,puckline_2026-12-31,T3 card rule edge vs close,130,-0.04628,-1.08,False,
 2026-12-31,puckline_2026-12-31,T4 paper rule edge vs close,130,-0.04628,-1.08,False,
+2027-01-01,pairings_2027-01-01,5+ of 7 defensemen edge vs DK no-vig,170,0.136,3.65,True,in-sample drill (~30 slices); IDEAS row 40
+2027-01-01,pairings_2027-01-01,5+ of 7 D pairs 1-2 edge,154,0.148,3.79,True,IDEAS row 40
+2027-01-01,pairings_2027-01-01,5+ of 7 bottom-six F overs edge,53,-0.168,-2.51,False,IDEAS row 41
+2027-01-01,pairings_2027-01-01,bottom-six F beyond model (log shots),5927,-0.045,-1.51,False,all graded lines; IDEAS row 41
+2027-01-01,pairings_2027-01-01,defenseman beyond DK (logit),5927,0.007,0.11,False,all graded lines
+2027-01-01,pairings_2027-01-01,opp_slot_ratio beyond DK (logit per SD),5927,-0.011,-0.38,False,all graded lines
