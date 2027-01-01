@@ -1,0 +1,92 @@
+[2027-01-01 07:33:14 PT] window pass 20270101 tag 0733 (dry_run=0)
+[2027-01-01 07:33:14 PT] STEP verify_freeze: python3 verify_freeze.py
+ok (56 files, lock written 2026-12-31T14:44:53+00:00)
+[2027-01-01 07:33:14 PT] STEP freshness: python3 ops/check_freshness.py
+OK: NHL SOG inputs fresh for 2027-01-01 PT: 49 completed regular-season games 2026-12-25..2027-01-01 (excl.) all in data/s2026.pkl (23363 rows thru 2026-12-31); shadow/s2026_live.pkl synced (23363 rows thru 2026-12-31); team_blocks_2026.csv covers 2026-12-31 (649 games thru 2026-12-31)
+[2027-01-01 07:33:14 PT] STEP predict: python3 predict.py 20270101 --window-only --hhmm 0733
+window check at 07:33 PT
+  Florida Panthers at Nashville Predators: IN WINDOW (207 min to drop, D snapshot 207 min out)
+picks/20270101_D.csv merged: 1 game(s) written, 0 game(s) kept byte-identical
+picks/20270101_D_0733.csv 15 lines; 0 with blended EV>0
+               player  line over under  nv_over    mu  p_model_over  ev_over  ev_under       slot  opp_slot_ratio slot_veto pick
+        Brad Marchand   1.5 -140  +100    0.538 2.084         0.603   -0.071    -0.083      F_3rd           1.046               
+       Steven Stamkos   2.5 +105  -145    0.452 2.721         0.501   -0.069    -0.078 F_top6+PP1           0.941               
+        Ryan O'Reilly   1.5 -145  +110    0.554 2.074         0.601   -0.060    -0.069 F_top6+PP1           0.941               
+           Roman Josi   2.5 -155  +115    0.566 3.339         0.630   -0.063    -0.075      D+PP1           0.998               
+Jonathan Marchessault   2.5 +115  -160    0.430 2.793         0.517   -0.065    -0.082 F_top6+PP1           0.941               
+       Filip Forsberg   3.5 +120  -160    0.425 3.507         0.457   -0.062    -0.068 F_top6+PP1           0.941               
+    Aleksander Barkov   1.5 -175  +130    0.594 2.336         0.662   -0.061    -0.074 F_top6+PP1           1.038               
+           Seth Jones   1.5 -150  +110    0.558 2.051         0.595   -0.068    -0.075      D+PP1           1.024               
+     Carter Verhaeghe   2.5 +135  -180    0.398 2.687         0.493   -0.053    -0.071     F_top6           1.051               
+         Sam Reinhart   2.5 -110  -125    0.485 2.820         0.524   -0.070    -0.077 F_top6+PP1           1.038               
+          Sam Bennett   1.5 -190  +140    0.611 2.660         0.726   -0.058    -0.081     F_top6           1.051               
+      Gustav Forsling   1.5 +100  -135    0.465 1.759         0.516   -0.064    -0.074          D           1.024               
+      Matthew Tkachuk   2.5 +120  -165    0.422 2.683         0.493   -0.064    -0.077 F_top6+PP1           1.038               
+        Brady Tkachuk   3.5 +120  -165    0.422 3.355         0.426   -0.071    -0.072 F_top6+PP1           1.038               
+        Anton Lundell   1.5 -175  +130    0.594 1.946         0.568   -0.068    -0.063     F_top6           1.051               
+[2027-01-01 07:33:17 PT] STEP challenger: python3 challenger/predict_challenger.py 20270101 --window-only --picks picks/20270101_D_0733.csv
+/home/runner/work/bettingapp/bettingapp/nhl-sog/challenger/shadow/20270101_D_3386583f18.csv merged: 1 game(s) written, 0 kept byte-identical
+/home/runner/work/bettingapp/bettingapp/nhl-sog/challenger/shadow/20270101_D_3386583f18_0733.csv 15 lines; skipped []  
+[2027-01-01 07:33:22 PT] STEP challenger_v5: python3 challenger_v5/score_v5.py 20270101 0733
+challenger v5 20270101_0733: 15 new lines, 1 games; moneyline found for 15; all before puck drop: True
+[2027-01-01 07:33:23 PT] STEP challenger_v6: python3 challenger_v6/score_v6.py 20270101 0733
+challenger v6 20270101_0733: 15 new lines, 1 games; moneyline 15, opp blocks 15; all before puck drop: True
+[2027-01-01 07:33:23 PT] STEP points_test: python3 points_test/score_pt.py 20270101 0733
+points test 20270101_0733: 30 new lines (15 points, 15 assists), 1 games; opp defense 30; all before puck drop: True
+[2027-01-01 07:33:25 PT] STEP shop_gate: python3 shop_gate.py 20270101 D_0733
+picks/20270101_D_0733_GATE.csv 15 lines; 0 vetoed; 0 leans; 15 pass veto; 0 DK-listable
+Empty DataFrame
+Columns: [player, game, line, slot, ev_base, ev_now, pp_base, pp_now, pick, shop_veto]
+Index: []
+role_change: {'demotion': 2}
+               player  line       slot ev_now pp_now  pick  role_veto_over  role_veto_under                                                                                     role_reason
+Jonathan Marchessault   2.5 F_top6+PP1     f3    pp1   NaN            True            False lineup: below recent top-6, today f3; role changed (demotion: history F_top6+PP1, today f3/pp1)
+        Anton Lundell   1.5     F_top6     f3    pp2   NaN            True            False     lineup: below recent top-6, today f3; role changed (demotion: history F_top6, today f3/pp2)
+[2027-01-01 07:33:26 PT] STEP recent_form: python3 recent_form.py picks/20270101_D_0733.csv
+                   player  line  nv_over  recent_mu  p_recent_over  recent_pass_over  p_recent_under  recent_pass_under
+0           Brad Marchand   1.5    0.538      1.799          0.537             False           0.463               True
+1          Steven Stamkos   2.5    0.452      3.211          0.622              True           0.378              False
+2           Ryan O'Reilly   1.5    0.554      2.464          0.705              True           0.295              False
+3              Roman Josi   2.5    0.566      3.947          0.754              True           0.246              False
+4   Jonathan Marchessault   2.5    0.430      2.847          0.542              True           0.458              False
+5          Filip Forsberg   3.5    0.425      4.071          0.580              True           0.420              False
+6       Aleksander Barkov   1.5    0.594      2.691          0.750              True           0.250              False
+7              Seth Jones   1.5    0.558      2.521          0.717              True           0.283              False
+8        Carter Verhaeghe   2.5    0.398      2.806          0.532              True           0.468              False
+9            Sam Reinhart   2.5    0.485      3.227          0.626              True           0.374              False
+10            Sam Bennett   1.5    0.611      2.500          0.713              True           0.287              False
+11        Gustav Forsling   1.5    0.465      2.018          0.599              True           0.401              False
+12        Matthew Tkachuk   2.5    0.422      3.160          0.612              True           0.388              False
+13          Brady Tkachuk   3.5    0.422      3.386          0.438              True           0.562              False
+14          Anton Lundell   1.5    0.594      2.531          0.719              True           0.281              False
+[2027-01-01 07:33:26 PT] STEP build_sheet: python3 ops/book_display.py build picks/20270101_D_0733.csv picks/20270101_D_0733_GATE.csv sheets/20270101_D_0733_picks.xlsx --post picks/20270101_0733_post.txt
+DraftKings bets: 0; other sides: 30; total sides: 30
+evidence columns skipped: '2026-09-01'
+extra evidence columns skipped: cannot access local variable 'A' where it is not associated with a value
+post text -> picks/20270101_0733_post.txt
+display sheet -> /home/runner/work/bettingapp/bettingapp/nhl-sog/sheets/display/20270101_D_0733_picks.xlsx
+[2027-01-01 07:33:28 PT] STEP puckline_score: python3 models_extra/puckline/score_today.py 20270101
+puckline score_today 20270101: 1 games seen, 0 already started (refused), 0 already evaluated; scored 1 new games, 0 paper picks, 0 skipped
+[2027-01-01 07:33:29 PT] STEP select_card: python3 ops/select_card.py 20270101 0733
+NONE
+select_card: 0 SOG over(s) + 0 underdog puck line(s) on the card -> /home/runner/work/bettingapp/bettingapp/nhl-sog/picks/20270101_0733_card.txt; 0 paper under(s) -> /home/runner/work/bettingapp/bettingapp/nhl-sog/picks/20270101_0733_paper_unders.txt
+[2027-01-01 07:33:29 PT] STEP display_card: python3 ops/book_display.py render sheets/20270101_D_0733_picks.xlsx
+/home/runner/work/bettingapp/bettingapp/nhl-sog/sheets/display/20270101_D_0733_picks.xlsx
+[2027-01-01 07:33:29 PT] STEP majority_flags: python3 majority/majority_flags.py 20270101 0733
+[2027-01-01 07:33:29 PT] STEP novig_post: python3 novig/novig_post.py 20270101 0733
+Novig list 20270101_0733: 5+ of 7 sides, all prices. Prices in both Novig formats: multiplier (x = dollars back per $1; HIGHER is better for you) and precise percentage (price per $1 payout; LOWER is better for you). Post = resting order at fair minus 2 pts; take any offer at fair or better; never worse than DK. UNDER 1.5 = the "fewer than 2" side; OVER 1.5 = "2+".
+No 5+ of 7 sides on this pass.
+[2027-01-01 07:33:30 PT] STEP novig_quotes: python3 novig/capture_novig_quotes.py --league NHL --gamelines
+[NHL] events=24, captured_quote_rows=1506, market_types={'PLAYER_GOALS': 564, 'SHOTS_ON_GOAL': 388, 'TOTAL': 198, 'FIRST_GOAL_SCORER': 186, 'SPREAD': 153, 'TEAM_TOTAL': 119, 'POINTS': 105, 'ASSISTS': 91, 'MONEY': 24, 'SAVES': 6}
+Appended 1506 quote rows -> /home/runner/work/bettingapp/bettingapp/nhl-sog/novig/quotes_log.csv
+[2027-01-01 07:33:39 PT] STEP blend_ref: python3 blend_ref/blend_ref.py 20270101 0733
+Blended probability (25/75 audit blend, reference only, not bets)
+No 5+ of 7 or card sides this pass.
+[2027-01-01 07:33:40 PT] STEP pass_totals: python3 total_test/pass_totals.py 20270101 0733
+Game totals (reference only, not bets):
+- FLA @ NSH: DK 6.5 (O +110 / U -130; open O +100 / U -120, moved toward Under) [snapshot 7:33 AM PT, 206.9 min to puck drop]
+DK = DraftKings total via ESPN (market reference; Novig game totals are not captured). Display only, never changes the card.
+forward_totals.csv: 1 new row(s)
+[2027-01-01 07:33:40 PT] STEP send_cards: python3 ops/send_cards.py 20270101 0733
+send_cards: no webhook URL (data/secrets/slack_webhook); card not sent
+[2027-01-01 07:33:41 PT] DONE: picks picks/20270101_D_0733.csv, gate picks/20270101_D_0733_GATE.csv, sheet sheets/20270101_D_0733_picks.xlsx (internal), display sheet sheets/display/20270101_D_0733_picks.xlsx, post picks/20270101_0733_post.txt
