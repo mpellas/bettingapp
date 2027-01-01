@@ -10,6 +10,7 @@ from the API (no dependency on challenger/team_games.pkl, so results are reprodu
 and the script refuses to write a team file where any game lacks exactly two team rows.
 EXTRA_END=YYYY-MM-DD overrides the 2026 end date (default: yesterday); used by grade_shadow.py.
 """
+import glob
 import os, sys, time, datetime as dt
 import requests, pandas as pd
 
@@ -267,11 +268,11 @@ def boxscore_rows(kind, a, b):
         try:
             games = requests.get(f'https://api-web.nhle.com/v1/score/{d0.isoformat()}', timeout=30).json().get('games', [])
         except Exception as x:
-            print(f'  boxscore fallback {d0}: score fetch failed ({x})', flush=True); games = []
+            raise RuntimeError(f'boxscore fallback {d0}: score fetch failed ({x})')
         for g in games:
             if g.get('gameType') != 2 or g.get('gameState') not in ('OFF', 'FINAL') or g.get('gameDate') != d0.isoformat():
                 continue
-            bx = requests.get(f"https://api-web.nhle.com/v1/gamecenter/{g['id']}/boxscore", timeout=30).json()
+            bx = _game_json(g['id'], 'boxscore')
             last = ((bx.get('gameOutcome') or {}).get('lastPeriodType') or 'REG')
             sides = {'homeTeam': ('H', 'awayTeam'), 'awayTeam': ('R', 'homeTeam')}
             for side, (hr, opp) in sides.items():
@@ -296,7 +297,7 @@ def boxscore_rows(kind, a, b):
                         sa, sv = int(gl.get('shotsAgainst') or 0), int(gl.get('saves') or 0)
                         rows.append({
                             'playerId': gl['playerId'], 'gameId': bx['id'], 'gameDate': bx['gameDate'],
-                            'goalieFullName': _full_name(gl['playerId'], gl['name']['default']),
+                            'goalieFullName': _cached_name(gl['playerId'], gl['name']['default'], 'goalie'),
                             'teamAbbrev': t['abbrev'], 'opponentTeamAbbrev': o['abbrev'], 'homeRoad': hr,
                             'saves': sv, 'shotsAgainst': sa, 'goalsAgainst': int(gl.get('goalsAgainst') or 0), 'timeOnIce': toi,
                             'gamesStarted': int(bool(gl.get('starter'))), 'savePct': (sv / sa) if sa else None,
@@ -307,15 +308,104 @@ def boxscore_rows(kind, a, b):
     return rows
 
 
+# 2027-01-01: (1) on the GitHub runner the stats API's HTTP 400 reply is not JSON, so get() raised instead of
+# returning no rows, and the goalie/team fallback never ran there; an API error now falls back too. (2) Skaters get a
+# boxscore fallback as well: ppPoints / evPoints are counted from the official scoring summary (gamecenter landing:
+# each goal's strength pp/ev/sh, scorer and assists), the rest comes from the boxscore. Full names come from rows
+# already cached under data/ (the stats API's own spelling), else from the player landing page (goalies too). Each
+# game's boxscore / landing JSON is fetched once per run; shootout goals are skipped; any failed fetch returns no
+# rows, so cached days are kept rather than replaced with a partial day.
+_JSON = {}
+
+
+def _game_json(gid, part):
+    k = (gid, part)
+    if k not in _JSON:
+        _JSON[k] = requests.get(f'https://api-web.nhle.com/v1/gamecenter/{gid}/{part}', timeout=30).json()
+    return _JSON[k]
+
+
+_NAMES = {}
+
+
+def _cached_name(pid, short, kind):
+    """kind 'skater' or 'goalie': full name from rows already cached under data/, else the player landing page."""
+    if kind not in _NAMES:
+        col, names = f'{kind}FullName', {}
+        for f in sorted(glob.glob(os.path.join(OUT, '**', f'{kind}*.pkl'), recursive=True)):
+            try:
+                d = pd.read_pickle(f)
+                if {'playerId', col} <= set(d.columns):
+                    names.update({k: v for k, v in zip(d.playerId, d[col]) if isinstance(v, str) and v})
+            except Exception:
+                pass
+        _NAMES[kind] = names
+    return _NAMES[kind].get(pid) or _full_name(pid, short)
+
+
+def skater_box_rows(a, b):
+    """Skater rows (SKATER_COLS) for finished regular-season games with a <= date < b (YYYY-MM-DD, local game date)."""
+    d0, end = dt.date.fromisoformat(a), dt.date.fromisoformat(b)
+    rows = []
+    while d0 < end:
+        try:
+            games = requests.get(f'https://api-web.nhle.com/v1/score/{d0.isoformat()}', timeout=30).json().get('games', [])
+        except Exception as x:
+            raise RuntimeError(f'skater boxscore fallback {d0}: score fetch failed ({x})')
+        for g in games:
+            if g.get('gameType') != 2 or g.get('gameState') not in ('OFF', 'FINAL') or g.get('gameDate') != d0.isoformat():
+                continue
+            bx, land = _game_json(g['id'], 'boxscore'), _game_json(g['id'], 'landing')
+            pp, ev = {}, {}
+            for per in (land.get('summary') or {}).get('scoring') or []:
+                if (per.get('periodDescriptor') or {}).get('periodType') == 'SO':
+                    continue   # shootout goals are not points
+                for gl in per.get('goals') or []:
+                    tally = {'pp': pp, 'ev': ev}.get(gl.get('strength'))
+                    if tally is None:
+                        continue
+                    for pid in [gl.get('playerId')] + [x.get('playerId') for x in gl.get('assists') or []]:
+                        if pid:
+                            tally[pid] = tally.get(pid, 0) + 1
+            for side, (hr, opp) in {'homeTeam': ('H', 'awayTeam'), 'awayTeam': ('R', 'homeTeam')}.items():
+                t, o = bx[side], bx[opp]
+                for grp in ('forwards', 'defense'):
+                    for p in bx['playerByGameStats'][side].get(grp) or []:
+                        toi = _toi_sec(p.get('toi'))
+                        if toi <= 0:
+                            continue
+                        pid = p['playerId']
+                        rows.append({
+                            'playerId': pid, 'gameId': bx['id'], 'gameDate': bx['gameDate'],
+                            'skaterFullName': _cached_name(pid, p['name']['default'], 'skater'), 'positionCode': p.get('position'),
+                            'teamAbbrev': t['abbrev'], 'opponentTeamAbbrev': o['abbrev'], 'homeRoad': hr,
+                            'goals': int(p.get('goals') or 0), 'assists': int(p.get('assists') or 0),
+                            'points': int(p.get('points') or 0), 'shots': int(p.get('sog') or 0),
+                            'timeOnIcePerGame': float(toi), 'ppGoals': int(p.get('powerPlayGoals') or 0),
+                            'ppPoints': pp.get(pid, 0), 'evPoints': ev.get(pid, 0), 'plusMinus': int(p.get('plusMinus') or 0),
+                        })
+        d0 += dt.timedelta(1)
+    return rows
+
+
 _fetch_season_api = fetch_season
 
 
 def fetch_season(kind, rep, cols, season, a, b, label):
-    df = _fetch_season_api(kind, rep, cols, season, a, b, label)
-    if len(df) or kind not in ('goalie', 'team') or rep != 'summary':
+    try:
+        df = _fetch_season_api(kind, rep, cols, season, a, b, label)
+    except Exception as x:
+        print(f'  {label} {season} {a}..{b} stats API failed ({type(x).__name__}: {str(x)[:80]}); trying boxscore fallback', flush=True)
+        df = pd.DataFrame()
+    if len(df) or kind not in ('goalie', 'team', 'skater') or rep != 'summary':
         return df
     end = (dt.date.fromisoformat(b) + dt.timedelta(1)).isoformat()
-    rows = boxscore_rows(kind, a, end)
+    try:
+        rows = skater_box_rows(a, end) if kind == 'skater' else boxscore_rows(kind, a, end)
+    except Exception as x:
+        # incomplete data: return nothing, so refresh_forward keeps its cached days instead of replacing them
+        print(f'  {label} {season} {a}..{end} boxscore fallback failed ({type(x).__name__}: {str(x)[:120]}); no rows', flush=True)
+        return pd.DataFrame(columns=list(cols) + ['season'])
     print(f'  {label} {season} {a}..{end} stats API empty; boxscore fallback +{len(rows)}', flush=True)
     df = pd.DataFrame([{k: r.get(k) for k in cols} for r in rows])
     if len(df):
