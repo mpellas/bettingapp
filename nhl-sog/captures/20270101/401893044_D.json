@@ -4,9 +4,9 @@
  "home": "Anaheim Ducks",
  "away": "New Jersey Devils",
  "start_utc": "2027-01-01T21:00Z",
- "captured_utc": "2027-01-01T17:48:54.310807+00:00",
+ "captured_utc": "2027-01-01T17:59:00.827444+00:00",
  "tag": "D",
- "minutes_to_start": 191.1,
+ "minutes_to_start": 181.0,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
   {
@@ -27,11 +27,11 @@
    "player": "Mikael Granlund",
    "nhl_id": 8475798,
    "line": 1.5,
-   "over": "-130",
+   "over": "-125",
    "under": "-105",
    "over_open": "-125",
    "under_open": "-110",
-   "nv_over": 0.5246,
+   "nv_over": 0.5203,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -84,8 +84,8 @@
    "over_open": "+130",
    "under_open": "-180",
    "nv_over": 0.4035,
-   "side_method": "milestone",
-   "order_matches": true
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "4268771",
@@ -110,8 +110,8 @@
    "over_open": "-175",
    "under_open": "+130",
    "nv_over": 0.4138,
-   "side_method": "milestone",
-   "order_matches": true
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "4697446",
@@ -184,10 +184,10 @@
    "nhl_id": 8483482,
    "line": 1.5,
    "over": "+120",
-   "under": "-165",
+   "under": "-160",
    "over_open": "+120",
    "under_open": "-165",
-   "nv_over": 0.422,
+   "nv_over": 0.4248,
    "side_method": "order_fallback",
    "order_matches": false
   },
@@ -276,7 +276,7 @@
    "nhl_id": 8475798,
    "line": "1.5",
    "target": 1.5,
-   "american": "-130",
+   "american": "-125",
    "american_open": "-125",
    "lastUpdated": "2027-01-01T12:34Z"
   },
@@ -551,7 +551,7 @@
    "nhl_id": 8483482,
    "line": "1.5",
    "target": 1.5,
-   "american": "-165",
+   "american": "-160",
    "american_open": "-165",
    "lastUpdated": "2027-01-01T18:02Z"
   },
@@ -650,7 +650,7 @@
    "nhl_id": 8473986,
    "line": "1+",
    "target": 1.0,
-   "american": "-340",
+   "american": "-330",
    "american_open": "+130",
    "lastUpdated": "2027-01-01T12:34Z"
   },
@@ -694,7 +694,7 @@
    "nhl_id": 8475798,
    "line": "1+",
    "target": 1.0,
-   "american": "-550",
+   "american": "-525",
    "american_open": "-125",
    "lastUpdated": "2027-01-01T12:34Z"
   },
@@ -705,7 +705,7 @@
    "nhl_id": 8475798,
    "line": "2+",
    "target": 2.0,
-   "american": "-130",
+   "american": "-125",
    "american_open": "-125",
    "lastUpdated": "2027-01-01T12:34Z"
   },
@@ -716,7 +716,7 @@
    "nhl_id": 8475798,
    "line": "3+",
    "target": 3.0,
-   "american": "+220",
+   "american": "+225",
    "american_open": "-125",
    "lastUpdated": "2027-01-01T12:34Z"
   },
@@ -826,7 +826,7 @@
    "nhl_id": 8478414,
    "line": "4+",
    "target": 4.0,
-   "american": "+215",
+   "american": "+210",
    "american_open": "-110",
    "lastUpdated": "2027-01-01T12:29Z"
   },
@@ -881,7 +881,7 @@
    "nhl_id": 8480002,
    "line": "3+",
    "target": 3.0,
-   "american": "+165",
+   "american": "+160",
    "american_open": "+160",
    "lastUpdated": "2027-01-01T12:29Z"
   },
@@ -903,7 +903,7 @@
    "nhl_id": 8480002,
    "line": "5+",
    "target": 5.0,
-   "american": "+1000",
+   "american": "+950",
    "american_open": "+160",
    "lastUpdated": "2027-01-01T12:29Z"
   },
@@ -914,7 +914,7 @@
    "nhl_id": 8480068,
    "line": "2+",
    "target": 2.0,
-   "american": "+130",
+   "american": "+135",
    "american_open": "+130",
    "lastUpdated": "2027-01-01T18:02Z"
   },
@@ -969,7 +969,7 @@
    "nhl_id": 8481559,
    "line": "1+",
    "target": 1.0,
-   "american": "-3000",
+   "american": "-2500",
    "american_open": "+135",
    "lastUpdated": "2027-01-01T12:29Z"
   },
@@ -1002,7 +1002,7 @@
    "nhl_id": 8481559,
    "line": "4+",
    "target": 4.0,
-   "american": "+125",
+   "american": "+130",
    "american_open": "+135",
    "lastUpdated": "2027-01-01T12:29Z"
   },
@@ -1132,9 +1132,20 @@
    "espn_id": "4915855",
    "player": "Arseny Gritsyuk",
    "nhl_id": 8481721,
+   "line": "1+",
+   "target": 1.0,
+   "american": "-1000",
+   "american_open": "+130",
+   "lastUpdated": "2027-01-01T12:29Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4915855",
+   "player": "Arseny Gritsyuk",
+   "nhl_id": 8481721,
    "line": "2+",
    "target": 2.0,
-   "american": "-210",
+   "american": "-215",
    "american_open": "+130",
    "lastUpdated": "2027-01-01T12:29Z"
   },
@@ -1156,7 +1167,7 @@
    "nhl_id": 8481721,
    "line": "4+",
    "target": 4.0,
-   "american": "+320",
+   "american": "+330",
    "american_open": "+130",
    "lastUpdated": "2027-01-01T12:29Z"
   },
@@ -1508,7 +1519,7 @@
    "nhl_id": 8484859,
    "line": "3+",
    "target": 3.0,
-   "american": "+235",
+   "american": "+240",
    "american_open": "-120",
    "lastUpdated": "2027-01-01T12:34Z"
   },
