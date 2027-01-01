@@ -4,9 +4,9 @@
  "home": "Anaheim Ducks",
  "away": "New Jersey Devils",
  "start_utc": "2027-01-01T21:00Z",
- "captured_utc": "2027-01-01T20:40:12.346333+00:00",
+ "captured_utc": "2027-01-01T20:44:16.361737+00:00",
  "tag": "C",
- "minutes_to_start": 19.8,
+ "minutes_to_start": 15.7,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
   {
@@ -130,12 +130,12 @@
    "espn_id": "4874719",
    "player": "Luke Hughes",
    "nhl_id": 8482684,
-   "line": 2.5,
-   "over": "+145",
-   "under": "-195",
+   "line": 1.5,
+   "over": "-195",
+   "under": "+145",
    "over_open": "-195",
    "under_open": "+145",
-   "nv_over": 0.3818,
+   "nv_over": 0.6182,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -463,22 +463,22 @@
    "espn_id": "4874719",
    "player": "Luke Hughes",
    "nhl_id": 8482684,
-   "line": "2.5",
-   "target": 2.5,
-   "american": "+145",
+   "line": "1.5",
+   "target": 1.5,
+   "american": "-195",
    "american_open": "-195",
-   "lastUpdated": "2027-01-01T22:16Z"
+   "lastUpdated": "2027-01-01T23:24Z"
   },
   {
    "type": "Total Shots on Goal",
    "espn_id": "4874719",
    "player": "Luke Hughes",
    "nhl_id": 8482684,
-   "line": "2.5",
-   "target": 2.5,
-   "american": "-195",
+   "line": "1.5",
+   "target": 1.5,
+   "american": "+145",
    "american_open": "+145",
-   "lastUpdated": "2027-01-01T22:16Z"
+   "lastUpdated": "2027-01-01T23:24Z"
   },
   {
    "type": "Total Shots on Goal",
@@ -1891,7 +1891,7 @@
  ],
  "lineups": {
   "Anaheim Ducks": {
-   "updatedAt": "2026-12-31T19:11:38.112Z",
+   "updatedAt": "2027-01-01T20:42:38.992Z",
    "source": "Zach Cavanagh",
    "players": [
     {
@@ -2039,7 +2039,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Lukas Dostal",
+     "name": "Laurent Brossoit",
      "positionIdentifier": "g1",
      "groupIdentifier": "g",
      "categoryIdentifier": "ev",
@@ -2047,7 +2047,7 @@
      "gameTimeDecision": false
     },
     {
-     "name": "Laurent Brossoit",
+     "name": "Lukas Dostal",
      "positionIdentifier": "g2",
      "groupIdentifier": "g",
      "categoryIdentifier": "ev",
