@@ -10,7 +10,7 @@
   "challenger/models/model_3386583f18.json": "eda2fba71b588a08824f7c36f08852c087c44212d149fe7a240db94f6dc4cb8a",
   "challenger/models/model_3386583f18.txt": "3386583f1887198deefbc4524026d83c7dd3a4ef33e255ca81e103f1f01b2b43",
   "challenger/predict_challenger.py": "9824075319d3baad216d2698594f34b8b3dd82f0561ac63dddda4b93a1620b31",
-  "evidence.py": "f9b4c1d34e0ed1146c4941d18143a3e2a77b894fe8bc26ef8ba0f7da65c6db95",
+  "evidence.py": "00550291a364675420bd482ccb3c7ecc95077c4b6e5e463e53b8e69522d63914",
   "evidence_extra.py": "3cc7cd4c059c490095c3f699f76b979623b8d18f686f4567f68bd6aff5cfd12b",
   "features.py": "72700c126f8bc655e546c2160ab9a7f0bbbce3139a5d0bead8af74d6b12641e4",
   "freeze.py": "0c8daef72ab413b248bfe37844ebf73afd9ca65f7a8ec6f2b042972b106fcf35",
@@ -57,6 +57,6 @@
   "shrink.py": "da4608bcdae5e4af429b5a36588c180dbf23577cde7d7176acaeb5f12997ff74",
   "window.py": "a9a84c0908f46daac9fd663ed47044dc3999d4899dc9c2358a0e84ff2bf23332"
  },
- "locked_utc": "2026-12-31T14:44:53+00:00",
- "reason": "user-approved Dec 25 2026: audit amendments #4 (+blk label), #5 (challenger local freshness), #6 (neutral-site frozenset matching), #8 (grade_shadow post_puck_drop_non_forward); 2026-12-31 yinzerduck approved: predict.py archived-snapshot fallback (input-file selection only, model unchanged)"
+ "locked_utc": "2027-01-01T16:10:52+00:00",
+ "reason": "2027-01-01 Mike approved (chat): evidence.py season-start filter precedence fix (Jan-Aug dates blanked all 7 votes); vote definitions unchanged; only evidence.py re-pinned"
 }
