@@ -103,7 +103,8 @@ def main():
                 diff = [n for n in SIG if sgn(row[f'sig_{n}']) != int(s[n])]
                 if diff:
                     mism += 1
-                    if int(row.agrees_n) >= 5 or sum(v > 0 for v in s.values()) >= 5:
+                    an = pd.to_numeric(row.agrees_n, errors='coerce')
+                    if (pd.notna(an) and an >= 5) or sum(v > 0 for v in s.values()) >= 5:
                         mism5.append(f"{k[0]} {k[1][0]}{k[2]:g} ({','.join(diff)})")
         lvl = 'FAIL' if mism5 else ('WARN' if mism else 'PASS')
         add(lvl, 'votes', (f'{mism} side(s) differ from the rebuild' + (f'; 5+ sides: {"; ".join(mism5[:5])}' if mism5 else ''))

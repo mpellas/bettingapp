@@ -42,7 +42,7 @@ def lineup_info(cap_dir, event, player):
     return info
 def season_toi(nhl_id, date_iso, logs):
     g = logs[(logs.playerId == nhl_id) & (logs.gameDate < date_iso)]
-    cur = g[g.gameDate >= f'{date_iso[:4]}-09-01' if int(date_iso[5:7]) >= 9 else f'{int(date_iso[:4])-1}-09-01']
+    cur = g[g.gameDate >= (f'{date_iso[:4]}-09-01' if int(date_iso[5:7]) >= 9 else f'{int(date_iso[:4])-1}-09-01')]
     if len(cur) >= MIN_SEASON_G: return cur.timeOnIcePerGame.mean() / 60
     return np.nan  # 2026-10-20: no last-30 fallback (it is mostly last season early on) -> no vote
 def score_side(r, side, chal_p=None, lineup=None, veto=None, s_toi=None):
