@@ -12,7 +12,7 @@ The repo is public, so Actions minutes are free.
 | Workflow | When | What |
 | --- | --- | --- |
 | `NHL game day` (`.github/workflows/nhl-gameday.yml`) | Every hour at :07 (UTC) | Loops for up to about 5.7 h while a game starts within 5 h. Each round runs `capture.py`, `ops/close_watch.py`, then `window_pass.sh` when a D snapshot was taken. On a scored pass it also runs the saves paper model, champion leans and `final_call.py`. It commits after every round, about every 10 min (about 4 min near puck drop). When the next game is 5–9 h away it waits inside the job; when none is within 9 h it exits. |
-| `NHL morning` (`.github/workflows/nhl-morning.yml`) | 4:23 AM PST / 5:23 AM PDT | `refresh_data.sh` (game logs with stat corrections, live copy, blocks, team games, puck line and points data, gap check). Then it grades yesterday (`grade.py`, majority, extra markets, v5, v6, points, `pick_rule_test`, `cal2`), rebuilds the site and runs the health check. Monday's health check also runs the weekly report. When it finishes it requests a game-day run. |
+| `NHL morning` (`.github/workflows/nhl-morning.yml`) | 4:23 AM PST / 5:23 AM PDT | `refresh_data.sh` (game logs with stat corrections, live copy, blocks, team games, puck line and points data, gap check). Then it grades yesterday (`grade.py`, majority, extra markets, v5, v6, points, `pick_rule_test`, `cal2`), rebuilds the site and runs the health check. Monday's health check also runs the weekly report. When it finishes it requests a game-day run and a cards-page rebuild. A scheduled start that GitHub fires after that day's run already finished skips itself. |
 
 - Both workflows share one concurrency group, so they never overlap.
 - An hourly run that arrives while a job is running waits, then starts right after.
@@ -21,6 +21,13 @@ The repo is public, so Actions minutes are free.
   - **Waiting:** when the next game is 5–9 h away, the job waits inside itself instead of exiting (except before 8 AM PT while that day's morning job hasn't run, so the morning job isn't stuck behind it).
   - **Watchdog:** a scheduled check outside GitHub at 5:41, 11:41 and 2:41 PT starts the morning job if it hasn't run that day, and the game-day job if a game is still ahead, but only when nothing is running (a kick push cancels a running job). Together with the waiting rule, the 5:41 check covers first games up to about 2:40 PM and the 11:41 check everything later.
 - GitHub can start scheduled runs 5–15 min late. That's fine for passes (the D window is 60 min). Close captures repeat every ~4 min in the last 30 min before puck drop.
+
+## Cards page (GitHub Pages)
+- **https://mpellas.github.io/bettingapp/**: today's cards; each day has its own page under `d/<YYYYMMDD>.html`, linked at the bottom. Each pick shows the model-check call (the hourly alert's rules), the pass's self-check, both testers' findings and W/L once the game is final.
+- Built by `ops/actions/cards_page.py` (stdlib only) and deployed by `.github/workflows/nhl-cards-page.yml` after each FINAL CALL and hourly while a game-day job runs, after the morning job, after tester pushes, and hourly as a backup.
+- One-time setup: repo **Settings → Pages → Source: GitHub Actions**. Pages deploys only from main, so a run started by a push to the pipeline branch re-runs itself on main.
+- Corrections: `ops/actions/status/notes_<YYYYMMDD>.txt` lines `HHMM: <note>` show under that pass; `HHMM pick: <FINAL CALL pick line>` adds a corrected pick.
+- **Keep the workflow files on the pipeline branch the same as main's.** Runs started by a push to the pipeline branch (kicks, tester pushes) use that branch's copy, and the job's token can't update workflow files, so copy them over by hand after any change.
 
 ## Where things live
 - **Code:** `main`.

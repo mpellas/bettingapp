@@ -156,3 +156,14 @@
 14:56:17 capture rc 0: Minnesota Wild at Pittsburgh Penguins C 4m 19 lines
 15:00:19 capture rc 0: no D/C games
 15:00:21 next game 1140 min away (over 540); exiting
+15:01:09 job start (run 53197530479, budget 340 min)
+15:01:10 probe nhl api-web schedule: HTTP 200, 104076 bytes, 0.0s, starts "{"nextStartDate":"2027-01-08","previousStartDate":"2026-12-2"
+15:01:10 probe nhl api-web boxscore: HTTP 200, 13250 bytes, 0.0s, starts "{"id":2026020641,"season":20262027,"gameType":2,"limitedScor"
+15:01:10 probe nhl.com TOI report: HTTP 200, 216110 bytes, 0.3s, starts "<html>
+15:01:10 probe  <head>
+15:01:10 probe  <META http-equiv="Content-Type" content="tex"
+15:01:10 probe nhl player search: HTTP 200, 379 bytes, 0.2s, starts "[{"playerId":"8477493","name":"Aleksander Barkov","positionC"
+15:01:10 probe espn scoreboard: HTTP 200, 108034 bytes, 0.0s, starts "{"leagues":[{"id":"90","uid":"s:70~l:90","name":"National Ho"
+15:01:10 probe dailyfaceoff lines: HTTP 200, 244348 bytes, 0.1s, starts "<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8" d"
+15:01:10 probe moneypuck: HTTP 200, 3043658 bytes, 0.1s, starts "playerId,season,name,team,position,situation,games_played,ic"
+15:01:10 probe novig catalog: HTTP 200, 5888 bytes, 0.1s, starts "{"items":[{"eventId":"01a2ced3-60a8-7b23-97e1-cc60a7b2f038","

@@ -5,6 +5,9 @@ set -u
 PY=${PYTHON:-python3}
 T="$PY ops/actions/throttle.py"   # NHL calls: 2 threads, backoff on 429 (shared runner IPs)
 Y=${1:-$(TZ=America/Los_Angeles date -d yesterday +%Y%m%d)}
+if [ "${SKIP_IF_DONE:-}" = true ] && [ -f "ops/actions/status/health_$(TZ=America/Los_Angeles date +%Y%m%d).txt" ]; then
+  echo "today's morning job already ran; skipping (GitHub started this scheduled run late)"; exit 0
+fi
 step(){ echo "::group::$1"; shift; timeout 1200 "$@"; rc=$?; echo "::endgroup::"; [ $rc -ne 0 ] && echo "WARN step failed (exit $rc): $*"; return 0; }
 bash ops/actions/refresh_data.sh
 if [ -f "picks/${Y}_D.csv" ]; then step grade $T grade.py "$Y"; else echo "no picks/${Y}_D.csv: nothing to grade for $Y"; fi

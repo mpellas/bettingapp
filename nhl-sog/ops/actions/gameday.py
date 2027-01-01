@@ -126,23 +126,35 @@ def next_step(nxt, used, sleep_s, known=True, morning_pending=False):
     return 'sleep', sleep_s
 
 
-def dispatch_next(why):
-    """Request the next game-day run. A workflow_dispatch made with the job's token creates a run (a push made with it
-    would not); the new run waits in the nhl-pipeline concurrency group and starts as soon as this job ends."""
+def dispatch(workflow, why, quiet=False):
+    """Request a run of another workflow on main. A workflow_dispatch made with the job's token creates a run (a push
+    made with it would not). quiet: log only a failure."""
     tok, repo = os.environ.get('GH_DISPATCH_TOKEN'), os.environ.get('GITHUB_REPOSITORY')
     if os.environ.get('NO_COMMIT') or not tok or not repo:
-        status(f'next run not requested ({why}; local test or no token)'); return False
+        if not quiet:
+            status(f'{workflow} not requested ({why}; local test or no token)')
+        return False
     import requests
     try:
-        r = requests.post(f'https://api.github.com/repos/{repo}/actions/workflows/nhl-gameday.yml/dispatches',
+        r = requests.post(f'https://api.github.com/repos/{repo}/actions/workflows/{workflow}/dispatches',
                           headers={'Authorization': f'Bearer {tok}', 'Accept': 'application/vnd.github+json',
                                    'X-GitHub-Api-Version': '2022-11-28'},
                           json={'ref': os.environ.get('DISPATCH_REF', 'main')}, timeout=30)
         ok = r.status_code == 204
-        status(f'next run requested ({why}): HTTP {r.status_code}' + ('' if ok else ' ' + r.text[:200]))
+        if not ok or not quiet:
+            status(f'{workflow} requested ({why}): HTTP {r.status_code}' + ('' if ok else ' ' + r.text[:200]))
         return ok
     except Exception as e:
-        status(f'next run request failed ({why}): {e}'); return False
+        status(f'{workflow} request failed ({why}): {e}'); return False
+
+
+def dispatch_next(why):
+    """Request the next game-day run; it waits in the nhl-pipeline concurrency group and starts when this job ends."""
+    return dispatch('nhl-gameday.yml', why)
+
+
+LAST_PAGE = 0.0   # when the cards page was last rebuilt (after each scored pass, else hourly)
+ROUND_SCORED = []  # set when this round posted a FINAL CALL
 
 
 def main():
@@ -200,9 +212,15 @@ def main():
                 status('audit: ' + head.split(' pass audit')[0] + (' | ' + ' | '.join(b[5:].strip() for b in bad))[:500] if bad else 'audit: ' + head.split(' pass audit')[0])
                 frc, fout = run([sys.executable, 'ops/actions/final_call.py', date, hhmm], timeout=120)
                 status('final call: ' + ' / '.join(l.strip() for l in fout.splitlines() if l.strip() and not l.startswith('final_call'))[:600])
+                ROUND_SCORED.append(True)
             elif prc != 3:
                 did.append(f'pass failed {prc}')
         commit(f"pipeline - {date} {hhmm} PT round{' + ' + ', '.join(did) if did else ''}")
+        global LAST_PAGE
+        scored = bool(ROUND_SCORED); ROUND_SCORED.clear()
+        if scored or time.time() - LAST_PAGE > 3600:   # rebuild the cards page after a FINAL CALL, else hourly
+            if dispatch('nhl-cards-page.yml', 'cards page', quiet=True):
+                LAST_PAGE = time.time()
         m = re.search(r'NEXT_SLEEP (\d+)', out); sleep = int(m.group(1)) if m else 180
         nxt = re.search(r'next puck drop in (-?\d+) min', out)
         nxt = float(nxt.group(1)) if nxt else None
