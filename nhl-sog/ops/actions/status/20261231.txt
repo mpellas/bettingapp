@@ -228,3 +228,14 @@
 17:56:19 capture rc 0: New York Rangers at Dallas Stars C 4m 13 lines
 18:00:21 capture rc 0: no D/C games
 18:00:23 no game within 300 min (next: 1020.0); exiting
+18:01:14 job start (run 53049560670, budget 340 min)
+18:01:15 probe nhl api-web schedule: HTTP 200, 101468 bytes, 0.2s, starts "{"nextStartDate":"2027-01-07","previousStartDate":"2026-12-2"
+18:01:15 probe nhl api-web boxscore: HTTP 200, 13250 bytes, 0.0s, starts "{"id":2026020641,"season":20262027,"gameType":2,"limitedScor"
+18:01:15 probe nhl.com TOI report: HTTP 200, 216110 bytes, 0.2s, starts "<html>
+18:01:15 probe  <head>
+18:01:15 probe  <META http-equiv="Content-Type" content="tex"
+18:01:15 probe nhl player search: HTTP 200, 379 bytes, 0.1s, starts "[{"playerId":"8477493","name":"Aleksander Barkov","positionC"
+18:01:15 probe espn scoreboard: HTTP 200, 203156 bytes, 0.1s, starts "{"leagues":[{"id":"90","uid":"s:70~l:90","name":"National Ho"
+18:01:15 probe dailyfaceoff lines: HTTP 200, 241552 bytes, 0.1s, starts "<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8" d"
+18:01:15 probe moneypuck: HTTP 200, 3038576 bytes, 0.1s, starts "playerId,season,name,team,position,situation,games_played,ic"
+18:01:15 probe novig catalog: HTTP 200, 7829 bytes, 0.1s, starts "{"items":[{"eventId":"01a2ced3-60a8-7b23-97e1-cc60a7b2f038","
