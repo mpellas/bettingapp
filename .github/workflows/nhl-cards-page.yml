@@ -1,0 +1,78 @@
+# Phone-readable cards site on GitHub Pages (https://mpellas.github.io/bettingapp/): one page per day with each FINAL
+# CALL pick, a model-check call, the self-check, both testers' findings and W/L once games are final.
+# Started by the game-day job after each FINAL CALL (and hourly while it runs), by the morning job, by tester pushes to
+# the pipeline branch, and hourly as a backup. Needs repo Settings > Pages > Source: "GitHub Actions".
+# Pages deploys only from main, so a run started by a push to the pipeline branch just re-runs this workflow on main.
+name: NHL cards page
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '52 * * * *'
+  push:
+    branches: [pipeline]
+    paths:
+      - 'nhl-sog/ops/actions/status/tester*_*.txt'
+      - 'nhl-sog/ops/actions/status/notes_*.txt'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  actions: write
+
+concurrency:
+  group: nhl-cards-page
+  cancel-in-progress: false   # queued runs merge into one; a running deploy is never cut off
+
+jobs:
+  relay:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Re-run on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          code=$(curl -s -o /tmp/dispatch.txt -w '%{http_code}' -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/nhl-cards-page.yml/dispatches" \
+            -d '{"ref":"main"}')
+          echo "cards page run requested on main: HTTP $code"; cat /tmp/dispatch.txt
+          [ "$code" = 204 ] || echo "::warning::cards page request returned HTTP $code"
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Code (main)
+        uses: actions/checkout@v4
+        with:
+          path: code
+          sparse-checkout: nhl-sog/ops/actions
+      - name: State (pipeline branch)
+        uses: actions/checkout@v4
+        with:
+          ref: pipeline
+          path: state
+          sparse-checkout: |
+            nhl-sog/picks
+            nhl-sog/graded
+            nhl-sog/extra_markets/graded
+            nhl-sog/ops/actions/status
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Build the cards site
+        working-directory: state/nhl-sog
+        run: python3 "$GITHUB_WORKSPACE/code/nhl-sog/ops/actions/cards_page.py" --out "$GITHUB_WORKSPACE/_site"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
