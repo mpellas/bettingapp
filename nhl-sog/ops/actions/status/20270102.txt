@@ -82,3 +82,14 @@
 11:22:30 capture rc 0: no D/C games
 11:22:34 nhl-gameday.yml requested (time budget used (330 min), next game in 67 min): HTTP 204
 11:22:34 time budget used (330 min), next game in 67 min; exiting, the next run takes over
+11:23:35 job start (run 53345861437, budget 340 min)
+11:23:36 probe nhl api-web schedule: HTTP 200, 109777 bytes, 0.1s, starts "{"nextStartDate":"2027-01-09","previousStartDate":"2026-12-2"
+11:23:36 probe nhl api-web boxscore: HTTP 200, 13250 bytes, 0.0s, starts "{"id":2026020641,"season":20262027,"gameType":2,"limitedScor"
+11:23:36 probe nhl.com TOI report: HTTP 200, 216110 bytes, 0.3s, starts "<html>
+11:23:36 probe  <head>
+11:23:36 probe  <META http-equiv="Content-Type" content="tex"
+11:23:36 probe nhl player search: HTTP 200, 379 bytes, 0.2s, starts "[{"playerId":"8477493","name":"Aleksander Barkov","positionC"
+11:23:36 probe espn scoreboard: HTTP 200, 291904 bytes, 0.0s, starts "{"leagues":[{"id":"90","uid":"s:70~l:90","name":"National Ho"
+11:23:36 probe dailyfaceoff lines: HTTP 200, 243914 bytes, 0.1s, starts "<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8" d"
+11:23:36 probe moneypuck: HTTP 200, 3044477 bytes, 0.1s, starts "playerId,season,name,team,position,situation,games_played,ic"
+11:23:36 probe novig catalog: HTTP 200, 6639 bytes, 0.1s, starts "{"items":[{"eventId":"01a2d467-d961-7dc3-a6e3-fe1c7d8dee59","

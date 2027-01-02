@@ -246,7 +246,7 @@ def _full_name(pid, short):
         return _NAME_CACHE[pid]
     name = short
     try:
-        j = requests.get(f'https://api-web.nhle.com/v1/player/{pid}/landing', timeout=30).json()
+        j = _web(f'https://api-web.nhle.com/v1/player/{pid}/landing')
         name = f"{j['firstName']['default']} {j['lastName']['default']}"
     except Exception:
         pass
@@ -266,7 +266,7 @@ def boxscore_rows(kind, a, b):
     rows = []
     while d0 < end:
         try:
-            games = requests.get(f'https://api-web.nhle.com/v1/score/{d0.isoformat()}', timeout=30).json().get('games', [])
+            games = _web(f'https://api-web.nhle.com/v1/score/{d0.isoformat()}').get('games', [])
         except Exception as x:
             raise RuntimeError(f'boxscore fallback {d0}: score fetch failed ({x})')
         for g in games:
@@ -316,12 +316,28 @@ def boxscore_rows(kind, a, b):
 # game's boxscore / landing JSON is fetched once per run; shootout goals are skipped; any failed fetch returns no
 # rows, so cached days are kept rather than replaced with a partial day.
 _JSON = {}
+_API_DOWN = False   # after the stats API fails once in a run, later kinds go straight to the fallback
+
+
+def _web(url):
+    """api-web GET with pacing and retries: the GitHub runner gets HTTP 429 for bursts, and this runs as its own process
+    (outside the pipeline's throttle wrapper). Raises after the last try, so the caller keeps its cached days."""
+    for i in range(7):
+        r = requests.get(url, timeout=30)
+        if r.status_code in (429, 500, 502, 503, 504):
+            if i < 6:
+                time.sleep(min(2 ** i, 30))
+            continue
+        r.raise_for_status()
+        time.sleep(0.15)
+        return r.json()
+    raise RuntimeError(f'{url}: HTTP {r.status_code} after retries')
 
 
 def _game_json(gid, part):
     k = (gid, part)
     if k not in _JSON:
-        _JSON[k] = requests.get(f'https://api-web.nhle.com/v1/gamecenter/{gid}/{part}', timeout=30).json()
+        _JSON[k] = _web(f'https://api-web.nhle.com/v1/gamecenter/{gid}/{part}')
     return _JSON[k]
 
 
@@ -349,7 +365,7 @@ def skater_box_rows(a, b):
     rows = []
     while d0 < end:
         try:
-            games = requests.get(f'https://api-web.nhle.com/v1/score/{d0.isoformat()}', timeout=30).json().get('games', [])
+            games = _web(f'https://api-web.nhle.com/v1/score/{d0.isoformat()}').get('games', [])
         except Exception as x:
             raise RuntimeError(f'skater boxscore fallback {d0}: score fetch failed ({x})')
         for g in games:
@@ -392,11 +408,15 @@ _fetch_season_api = fetch_season
 
 
 def fetch_season(kind, rep, cols, season, a, b, label):
-    try:
-        df = _fetch_season_api(kind, rep, cols, season, a, b, label)
-    except Exception as x:
-        print(f'  {label} {season} {a}..{b} stats API failed ({type(x).__name__}: {str(x)[:80]}); trying boxscore fallback', flush=True)
+    global _API_DOWN
+    if _API_DOWN and kind in ('goalie', 'team', 'skater') and rep == 'summary':
         df = pd.DataFrame()
+    else:
+        try:
+            df = _fetch_season_api(kind, rep, cols, season, a, b, label)
+        except Exception as x:
+            print(f'  {label} {season} {a}..{b} stats API failed ({type(x).__name__}: {str(x)[:80]}); trying boxscore fallback', flush=True)
+            _API_DOWN, df = True, pd.DataFrame()
     if len(df) or kind not in ('goalie', 'team', 'skater') or rep != 'summary':
         return df
     end = (dt.date.fromisoformat(b) + dt.timedelta(1)).isoformat()
