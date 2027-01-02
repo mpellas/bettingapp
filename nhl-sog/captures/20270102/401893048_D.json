@@ -4,9 +4,9 @@
  "home": "Florida Panthers",
  "away": "Montreal Canadiens",
  "start_utc": "2027-01-02T18:00Z",
- "captured_utc": "2027-01-02T14:32:36.112146+00:00",
+ "captured_utc": "2027-01-02T14:44:02.602738+00:00",
  "tag": "D",
- "minutes_to_start": 207.4,
+ "minutes_to_start": 196.0,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
   {
@@ -131,13 +131,13 @@
    "player": "Matthew Tkachuk",
    "nhl_id": 8479314,
    "line": 2.5,
-   "over": "+105",
-   "under": "-145",
+   "over": "+100",
+   "under": "-140",
    "over_open": "+105",
    "under_open": "-145",
-   "nv_over": 0.4518,
-   "side_method": "milestone",
-   "order_matches": true
+   "nv_over": 0.4615,
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "4233594",
@@ -157,11 +157,11 @@
    "player": "Brady Tkachuk",
    "nhl_id": 8480801,
    "line": 3.5,
-   "over": "+120",
-   "under": "-165",
+   "over": "+115",
+   "under": "-155",
    "over_open": "+120",
    "under_open": "-165",
-   "nv_over": 0.422,
+   "nv_over": 0.4335,
    "side_method": "milestone",
    "order_matches": true
   },
@@ -451,7 +451,7 @@
    "nhl_id": 8479314,
    "line": "2.5",
    "target": 2.5,
-   "american": "+105",
+   "american": "+100",
    "american_open": "+105",
    "lastUpdated": "2027-01-02T10:48Z"
   },
@@ -462,7 +462,7 @@
    "nhl_id": 8479314,
    "line": "2.5",
    "target": 2.5,
-   "american": "-145",
+   "american": "-140",
    "american_open": "-145",
    "lastUpdated": "2027-01-02T10:48Z"
   },
@@ -495,7 +495,7 @@
    "nhl_id": 8480801,
    "line": "3.5",
    "target": 3.5,
-   "american": "+120",
+   "american": "+115",
    "american_open": "+120",
    "lastUpdated": "2027-01-02T10:48Z"
   },
@@ -506,7 +506,7 @@
    "nhl_id": 8480801,
    "line": "3.5",
    "target": 3.5,
-   "american": "-165",
+   "american": "-155",
    "american_open": "-165",
    "lastUpdated": "2027-01-02T10:48Z"
   },
@@ -806,6 +806,17 @@
    "american": "+900",
    "american_open": "+155",
    "lastUpdated": "2027-01-02T10:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3041992",
+   "player": "Seth Jones",
+   "nhl_id": 8477495,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+2000",
+   "american_open": "+155",
+   "lastUpdated": "2027-01-02T16:37Z"
   },
   {
    "type": "Shots on Goal Milestones",
@@ -1166,7 +1177,7 @@
    "nhl_id": 8480801,
    "line": "1+",
    "target": 1.0,
-   "american": "-2500",
+   "american": "-3000",
    "american_open": "+120",
    "lastUpdated": "2027-01-02T10:48Z"
   },
@@ -1199,7 +1210,7 @@
    "nhl_id": 8480801,
    "line": "4+",
    "target": 4.0,
-   "american": "+120",
+   "american": "+115",
    "american_open": "+120",
    "lastUpdated": "2027-01-02T10:48Z"
   },
@@ -1210,7 +1221,18 @@
    "nhl_id": 8480801,
    "line": "5+",
    "target": 5.0,
-   "american": "+240",
+   "american": "+235",
+   "american_open": "+120",
+   "lastUpdated": "2027-01-02T10:48Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "4319858",
+   "player": "Brady Tkachuk",
+   "nhl_id": 8480801,
+   "line": "6+",
+   "target": 6.0,
+   "american": "+450",
    "american_open": "+120",
    "lastUpdated": "2027-01-02T10:48Z"
   },
