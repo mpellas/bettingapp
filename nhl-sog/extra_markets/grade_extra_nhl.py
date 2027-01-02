@@ -292,8 +292,11 @@ def main(dates):
         import subprocess
         _py=os.path.join(ROOT,'.venv','bin','python')
         _r=subprocess.run([_py if os.path.exists(_py) else sys.executable, os.path.join(ROOT,'models_extra','grade_shadow.py')],
-                          capture_output=True,text=True,timeout=120,cwd=ROOT)
+                          capture_output=True,text=True,timeout=420,cwd=ROOT)   # 2027-01-01: was 120; the boxscore fallback needs more
         print(((_r.stdout or '').strip().splitlines() or [f'shadow models: no output (rc={_r.returncode})'])[0])
+        for _l in (_r.stdout or '').splitlines()[1:]:   # fallback / fetch problems show in the morning log
+            if 'fallback' in _l or 'failed' in _l:
+                print('  ' + _l.strip())
     except Exception as _se:
         print(f'shadow models skipped: {_se}')
     # Puckline forward paper grading (added 2026-12-04): after grade_shadow so it can append to shadow/last_run.txt.
