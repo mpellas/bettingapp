@@ -860,3 +860,42 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1120, in json
     raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
 requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+==== 2027-01-02T13:50:15+00:00 forward scoring
+  skater 2026 2026-12-24..2027-01-03 +0 (cum 0)
+  skater 2026 2026-12-24..2027-01-03 boxscore fallback failed (JSONDecodeError: Expecting value: line 1 column 1 (char 0)); no rows
+retry 1 goalie/summary 2026-12-27: Expecting value: line 1 column 1 (char 0)
+retry 2 goalie/summary 2026-12-27: Expecting value: line 1 column 1 (char 0)
+retry 3 goalie/summary 2026-12-27: Expecting value: line 1 column 1 (char 0)
+  goalie 2026 2026-12-27..2027-01-02 stats API failed (JSONDecodeError: Expecting value: line 1 column 1 (char 0)); trying boxscore fallback
+  goalie 2026 2026-12-27..2027-01-03 boxscore fallback failed (RuntimeError: boxscore fallback 2026-12-27: score fetch failed (Expecting value: line 1 column 1 (char 0))); no rows
+retry 1 team/summary 2026-12-27: Expecting value: line 1 column 1 (char 0)
+retry 2 team/summary 2026-12-27: Expecting value: line 1 column 1 (char 0)
+retry 3 team/summary 2026-12-27: Expecting value: line 1 column 1 (char 0)
+  team 2026 2026-12-27..2027-01-02 stats API failed (JSONDecodeError: Expecting value: line 1 column 1 (char 0)); trying boxscore fallback
+  team 2026 2026-12-27..2027-01-03 boxscore fallback failed (RuntimeError: boxscore fallback 2026-12-27: score fetch failed (Expecting value: line 1 column 1 (char 0))); no rows
+  join: 0 with mu, 426 id-but-no-game, 100 no nhl_id, of 526 graded sides
+  join: 0 with mu, 50 id-but-no-game, 0 no nhl_id, of 50 graded sides
+  join: 0 with mu, 50 id-but-no-game, 0 no nhl_id, of 50 graded sides
+held: {}
+
+==== 2027-01-02T13:50:55+00:00 forward scoring
+retry 1 skater/summary 2026-12-24: Expecting value: line 1 column 1 (char 0)
+retry 2 skater/summary 2026-12-24: Expecting value: line 1 column 1 (char 0)
+retry 3 skater/summary 2026-12-24: Expecting value: line 1 column 1 (char 0)
+  skater 2026 2026-12-24..2027-01-02 stats API failed (JSONDecodeError: Expecting value: line 1 column 1 (char 0)); trying boxscore fallback
+  skater 2026 2026-12-24..2027-01-03 boxscore fallback failed (RuntimeError: skater boxscore fallback 2026-12-24: score fetch failed (Expecting value: line 1 column 1 (char 0))); no rows
+retry 1 goalie/summary 2026-12-27: Expecting value: line 1 column 1 (char 0)
+retry 2 goalie/summary 2026-12-27: Expecting value: line 1 column 1 (char 0)
+retry 3 goalie/summary 2026-12-27: Expecting value: line 1 column 1 (char 0)
+  goalie 2026 2026-12-27..2027-01-02 stats API failed (JSONDecodeError: Expecting value: line 1 column 1 (char 0)); trying boxscore fallback
+  goalie 2026 2026-12-27..2027-01-03 boxscore fallback failed (RuntimeError: boxscore fallback 2026-12-27: score fetch failed (Expecting value: line 1 column 1 (char 0))); no rows
+retry 1 team/summary 2026-12-27: Expecting value: line 1 column 1 (char 0)
+retry 2 team/summary 2026-12-27: Expecting value: line 1 column 1 (char 0)
+retry 3 team/summary 2026-12-27: Expecting value: line 1 column 1 (char 0)
+  team 2026 2026-12-27..2027-01-02 stats API failed (JSONDecodeError: Expecting value: line 1 column 1 (char 0)); trying boxscore fallback
+  team 2026 2026-12-27..2027-01-03 boxscore fallback failed (RuntimeError: boxscore fallback 2026-12-27: score fetch failed (Expecting value: line 1 column 1 (char 0))); no rows
+  join: 0 with mu, 230 id-but-no-game, 62 no nhl_id, of 292 graded sides
+  join: 0 with mu, 26 id-but-no-game, 0 no nhl_id, of 26 graded sides
+  join: 0 with mu, 26 id-but-no-game, 0 no nhl_id, of 26 graded sides
+held: {}

@@ -1,0 +1,41 @@
+::group::health
+*NHL health check · 2027-01-01* · ⚠️ 2 warnings
+✅ Game logs: through 2027-01-01
+✅ Blocking data (live): through 2027-01-01
+✅ Blocking data (v6): through 2027-01-01
+✅ Points-test box scores: through 2027-01-01
+✅ MoneyPuck: through 2027-01-01
+⚠️ Paper points data: through 2026-12-27 (stale; expected 2026-12-30 or later)
+✅ Paper goalie saves data: through 2026-12-30
+✅ Paper saves team data: through 2026-12-30
+*Outside sources (warning only):*
+✅ NHL scores endpoint: responding
+✅ NHL box scores endpoint: responding
+✅ NHL ice-time report endpoint: responding
+✅ NHL shift charts endpoint: responding
+✅ MoneyPuck endpoint: responding
+✅ Novig public catalog endpoint: responding
+⚠️ NHL stats API endpoint: HTTP 400
+✅ Model lock (verify_freeze): OK
+✅ challenger_v5 pins: OK
+✅ challenger_v6 pins: OK
+✅ points_test pins: OK
+✅ Pipeline fingerprints: OK (4/4 unchanged · fetch.py:d60bb7b, capture.py:6848190, grade.py:0b1417e, window_pass.sh:5dd2580)
+✅ Graded 2027-01-01: 86 lines (OK 84, VOID_dnp 2)
+*5+ of 7:*
+• Season: 417-317, +1.9u, ROI +0.3% (95% -6.3% to +6.7%)
+• Last 7 days: 66-39, +9.2u, ROI +8.8% (95% -10.3% to +27.9%)
+• 2027-01-01: 1-4, -3.3u, ROI -65.2% (95% n/a to n/a)
+• Closing-line value (pts toward side): season +0.11 (95% -0.01 to +0.22, n=631); 2027-01-01 -0.23 (n=5)
+*Drift, last 14 days* (over rate %: model / DK / actual):
+✅ Line 1.5: 51.7 / 51.8 / 53.4 (n 789)
+✅ Line 2.5: 45.1 / 45.8 / 48.7 (n 392)
+✅ Line 3.5: 42.3 / 44.8 / 51.5 (n 68)
+✅ Site data updated 2027-01-02 05:51 PT
+*Paper tests:*
+• Challenger v5: 1364/1500 lines, 87/100 games · v5 minus raw model: +0.0014 (-0.0007 to +0.0035)
+• Challenger v6: 1258/1500 lines, 80/100 games · v6 minus raw model: +0.0010 (-0.0015 to +0.0035)
+• Assists/points test: 3056/6000 lines, 84/200 games · Market + defense minus DraftKings (primary): +0.0028 (+0.0002 to +0.0056)
+*Decision queue:* nothing due · closest: Challenger v5 at 87% · retrain R1 Feb 1
+health_check: no webhook URL; printed only
+::endgroup::

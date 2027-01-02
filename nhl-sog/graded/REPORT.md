@@ -1,6 +1,6 @@
 # NHL SOG grading report (primary score: z-CLV vs close)
 
-Dates: 20261011, 20261012, 20261013, 20261014, 20261015, 20261016, 20261017, 20261018, 20261019, 20261020, 20261024, 20261025, 20261026, 20261027, 20261028, 20261029, 20261031, 20261101, 20261102, 20261103, 20261104, 20261105, 20261109, 20261110, 20261111, 20261112, 20261116, 20261117, 20261118, 20261119, 20261121, 20261122, 20261123, 20261124, 20261125, 20261127, 20261128, 20261129, 20261130, 20261201, 20261202, 20261203, 20261204, 20261205, 20261206, 20261207, 20261208, 20261209, 20261210, 20261211, 20261212, 20261213, 20261214, 20261215, 20261216, 20261217, 20261218, 20261219, 20261220, 20261221, 20261222, 20261226, 20261227, 20261228, 20261229, 20261231. Lines 7043; status {'OK': 6117, 'VOID_noC': 760, 'excluded_pre_noon': 94, 'VOID_dnp': 53, 'VOID_pulled_before_close': 19}.
+Dates: 20261011, 20261012, 20261013, 20261014, 20261015, 20261016, 20261017, 20261018, 20261019, 20261020, 20261024, 20261025, 20261026, 20261027, 20261028, 20261029, 20261031, 20261101, 20261102, 20261103, 20261104, 20261105, 20261109, 20261110, 20261111, 20261112, 20261116, 20261117, 20261118, 20261119, 20261121, 20261122, 20261123, 20261124, 20261125, 20261127, 20261128, 20261129, 20261130, 20261201, 20261202, 20261203, 20261204, 20261205, 20261206, 20261207, 20261208, 20261209, 20261210, 20261211, 20261212, 20261213, 20261214, 20261215, 20261216, 20261217, 20261218, 20261219, 20261220, 20261221, 20261222, 20261226, 20261227, 20261228, 20261229, 20261230, 20261231, 20270101. Lines 7278; status {'OK': 6347, 'VOID_noC': 761, 'excluded_pre_noon': 94, 'VOID_dnp': 57, 'VOID_pulled_before_close': 19}.
 
 | slice | n lines (OK, with C) | games | mean z-CLV | 95% CI (game-clustered) | share moved for / against | lean hit vs no-vig fair (pts ± 1 SE; not break-even) | verdict |
 |---|---|---|---|---|---|---|---|
@@ -69,10 +69,12 @@ Dates: 20261011, 20261012, 20261013, 20261014, 20261015, 20261016, 20261017, 202
 | 20261227 | 99 | 7 | +0.0010 | [-0.0102, +0.0080] | 26.3% / 27.3% | 51.5% vs 50.4% (+1.1 ± 5.0) | no evidence of edge (CI includes 0) |
 | 20261228 | 89 | 6 | +0.0194 | [+0.0022, +0.0338] | 40.4% / 20.2% | 53.9% vs 51.1% (+2.8 ± 5.3) | positive CLV |
 | 20261229 | 186 | 11 | +0.0100 | [+0.0053, +0.0148] | 29.6% / 18.3% | 51.6% vs 50.7% (+0.9 ± 3.7) | positive CLV |
-| 20261231 | 73 | 4 | +0.0308 | [+0.0018, +0.0561] | 47.9% / 23.3% | 57.5% vs 51.7% (+5.9 ± 5.8) | too few games for a verdict (<5) |
-| **all** | 6117 | 386 | +0.0080 | [+0.0062, +0.0100] | 32.1% / 24.6% | 51.8% vs 50.7% (+1.1 ± 0.6) | positive CLV |
-| all, lean >= 5 pts | 2227 | 385 | +0.0138 | [+0.0111, +0.0170] | 35.1% / 22.5% | 54.7% vs 51.2% (+3.6 ± 1.1) | positive CLV |
-| all, lean < 5 pts | 3890 | 386 | +0.0047 | [+0.0025, +0.0069] | 30.4% / 25.8% | 50.2% vs 50.4% (-0.3 ± 0.8) | positive CLV |
+| 20261230 | 81 | 5 | -0.0015 | [-0.0249, +0.0151] | 24.7% / 21.0% | 55.6% vs 51.1% (+4.5 ± 5.6) | no evidence of edge (CI includes 0) |
+| 20261231 | 138 | 8 | +0.0160 | [-0.0011, +0.0350] | 42.8% / 29.0% | 56.5% vs 51.5% (+5.1 ± 4.3) | no evidence of edge (CI includes 0) |
+| 20270101 | 84 | 5 | -0.0012 | [-0.0144, +0.0161] | 40.5% / 32.1% | 53.6% vs 50.7% (+2.8 ± 5.5) | no evidence of edge (CI includes 0) |
+| **all** | 6347 | 400 | +0.0077 | [+0.0059, +0.0097] | 32.1% / 24.8% | 51.9% vs 50.7% (+1.2 ± 0.6) | positive CLV |
+| all, lean >= 5 pts | 2300 | 399 | +0.0137 | [+0.0109, +0.0168] | 35.3% / 22.5% | 54.9% vs 51.2% (+3.7 ± 1.0) | positive CLV |
+| all, lean < 5 pts | 4047 | 400 | +0.0043 | [+0.0022, +0.0065] | 30.3% / 26.0% | 50.2% vs 50.4% (-0.2 ± 0.8) | positive CLV |
 
 ### Same CLV table with capture_gap games excluded (post-hoc reporting choice, not prereg)
 
@@ -145,10 +147,12 @@ capture_gap = our capture stopped > 5 min before puck drop, so the close is just
 | 20261227 | 99 | 7 | +0.0010 | [-0.0102, +0.0080] | 26.3% / 27.3% | 51.5% vs 50.4% (+1.1 ± 5.0) | no evidence of edge (CI includes 0) |
 | 20261228 | 89 | 6 | +0.0194 | [+0.0022, +0.0338] | 40.4% / 20.2% | 53.9% vs 51.1% (+2.8 ± 5.3) | positive CLV |
 | 20261229 | 186 | 11 | +0.0100 | [+0.0053, +0.0148] | 29.6% / 18.3% | 51.6% vs 50.7% (+0.9 ± 3.7) | positive CLV |
-| 20261231 | 73 | 4 | +0.0308 | [+0.0018, +0.0561] | 47.9% / 23.3% | 57.5% vs 51.7% (+5.9 ± 5.8) | too few games for a verdict (<5) |
-| **all, capture_gap excluded** | 6117 | 386 | +0.0080 | [+0.0062, +0.0100] | 32.1% / 24.6% | 51.8% vs 50.7% (+1.1 ± 0.6) | positive CLV |
-| all, lean >= 5 pts, capture_gap excluded | 2227 | 385 | +0.0138 | [+0.0111, +0.0170] | 35.1% / 22.5% | 54.7% vs 51.2% (+3.6 ± 1.1) | positive CLV |
-| all, lean < 5 pts, capture_gap excluded | 3890 | 386 | +0.0047 | [+0.0025, +0.0069] | 30.4% / 25.8% | 50.2% vs 50.4% (-0.3 ± 0.8) | positive CLV |
+| 20261230 | 81 | 5 | -0.0015 | [-0.0249, +0.0151] | 24.7% / 21.0% | 55.6% vs 51.1% (+4.5 ± 5.6) | no evidence of edge (CI includes 0) |
+| 20261231 | 138 | 8 | +0.0160 | [-0.0011, +0.0350] | 42.8% / 29.0% | 56.5% vs 51.5% (+5.1 ± 4.3) | no evidence of edge (CI includes 0) |
+| 20270101 | 84 | 5 | -0.0012 | [-0.0144, +0.0161] | 40.5% / 32.1% | 53.6% vs 50.7% (+2.8 ± 5.5) | no evidence of edge (CI includes 0) |
+| **all, capture_gap excluded** | 6347 | 400 | +0.0077 | [+0.0059, +0.0097] | 32.1% / 24.8% | 51.9% vs 50.7% (+1.2 ± 0.6) | positive CLV |
+| all, lean >= 5 pts, capture_gap excluded | 2300 | 399 | +0.0137 | [+0.0109, +0.0168] | 35.3% / 22.5% | 54.9% vs 51.2% (+3.7 ± 1.0) | positive CLV |
+| all, lean < 5 pts, capture_gap excluded | 4047 | 400 | +0.0043 | [+0.0022, +0.0065] | 30.3% / 26.0% | 50.2% vs 50.4% (-0.2 ± 0.8) | positive CLV |
 
 Picks carried in D files: 0 graded (lists were built from the sheet, not the D file; real bets live in props-finder/user_bets, kept separate).
 
@@ -225,9 +229,11 @@ Eligible graded-track games have puck drop at or after 12:00 PM America/Los_Ange
 - **20261227**: 0 pre-noon graded rows.
 - **20261228**: 16 OK rows / 16 total rows were pre-noon. Games: Vegas Golden Knights at Minnesota Wild (2026-12-28 11:00 PST, 16 OK).
 - **20261229**: 0 pre-noon graded rows.
-- **20261231**: 0 pre-noon graded rows.
+- **20261230**: 0 pre-noon graded rows.
+- **20261231**: 65 OK rows / 67 total rows were pre-noon. Games: Pittsburgh Penguins at Ottawa Senators (2026-12-31 11:00 PST, 18 OK), Carolina Hurricanes at Detroit Red Wings (2026-12-31 11:00 PST, 15 OK), Montreal Canadiens at Tampa Bay Lightning (2026-12-31 11:00 PST, 15 OK), Washington Capitals at Columbus Blue Jackets (2026-12-31 11:00 PST, 17 OK).
+- **20270101**: 14 OK rows / 15 total rows were pre-noon. Games: Florida Panthers at Nashville Predators (2027-01-01 11:00 PST, 14 OK).
 
-Pre-noon OK rows on earlier days: 228. Counterfactual scored OK lines: 430 (was 430).
+Pre-noon OK rows on earlier days: 307. Counterfactual scored OK lines: 430 (was 430).
 - CLV **all** with pre-noon excluded: n=430, games=28, mean z-CLV +0.0041 [-0.0033, +0.0122].
 - Model-only champion with pre-noon excluded: 204-168, +4.79 u on 372 bets.
 
@@ -302,8 +308,10 @@ Oct 12-16 rows here used STALE inputs (NOTES.md) and are kept as logged. The cle
 | champion c3ab760178, 20261227 | DK | 83 (7 g) | 44-39 | -1.15 u | -1.4% [-17.6%, +17.7%] | +0.0071 [-0.0062, +0.0159] | 53.0% vs 50.5% |
 | champion c3ab760178, 20261228 | DK | 76 (6 g) | 44-32 | +3.41 u | +4.5% [-7.1%, +16.6%] | +0.0199 [+0.0038, +0.0327] | 57.9% vs 50.8% |
 | champion c3ab760178, 20261229 | DK | 160 (11 g) | 82-78 | -11.61 u | -7.3% [-20.8%, +7.7%] | +0.0123 [+0.0060, +0.0200] | 51.2% vs 51.0% |
-| champion c3ab760178, 20261231 | DK | 61 (4 g) | 34-27 | +0.13 u | +0.2% [-26.3%, +14.4%] | +0.0342 [+0.0046, +0.0623] | 55.7% vs 52.3% |
-| **champion c3ab760178, all** | DK | 5276 (386 g) | 2768-2508 | -198.70 u | -3.8% [-6.3%, -1.2%] | +0.0091 [+0.0072, +0.0112] | 52.5% vs 50.8% |
+| champion c3ab760178, 20261230 | DK | 69 (5 g) | 39-30 | +1.41 u | +2.0% [-9.9%, +16.1%] | -0.0003 [-0.0285, +0.0187] | 56.5% vs 51.7% |
+| champion c3ab760178, 20261231 | DK | 117 (8 g) | 68-49 | +5.42 u | +4.6% [-6.8%, +13.9%] | +0.0158 [-0.0022, +0.0377] | 58.1% vs 51.9% |
+| champion c3ab760178, 20270101 | DK | 67 (5 g) | 35-32 | -2.94 u | -4.4% [-18.1%, +11.0%] | -0.0078 [-0.0252, +0.0144] | 52.2% vs 50.8% |
+| **champion c3ab760178, all** | DK | 5468 (400 g) | 2876-2592 | -194.94 u | -3.6% [-6.0%, -1.2%] | +0.0087 [+0.0068, +0.0108] | 52.6% vs 50.8% |
 | champion c3ab760178, all | Fliff | not captured | | | | | |
 | challenger 3386583f18, 20261011 | DK | 0 | | | | | |
 | challenger 3386583f18, 20261012 | DK | 0 | | | | | |
@@ -370,8 +378,10 @@ Oct 12-16 rows here used STALE inputs (NOTES.md) and are kept as logged. The cle
 | challenger 3386583f18, 20261227 | DK | 87 (7 g) | 38-49 | -14.28 u | -16.4% [-37.7%, +6.6%] | +0.0104 [-0.0065, +0.0300] | 43.7% vs 49.4% |
 | challenger 3386583f18, 20261228 | DK | 73 (6 g) | 40-33 | +0.34 u | +0.5% [-9.4%, +9.5%] | +0.0196 [+0.0088, +0.0308] | 54.8% vs 50.3% |
 | challenger 3386583f18, 20261229 | DK | 164 (11 g) | 90-74 | +0.26 u | +0.2% [-10.4%, +11.5%] | +0.0161 [+0.0087, +0.0234] | 54.9% vs 50.9% |
+| challenger 3386583f18, 20261230 | DK | 67 (5 g) | 38-29 | +0.66 u | +1.0% [-15.3%, +21.2%] | +0.0049 [-0.0222, +0.0272] | 56.7% vs 52.0% |
 | challenger 3386583f18, 20261231 | DK | 28 (2 g) | 15-13 | -0.49 u | -1.8% [-7.6%, +1.5%] | +0.0050 [-0.0024, +0.0182] | 53.6% vs 51.6% |
-| **challenger 3386583f18, all** | DK | 4742 (355 g) | 2474-2268 | -192.73 u | -4.1% [-6.7%, -1.4%] | +0.0097 [+0.0077, +0.0117] | 52.2% vs 50.7% |
+| challenger 3386583f18, 20270101 | DK | 69 (5 g) | 39-30 | +1.92 u | +2.8% [-12.8%, +15.7%] | -0.0052 [-0.0233, +0.0181] | 56.5% vs 51.1% |
+| **challenger 3386583f18, all** | DK | 4878 (365 g) | 2551-2327 | -190.15 u | -3.9% [-6.5%, -1.3%] | +0.0094 [+0.0073, +0.0115] | 52.3% vs 50.7% |
 | challenger 3386583f18, all | Fliff | not captured | | | | | |
 
 Paper only: flat 1 unit per side at the DraftKings price captured in the D snapshot. Not bets placed; real bets live in props-finder/user_bets.
@@ -559,12 +569,20 @@ No Fliff price captures for these dates yet (fliff_prices.py starts Oct 17).
 | 20261229_1334 (post-floor) | 3 | 3 | 3-0 | +1.68 u | 0 | 0-0 | +0.00 u |
 | 20261229_1433 (post-floor) | 1 | 1 | 0-1 | -1.00 u | 0 | 0-0 | +0.00 u |
 | 20261229_1533 (post-floor) | 3 | 3 | 2-1 | +0.28 u | 0 | 0-0 | +0.00 u |
+| 20261230_1235 (post-floor) | 2 | 2 | 1-1 | +0.15 u | 0 | 0-0 | +0.00 u |
+| 20261230_1306 (post-floor) | 2 | 2 | 1-1 | -0.39 u | 0 | 0-0 | +0.00 u |
+| 20261230_1502 (post-floor) | 2 | 2 | 1-1 | -0.52 u | 0 | 0-0 | +0.00 u |
+| 20261230_1531 (post-floor) | 1 | 1 | 1-0 | +0.65 u | 0 | 0-0 | +0.00 u |
 | 20261231_0919 (post-floor) | 1 | 1 | 1-0 | +0.62 u | 0 | 0-0 | +0.00 u |
 | 20261231_1132 (post-floor) | 5 | 5 | 3-2 | +0.11 u | 0 | 0-0 | +0.00 u |
 | 20261231_1337 (post-floor) | 2 | 2 | 1-1 | -0.33 u | 0 | 0-0 | +0.00 u |
 | 20261231_1432 (post-floor) | 4 | 4 | 1-3 | -2.26 u | 0 | 0-0 | +0.00 u |
+| 20270101_0733 (post-floor) | 2 | 2 | 0-2 | -2.00 u | 0 | 0-0 | +0.00 u |
+| 20270101_0833 (post-floor) | 4 | 4 | 2-2 | +0.00 u | 0 | 0-0 | +0.00 u |
+| 20270101_0938 (post-floor) | 2 | 2 | 1-1 | -0.43 u | 0 | 0-0 | +0.00 u |
+| 20270101_1132 (post-floor) | 3 | 3 | 0-3 | -3.00 u | 0 | 0-0 | +0.00 u |
 | **all pre-floor** | 48 | 48 | 27-21 | +1.11 u | 0 | 0-0 | +0.00 u |
-| **all post-floor** | 478 | 476 | 257-219 | -12.69 u | 0 | 0-0 | +0.00 u |
+| **all post-floor** | 496 | 494 | 264-230 | -18.24 u | 0 | 0-0 | +0.00 u |
 
 | list | side | DK | shop-at | captured Fliff | shots | result |
 |---|---|---|---|---|---|---|
@@ -1082,6 +1100,13 @@ No Fliff price captures for these dates yet (fliff_prices.py starts Oct 17).
 | 20261229_1533 | Jamie Drysdale UNDER 1.5 | -125 | -107 |  | 4 | L |
 | 20261229_1533 | John Tavares OVER 1.5 | -135 | -116 |  | 3 | W |
 | 20261229_1533 | Kirill Marchenko UNDER 2.5 | -185 | -154 |  | 2 | W |
+| 20261230_1235 | Aleksander Barkov OVER 1.5 | -190 | -159 |  | 0 | L |
+| 20261230_1235 | Carter Verhaeghe OVER 2.5 | +115 | +129 |  | 4 | W |
+| 20261230_1306 | Casey Mittelstadt UNDER 1.5 | -165 | -139 |  | 1 | W |
+| 20261230_1306 | Fraser Minten UNDER 1.5 | -135 | -116 |  | 3 | L |
+| 20261230_1502 | Liam Ohgren UNDER 2.5 | -165 | -140 |  | 4 | L |
+| 20261230_1502 | Ty Mueller UNDER 1.5 | -210 | -176 |  | 1 | W |
+| 20261230_1531 | Gavin McKenna UNDER 1.5 | -155 | -133 |  | 0 | W |
 | 20261231_0919 | William Karlsson UNDER 2.5 | -160 | -137 |  | 0 | W |
 | 20261231_1132 | Brock Nelson OVER 1.5 | -150 | -128 |  | 4 | W |
 | 20261231_1132 | Nathan MacKinnon OVER 2.5 | -175 | -148 |  | 2 | L |
@@ -1094,6 +1119,17 @@ No Fliff price captures for these dates yet (fliff_prices.py starts Oct 17).
 | 20261231_1432 | Mika Zibanejad OVER 2.5 | +140 | +156 |  | 0 | L |
 | 20261231_1432 | J.T. Miller OVER 1.5 | -155 | -133 |  | 1 | L |
 | 20261231_1432 | Justin Hryckowian UNDER 1.5 | -130 | -111 |  | 2 | L |
+| 20270101_0733 | Sam Bennett OVER 1.5 | -190 | -161 |  | 1 | L |
+| 20270101_0733 | Matthew Tkachuk OVER 2.5 | +120 | +136 |  | 2 | L |
+| 20270101_0833 | Tyler Bertuzzi OVER 1.5 | -155 | -132 |  | 0 | L |
+| 20270101_0833 | Ryan Donato OVER 1.5 | -105 | +109 |  | 4 | W |
+| 20270101_0833 | Fraser Minten UNDER 1.5 | -120 | -106 |  | 3 | L |
+| 20270101_0833 | James Hagens UNDER 1.5 | +105 | +120 |  | 1 | W |
+| 20270101_0938 | Arseny Gritsyuk UNDER 2.5 | -175 | -148 |  | 2 | W |
+| 20270101_0938 | Ian Moore UNDER 1.5 | -130 | -112 |  | 2 | L |
+| 20270101_1132 | Sidney Crosby OVER 1.5 | -160 | -137 |  | 1 | L |
+| 20270101_1132 | Kirill Kaprizov UNDER 2.5 | -110 | +105 |  | 3 | L |
+| 20270101_1132 | Matt Boldy UNDER 3.5 | -155 | -132 |  | 4 | L |
 
 Pre-floor = lists before 20261020_1513 (5-pt edge floor, commit 3f24324). Fliff units use only prices fliff_prices.py captured for that list; sides with no captured Fliff offer are not graded at Fliff (no DK substitution). Paper only.
 
