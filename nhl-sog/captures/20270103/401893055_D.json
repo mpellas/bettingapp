@@ -4,9 +4,9 @@
  "home": "San Jose Sharks",
  "away": "Toronto Maple Leafs",
  "start_utc": "2027-01-03T00:00Z",
- "captured_utc": "2027-01-02T20:30:18.109741+00:00",
+ "captured_utc": "2027-01-02T20:41:57.667168+00:00",
  "tag": "D",
- "minutes_to_start": 209.7,
+ "minutes_to_start": 198.0,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
   {
@@ -110,8 +110,8 @@
    "over_open": "-150",
    "under_open": "+110",
    "nv_over": 0.5575,
-   "side_method": "milestone",
-   "order_matches": true
+   "side_method": "order_fallback",
+   "order_matches": false
   },
   {
    "espn_id": "4024123",
@@ -262,12 +262,12 @@
    "espn_id": "4697394",
    "player": "Yaroslav Askarov",
    "nhl_id": 8482137,
-   "line": 23.5,
-   "over": "-130",
-   "under": "-105",
+   "line": 24.5,
+   "over": "+100",
+   "under": "-135",
    "over_open": "-135",
    "under_open": "+100",
-   "nv_over": 0.5246,
+   "nv_over": 0.4653,
    "side_method": "order_fallback",
    "order_matches": false
   }
@@ -696,22 +696,22 @@
    "espn_id": "4697394",
    "player": "Yaroslav Askarov",
    "nhl_id": 8482137,
-   "line": "23.5",
-   "target": 23.5,
-   "american": "-130",
+   "line": "24.5",
+   "target": 24.5,
+   "american": "+100",
    "american_open": "-135",
-   "lastUpdated": "2027-01-02T20:46Z"
+   "lastUpdated": "2027-01-02T23:35Z"
   },
   {
    "type": "Total Saves",
    "espn_id": "4697394",
    "player": "Yaroslav Askarov",
    "nhl_id": 8482137,
-   "line": "23.5",
-   "target": 23.5,
-   "american": "-105",
+   "line": "24.5",
+   "target": 24.5,
+   "american": "-135",
    "american_open": "+100",
-   "lastUpdated": "2027-01-02T20:46Z"
+   "lastUpdated": "2027-01-02T23:35Z"
   },
   {
    "type": "Shots on Goal Milestones",
@@ -720,7 +720,7 @@
    "nhl_id": 8475166,
    "line": "1+",
    "target": 1.0,
-   "american": "-750",
+   "american": "-800",
    "american_open": "+150",
    "lastUpdated": "2027-01-02T11:08Z"
   },
@@ -753,7 +753,7 @@
    "nhl_id": 8475166,
    "line": "4+",
    "target": 4.0,
-   "american": "+390",
+   "american": "+380",
    "american_open": "+150",
    "lastUpdated": "2027-01-02T11:08Z"
   },
@@ -1061,7 +1061,7 @@
    "nhl_id": 8478458,
    "line": "2+",
    "target": 2.0,
-   "american": "-150",
+   "american": "-155",
    "american_open": "-150",
    "lastUpdated": "2027-01-02T11:08Z"
   },
@@ -1072,7 +1072,7 @@
    "nhl_id": 8478458,
    "line": "3+",
    "target": 3.0,
-   "american": "+190",
+   "american": "+185",
    "american_open": "-150",
    "lastUpdated": "2027-01-02T11:08Z"
   },
@@ -1084,6 +1084,17 @@
    "line": "4+",
    "target": 4.0,
    "american": "+475",
+   "american_open": "-150",
+   "lastUpdated": "2027-01-02T11:08Z"
+  },
+  {
+   "type": "Shots on Goal Milestones",
+   "espn_id": "3904098",
+   "player": "Jack Roslovic",
+   "nhl_id": 8478458,
+   "line": "5+",
+   "target": 5.0,
+   "american": "+1100",
    "american_open": "-150",
    "lastUpdated": "2027-01-02T11:08Z"
   },
@@ -1358,7 +1369,7 @@
    "nhl_id": 8484227,
    "line": "1+",
    "target": 1.0,
-   "american": "-1000",
+   "american": "-900",
    "american_open": "+120",
    "lastUpdated": "2027-01-02T11:05Z"
   },
@@ -1369,7 +1380,7 @@
    "nhl_id": 8484227,
    "line": "2+",
    "target": 2.0,
-   "american": "-225",
+   "american": "-220",
    "american_open": "+120",
    "lastUpdated": "2027-01-02T11:05Z"
   },
@@ -1402,7 +1413,7 @@
    "nhl_id": 8484227,
    "line": "5+",
    "target": 5.0,
-   "american": "+650",
+   "american": "+700",
    "american_open": "+120",
    "lastUpdated": "2027-01-02T11:05Z"
   },
@@ -1413,7 +1424,7 @@
    "nhl_id": 8484227,
    "line": "6+",
    "target": 6.0,
-   "american": "+1500",
+   "american": "+1600",
    "american_open": "+120",
    "lastUpdated": "2027-01-02T11:05Z"
   },
@@ -1886,9 +1897,20 @@
    "nhl_id": 8482137,
    "line": "38+",
    "target": 38.0,
-   "american": "+2500",
+   "american": "+2200",
    "american_open": "+125",
    "lastUpdated": "2027-01-02T20:46Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "4697394",
+   "player": "Yaroslav Askarov",
+   "nhl_id": 8482137,
+   "line": "40+",
+   "target": 40.0,
+   "american": "+3500",
+   "american_open": "+125",
+   "lastUpdated": "2027-01-02T21:14Z"
   }
  ],
  "lineups": {
