@@ -1,2 +1,3 @@
 07:45 pass 0632: OK (checks a-f)
 09:45 pass 0904: OK (checks a-f)
+12:45 pass 1230: ISSUE: checks a-e OK; self-check mismatch - audit FAIL says card missing Josh Morrissey OVER 1.5, but card.txt/card.csv do include him (agrees 7, edge +5.3, matches rule); audit FAIL looks false; card.csv status for him reads 'Skipped, outside top 5' despite on_card True
