@@ -1,0 +1,15 @@
+01:00:15 job start (run 53275423143, budget 340 min)
+01:00:16 probe nhl api-web schedule: HTTP 200, 104181 bytes, 0.1s, starts "{"nextStartDate":"2027-01-08","previousStartDate":"2026-12-2"
+01:00:16 probe nhl api-web boxscore: HTTP 200, 13250 bytes, 0.0s, starts "{"id":2026020641,"season":20262027,"gameType":2,"limitedScor"
+01:00:16 probe nhl.com TOI report: HTTP 200, 216110 bytes, 0.2s, starts "<html>
+01:00:16 probe  <head>
+01:00:16 probe  <META http-equiv="Content-Type" content="tex"
+01:00:16 probe nhl player search: HTTP 200, 379 bytes, 0.1s, starts "[{"playerId":"8477493","name":"Aleksander Barkov","positionC"
+01:00:16 probe espn scoreboard: HTTP 200, 151059 bytes, 0.0s, starts "{"leagues":[{"id":"90","uid":"s:70~l:90","name":"National Ho"
+01:00:16 probe dailyfaceoff lines: HTTP 200, 244348 bytes, 0.2s, starts "<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8" d"
+01:00:16 probe moneypuck: HTTP 200, 3044477 bytes, 0.1s, starts "playerId,season,name,team,position,situation,games_played,ic"
+01:00:16 probe novig catalog: HTTP 200, 6640 bytes, 0.1s, starts "{"items":[{"eventId":"01a2d467-d961-7dc3-a6e3-fe1c7d8dee59","
+01:00:17 inputs stale at job start: running the data refresh
+01:02:54 refresh REFRESH: game logs 23363 -> 23543 rows
+01:02:54 refresh OK: NHL SOG inputs fresh for 2027-01-02 PT: 54 completed regular-season games 2026-12-26..2027-01-02 (excl.) all in data/s2026.pkl (23543 rows thru 2027-01-01); shadow/s2026_live.pkl synced (23543 rows thru 2027-01-01); 
+01:02:54 freshness after refresh: OK: NHL SOG inputs fresh for 2027-01-02 PT: 54 completed regular-season games 2026-12-26..2027-01-02 (excl.) all in data/s2026.pkl (23543 rows thru 2027-01-01); shadow/s2026_live.pkl synced (23543 row
