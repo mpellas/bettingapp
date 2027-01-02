@@ -21,6 +21,10 @@ step points $T points_test/grade_pt.py
 step pick_rule $PY pick_rule_test/grade_pick_rule.py
 step cal2 $PY sidecars/cal2/grade_cal2.py
 step site $PY site/build_site.py
+# weekly drill (Wednesdays): the same subset checks each week; the Wednesday idea scout reads the file and reports flags
+if [ "$(TZ=America/Los_Angeles date +%u)" = 3 ]; then
+  step drill $PY -m research.kit.examples.weekly_drill --out "ops/actions/status/drill_$(TZ=America/Los_Angeles date +%Y%m%d).txt"
+fi
 # health check: posts to Slack only if SLACK_WEBHOOK_URL is set; its text is always kept for the phone summaries
 mkdir -p ops/actions/status
 step health $PY ops/health_check.py > "ops/actions/status/health_$(TZ=America/Los_Angeles date +%Y%m%d).txt" 2>&1
