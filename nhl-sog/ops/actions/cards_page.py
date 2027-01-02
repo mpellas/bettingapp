@@ -53,7 +53,7 @@ def game_abbr(game):
 
 
 # ---------- parsing ----------
-PICK_SHOTS = re.compile(r'^(?P<player>.+?) \((?P<team>[A-Z]{2,3})\), (?P<game>.+? at .+?), (?P<start>[\d:]+ [AP]M PT), '
+PICK_SHOTS = re.compile(r'^(?P<player>.+?) \((?P<team>[^)]+)\), (?P<game>.+? at .+?), (?P<start>[\d:]+ [AP]M PT), '
                         r'(?P<side>OVER|UNDER) (?P<line>[\d.]+) shots - why: (?P<why>.*)$')
 PICK_PUCK = re.compile(r'^(?P<team>[A-Z]{2,3}) (?P<line>[+-][\d.]+) puck line, (?P<game>.+? at .+?), (?P<start>[\d:]+ [AP]M PT)'
                        r' - why: (?P<why>.*)$')
@@ -63,7 +63,7 @@ def parse_pick(line):
     line = line.strip()
     m = PICK_SHOTS.match(line)
     if m:
-        d = m.groupdict(); d.update(kind='shots', line=float(d['line']))
+        d = m.groupdict(); d.update(kind='shots', line=float(d['line']), team=ABBR.get(d['team'], d['team']))
         return d
     m = PICK_PUCK.match(line)
     if m:

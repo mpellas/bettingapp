@@ -114,10 +114,15 @@ def main():
         st_ = sheet.status.fillna('').astype(str); rs = sheet.status_reason.fillna('').astype(str)
         cleared = st_.isin(['Fliff check', 'DK bet']) | (st_.eq('Skipped') & rs.str.startswith(OUTSIDE))
         edge = (sheet.p_model - sheet.p_novig) * 100
-        q = sheet[cleared & (pd.to_numeric(sheet.agrees_n, errors='coerce') >= 5) & (edge >= 5 - 1e-9) & sheet.side.astype(str).str.upper().eq('OVER')]
+        q = sheet[cleared & (pd.to_numeric(sheet.agrees_n, errors='coerce') >= 5) & (edge >= 5 - 1e-9) & sheet.side.astype(str).str.upper().eq('OVER')
+                  & (pd.to_numeric(sheet.line, errors='coerce') < 2.5)]   # 2027-01-02: overs at 2.5+ are paper
         want = {(str(r.player), float(r.line)) for r in q.itertuples()}
         txt = open(C).read()
-        got = {(m.group(1), float(m.group(2))) for m in re.finditer(r'^- (.+?) \([A-Z]{2,3}\), .*?, OVER ([\d.]+), agrees', txt, re.M)}
+        found = [(m.group(1), m.group(2), float(m.group(3))) for m in re.finditer(r'^- (.+?) \(([^)]+)\), .*?, OVER ([\d.]+), agrees', txt, re.M)]
+        got = {(p, ln) for p, _, ln in found}
+        badteam = sorted({t for _, t, _ in found if not re.fullmatch(r'[A-Z]{2,3}', t)})
+        if badteam:
+            add('WARN', 'card', f'team name not abbreviated on the card: {badteam}')
         if txt.strip().upper().startswith('ERROR'):
             add('FAIL', 'card', 'card step wrote ERROR')
         elif want != got:

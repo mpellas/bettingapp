@@ -16,6 +16,12 @@ no slot veto, milestone prices, lineup gate, recent form beats no-vig, not thin 
     display status labels ('Not listed', 'Cleared other gates', 'On the card') are mapped back to the raw statuses.
   - on any failure writes "ERROR: <reason>" to the card file and exits 2, so a failure is never read as NONE / no bets.
 
+2027-01-02 1:00 PM PT (user: "O2.5 shouldn't be listed on cards but should still be tracked"):
+  - The card's shots picks are overs below 2.5 (in practice Over 1.5). A qualifying over at 2.5 or higher goes to
+    paper: picks/<list_id>_paper_overs.txt, logged to shadow/card_overs_paper/forward.csv (idempotent per list_id).
+    It stays in the 5+ of 7 grading, the weekly drill and the cards page's "Also at 5+ of 7" list.
+  - ABBR gained Winnipeg Jets (WPG): its card lines showed the full team name, which failed the pass self-check.
+
 2026-12-30 6:39 AM PT (user: "Only overs and underdog puck lines"):
   - SOG card = OVERS only. A side that qualifies under the rule above but is an UNDER goes to paper instead:
     picks/<list_id>_paper_unders.txt, and is logged to shadow/card_unders_paper/forward.csv (idempotent per list_id)
@@ -54,6 +60,7 @@ PT = ZoneInfo("America/Los_Angeles")
 OUTSIDE = "passes all checks but outside top"
 PUCK_DIR = os.path.join(ROOT, "models_extra", "puckline")
 UNDERS_LOG = os.path.join(ROOT, "shadow", "card_unders_paper", "forward.csv")
+OVERS_LOG = os.path.join(ROOT, "shadow", "card_overs_paper", "forward.csv")
 DRY_DIR_DEFAULT = os.path.join(ROOT, "scratch_20261230_oversdogs", "dryrun")
 UNDERS_COLS = ["list_id", "player", "team", "game", "start", "side", "line", "agrees", "edge_pts", "dk_price",
                "written_pt", "result", "units"]
@@ -67,7 +74,7 @@ ABBR = {"Anaheim Ducks": "ANA", "Boston Bruins": "BOS", "Buffalo Sabres": "BUF",
         "Seattle Kraken": "SEA", "St. Louis Blues": "STL", "St Louis Blues": "STL", "Tampa Bay Lightning": "TBL",
         "Toronto Maple Leafs": "TOR", "Utah Mammoth": "UTA", "Utah Hockey Club": "UTA",
         "Vancouver Canucks": "VAN", "Vegas Golden Knights": "VGK", "Washington Capitals": "WSH",
-        "Arizona Coyotes": "ARI"}
+        "Winnipeg Jets": "WPG", "Montréal Canadiens": "MTL", "Arizona Coyotes": "ARI"}   # WPG added 2027-01-02
 # puck line model abbreviations that differ from the SOG sheet abbreviations
 PUCK_ABBR_FIX = {"SJ": "SJS", "TB": "TBL", "NJ": "NJD"}
 
@@ -118,9 +125,13 @@ def select(df):
     agrees = pd.to_numeric(df.agrees_n, errors="coerce").fillna(0)
     df["qualifies"] = cleared & (agrees >= 5) & (df.edge_pts >= 5 - 1e-9)
     # 2026-12-30: overs only on the card; qualifying unders are paper.
+    # 2027-01-02: overs at 2.5 and up are paper too (tracked, not carded); the card's shots picks are overs below 2.5.
     is_over = df.side.astype(str).str.upper().eq("OVER")
-    df["new_card"] = df.qualifies & is_over
+    low = pd.to_numeric(df.line, errors="coerce") < 2.5
+    df["new_card"] = df.qualifies & is_over & low
     df["paper_under"] = df.qualifies & ~is_over
+    df["paper_over"] = df.qualifies & is_over & ~low
+    df.loc[df.paper_over, "status_reason"] = "tracked, not carded: overs at 2.5 and up are paper only (since Jan 2)"
     return df
 
 
@@ -537,6 +548,7 @@ def build(sheet, lid, out, dry=False):
         market_rows = [r for _, r in sel[sel["new_card"]].sort_values(["game", "player"]).iterrows()]
         over_lines = [ln + sog_market(lid, r, market_data) for ln, r in zip(over_lines, market_rows)]
     under_lines = card_lines(sel, gate, date, "paper_under")
+    over_paper_lines = card_lines(sel, gate, date, "paper_over")
 
     # puck line model picks for this pass's games
     puck_note = ""
@@ -564,7 +576,7 @@ def build(sheet, lid, out, dry=False):
     text = "\n".join(lines) + "\n" if lines else "NONE\n"
     csv_out = stem + "_card.csv"
     cols = [c for c in ["game", "player", "side", "line", "dk_price", "agrees_n", "edge_pts", "status", "status_reason",
-                        "cleared_other_gates", "new_card", "paper_under"] if c in sel]
+                        "cleared_other_gates", "new_card", "paper_under", "paper_over"] if c in sel]
     os.makedirs(out_dir, exist_ok=True)
     sel[sel.cleared_other_gates | sel.qualifies][cols].rename(columns={"new_card": "on_card"}).to_csv(csv_out, index=False)
     _write(out, text)
@@ -572,13 +584,17 @@ def build(sheet, lid, out, dry=False):
     # paper unders
     st, tm = start_times(gate, date), teams(gate)
     written = datetime.now(PT).isoformat(timespec="seconds")
-    rows = []
-    for _, r in sel[sel.paper_under].sort_values(["game", "player"]).iterrows():
-        team = tm.get((r.player, r.game), "")
-        rows.append(dict(list_id=lid, player=r.player, team=ABBR.get(team, team or ""), game=r.game, start=_row_start(r, st),
-                         side=str(r.side).upper(), line=f"{float(r.line):g}", agrees=int(r.agrees_n),
-                         edge_pts=f"{r.edge_pts:.1f}", dk_price=(r.dk_price if "dk_price" in sel and pd.notna(r.dk_price) else ""),
-                         written_pt=written, result="", units=""))
+    def paper_rows(mask):
+        out_rows = []
+        for _, r in sel[sel[mask]].sort_values(["game", "player"]).iterrows():
+            team = tm.get((r.player, r.game), "")
+            out_rows.append(dict(list_id=lid, player=r.player, team=ABBR.get(team, team or ""), game=r.game,
+                                 start=_row_start(r, st), side=str(r.side).upper(), line=f"{float(r.line):g}",
+                                 agrees=int(r.agrees_n), edge_pts=f"{r.edge_pts:.1f}",
+                                 dk_price=(r.dk_price if "dk_price" in sel and pd.notna(r.dk_price) else ""),
+                                 written_pt=written, result="", units=""))
+        return out_rows
+    rows = paper_rows("paper_under")
     pu = stem + "_paper_unders.txt"
     _write(pu, ("\n".join(under_lines) + "\n") if under_lines else "NONE\n")
     log_path = os.path.join(out_dir, "card_unders_paper_forward.csv") if dry else UNDERS_LOG
@@ -586,12 +602,18 @@ def build(sheet, lid, out, dry=False):
         log_paper_unders(rows, log_path, lid)
     except Exception as e:
         print(f"select_card: WARN paper unders log not written ({type(e).__name__}: {e})", file=sys.stderr)
+    po = stem + "_paper_overs.txt"
+    _write(po, ("\n".join(over_paper_lines) + "\n") if over_paper_lines else "NONE\n")
+    try:
+        log_paper_unders(paper_rows("paper_over"), os.path.join(out_dir, "card_overs_paper_forward.csv") if dry else OVERS_LOG, lid)
+    except Exception as e:
+        print(f"select_card: WARN paper overs log not written ({type(e).__name__}: {e})", file=sys.stderr)
     pp = stem + "_paper_puck.txt"
     _write(pp, ("\n".join(paper_puck) + "\n") if paper_puck else ("NONE\n" if not puck_note else f"UNAVAILABLE: {puck_note}\n"))
 
     sys.stdout.write(text)
     print(f"select_card: {len(over_lines)} SOG over(s) + {len(puck_lines)} underdog puck line(s) on the card -> {out}; "
-          f"{len(under_lines)} paper under(s) -> {pu}")
+          f"{len(under_lines)} paper under(s) -> {pu}; {len(over_paper_lines)} paper over(s) at 2.5+ -> {po}")
     return 0
 
 
