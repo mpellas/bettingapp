@@ -4,9 +4,9 @@
  "home": "Florida Panthers",
  "away": "Montreal Canadiens",
  "start_utc": "2027-01-02T18:00Z",
- "captured_utc": "2027-01-02T15:04:14.279861+00:00",
+ "captured_utc": "2027-01-02T15:14:20.142259+00:00",
  "tag": "D",
- "minutes_to_start": 175.8,
+ "minutes_to_start": 165.7,
  "book": "DraftKings (ESPN provider 100)",
  "sog_lines": [
   {
@@ -123,8 +123,8 @@
    "over_open": "+100",
    "under_open": "-135",
    "nv_over": 0.4459,
-   "side_method": "order_fallback",
-   "order_matches": false
+   "side_method": "milestone",
+   "order_matches": true
   },
   {
    "espn_id": "4024854",
@@ -263,11 +263,11 @@
    "player": "Jacob Markstrom",
    "nhl_id": 8474593,
    "line": 22.5,
-   "over": "-115",
-   "under": "-115",
+   "over": "-125",
+   "under": "-110",
    "over_open": "-115",
    "under_open": "-115",
-   "nv_over": 0.5,
+   "nv_over": 0.5147,
    "side_method": "order_fallback",
    "order_matches": false
   }
@@ -698,7 +698,7 @@
    "nhl_id": 8474593,
    "line": "22.5",
    "target": 22.5,
-   "american": "-115",
+   "american": "-125",
    "american_open": "-115",
    "lastUpdated": "2027-01-02T17:50Z"
   },
@@ -709,7 +709,7 @@
    "nhl_id": 8474593,
    "line": "22.5",
    "target": 22.5,
-   "american": "-115",
+   "american": "-110",
    "american_open": "-115",
    "lastUpdated": "2027-01-02T17:50Z"
   },
@@ -863,7 +863,7 @@
    "nhl_id": 8477493,
    "line": "5+",
    "target": 5.0,
-   "american": "+950",
+   "american": "+1000",
    "american_open": "+120",
    "lastUpdated": "2027-01-02T10:48Z"
   },
@@ -1171,7 +1171,7 @@
    "nhl_id": 8478055,
    "line": "1+",
    "target": 1.0,
-   "american": "-390",
+   "american": "-380",
    "american_open": "+100",
    "lastUpdated": "2027-01-02T10:48Z"
   },
@@ -1182,7 +1182,7 @@
    "nhl_id": 8478055,
    "line": "2+",
    "target": 2.0,
-   "american": "+105",
+   "american": "+110",
    "american_open": "+100",
    "lastUpdated": "2027-01-02T10:48Z"
   },
@@ -1193,7 +1193,7 @@
    "nhl_id": 8478055,
    "line": "3+",
    "target": 3.0,
-   "american": "+330",
+   "american": "+340",
    "american_open": "+100",
    "lastUpdated": "2027-01-02T10:48Z"
   },
@@ -1204,7 +1204,7 @@
    "nhl_id": 8478055,
    "line": "4+",
    "target": 4.0,
-   "american": "+900",
+   "american": "+950",
    "american_open": "+100",
    "lastUpdated": "2027-01-02T10:48Z"
   },
@@ -1457,7 +1457,7 @@
    "nhl_id": 8480865,
    "line": "4+",
    "target": 4.0,
-   "american": "+390",
+   "american": "+400",
    "american_open": "+150",
    "lastUpdated": "2027-01-02T10:55Z"
   },
@@ -1468,7 +1468,7 @@
    "nhl_id": 8480865,
    "line": "5+",
    "target": 5.0,
-   "american": "+950",
+   "american": "+1000",
    "american_open": "+150",
    "lastUpdated": "2027-01-02T10:55Z"
   },
@@ -1807,9 +1807,20 @@
    "espn_id": "5452",
    "player": "Jacob Markstrom",
    "nhl_id": 8474593,
+   "line": "20+",
+   "target": 20.0,
+   "american": "-290",
+   "american_open": "+110",
+   "lastUpdated": "2027-01-02T17:50Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5452",
+   "player": "Jacob Markstrom",
+   "nhl_id": 8474593,
    "line": "22+",
    "target": 22.0,
-   "american": "-150",
+   "american": "-165",
    "american_open": "+110",
    "lastUpdated": "2027-01-02T17:50Z"
   },
@@ -1820,7 +1831,7 @@
    "nhl_id": 8474593,
    "line": "24+",
    "target": 24.0,
-   "american": "+115",
+   "american": "+105",
    "american_open": "+110",
    "lastUpdated": "2027-01-02T17:50Z"
   },
@@ -1831,7 +1842,7 @@
    "nhl_id": 8474593,
    "line": "26+",
    "target": 26.0,
-   "american": "+195",
+   "american": "+180",
    "american_open": "+110",
    "lastUpdated": "2027-01-02T17:50Z"
   },
@@ -1842,7 +1853,7 @@
    "nhl_id": 8474593,
    "line": "28+",
    "target": 28.0,
-   "american": "+320",
+   "american": "+300",
    "american_open": "+110",
    "lastUpdated": "2027-01-02T17:50Z"
   },
@@ -1853,7 +1864,7 @@
    "nhl_id": 8474593,
    "line": "30+",
    "target": 30.0,
-   "american": "+550",
+   "american": "+500",
    "american_open": "+110",
    "lastUpdated": "2027-01-02T17:50Z"
   },
@@ -1864,7 +1875,7 @@
    "nhl_id": 8474593,
    "line": "32+",
    "target": 32.0,
-   "american": "+900",
+   "american": "+850",
    "american_open": "+110",
    "lastUpdated": "2027-01-02T17:50Z"
   },
@@ -1875,7 +1886,7 @@
    "nhl_id": 8474593,
    "line": "34+",
    "target": 34.0,
-   "american": "+1500",
+   "american": "+1400",
    "american_open": "+110",
    "lastUpdated": "2027-01-02T17:50Z"
   },
@@ -1886,9 +1897,20 @@
    "nhl_id": 8474593,
    "line": "36+",
    "target": 36.0,
-   "american": "+2500",
+   "american": "+2200",
    "american_open": "+110",
    "lastUpdated": "2027-01-02T17:50Z"
+  },
+  {
+   "type": "Goalkeeper Saves Milestones",
+   "espn_id": "5452",
+   "player": "Jacob Markstrom",
+   "nhl_id": 8474593,
+   "line": "38+",
+   "target": 38.0,
+   "american": "+3500",
+   "american_open": "+110",
+   "lastUpdated": "2027-01-02T17:52Z"
   }
  ],
  "lineups": {
